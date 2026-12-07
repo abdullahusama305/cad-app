@@ -1,0 +1,368 @@
+[
+  {
+    "document": "washington",
+    "page": 2,
+    "examples": {
+      "ArialMT": [
+        {
+          "text": "2'-6\"",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 1139.77,
+          "top": 1061.59
+        },
+        {
+          "text": "30'-0\"",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 1179.14,
+          "top": 1061.59
+        },
+        {
+          "text": "17'-8",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 769.8,
+          "top": 1091.71
+        },
+        {
+          "text": "1'-0\"",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 868.02,
+          "top": 1091.65
+        },
+        {
+          "text": "15'-4",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 927.84,
+          "top": 1091.71
+        },
+        {
+          "text": "14'-5",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 1062.12,
+          "top": 1091.71
+        },
+        {
+          "text": "15'-6",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 1197.12,
+          "top": 1091.71
+        },
+        {
+          "text": "2'-6\"",
+          "font": "ArialMT",
+          "size_points": 12.573,
+          "x0": 933.82,
+          "top": 1061.59
+        }
+      ],
+      "Arial-BoldMT": [
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 1054.44,
+          "top": 715.93
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 654.9,
+          "top": 430.27
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 773.94,
+          "top": 430.27
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 912.78,
+          "top": 430.27
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 1054.44,
+          "top": 606.31
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 1120.5,
+          "top": 422.77
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 783.54,
+          "top": 906.19
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 12.573,
+          "x0": 1072.08,
+          "top": 906.19
+        }
+      ]
+    }
+  },
+  {
+    "document": "wisconsin",
+    "page": 2,
+    "examples": {
+      "ArialMT": [
+        {
+          "text": "84'-0\"",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 1286.76,
+          "top": 113.91
+        },
+        {
+          "text": "35'-0\"",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 306.48,
+          "top": 1366.17
+        },
+        {
+          "text": "262'-0\"",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 1037.22,
+          "top": 95.67
+        },
+        {
+          "text": "1'-0\"",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 385.14,
+          "top": 113.91
+        },
+        {
+          "text": "50'-1",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 525.72,
+          "top": 113.97
+        },
+        {
+          "text": "46'-10",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 1617.06,
+          "top": 113.97
+        },
+        {
+          "text": "1'-0\"",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 1766.7,
+          "top": 113.91
+        },
+        {
+          "text": "12'-10",
+          "font": "ArialMT",
+          "size_points": 7.222,
+          "x0": 1528.86,
+          "top": 1366.17
+        }
+      ],
+      "Arial-BoldMT": [
+        {
+          "text": "TJ14",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1445.7,
+          "top": 1315.23
+        },
+        {
+          "text": "TJ4",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 725.34,
+          "top": 1315.23
+        },
+        {
+          "text": "TJ1",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 451.74,
+          "top": 1315.23
+        },
+        {
+          "text": "TJ26",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1706.94,
+          "top": 467.43
+        },
+        {
+          "text": "TJ26",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1708.26,
+          "top": 286.53
+        },
+        {
+          "text": "TJ25",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1702.38,
+          "top": 167.61
+        },
+        {
+          "text": "TJ15",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1446.0,
+          "top": 1191.15
+        },
+        {
+          "text": "TJ16",
+          "font": "Arial-BoldMT",
+          "size_points": 7.222,
+          "x0": 1446.06,
+          "top": 1010.19
+        }
+      ]
+    }
+  },
+  {
+    "document": "charlotte",
+    "page": 3,
+    "examples": {
+      "ArialMT": [
+        {
+          "text": "25'-0",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 586.92,
+          "top": 264.86
+        },
+        {
+          "text": "30'-8\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 978.54,
+          "top": 264.8
+        },
+        {
+          "text": "21'-4\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 1329.66,
+          "top": 264.92
+        },
+        {
+          "text": "4'-10\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 1506.42,
+          "top": 264.8
+        },
+        {
+          "text": "16'-6\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 544.2,
+          "top": 1087.64
+        },
+        {
+          "text": "16'-4\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 765.84,
+          "top": 1087.64
+        },
+        {
+          "text": "16'-4\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 986.34,
+          "top": 1087.64
+        },
+        {
+          "text": "16'-4\"",
+          "font": "ArialMT",
+          "size_points": 18.859,
+          "x0": 1206.84,
+          "top": 1087.64
+        }
+      ],
+      "Arial-BoldMT": [
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 997.86,
+          "top": 848.84
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 997.86,
+          "top": 492.74
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 997.86,
+          "top": 555.38
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 997.86,
+          "top": 795.5
+        },
+        {
+          "text": "H2",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 997.86,
+          "top": 670.82
+        },
+        {
+          "text": "J11",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 595.87,
+          "top": 519.86
+        },
+        {
+          "text": "J11",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 789.61,
+          "top": 519.86
+        },
+        {
+          "text": "J11",
+          "font": "Arial-BoldMT",
+          "size_points": 18.859,
+          "x0": 1010.05,
+          "top": 519.86
+        }
+      ]
+    }
+  }
+]

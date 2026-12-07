@@ -1,0 +1,646 @@
+{
+  "status": "passed",
+  "samples": 128,
+  "checks": [
+    {
+      "file": "metadata-000.dwg",
+      "sha256": "d29e4d20b2e9fa279e56fd73d26460a1fe67a08d0029ed9f406145aeb51c79d6",
+      "title_characters": 11
+    },
+    {
+      "file": "metadata-001.dwg",
+      "sha256": "ccb9712bbb6e497c90fcbe0f929767c78e63dc00e14b28fca8d6a937e4667aa3",
+      "title_characters": 12
+    },
+    {
+      "file": "metadata-002.dwg",
+      "sha256": "f0a42c09f53679819514ecc17052781b3100131761b7a5319e8b56f17d4d5774",
+      "title_characters": 13
+    },
+    {
+      "file": "metadata-003.dwg",
+      "sha256": "09e9ff0f89a9e477635e4efd54514db51d3a1ae3eb95cddcccc0b1b25b44d173",
+      "title_characters": 14
+    },
+    {
+      "file": "metadata-004.dwg",
+      "sha256": "1bf4101d4cfeb17ecee8b87ff231f5262a64bae1d7b77c67c04f8fae7592f84a",
+      "title_characters": 15
+    },
+    {
+      "file": "metadata-005.dwg",
+      "sha256": "23dd4d7b7e1809773607ccd2e7b8761801c4353edc76553535f51a440b48d7d6",
+      "title_characters": 16
+    },
+    {
+      "file": "metadata-006.dwg",
+      "sha256": "4a7d9a3c3d691dfae602f41877f79bff0bf224f93cd46d173788bf5ead9173d4",
+      "title_characters": 17
+    },
+    {
+      "file": "metadata-007.dwg",
+      "sha256": "ca7a664eac7dc7e333b515241e9cc9f5ad36d79f826979b3ab805103d9aadc9a",
+      "title_characters": 18
+    },
+    {
+      "file": "metadata-008.dwg",
+      "sha256": "ab1b7a76bb3e5fd228cc9cb4d1fb62dbb1e524da6e388b1050142b53196d8fac",
+      "title_characters": 19
+    },
+    {
+      "file": "metadata-009.dwg",
+      "sha256": "1a27af793479bd08d0484310cf03c3f442c7bfd6ea7cc5acee59b3e632ea28c3",
+      "title_characters": 20
+    },
+    {
+      "file": "metadata-010.dwg",
+      "sha256": "e7542c71ed6bdd3301619ac4286a05f4af6742bb8015493a898b3640eb9de255",
+      "title_characters": 21
+    },
+    {
+      "file": "metadata-011.dwg",
+      "sha256": "7c9acbfb1daa3f3fcd477bd300dea8d751e122c001a773b2b189238561bec17d",
+      "title_characters": 22
+    },
+    {
+      "file": "metadata-012.dwg",
+      "sha256": "a3b9f9d26c7a04693e6df175d6c487db0051f3794f446c781ebc6b94bf994615",
+      "title_characters": 23
+    },
+    {
+      "file": "metadata-013.dwg",
+      "sha256": "92c76daabce84c82a851ce3d1bd0622b7e853b7c4bf4af36b7351c5e7b53dfd5",
+      "title_characters": 24
+    },
+    {
+      "file": "metadata-014.dwg",
+      "sha256": "fca39823ddb21193e80c82b9d87d3a959500aad8e551ed4893345356156332ef",
+      "title_characters": 25
+    },
+    {
+      "file": "metadata-015.dwg",
+      "sha256": "6751f55953e93f0c8a4df6c4005e6ab2a97dbaea49de64a259d7384ba9455346",
+      "title_characters": 26
+    },
+    {
+      "file": "metadata-016.dwg",
+      "sha256": "bf5564833b0accad5ba8d5f157c92f46445bcd26b646ae63c82b4a02273e9fbf",
+      "title_characters": 27
+    },
+    {
+      "file": "metadata-017.dwg",
+      "sha256": "b202e4b1959da4bff96b5f92b01fc9022582a5ad74399ab0922f200884da297d",
+      "title_characters": 28
+    },
+    {
+      "file": "metadata-018.dwg",
+      "sha256": "056bb28e291ace2c500aa00d597a51aab6be23d8bcf6e83de533ddba83f19a2f",
+      "title_characters": 29
+    },
+    {
+      "file": "metadata-019.dwg",
+      "sha256": "e39644a619168ec1b7cec45235b448ca3513ee5ef2f3446b8fe3381780dfa66a",
+      "title_characters": 30
+    },
+    {
+      "file": "metadata-020.dwg",
+      "sha256": "4e2551e6c733110f81cb47663cfdb7ca4dc291e107dc54fe74e39e53363e7b90",
+      "title_characters": 31
+    },
+    {
+      "file": "metadata-021.dwg",
+      "sha256": "9440f667af4058d2220c2df1dc87e2dee81b9f9533f92b6d2c2012ec6fe6a9c7",
+      "title_characters": 32
+    },
+    {
+      "file": "metadata-022.dwg",
+      "sha256": "a172bf84fe979c701d3feb3d457b688fdf293494fe84f515d5d719d52609a787",
+      "title_characters": 33
+    },
+    {
+      "file": "metadata-023.dwg",
+      "sha256": "75c383773f21ae57e00624cab8374594741a708786b8b41115c1ac629de88bf5",
+      "title_characters": 34
+    },
+    {
+      "file": "metadata-024.dwg",
+      "sha256": "e7fd796aa3dc1ad7fbbd593a1465dfa962576fbf64d4a81aaeab3ea4f2ac2643",
+      "title_characters": 35
+    },
+    {
+      "file": "metadata-025.dwg",
+      "sha256": "50751666a63b5ae1965ba9e85e70132f8e6d4bb6002d87c08c13a3f46e51a6e9",
+      "title_characters": 36
+    },
+    {
+      "file": "metadata-026.dwg",
+      "sha256": "b03fd03d588cc6248dad8f34dd02dac8972c89c1bc43bed5db5e7b4a633a3a5e",
+      "title_characters": 37
+    },
+    {
+      "file": "metadata-027.dwg",
+      "sha256": "43ff0d8e25e16fac0a2225746b782c305a201311f8ea3ca39bdc8bcfe59c4db1",
+      "title_characters": 38
+    },
+    {
+      "file": "metadata-028.dwg",
+      "sha256": "190af1b554b78f32f0691e4ae12a5ac990448a2393d1f25005668199dccef1fe",
+      "title_characters": 39
+    },
+    {
+      "file": "metadata-029.dwg",
+      "sha256": "fcc1369fddcc259e35660310e46bf2e061744e149b5932c61b59a9c8752f0e5a",
+      "title_characters": 40
+    },
+    {
+      "file": "metadata-030.dwg",
+      "sha256": "cbfb73fea6ce99eb0204d4f9da2247bb760933c65e16d8a9a9998d0e2739608a",
+      "title_characters": 41
+    },
+    {
+      "file": "metadata-031.dwg",
+      "sha256": "59dfb6e18fdddd85849c5c54bd244e4caa59224cc68e86ff2ccd0b26f0028d56",
+      "title_characters": 42
+    },
+    {
+      "file": "metadata-032.dwg",
+      "sha256": "d803cb1d0295af44131957324e1f5609d7cefb0527d00dd2072b3f742adf5a2c",
+      "title_characters": 43
+    },
+    {
+      "file": "metadata-033.dwg",
+      "sha256": "d173e371ab418c870e403208875377b009e428a36d5006e9faa24f27e9e45dc3",
+      "title_characters": 44
+    },
+    {
+      "file": "metadata-034.dwg",
+      "sha256": "5e18c5530acf944f3a2621f15d89e599a7066113ea7f9bc77c6f15295dcb9536",
+      "title_characters": 45
+    },
+    {
+      "file": "metadata-035.dwg",
+      "sha256": "7be06810254168a1ec9399baa55162385f3cba3fa048660b7b591c447aa2a9ff",
+      "title_characters": 46
+    },
+    {
+      "file": "metadata-036.dwg",
+      "sha256": "5347ef10cc0107c374b4606bb482730ff9f795b5f72205a4efca38430c91705f",
+      "title_characters": 47
+    },
+    {
+      "file": "metadata-037.dwg",
+      "sha256": "afd622aee4b2b8573952165b7dd3133415aaba3845cc6dc648cb37a072036302",
+      "title_characters": 48
+    },
+    {
+      "file": "metadata-038.dwg",
+      "sha256": "9e17356a5312ff2fcc398efeadd4c504cfdef6f51b73a9008d6a4ef71cfcd425",
+      "title_characters": 49
+    },
+    {
+      "file": "metadata-039.dwg",
+      "sha256": "3c3c5a988dc5296d4daa2eba0309b0085d5082ee7cffd7805a32935b164f838d",
+      "title_characters": 50
+    },
+    {
+      "file": "metadata-040.dwg",
+      "sha256": "47bdefc28944e916f5ab89ee236a08eefc4e3449ff011b8f91c7cb16f7614883",
+      "title_characters": 51
+    },
+    {
+      "file": "metadata-041.dwg",
+      "sha256": "7fa5721f708f3074a81a11165e4aebdcf47cef73757717cf7463e2f380fd5da1",
+      "title_characters": 52
+    },
+    {
+      "file": "metadata-042.dwg",
+      "sha256": "2186423bfa543de549dfb49ae37d896c1044444b9925a4d2b97f5e0b6c504236",
+      "title_characters": 53
+    },
+    {
+      "file": "metadata-043.dwg",
+      "sha256": "ca4b46e3a5649f82dc5989b24091aa4b3f65182b848f1affee77692176f2f269",
+      "title_characters": 54
+    },
+    {
+      "file": "metadata-044.dwg",
+      "sha256": "62923281ae36f579e650bd0d6abc90e6a737b069657abef14f350eacbe41ab3d",
+      "title_characters": 55
+    },
+    {
+      "file": "metadata-045.dwg",
+      "sha256": "36e8fb1b2c84ce4963d25a010e9ae31b857e64c68801e08eba3e6b8771d88f3e",
+      "title_characters": 56
+    },
+    {
+      "file": "metadata-046.dwg",
+      "sha256": "38384dcbe80f805f609923e9e58f7967844da9b53df6205b1007c04ed0050a3f",
+      "title_characters": 57
+    },
+    {
+      "file": "metadata-047.dwg",
+      "sha256": "b18b1774893f311e3af61717a5c8ff0d26a81cb6a457343c8fc3b5a5968080e8",
+      "title_characters": 58
+    },
+    {
+      "file": "metadata-048.dwg",
+      "sha256": "48d2910cf81446b5dcdf8c3cb789ae7952ec323063ced2a4f73a238e07f37af0",
+      "title_characters": 59
+    },
+    {
+      "file": "metadata-049.dwg",
+      "sha256": "4d24e987b045b2f87fe98d221d1c52879ef507738ea2958b54d4c43b75bf12be",
+      "title_characters": 60
+    },
+    {
+      "file": "metadata-050.dwg",
+      "sha256": "025408e8195a53d914ea2c3474a7b96b5b28ec05d3596183158f0bfc68f594a6",
+      "title_characters": 61
+    },
+    {
+      "file": "metadata-051.dwg",
+      "sha256": "eaf69b146029f1224684819374e8b79a87c01c5ac855aa61be50eb1079de3a29",
+      "title_characters": 62
+    },
+    {
+      "file": "metadata-052.dwg",
+      "sha256": "a552776adadafbd957547bbeaba946b44702bdcdbd8bc8b29487e8e375b0833a",
+      "title_characters": 63
+    },
+    {
+      "file": "metadata-053.dwg",
+      "sha256": "fa55e5c01793b8ac81f4dd0948660895fa1c50449be6712019aba49f454bbae0",
+      "title_characters": 64
+    },
+    {
+      "file": "metadata-054.dwg",
+      "sha256": "53020564264c2720db9fce051ecaf38eb1ad2ec582e2fd46c92948949d05fe88",
+      "title_characters": 65
+    },
+    {
+      "file": "metadata-055.dwg",
+      "sha256": "f8014fc4dca2f1e8942c61e508d9ffa13d5e93bf6fb575fe2fff2261d748cedd",
+      "title_characters": 66
+    },
+    {
+      "file": "metadata-056.dwg",
+      "sha256": "406ea0e4d1e8449b14fa7c50a866833b4b94f262a031f58d963cf8e5902397b1",
+      "title_characters": 67
+    },
+    {
+      "file": "metadata-057.dwg",
+      "sha256": "bad538513c533956f6d10b0d7b1983527a54472eba909904f98806959d67e55f",
+      "title_characters": 68
+    },
+    {
+      "file": "metadata-058.dwg",
+      "sha256": "c75dfc118787cd70c6878bbc13ce6b71ce9346cdd69e42a13d4d806f2d03ece5",
+      "title_characters": 69
+    },
+    {
+      "file": "metadata-059.dwg",
+      "sha256": "5e9bc64eaed2204ddc0fc452e74a543e7da5d3a3df161e12f66b6fb760523562",
+      "title_characters": 70
+    },
+    {
+      "file": "metadata-060.dwg",
+      "sha256": "6690652d8fb03565d8beafec0132fa56648197bb48030f4de0e28db2d3ee35b8",
+      "title_characters": 71
+    },
+    {
+      "file": "metadata-061.dwg",
+      "sha256": "44cde7c655b5c88249186467beac3857b2c98519cc8c3a0eb7d4ef28c1c84527",
+      "title_characters": 72
+    },
+    {
+      "file": "metadata-062.dwg",
+      "sha256": "fdb9dae1ee10ab879bd4f58949745d4138655c63f7cae3fb41bd34fa34376037",
+      "title_characters": 73
+    },
+    {
+      "file": "metadata-063.dwg",
+      "sha256": "1753cc4439a7d920dabc01fbb2939bd937c857b55c69314cb35403f65812217c",
+      "title_characters": 74
+    },
+    {
+      "file": "metadata-064.dwg",
+      "sha256": "f15919fc948b113d21e9f305d9bc10a5edf7cbe538f0ad8854bd6703dd7e9414",
+      "title_characters": 75
+    },
+    {
+      "file": "metadata-065.dwg",
+      "sha256": "a4f93e688bd675d53448de12c57292463022aa207e1ab6ce06fd09f1d0e553e8",
+      "title_characters": 76
+    },
+    {
+      "file": "metadata-066.dwg",
+      "sha256": "9d51323ca2e177bf7014196b3e1e9a2dfc83d02d15465e6ca2520b246d4e98a0",
+      "title_characters": 77
+    },
+    {
+      "file": "metadata-067.dwg",
+      "sha256": "681f5f29ed927316802f84c36f40f8aa0e476786a512e19832d3b5032b9d8e4a",
+      "title_characters": 78
+    },
+    {
+      "file": "metadata-068.dwg",
+      "sha256": "e7a3c8c6ef6143a92a97d23bbca15dd56a02f63591c4695bf9ded374ca9d090d",
+      "title_characters": 79
+    },
+    {
+      "file": "metadata-069.dwg",
+      "sha256": "abc23d893ab9dc0bba9a0e59cd59d8d64a2e46bcd0304f143aa445c28753e45c",
+      "title_characters": 80
+    },
+    {
+      "file": "metadata-070.dwg",
+      "sha256": "7939abef185dc786802a8f9e4c95cf512f00c7aeb26b5bcb7e7657bf081d616c",
+      "title_characters": 81
+    },
+    {
+      "file": "metadata-071.dwg",
+      "sha256": "831f0741334becd440af80e231ca8b753c5eed6f3e7c0de223108633a3f7035c",
+      "title_characters": 82
+    },
+    {
+      "file": "metadata-072.dwg",
+      "sha256": "ad45d81cf199e047b44498c859f76903ffb8224ee22cb5d71a6db9d6ffc99613",
+      "title_characters": 83
+    },
+    {
+      "file": "metadata-073.dwg",
+      "sha256": "68095361a9390046fb520da1054cb4e8b8b470707a6de2cb4fff637809c657f0",
+      "title_characters": 84
+    },
+    {
+      "file": "metadata-074.dwg",
+      "sha256": "36a24c234d73deaca07b9ed5ca82ea016b7f2b1e7c93c0ac867dfcd10c23b997",
+      "title_characters": 85
+    },
+    {
+      "file": "metadata-075.dwg",
+      "sha256": "080c70398f4a43a6079b6628756d2468b6a68c67906df410e432b816f29cfcc1",
+      "title_characters": 86
+    },
+    {
+      "file": "metadata-076.dwg",
+      "sha256": "5b7d992e258dd8a5867dada424a7d9bf5b92b1dece0eca4dfb9968657fe30be5",
+      "title_characters": 87
+    },
+    {
+      "file": "metadata-077.dwg",
+      "sha256": "798933122991ffb2abbcef8f47d0da0dd80b97f0cb228cabc82add2df99f6523",
+      "title_characters": 88
+    },
+    {
+      "file": "metadata-078.dwg",
+      "sha256": "df660e37a9b8bb7ef09dae793a4fa23bed077be3f754e4a031db934256c421d8",
+      "title_characters": 89
+    },
+    {
+      "file": "metadata-079.dwg",
+      "sha256": "351793ca1e4303f38c3dab09207007ee66023a52fd64de72989b11e39ece518e",
+      "title_characters": 90
+    },
+    {
+      "file": "metadata-080.dwg",
+      "sha256": "45736e0ba54185607382a786decc1d92bec9694bd37b7a189b96ef56be91add1",
+      "title_characters": 91
+    },
+    {
+      "file": "metadata-081.dwg",
+      "sha256": "f4e9677d3d62e5422c061f331cd67580ee98030d6cda81659dce4d9fa2f72b99",
+      "title_characters": 92
+    },
+    {
+      "file": "metadata-082.dwg",
+      "sha256": "ede3e5b2bf0f01ba2baf5c4918285cf0fcdcbc638fcec3e6163f912646ffb2c1",
+      "title_characters": 93
+    },
+    {
+      "file": "metadata-083.dwg",
+      "sha256": "d17c2f4f478770dc1093349e3f82108a64701c35b8baf303b24944b2b54fb604",
+      "title_characters": 94
+    },
+    {
+      "file": "metadata-084.dwg",
+      "sha256": "b6ab77ec406ff4233c691ac72ac33153f5d998479bb3d052dd8e2533585dce72",
+      "title_characters": 95
+    },
+    {
+      "file": "metadata-085.dwg",
+      "sha256": "3200c41577e574ae7807e0c94f0a2b43c617a7120272c6d7546f547f8836563c",
+      "title_characters": 96
+    },
+    {
+      "file": "metadata-086.dwg",
+      "sha256": "1b4fd6463f352c996df2b71c99be37c47de8b16cd8ad7f44056e0639fe78fe51",
+      "title_characters": 97
+    },
+    {
+      "file": "metadata-087.dwg",
+      "sha256": "8027a065990cf576aecae811f4f6eed54d5424aae57b1ee3c5c18cf2e3815c01",
+      "title_characters": 98
+    },
+    {
+      "file": "metadata-088.dwg",
+      "sha256": "f416d23cd6e094577c9c5ef11365c4e9358d0251aa748efaa1dfae3a0474c16f",
+      "title_characters": 99
+    },
+    {
+      "file": "metadata-089.dwg",
+      "sha256": "7ea78673c1c425c76635e9f116c0c913f192797819bf6dbe646d140af6897a23",
+      "title_characters": 100
+    },
+    {
+      "file": "metadata-090.dwg",
+      "sha256": "556c02853d559a2ed2ad3dfc3f7551b3efcb374d3d508ff240c88fd92d73d2c1",
+      "title_characters": 101
+    },
+    {
+      "file": "metadata-091.dwg",
+      "sha256": "d005e43a47c863002c36c7259feca4ff3a7961b09fd61b346bc8091484f70b11",
+      "title_characters": 102
+    },
+    {
+      "file": "metadata-092.dwg",
+      "sha256": "8a881f8cfe6c2f4224c52bfacb9a1306fbdd7d9678c445d437c368a294475d03",
+      "title_characters": 103
+    },
+    {
+      "file": "metadata-093.dwg",
+      "sha256": "6857204a51a2080379c795d549234db6f85efa57227e2475a3b1f971ca0dd4c4",
+      "title_characters": 104
+    },
+    {
+      "file": "metadata-094.dwg",
+      "sha256": "6e15efff9e3513249abd106b2c9833ef527e42fc97d3a1ac6a47de3fa73cb529",
+      "title_characters": 105
+    },
+    {
+      "file": "metadata-095.dwg",
+      "sha256": "a69d82785e2f897d9fa91fbb683c36222bb88335023952048c0058b0a5cba8ee",
+      "title_characters": 106
+    },
+    {
+      "file": "metadata-096.dwg",
+      "sha256": "6ef28a8943e2cdc8231d7dbf4bee7b07152eaa78366225aad54c7898ad87ccd0",
+      "title_characters": 107
+    },
+    {
+      "file": "metadata-097.dwg",
+      "sha256": "fea9f81859277681d86287250ab2018fcb00d8f69cd3b9dc2cf3d372f2f703fa",
+      "title_characters": 108
+    },
+    {
+      "file": "metadata-098.dwg",
+      "sha256": "b17dddfc7697c218a2bc58edc753af98d0fb499e02bd5b54d02189382d0bbca6",
+      "title_characters": 109
+    },
+    {
+      "file": "metadata-099.dwg",
+      "sha256": "4d74ae822c250048fca2f6d647e9f1b8bea949dfa476c01d0dcba800fa05f312",
+      "title_characters": 110
+    },
+    {
+      "file": "metadata-100.dwg",
+      "sha256": "01fcce0bc1c1a3e44e6a3dd2055da0c506ba33b37287deb678cb3958bd3ddee7",
+      "title_characters": 111
+    },
+    {
+      "file": "metadata-101.dwg",
+      "sha256": "39408d6b7a149e324bbcd14bcef07a9fbf3d6b74af44b5905de699e103c140f3",
+      "title_characters": 112
+    },
+    {
+      "file": "metadata-102.dwg",
+      "sha256": "acd8d19a5315d8fb4627a8ccada3e424a6be6c6b1407af120517a0c018c7d161",
+      "title_characters": 113
+    },
+    {
+      "file": "metadata-103.dwg",
+      "sha256": "a055568889722a69c43136fb23f04ac88c779474c94b41ca538e60dc78156d77",
+      "title_characters": 114
+    },
+    {
+      "file": "metadata-104.dwg",
+      "sha256": "49b72a3b8d3e728f5128b1fe40f9e9b020a5daf2786a9433e9c0d31d3b4ac899",
+      "title_characters": 115
+    },
+    {
+      "file": "metadata-105.dwg",
+      "sha256": "97e21a3bc6dcc08ffb4112c01e7bc1999b354da8a97add69722b27472264cfb5",
+      "title_characters": 116
+    },
+    {
+      "file": "metadata-106.dwg",
+      "sha256": "33143397de0c982f11dde7cf4afb180a7754ecb348cd2f7cc12e88c3348c99f8",
+      "title_characters": 117
+    },
+    {
+      "file": "metadata-107.dwg",
+      "sha256": "dddcc749e4b5864f45c85a5f6b8fc84984c58d630259af571e5329140b6fb767",
+      "title_characters": 118
+    },
+    {
+      "file": "metadata-108.dwg",
+      "sha256": "615310314fe94dd32167eca811d6c92ce4cfc6c80b499a42c617bf81745e0601",
+      "title_characters": 119
+    },
+    {
+      "file": "metadata-109.dwg",
+      "sha256": "51cbc766eb6190d68397cd0056a1f37c4702ccf5b0428a449868a569b40271f3",
+      "title_characters": 120
+    },
+    {
+      "file": "metadata-110.dwg",
+      "sha256": "2086e7424b7c7e94c2e65e97fe9ec9cfd42d8b8a948fa77dbe4de081d634f9c9",
+      "title_characters": 121
+    },
+    {
+      "file": "metadata-111.dwg",
+      "sha256": "e5d24f9984e42370334dbd34fff581a5923b3a12b759d837a315e76d599c915c",
+      "title_characters": 122
+    },
+    {
+      "file": "metadata-112.dwg",
+      "sha256": "c16bb06fd5fbc177cbeb673b7bd54cf3d758440d264bf402f93fb33179489b05",
+      "title_characters": 123
+    },
+    {
+      "file": "metadata-113.dwg",
+      "sha256": "7fd893fa6d08cb4f1561af0b760ffe3538155ad5f54bfa3d15c2d86acb89262e",
+      "title_characters": 124
+    },
+    {
+      "file": "metadata-114.dwg",
+      "sha256": "f046c3dffea18cb62b3d082e67162ef3d7bb27193490c8aae418638b1b730911",
+      "title_characters": 125
+    },
+    {
+      "file": "metadata-115.dwg",
+      "sha256": "8ae386c60d5fd8f7e619a78f8a068d4fdfc62197605cdf06a4958c3321163492",
+      "title_characters": 126
+    },
+    {
+      "file": "metadata-116.dwg",
+      "sha256": "da4da6c435de105b3d0462eb455d8a38ce45d09f5b12d82ee0455248150183a3",
+      "title_characters": 127
+    },
+    {
+      "file": "metadata-117.dwg",
+      "sha256": "266858d1c9c7b50447f64d1a0f486dd0f3d886a371f00363c98ffd461dc8a6f2",
+      "title_characters": 128
+    },
+    {
+      "file": "metadata-118.dwg",
+      "sha256": "b6048e8d59fb5a0ec99ecc1858641584ceabde72fcd6f35a2f808aee182e57bc",
+      "title_characters": 129
+    },
+    {
+      "file": "metadata-119.dwg",
+      "sha256": "7a3c2e5ff6748d89f978e0bb56a431fcdc50dcfce938c9728f1b33f62405ebe8",
+      "title_characters": 130
+    },
+    {
+      "file": "metadata-120.dwg",
+      "sha256": "79e5b379232547c69bcc00a4c444403ea396d82bfdca444e799cda181fdb2ec7",
+      "title_characters": 131
+    },
+    {
+      "file": "metadata-121.dwg",
+      "sha256": "17f911deb7061808bba1d0b6750a4ac177c077022d77ac20f5055341c5f80c15",
+      "title_characters": 132
+    },
+    {
+      "file": "metadata-122.dwg",
+      "sha256": "1fee91908f4f1899a46545fa9b2400253f7a1077a1245010d22e19d5ca5a01a8",
+      "title_characters": 133
+    },
+    {
+      "file": "metadata-123.dwg",
+      "sha256": "4128e6ffba4d258e658c0841a65d74b4fd80ff30a1c7111178ada8607927d0b7",
+      "title_characters": 134
+    },
+    {
+      "file": "metadata-124.dwg",
+      "sha256": "27465e440edf8724c8b45d5e0ea172d41e0923e449ab3fec0d56fe34d4d65c56",
+      "title_characters": 135
+    },
+    {
+      "file": "metadata-125.dwg",
+      "sha256": "28499b55e71a0c1f4549bc5e5a2665e4487e9b10956efeb6929bbe50c54d55c8",
+      "title_characters": 136
+    },
+    {
+      "file": "metadata-126.dwg",
+      "sha256": "c74558dbeccbab19fe6da1e959e53302a29f5e118863678aa1eaa8a61b7bf0ec",
+      "title_characters": 137
+    },
+    {
+      "file": "metadata-127.dwg",
+      "sha256": "09eee325e864fc399f9d5203c7056a52f7c44bb1ed71d9cac1c06bb2e04e3bf5",
+      "title_characters": 138
+    }
+  ]
+}

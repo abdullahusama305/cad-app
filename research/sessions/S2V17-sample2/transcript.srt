@@ -1,0 +1,247 @@
+1
+00:00:00,000 --> 00:00:28,600
+So this is the next thing, the next rule, depth or designation bar. If I click this, it will combine all the joists with same designation. Okay. So for example, this is my first choice. This is only for joists and beams. So if this is my first choice, it will pick this. And if I will keep dragging it to my last choice, okay.
+
+2
+00:00:30,000 --> 00:00:33,000
+it will combine the similar joists
+
+3
+00:00:33,000 --> 00:00:37,000
+these are 5 joists 1 2 3 4 5 5 8 24 ls 09
+
+4
+00:00:37,000 --> 00:00:41,000
+now if i combine these
+
+5
+00:00:41,000 --> 00:00:44,000
+these are 4 joists at 24 8 k 47
+
+6
+00:00:44,000 --> 00:00:49,000
+and 18 k 47 and these are 14 kcs 3
+
+7
+00:00:49,000 --> 00:00:52,000
+i will press escape to end this command
+
+8
+00:00:52,000 --> 00:00:56,000
+and i will drag them up and down where i want
+
+9
+00:00:56,000 --> 00:00:58,000
+ok
+
+10
+00:00:58,000 --> 00:01:05,000
+I can drag anything, any dimension or any dimension here ok.
+
+11
+00:01:05,000 --> 00:01:11,000
+So this is all about the third demand depth to the design.
+
+12
+00:01:11,000 --> 00:01:16,000
+This is user. This is customized option.
+
+13
+00:01:16,000 --> 00:01:26,000
+If I want to add dimension between this and this and I want to change it as per my camera I will add 450 in this ok.
+
+14
+00:01:26,000 --> 00:01:30,000
+I can also add customized dimensions
+
+15
+00:01:30,000 --> 00:01:34,000
+sometimes for some reasons
+
+16
+00:01:34,000 --> 00:01:38,000
+I can also do this from customized
+
+17
+00:01:38,000 --> 00:01:42,000
+these next all options will be explained as I move
+
+18
+00:01:42,000 --> 00:01:46,000
+further. So when I am done with this
+
+19
+00:01:46,000 --> 00:01:50,000
+the next part is placing Joyce Bridging
+
+20
+00:01:50,000 --> 00:01:54,000
+so this option is for Bridging
+
+21
+00:01:54,000 --> 00:01:57,000
+open this
+
+22
+00:01:57,000 --> 00:01:59,000
+drag
+
+23
+00:01:59,000 --> 00:02:01,000
+open the drop down
+
+24
+00:02:01,000 --> 00:02:03,000
+you can see this that
+
+25
+00:02:03,000 --> 00:02:05,000
+in bridging we have 4 options
+
+26
+00:02:05,000 --> 00:02:07,000
+1,2,3,4
+
+27
+00:02:07,000 --> 00:02:08,000
+ok
+
+28
+00:02:08,000 --> 00:02:10,000
+so this is bridging
+
+29
+00:02:10,000 --> 00:02:12,000
+if i will select this
+
+30
+00:02:12,000 --> 00:02:14,000
+i want my bridging
+
+31
+00:02:14,000 --> 00:02:16,000
+here
+
+32
+00:02:16,000 --> 00:02:18,000
+from this side to
+
+33
+00:02:18,000 --> 00:02:20,000
+large
+
+34
+00:02:20,000 --> 00:02:21,000
+ok
+
+35
+00:02:21,000 --> 00:02:41,659
+So this will give me in which division you are placing it. 1, 2, 3, 4 as I explained in my video about the divisions also. So this is the division of this. So now the category. I want horizontal bridging, brief bridging, X bridging or horizontal bridging.
+
+36
+00:02:41,659 --> 00:02:43,659
+I will try bridging
+
+37
+00:02:43,659 --> 00:02:45,659
+for now I want horizontal bridging here
+
+38
+00:02:45,659 --> 00:02:47,659
+ok
+
+39
+00:02:47,659 --> 00:02:49,659
+as per SDI
+
+40
+00:02:49,659 --> 00:02:51,659
+I will click this horizontal
+
+41
+00:02:51,659 --> 00:02:53,659
+so horizontal bridging are at top and bottom
+
+42
+00:02:53,659 --> 00:02:55,659
+ok
+
+43
+00:02:55,659 --> 00:02:57,659
+at top board and bottom board
+
+44
+00:02:57,659 --> 00:02:59,659
+so I will select top and bottom here
+
+45
+00:02:59,659 --> 00:03:01,659
+and what about the material
+
+46
+00:03:01,659 --> 00:03:03,659
+these are the material sizes
+
+47
+00:03:03,659 --> 00:03:05,659
+ok
+
+48
+00:03:05,659 --> 00:03:07,659
+I want this material size
+
+49
+00:03:07,659 --> 00:03:09,659
+ok and I will press
+
+50
+00:03:09,659 --> 00:03:36,460
+OK here. So you will see it has drawn a bridging here with this line type. Make sure the line type is this for X horizontal bridging. OK. Now I want another bridging. OK. So the previous settings remain the same. So not every time I have to select the bridging again and again unless until I change it. So the setting is same I will press OK.
+
+51
+00:03:36,460 --> 00:03:57,840
+So this is my second row of horizontal bridging that is required. I will place it here, place it here, place it here. I can also place it from here to here, from this way to this way, from this way to this way, as for my required kind.
+
+52
+00:03:57,840 --> 00:04:06,840
+So, the next is uprefridging. So I need one row of uprefridging. I will again select the
+
+53
+00:04:06,840 --> 00:04:12,840
+bridging. I need one uprefridging. There is no need to show dots. For uprefridging, I
+
+54
+00:04:12,840 --> 00:04:18,840
+will change the bridging type from here to up left. The size of the bridging will remain
+
+55
+00:04:18,840 --> 00:04:24,840
+the same. As per S3, I have seen the size from my ports. And okay. So this is giving
+
+56
+00:04:24,839 --> 00:04:37,679
+I want another issue here for these guys I want to hear for these guys and
+
+57
+00:04:37,679 --> 00:04:42,779
+X2 uproot here for these guys and uproot here for these guys I want an horizontal
+
+58
+00:04:42,779 --> 00:04:50,039
+pressing X2 type horizontal here on the shorts for these guys and X2 again
+
+59
+00:04:50,040 --> 00:04:53,040
+So i am done with my pressing wals
+
+60
+00:04:53,040 --> 00:04:56,040
+See how easy wals and how quick i
+
+61
+00:04:56,040 --> 00:04:59,040
+Play as this wals
+
+62
+00:04:59,040 --> 00:05:00,040
+So make sure i can

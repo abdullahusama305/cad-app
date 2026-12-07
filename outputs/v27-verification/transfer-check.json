@@ -1,0 +1,114 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "StudyTitle-AutoCad2013.dwg",
+      "sha256": "05ba54627414b86724692b56de5e1506284958e6f52116218a98e4df7fc225f9",
+      "status": "passed",
+      "title_block": "StudyTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    },
+    {
+      "file": "AlternateTitle-AutoCad2013.dwg",
+      "sha256": "1ff51f45013cf979b3556daee4cf6254e2fc205935c37c7565ad0e61e0b9c278",
+      "status": "passed",
+      "title_block": "AlternateTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    },
+    {
+      "file": "StudyTitle-AutoCad2018.dwg",
+      "sha256": "b997d8fd3403e9194566798d4808009f0e39ff82792d90b74973adfa7ce4eda8",
+      "status": "passed",
+      "title_block": "StudyTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    },
+    {
+      "file": "AlternateTitle-AutoCad2018.dwg",
+      "sha256": "99d01beb92de6aee7cfeb6cae8b7631fb21f0bb55d1cacfe0a77d6fca523807d",
+      "status": "passed",
+      "title_block": "AlternateTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    },
+    {
+      "file": "MetricTitle-AutoCad2013.dwg",
+      "sha256": "8c4bab4dfb1f82996282d7d3ecceae3423ab1d510cb5bb2f70bcc1c686e52d79",
+      "status": "passed",
+      "title_block": "StudyTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "mm to inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    },
+    {
+      "file": "MetricTitle-AutoCad2018.dwg",
+      "sha256": "df3592510bbbe4acd1457131dd0eecd29fe0b1b3357e7e826cdb3d70a40e31df",
+      "status": "passed",
+      "title_block": "StudyTitle",
+      "native_attributes": 8,
+      "nested_circles": 1,
+      "unit_conversion": "mm to inches",
+      "border_inches": [
+        0.25,
+        0.25,
+        35.75,
+        23.75
+      ],
+      "attribute_positions_and_styles": "passed"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "combined-marked.xlsx",
+      "sha256": "2b4eba7559982de4c9b8eb09c84d7d8c2a25e2b3f0a093cd8e352aa658be8610",
+      "status": "passed",
+      "joists": 18,
+      "joist_groups": 8,
+      "girders": 2,
+      "girder_groups": 1
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

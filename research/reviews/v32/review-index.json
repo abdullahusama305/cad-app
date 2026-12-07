@@ -1,0 +1,254 @@
+{
+  "version": "V32",
+  "date": "2026-10-29",
+  "frames": [
+    {
+      "file": "frames/S2V19-0149.png",
+      "tag": "S2V19-sample2",
+      "time": "1:49",
+      "sha256": "073ab8bcd1358a7d7e7753ae45995b02b382f8fa25d2bf97dad08395bfc8fd4f",
+      "review_mode": "cropped contact sheet",
+      "observation": "External PDF viewer; not a gallery control",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0150.png",
+      "tag": "S2V19-sample2",
+      "time": "1:50",
+      "sha256": "0cad9e0847232aedbb4d1c4a195bac9e394dc077b0a7b6fbd05d41a5f0413eae",
+      "review_mode": "cropped contact sheet",
+      "observation": "External PDF viewer; not a gallery control",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0151.png",
+      "tag": "S2V19-sample2",
+      "time": "1:51",
+      "sha256": "d1384db90498dd66c4c8eeb3eef9a44797e3922b69101e1843daded4327cac04",
+      "review_mode": "cropped contact sheet",
+      "observation": "600 through 600e beam picture tiles",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0152.png",
+      "tag": "S2V19-sample2",
+      "time": "1:52",
+      "sha256": "f28b5d023d203457b5a5aca204781f819e2a0b1159a14058ce420753ceaa198a",
+      "review_mode": "full frame and contact crop",
+      "observation": "Scrolled condition gallery (full frame inspected)",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0153.png",
+      "tag": "S2V19-sample2",
+      "time": "1:53",
+      "sha256": "2067a2f92e7a90d442c36cc731a21a5a47d9e23ed2461615ff3763c726889125",
+      "review_mode": "cropped contact sheet",
+      "observation": "606a,607,607a and 608/608a/609 edge fields",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0154.png",
+      "tag": "S2V19-sample2",
+      "time": "1:54",
+      "sha256": "e6b372cb2413aa96e85bf7c37ad60c3eaa65ccddfdd287ef154f7b20736eea11",
+      "review_mode": "cropped contact sheet",
+      "observation": "Lower gallery including special section text tiles",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0156.png",
+      "tag": "S2V19-sample2",
+      "time": "1:56",
+      "sha256": "1830a77ea00f6ffac1ce783a7702cdc9c4383398c01bb72e585b69c233ba0550",
+      "review_mode": "cropped contact sheet",
+      "observation": "Lower gallery and SP Girder/SP Joist text choices",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0157.png",
+      "tag": "S2V19-sample2",
+      "time": "1:57",
+      "sha256": "bc590ef9508ca1386b9c34784a98e38a9feb5949194acd5c7372fe315c2aae98",
+      "review_mode": "cropped contact sheet",
+      "observation": "Lower gallery and special section text choices",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0158.png",
+      "tag": "S2V19-sample2",
+      "time": "1:58",
+      "sha256": "10ea0b11c52e96cdeb3fe47f8f189d02b98b47680ff542923bc2e160c291fe79",
+      "review_mode": "cropped contact sheet",
+      "observation": "609a/b/c,610,611/611a picture families; rules not implemented",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0159.png",
+      "tag": "S2V19-sample2",
+      "time": "1:59",
+      "sha256": "4ec969aeaba6c296808a940b25e5bb4a3d2c86c3fbcda67a70edc23101d9dba2",
+      "review_mode": "cropped contact sheet",
+      "observation": "601/601a/601C and 602 families",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0200.png",
+      "tag": "S2V19-sample2",
+      "time": "2:00",
+      "sha256": "4ac5f79aa387c747a57780e27c0cf3f034a999f8e933b11f77d2ffe0ddafd547",
+      "review_mode": "cropped contact sheet",
+      "observation": "600 beam family",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V22-0359.png",
+      "tag": "S2V22-sample2",
+      "time": "3:59",
+      "sha256": "1c13639b2f45878b8336013d3f5f80a634d5a4ae5815042290f5e8597b0ef616",
+      "review_mode": "cropped contact sheet",
+      "observation": "Opposed beam gallery conditions",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0401.png",
+      "tag": "S2V22-sample2",
+      "time": "4:01",
+      "sha256": "4e560d8136f2f740b67540d3bbf333b9787f790a763c1d22432cc72fbbaa73b8",
+      "review_mode": "cropped contact sheet",
+      "observation": "Opposed beam and girder-bearing gallery",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0403.png",
+      "tag": "S2V22-sample2",
+      "time": "4:03",
+      "sha256": "fb825e0b40f95eb36b24d14694bec0f0e370c37810dd110eaa355de159d76651",
+      "review_mode": "cropped contact sheet",
+      "observation": "601/602 and lower bearing variants",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0405.png",
+      "tag": "S2V22-sample2",
+      "time": "4:05",
+      "sha256": "93a2d884f3cb1ced31d2b020a59dcd0bd9c6e7ecb8702626181b90491c0f6f2c",
+      "review_mode": "cropped contact sheet",
+      "observation": "602a/603/603a/603b family",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0407.png",
+      "tag": "S2V22-sample2",
+      "time": "4:07",
+      "sha256": "17d3222cc46d1251a51a363e626003d4258f4fbc3cc38af631bffe17cb87f94a",
+      "review_mode": "cropped contact sheet",
+      "observation": "602/602a/603/603a/603b with gold support sketches",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0408.png",
+      "tag": "S2V22-sample2",
+      "time": "4:08",
+      "sha256": "6a89d0aa4dd646b8c275fe94be1cb8399888bc1ee07f3b39a7f68367b3550f41",
+      "review_mode": "full frame and contact crop",
+      "observation": "604a/604b/604c/605 wall sketches (full frame inspected)",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0409.png",
+      "tag": "S2V22-sample2",
+      "time": "4:09",
+      "sha256": "3405fc6ca82830663cefe1df4cc6ec28a0a48b72d3b2a82783ba03a8cb021929",
+      "review_mode": "cropped contact sheet",
+      "observation": "605a wall,605b/c column top,606/606a/607 face variants",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0411.png",
+      "tag": "S2V22-sample2",
+      "time": "4:11",
+      "sha256": "1498c1e40e1d709be61c57987afaa37074e1b04becbdef3806122671029daa83",
+      "review_mode": "cropped contact sheet",
+      "observation": "605a wall and column-top/face family",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0413.png",
+      "tag": "S2V22-sample2",
+      "time": "4:13",
+      "sha256": "bab44258e1d537938840b3f553ffc707f47036fec7fc5f5cad506bf052898f3f",
+      "review_mode": "cropped contact sheet",
+      "observation": "605c/606/606a/607/607a and 608 edge variant",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0415.png",
+      "tag": "S2V22-sample2",
+      "time": "4:15",
+      "sha256": "f6fa896ffc17030a0c515f46faadb03e1ff63939b351fba0f4e9bf3487d5db02",
+      "review_mode": "cropped contact sheet",
+      "observation": "Later column/edge gallery",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V22-0417.png",
+      "tag": "S2V22-sample2",
+      "time": "4:17",
+      "sha256": "110fe7fe5773fe007634cb623b271f04c682f7e1c54f4ad4d18dc71e8bcef3cb",
+      "review_mode": "cropped contact sheet",
+      "observation": "607a and edge gallery family",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    }
+  ],
+  "contact_sheets": [
+    "frames/contact-19-0.jpg",
+    "frames/contact-19-1.jpg",
+    "frames/contact-19-2.jpg",
+    "frames/contact-22-0.jpg",
+    "frames/contact-22-1.jpg",
+    "frames/contact-22-2.jpg"
+  ],
+  "additional_extracted_not_reviewed": [
+    "frames/S2V22-0407-half.png",
+    "frames/S2V22-0408-half.png"
+  ],
+  "prior_frame_revisited": "research/reviews/v31/frames/S2V19-0155.png",
+  "transcripts_reviewed": [
+    "S2V11-sample2",
+    "S2V13-sample2",
+    "S2V19-sample2",
+    "S2V20-sample2",
+    "S2V21-sample2",
+    "S2V22-sample2",
+    "S2V23-sample2",
+    "S2V24-sample2",
+    "S2V25-sample2",
+    "S2V26-sample2"
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run",
+  "note": "Gallery silhouettes observed; bearing mapping and new reference choices are explicit interpretations. No complete engineering solver inferred from images."
+}

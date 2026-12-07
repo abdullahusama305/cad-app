@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:03,140
+So, well, will go back to this…
+
+2
+00:00:03,359 --> 00:00:05,219
+So, we will see this…
+
+3
+00:00:08,419 --> 00:00:11,019
+The last grid we have is k12 and which is at 21.…
+
+4
+00:00:13,919 --> 00:00:14,919
+Okay.
+
+5
+00:00:18,140 --> 00:00:23,940
+So, now I have my all grids for this drawing on Y axis.
+
+6
+00:00:24,640 --> 00:00:28,679
+Similar case for if I move along Y axis, okay.
+
+7
+00:00:28,679 --> 00:00:31,239
+so
+
+8
+00:00:33,159 --> 00:00:42,119
+offset okay now I want my grids along y-axis from a am I want my one grid at
+
+9
+00:00:42,119 --> 00:00:53,799
+35 feet 7 by a inches and what's the grid it's a inch
+
+10
+00:00:53,799 --> 00:01:00,799
+and you will see this grid is at 35 feet 7 by 8 inches now
+
+11
+00:01:00,799 --> 00:01:04,799
+what's next i need offset
+
+12
+00:01:04,799 --> 00:01:09,799
+next i need to keep it as 10 inches
+
+13
+00:01:09,799 --> 00:01:13,799
+ok so what's this
+
+14
+00:01:13,799 --> 00:01:19,799
+di
+
+15
+00:01:43,799 --> 00:02:02,400
+so this is ae okay so if I want one other grid at 25 inches 25 feet and I will do this and this
+
+16
+00:02:02,400 --> 00:02:16,259
+will be AG so if I give this name again so please keep it in mind that no grids
+
+17
+00:02:16,259 --> 00:02:22,560
+with the same number exist for example if this is a and I give an offset to
+
+18
+00:02:22,560 --> 00:02:30,420
+another grid and I keep it here AE so it doesn't mean that I need another AE
+
+19
+00:02:30,419 --> 00:02:38,219
+here if I have clicked ascending it will automatically assign ascending okay so
+
+20
+00:02:38,219 --> 00:02:52,739
+it's G now here but I don't want this here I want one at 30 feet and that is AC
+
+21
+00:02:53,939 --> 00:02:58,299
+these are as from a structure finds
+
+22
+00:02:58,300 --> 00:03:09,300
+So if I want to add the name and I can add it to the same and I can change it here.
+
+23
+00:03:09,300 --> 00:03:13,300
+Or if I press edit, edit label here.
+
+24
+00:03:13,300 --> 00:03:18,300
+Sorry, edit.
+
+25
+00:03:18,300 --> 00:03:21,300
+No, this does not work.
+
+26
+00:03:21,300 --> 00:03:29,300
+I can only rename it by double clicking and in this dialog box. I will show this dialog box to you later.
+
+27
+00:03:31,300 --> 00:03:43,300
+So I want to name it as ab. I named it and now another offset and it was .133s.153s.
+
+28
+00:03:43,300 --> 00:03:50,300
+this is now all I have
+
+29
+00:03:50,300 --> 00:03:55,300
+now if I want to
+
+30
+00:03:55,300 --> 00:04:02,300
+if I want to extend something
+
+31
+00:04:05,300 --> 00:04:06,300
+I can exchange
+
+32
+00:04:06,300 --> 00:04:08,300
+okay like this
+
+33
+00:04:08,300 --> 00:04:10,300
+I selected all one by one and I can
+
+34
+00:04:10,300 --> 00:04:17,740
+them anywhere but the last grid is always a reference to all these
+
+35
+00:04:17,740 --> 00:04:22,600
+grids so if I set all these grids and you can see these are not aligned some
+
+36
+00:04:22,600 --> 00:04:27,519
+are on upper side some are lower side these are not aligned I have an option
+
+37
+00:04:27,519 --> 00:04:33,620
+that the last is always grid is always in the reference grid and if I click this
+
+38
+00:04:33,620 --> 00:04:42,199
+option this okay align axis right this option will align all grades on right
+
+39
+00:04:42,199 --> 00:04:50,660
+side as but this a1 okay now great that we had on the most left side but for
+
+40
+00:04:50,660 --> 00:04:57,060
+example if I have great this here and I want to align this it this is a six with
+
+41
+00:04:57,060 --> 00:05:01,300
+a5 I will control

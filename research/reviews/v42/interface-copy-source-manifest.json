@@ -1,0 +1,26 @@
+{
+  "reviewed": "2026-11-11",
+  "frames": [
+    {
+      "path": "research/sessions/V02-intro/frames/f0003_00h00m16s.png",
+      "bytes": 407030,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "2c006c9b6a34d0f7346063c48385da1fcd0c1053673b5fb15c326c8f7ede5cec"
+    },
+    {
+      "path": "research/reviews/v38/offset/S2V15-0159.png",
+      "bytes": 373349,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e904e591ac1ffe6407ae8cc2f890c0429a241795276864773889dfe9fa87a410"
+    },
+    {
+      "path": "research/sessions/S2V15-sample2/frames/overview_00h02m50s.png",
+      "bytes": 384696,
+      "width": 1920,
+      "height": 1080,
+      "sha256": "1ad37f8d70f3d3dbe3d608318615dea7af1949ba332202cc381d507bcbc375b5"
+    }
+  ]
+}

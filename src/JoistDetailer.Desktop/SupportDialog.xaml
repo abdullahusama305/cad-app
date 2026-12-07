@@ -1,0 +1,45 @@
+<Window x:Class="JoistDetailer.Desktop.SupportDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Support" Width="680" SizeToContent="Height" MaxHeight="760" ResizeMode="CanResize"
+        WindowStartupLocation="CenterOwner">
+  <ScrollViewer VerticalScrollBarVisibility="Auto"><StackPanel Margin="24">
+    <TextBlock Text="Support geometry" FontSize="24" FontWeight="SemiBold" />
+    <TextBlock Text="Columns use one plan point. Beams and concrete walls use a start and end segment. Exact section names are checked against the approved library. Published drafting widths are used when no override is entered."
+               Foreground="#526172" TextWrapping="Wrap" Margin="0,6,0,18" />
+    <Grid>
+      <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="20" /><ColumnDefinition /></Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock Text="Plan" /><TextBox Text="{Binding PlanId, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Name" /><TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Kind" />
+        <ComboBox x:Name="KindPicker" SelectedItem="{Binding Kind}" SelectionChanged="KindChanged"
+                  Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="Division" /><TextBox Text="{Binding DivisionId, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Section / designation" /><TextBox Text="{Binding Section, UpdateSourceTrigger=PropertyChanged}" TextChanged="SectionChanged" />
+        <TextBlock Text="Section width override (blank = published)" /><TextBox Text="{Binding SectionWidth, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Wall thickness" /><TextBox x:Name="ThicknessBox" Text="{Binding Thickness, UpdateSourceTrigger=PropertyChanged}" />
+        <StackPanel x:Name="GirderDrawnPanel"><TextBlock Text="Drawn Length % (blank = 100)"/><TextBox Text="{Binding DrawnLengthPercent, UpdateSourceTrigger=PropertyChanged}" ToolTip="Centered display only; bearings and BOM stay unchanged."/></StackPanel>
+        <TextBlock Text="Column rotation (degrees)" /><TextBox Text="{Binding RotationDegrees, UpdateSourceTrigger=PropertyChanged}" />
+      </StackPanel>
+      <StackPanel Grid.Column="2">
+        <TextBlock Text="Positions" /><ComboBox x:Name="PositionsPicker" SelectionChanged="PositionsChanged" />
+        <TextBlock x:Name="PositionsHelp" TextWrapping="Wrap" Foreground="#526172" Margin="0,3,0,8" />
+        <TextBlock Text="Start X" /><TextBox Text="{Binding StartX, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Start Y" /><TextBox Text="{Binding StartY, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="End X" /><TextBox x:Name="EndXBox" Text="{Binding EndX, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="End Y" /><TextBox x:Name="EndYBox" Text="{Binding EndY, UpdateSourceTrigger=PropertyChanged}" />
+        <Border Background="#EEF3F7" CornerRadius="4" Padding="12" Margin="0,8,0,0">
+          <TextBlock TextWrapping="Wrap" Foreground="#526172"
+                     Text="Use explicit dimensions such as 30', 7'-6&quot; or -4 1/2&quot;. Walls require positive thickness. Column end coordinates are ignored and stored at the start point." />
+        </Border>
+      </StackPanel>
+    </Grid>
+    <TextBlock x:Name="SourceSummary" TextWrapping="Wrap" Foreground="#526172" Margin="0,8,0,4" />
+    <TextBlock x:Name="Error" Foreground="#A32929" TextWrapping="Wrap" Margin="0,8,0,12" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button Content="Cancel" IsCancel="True" />
+      <Button Content="Apply support" IsDefault="True" Click="Apply" />
+    </StackPanel>
+  </StackPanel>
+</ScrollViewer></Window>

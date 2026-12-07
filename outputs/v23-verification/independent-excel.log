@@ -1,0 +1,11 @@
+PASS completion-workflow-demo.xlsx 10 sheets; 18 members; exact lengths and metadata reconcile
+PASS detailing-workflow-demo.xlsx 10 sheets; 18 members; exact lengths and metadata reconcile
+PASS deliverables-workflow-demo.xlsx 11 sheets; 36 members; exact lengths and metadata reconcile
+PASS assembly-workflow-demo.xlsx 11 sheets; 36 members; exact lengths and metadata reconcile
+PASS girder-workflow-demo.xlsx 13 sheets; 18 members; exact lengths and metadata reconcile
+PASS markup-workflow-demo.xlsx 14 sheets; 18 members; exact lengths and metadata reconcile
+PASS canvas-detail-workflow-demo.xlsx 14 sheets; 18 members; exact lengths and metadata reconcile
+PASS reference-workflow-demo.xlsx 11 sheets; 18 members; exact lengths and metadata reconcile
+PASS slope-skew-workflow-demo.xlsx 12 sheets; 8 members; exact lengths and metadata reconcile
+PASS connection-workflow-demo.xlsx 20 sheets; 4 members; exact lengths and metadata reconcile
+PASS review-workflow-demo.xlsx 12 sheets; 5 members; exact lengths and metadata reconcile

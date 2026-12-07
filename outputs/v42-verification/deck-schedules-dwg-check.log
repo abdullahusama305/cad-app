@@ -1,0 +1,6 @@
+PASS deck-page-1-AutoCad2013.dwg: 115 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS deck-page-2-AutoCad2013.dwg: 53 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS deck-page-3-AutoCad2013.dwg: 51 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS deck-page-1-AutoCad2018.dwg: 115 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS deck-page-2-AutoCad2018.dwg: 53 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS deck-page-3-AutoCad2018.dwg: 51 model entities, 0 joists, 0 dimensions; SUCCESS 0x0

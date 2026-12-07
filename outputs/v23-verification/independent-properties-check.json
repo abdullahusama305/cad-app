@@ -1,0 +1,905 @@
+{
+  "status": "passed",
+  "aisc_records": 1904,
+  "numeric_properties": 14389,
+  "source_sha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+  "unavailable_fields": [
+    {
+      "record": "AISC:M12.aspx:M12.5x12.4",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M12.aspx:M12.5x11.6",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M12.aspx:M12x11.8",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M12.aspx:M12x10.8",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M12.aspx:M12x10",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:MT6-25.aspx:MT6.25x6.2",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT6-25.aspx:MT6.25x5.8",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:M10.aspx:M10x8",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M10.aspx:M10x7.5",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M10.aspx:M10x9",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M6.aspx:M6x4.4",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M8.aspx:M8x6.2",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M8.aspx:M8x6.5",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M4.aspx:M4x6",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M4.aspx:M4x3.2",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M6.aspx:M6x3.7",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M4.aspx:M4x3.45",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M4.aspx:M4x4.08",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:M3.aspx:M3x2.9",
+      "field": "M-gage"
+    },
+    {
+      "record": "AISC:S6.aspx:S6x17.25",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S4.aspx:S4x9.5",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S6.aspx:S6x12.5",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S3.aspx:S3x5.7",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S5.aspx:S5x10",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S4.aspx:S4x7.7",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:S3.aspx:S3x7.5",
+      "field": "S-gage"
+    },
+    {
+      "record": "AISC:MC12.aspx:MC12x10.6",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC10.aspx:MC10x6.5",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC10.aspx:MC10x8.4",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC6.aspx:MC6x7",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC3.aspx:MC3x7.1",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC6.aspx:MC6x6.5",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:MC4.aspx:MC4x13.8",
+      "field": "MC-gage"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x5/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x5/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x3/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x3/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x7/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x7/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x4x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x5/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x5/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x7/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x7/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x7/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x7/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x3x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3-5.aspx:L3-1/2x2-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x7/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x7/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x7/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x7/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x3x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2-1/2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L3.aspx:L3x2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x1/2",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x1/2",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2-1/2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x1-1/2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x1-1/2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x1-1/2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2-5.aspx:L2-1/2x1-1/2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x3/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x3/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x5/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x5/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x3/16",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x3/16",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x1/4",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x1/4",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x1/8",
+      "field": "L-G-2"
+    },
+    {
+      "record": "AISC:L2.aspx:L2x2x1/8",
+      "field": "L-G-1"
+    },
+    {
+      "record": "AISC:MT6.aspx:MT6x5",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT6.aspx:MT6x5.4",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT5.aspx:MT5x3.75",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT6.aspx:MT6x5.9",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT5.aspx:MT5x4",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT3.aspx:MT3x2.2",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT4.aspx:MT4x3.1",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT2.aspx:MT2x3",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT5.aspx:MT5x4.5",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT4.aspx:MT4x3.25",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:MT3.aspx:MT3x1.85",
+      "field": "MT-gage"
+    },
+    {
+      "record": "AISC:ST3.aspx:ST3x6.25",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST2.aspx:ST2x3.85",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST3.aspx:ST3x8.6",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST2.aspx:ST2x4.75",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST2-5.aspx:ST2.5x5",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST1-5.aspx:ST1.5x2.85",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:ST1-5.aspx:ST1.5x3.75",
+      "field": "ST-gage"
+    },
+    {
+      "record": "AISC:C4.aspx:C4x6.25",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C3.aspx:C3x6",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C3.aspx:C3x3.5",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C5.aspx:C5x6.7",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C4.aspx:C4x5.4",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C3.aspx:C3x4.1",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C3.aspx:C3x5",
+      "field": "C-gage"
+    },
+    {
+      "record": "AISC:C4.aspx:C4x4.5",
+      "field": "C-gage"
+    }
+  ],
+  "non_scalar_or_ambiguous_fields": [
+    {
+      "record": "AISC:W14.aspx:W14x730",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x808",
+      "field": "W-gage",
+      "raw": "3-8 1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x550",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x605",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x873",
+      "field": "W-gage",
+      "raw": "3-8 1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x426",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x455",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x665",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x342",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x370",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x500",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x257",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x283",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x398",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x193",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x211",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x311",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x145",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x159",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x233",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:W14.aspx:W14x176",
+      "field": "W-gage",
+      "raw": "3-7-1/2-3"
+    },
+    {
+      "record": "AISC:L4.aspx:L4x3-1/2x1/2",
+      "field": "L-B-fdet",
+      "raw": "3-1.2"
+    },
+    {
+      "record": "AISC:WT10-5.aspx:WT10.5x137.5",
+      "field": "WT-K-det",
+      "raw": "3-4/9",
+      "reason": "non-terminating decimal; retained raw for review"
+    }
+  ],
+  "source_heading_differences": [
+    {
+      "url": "https://steeldetail.aisc.org/L10.aspx",
+      "selection": "L10x10x1 1/4",
+      "heading": "L10x10x1-1/4"
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L10.aspx",
+      "selection": "L10x10x1 1/8",
+      "heading": "L10x10x1-1/8"
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L10.aspx",
+      "selection": "L10x10x1 3/8",
+      "heading": "L10x10x1-3/8"
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd6-625.aspx",
+      "selection": "HSS6.625x0.250",
+      "heading": "HSS6.625x0.25"
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd3-500.aspx",
+      "selection": "HSS3.5x0.250",
+      "heading": "HSS3.5x0.25"
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd1-900.aspx",
+      "selection": "HSS1.9x0.188",
+      "heading": "HSS1.900x0.188"
+    }
+  ],
+  "checks": [
+    "all 1904 source selections, including material contexts",
+    "all captured DOM fields match retained HTML",
+    "every numeric property matches exact raw fraction or decimal",
+    "missing source values remain absent",
+    "no inferred nominal depth or capacities"
+  ]
+}

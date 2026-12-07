@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:27,000
+So, the next thing, please see the interface of the editable bridging list, editable bridging list, okay, the all bridging with the quantities are here, in this tab, so, please note this one, okay,
+
+2
+00:00:30,000 --> 00:00:33,920
+so next is
+
+3
+00:00:37,759 --> 00:00:43,519
+the next is add double decklist all that will be here
+
+4
+00:00:43,519 --> 00:00:47,280
+and next is add double sequences
+
+5
+00:00:47,280 --> 00:00:49,600
+okay
+
+6
+00:00:50,079 --> 00:00:56,400
+so if you are sending them jobs in the sequence you can
+
+7
+00:00:56,399 --> 00:01:04,400
+differentiate by the the floors by the sequence okay so leave it so the third option you have in this
+
+8
+00:01:06,159 --> 00:01:07,679
+axis okay
+
+9
+00:01:10,480 --> 00:01:17,280
+axis mean as in autoguid or as if you want to start a new project
+
+10
+00:01:17,280 --> 00:01:27,000
+you will start a new project from access you will have some references a reference point
+
+11
+00:01:27,000 --> 00:01:34,219
+from where you will be starting your new project okay so for this project my reference point was
+
+12
+00:01:34,219 --> 00:01:43,340
+this between the intersection of grid f and grid 5 so from this reference i've marked my next grid
+
+13
+00:01:43,340 --> 00:01:51,659
+six nine ten okay so similarly from F I have offset given offset to these grids
+
+14
+00:01:51,659 --> 00:02:02,060
+E D and C point seven okay so the first two grids must be clear at zero zero with
+
+15
+00:02:02,060 --> 00:02:08,840
+any name you can name it one and name on y-axis as A it's all choice we will add
+
+16
+00:02:08,840 --> 00:02:16,840
+accordingly as per our structure drawings we can name it DF we can name it anything ok
+
+17
+00:02:16,840 --> 00:02:31,480
+so from here I can name this any number the next option is add dimensions between
+
+18
+00:02:31,479 --> 00:02:46,299
+axis so if I click this for example currently I'm reading this so options if I click add dimension
+
+19
+00:02:46,299 --> 00:02:58,959
+between axis this will automatically add dimension between all axis okay so you can see the axis
+
+20
+00:02:58,960 --> 00:03:08,260
+dimension were already there so the software is all that the next is
+
+21
+00:03:08,260 --> 00:03:14,780
+gradual regulations we don't need this calculate bolts we don't think the next
+
+22
+00:03:14,780 --> 00:03:22,520
+option is libraries the one of the most important bar and the software for
+
+23
+00:03:22,520 --> 00:03:35,520
+For example, if you want to send this if you want to send this floor of a building on 1st of April
+
+24
+00:03:35,520 --> 00:03:45,520
+and the next floor you want to send the choice of the next floor after 2 months
+
+25
+00:03:45,520 --> 00:03:49,520
+as your field are acting the remaining elements
+
+26
+00:03:49,520 --> 00:03:53,280
+so you will divide the project into the divisions
+
+27
+00:03:53,280 --> 00:03:59,200
+okay here is the division one here i will assign at a division two
+
+28
+00:03:59,200 --> 00:04:04,480
+okay for the for example if i want to send this
+
+29
+00:04:04,480 --> 00:04:10,080
+and second division i will select this option update
+
+30
+00:04:10,080 --> 00:04:14,240
+joyson girdle from here i can update the division
+
+31
+00:04:14,240 --> 00:04:18,080
+okay and the bill of material that will be
+
+32
+00:04:18,079 --> 00:04:24,639
+printed in the last these guys will be shown and will be shown on and division 2
+
+33
+00:04:26,959 --> 00:04:35,919
+the next option we are having is profiles and smart section library this is a section library
+
+34
+00:04:38,159 --> 00:04:45,839
+for the choice sections and these are the typical choice sections that typically exists
+
+35
+00:04:45,839 --> 00:04:52,839
+you can see these dry sections also.

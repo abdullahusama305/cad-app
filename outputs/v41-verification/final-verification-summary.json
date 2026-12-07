@@ -1,0 +1,419 @@
+{
+  "status": "passed",
+  "version": "0.41.0",
+  "started_utc": "2026-11-11T03:34:29.168338+00:00",
+  "windows_execution": "not available; not run",
+  "autocad_execution": "not available; not run",
+  "visual_review": {
+    "status": "passed",
+    "report": "outputs/v41-verification/final-visual-review.json",
+    "sha256": "992b4b3e37474bef59c52f1fe6e693b78ab7397e106b4d05d9665bb8deff3d5e",
+    "scope": "13 native reader previews, 18 workbook ranges including5cleanBOM/Notes views, and66 shared section illustrations. Visual inspection has the stated reader/rendering limits; Windows/AutoCAD and exact source-app equivalence are not established."
+  },
+  "jobs": [
+    {
+      "name": "AutoCad2013-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/AutoCad2013-dwg-check.log"
+    },
+    {
+      "name": "AutoCad2013-ReferencesOnly-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/AutoCad2013-ReferencesOnly-dwg-check.log"
+    },
+    {
+      "name": "AutoCad2018-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/AutoCad2018-dwg-check.log"
+    },
+    {
+      "name": "AutoCad2018-ReferencesOnly-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/AutoCad2018-ReferencesOnly-dwg-check.log"
+    },
+    {
+      "name": "angular-offset-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/angular-offset-dwg-check.log"
+    },
+    {
+      "name": "arbitrary-assembly-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/arbitrary-assembly-dwg-check.log"
+    },
+    {
+      "name": "axis-levels-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/axis-levels-dwg-check.log"
+    },
+    {
+      "name": "baseline-v27-drafting-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/baseline-v27-drafting-dwg-check.log"
+    },
+    {
+      "name": "baseline-v27-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/baseline-v27-dwg-check.log"
+    },
+    {
+      "name": "beam-continuations-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-continuations-dwg-check.log"
+    },
+    {
+      "name": "beam-symbols-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-symbols-dwg-check.log"
+    },
+    {
+      "name": "beam-workflows-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-workflows-dwg-check.log"
+    },
+    {
+      "name": "bridging-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-dwg-check.log"
+    },
+    {
+      "name": "bridging-materials-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-materials-dwg-check.log"
+    },
+    {
+      "name": "bridging-orientations-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-orientations-dwg-check.log"
+    },
+    {
+      "name": "bridging-reference-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-reference-dwg-check.log"
+    },
+    {
+      "name": "circular-arcs-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/circular-arcs-dwg-check.log"
+    },
+    {
+      "name": "conditions-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/conditions-dwg-check.log"
+    },
+    {
+      "name": "connected-workflows-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/connected-workflows-dwg-check.log"
+    },
+    {
+      "name": "continuous-leader-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/continuous-leader-dwg-check.log"
+    },
+    {
+      "name": "curved-supports-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/curved-supports-dwg-check.log"
+    },
+    {
+      "name": "customer-replay-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/customer-replay-dwg-check.log"
+    },
+    {
+      "name": "deck-drafting-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/deck-drafting-dwg-check.log"
+    },
+    {
+      "name": "deck-interactions-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/deck-interactions-dwg-check.log"
+    },
+    {
+      "name": "deck-schedules-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/deck-schedules-dwg-check.log"
+    },
+    {
+      "name": "deck-zones-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/deck-zones-dwg-check.log"
+    },
+    {
+      "name": "dimension-preferences-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/dimension-preferences-dwg-check.log"
+    },
+    {
+      "name": "draft-shapes-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/draft-shapes-dwg-check.log"
+    },
+    {
+      "name": "drafting-extensions-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/drafting-extensions-dwg-check.log"
+    },
+    {
+      "name": "drawn-length-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/drawn-length-dwg-check.log"
+    },
+    {
+      "name": "edge-girder-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/edge-girder-dwg-check.log"
+    },
+    {
+      "name": "extended-reference-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/extended-reference-dwg-check.log"
+    },
+    {
+      "name": "file-workflows-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/file-workflows-dwg-check.log"
+    },
+    {
+      "name": "linked-dimensions-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/linked-dimensions-dwg-check.log"
+    },
+    {
+      "name": "manual-deck-labels-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/manual-deck-labels-dwg-check.log"
+    },
+    {
+      "name": "personalized-offset-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/personalized-offset-dwg-check.log"
+    },
+    {
+      "name": "phase1-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/phase1-dwg-check.log"
+    },
+    {
+      "name": "smart-sections-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/smart-sections-dwg-check.log"
+    },
+    {
+      "name": "split-beam-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/split-beam-dwg-check.log"
+    },
+    {
+      "name": "support-elevations-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/support-elevations-dwg-check.log"
+    },
+    {
+      "name": "text-bars-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/text-bars-dwg-check.log"
+    },
+    {
+      "name": "tie-joists-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/tie-joists-dwg-check.log"
+    },
+    {
+      "name": "video-detailing-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/video-detailing-dwg-check.log"
+    },
+    {
+      "name": "video-drafting-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/video-drafting-dwg-check.log"
+    },
+    {
+      "name": "customer-replay-Package-dwg-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/customer-replay-Package-dwg-check.log"
+    },
+    {
+      "name": "page-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/page-check.log"
+    },
+    {
+      "name": "transfer-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/transfer-check.log"
+    },
+    {
+      "name": "text-bar-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/text-bar-check.log"
+    },
+    {
+      "name": "bridging-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-check.log"
+    },
+    {
+      "name": "smart-section-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/smart-section-check.log"
+    },
+    {
+      "name": "condition-attachment-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/condition-attachment-check.log"
+    },
+    {
+      "name": "edge-girder-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/edge-girder-check.log"
+    },
+    {
+      "name": "phase1-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/phase1-check.log"
+    },
+    {
+      "name": "beam-workflow-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-workflow-check.log"
+    },
+    {
+      "name": "connected-workflow-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/connected-workflow-check.log"
+    },
+    {
+      "name": "bridging-reference-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-reference-check.log"
+    },
+    {
+      "name": "bridging-orientation-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-orientation-check.log"
+    },
+    {
+      "name": "beam-symbol-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-symbol-check.log"
+    },
+    {
+      "name": "customer-replay-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/customer-replay-check.log"
+    },
+    {
+      "name": "extended-reference-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/extended-reference-check.log"
+    },
+    {
+      "name": "v40-video-features-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/v40-video-features-check.log"
+    },
+    {
+      "name": "deck-zone-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/deck-zone-check.log"
+    },
+    {
+      "name": "engineer-feedback-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/engineer-feedback-check.log"
+    },
+    {
+      "name": "fixed-style-check",
+      "returncode": 0,
+      "log": "outputs/v41-verification/fixed-style-check.log"
+    },
+    {
+      "name": "workbook-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/workbook-render.log"
+    },
+    {
+      "name": "beam-workbook-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/beam-workbook-render.log"
+    },
+    {
+      "name": "connected-workbook-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/connected-workbook-render.log"
+    },
+    {
+      "name": "bridging-reference-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/bridging-reference-render.log"
+    },
+    {
+      "name": "v39-workbook-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/v39-workbook-render.log"
+    },
+    {
+      "name": "v40-workbook-render",
+      "returncode": 0,
+      "log": "outputs/v41-verification/v40-workbook-render.log"
+    },
+    {
+      "name": "v40-native-previews",
+      "returncode": 0,
+      "log": "outputs/v41-verification/v40-native-previews.log"
+    }
+  ],
+  "regression": {
+    "passed": 1413,
+    "failed": 0
+  },
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "independent_native_dwgs": 95,
+  "independent_workbooks": 49,
+  "independent_distinct_workbook_sha256": 47,
+  "focused_checks": {
+    "page": "passed",
+    "transfer": "passed",
+    "text-bar": "passed",
+    "bridging": "passed",
+    "smart-section": "passed",
+    "condition-attachment": "passed",
+    "edge-girder": "passed",
+    "phase1": "passed",
+    "beam-workflow": "passed",
+    "connected-workflow": "passed",
+    "bridging-reference": "passed",
+    "bridging-orientation": "passed",
+    "beam-symbol": "passed",
+    "customer-replay": "passed",
+    "extended-reference": "passed",
+    "v40-video-features": "passed",
+    "engineer-feedback": "passed",
+    "fixed-style": "passed"
+  },
+  "render_checks": "6 workbook render/recalculation scripts passed; independent native previews generated",
+  "input_fixtures_excluded": [
+    "AutoCad2013/References/01-source-reference.dwg",
+    "AutoCad2013-ReferencesOnly/References/01-source-reference.dwg",
+    "AutoCad2018/References/01-source-reference.dwg",
+    "AutoCad2018-ReferencesOnly/References/01-source-reference.dwg",
+    "baseline-v27/synthetic-title-block-mm.dwg",
+    "baseline-v27/synthetic-title-block.dwg",
+    "file-workflows/synthetic-import-source.dwg",
+    "source-reference.dwg",
+    "synthetic-title-block.dwg"
+  ],
+  "finished_utc": "2026-11-11T03:34:56.583367+00:00",
+  "sustained_workflow": {
+    "status": "passed",
+    "report": "outputs/v41-verification/sustained-workflow-check.json",
+    "sha256": "3b0b7eb26a8079c4f1a3b1eed047c849c66877f78f6843f9fb1460e89498cae1"
+  }
+}

@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:25,000
+So hello and welcome to the next video. This video is about choice model in this software. And in this video you will see everything about the software, the functions, everything, the requirements of the software, etc. etc.
+
+2
+00:00:25,000 --> 00:00:32,000
+so I will show all these functions on the one
+
+3
+00:00:32,000 --> 00:00:34,000
+so from starting
+
+4
+00:00:34,000 --> 00:00:37,000
+and the system requirements
+
+5
+00:00:37,000 --> 00:00:39,000
+is known on this
+
+6
+00:00:55,000 --> 00:01:03,799
+When I clicked 2D orientation I had two options.
+
+7
+00:01:03,799 --> 00:01:06,799
+This is about bridging piece marking.
+
+8
+00:01:06,799 --> 00:01:11,599
+I read them out.
+
+9
+00:01:11,599 --> 00:01:15,000
+This is how the bridging piece marking works.
+
+10
+00:01:15,000 --> 00:01:17,000
+We have three kinds of bridging.
+
+11
+00:01:17,000 --> 00:01:22,000
+Horizontal, upflip and diagonal bridging.
+
+12
+00:01:22,000 --> 00:01:39,000
+This is about twice and girdle piece marking.
+
+13
+00:01:39,000 --> 00:01:46,000
+So we basically piece mark twice, girdle and bridging.
+
+14
+00:01:46,000 --> 00:01:53,000
+The last dialogue works for building beach margain and this one is for twice beach margain.
+
+15
+00:01:53,000 --> 00:01:58,000
+So not all these things. This is how everything works.
+
+16
+00:02:16,000 --> 00:02:22,159
+If you don't know what to do it I will take you to your house you will make it every day.
+
+17
+00:02:22,740 --> 00:02:24,259
+What is it?
+
+18
+00:02:24,979 --> 00:02:26,819
+This is not your house.
+
+19
+00:02:27,199 --> 00:02:28,580
+You're all right.
+
+20
+00:02:28,819 --> 00:02:30,199
+You're my house.
+
+21
+00:02:30,460 --> 00:02:31,860
+You're my house.
+
+22
+00:02:32,139 --> 00:02:33,520
+You're my house.
+
+23
+00:02:33,759 --> 00:02:35,039
+You're my house.
+
+24
+00:02:35,319 --> 00:02:36,639
+You're my house.
+
+25
+00:02:36,879 --> 00:02:38,180
+You're my house.
+
+26
+00:02:38,400 --> 00:02:39,659
+You're my house.
+
+27
+00:02:39,879 --> 00:02:41,080
+You're my house.
+
+28
+00:02:41,319 --> 00:02:42,439
+You're my house.
+
+29
+00:02:42,659 --> 00:02:43,800
+You're my house.
+
+30
+00:02:44,020 --> 00:02:45,000
+You're my house.
+
+31
+00:02:45,000 --> 00:03:14,520
+This is the girded deckless which is editable and these are the bundle marks, the quantity
+
+32
+00:03:14,520 --> 00:03:16,520
+in each bundle etc.
+
+33
+00:03:16,520 --> 00:03:18,520
+So note down this also.
+
+34
+00:03:18,520 --> 00:03:20,520
+And how this works.
+
+35
+00:03:32,520 --> 00:03:41,280
+So here this is the accessories that are used such as finish shape, cell closures, post
+
+36
+00:03:41,280 --> 00:03:49,439
+shops so this dialog box is for that for example if i have assigned the finish strip a mark one
+
+37
+00:03:50,240 --> 00:03:55,520
+here is the quantity each finish will be 10 feet known and here will be the dimensions of that
+
+38
+00:03:55,520 --> 00:03:57,840
+finish strip okay a b and c
+
+39
+00:04:04,560 --> 00:04:06,080
+it's a twice property dialog
+
+40
+00:04:11,280 --> 00:04:18,279
+We need this USAJoyce property dialog.
+
+41
+00:04:18,279 --> 00:04:21,279
+Note the Canadian one.
+
+42
+00:04:21,279 --> 00:04:24,279
+Ok, go with the Canadian one also.
+
+43
+00:04:24,279 --> 00:04:28,279
+But we will be initially working on USAJoyce property dialog.
+
+44
+00:04:41,279 --> 00:04:47,819
+Eccureation

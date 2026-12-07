@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:28,940
+So see, we are done with our basic framing. Now, we will start placing the joists and the beams that are inside or at the inner periphery of this building. Okay. So, before that, I will align my grids. Okay. So, I will align all my grids as per F5 to my right hand. At my right hand. Okay. I will keep them here.
+
+2
+00:00:28,940 --> 00:00:36,939
+So regarding the dimensions, I have one option as I told you, this one, I can do it one by one.
+
+3
+00:00:36,939 --> 00:00:44,939
+The second option I will, options add dimension between axis.
+
+4
+00:00:44,939 --> 00:00:49,939
+It will automatically add dimension between all axis but I don't want this option in my software.
+
+5
+00:00:49,939 --> 00:00:54,939
+The better option is this, this is dimension between axis.
+
+6
+00:00:54,939 --> 00:01:11,140
+If I click my first axis and then drag it down at my last axis in that way, this will automatically assign the spacing here.
+
+7
+00:01:11,140 --> 00:01:21,640
+Now I want another dimension but this time I want full dimension from grid 1 to grid 5. This will assign this dimension here.
+
+8
+00:01:21,640 --> 00:01:32,640
+Okay, so similar and this case along the y axis, now I am on full axis from A to G.
+
+9
+00:01:32,640 --> 00:01:38,640
+This is how it is working. Okay, so you can see there is a bit mess here.
+
+10
+00:01:38,640 --> 00:01:43,640
+So let's change this mode a bit down.
+
+11
+00:01:43,640 --> 00:01:45,640
+and
+
+12
+00:01:45,640 --> 00:01:47,640
+so you'll code here
+
+13
+00:01:47,640 --> 00:01:49,640
+this one
+
+14
+00:01:49,640 --> 00:01:51,640
+code here
+
+15
+00:01:51,640 --> 00:01:53,640
+code here
+
+16
+00:01:53,640 --> 00:01:55,640
+this one
+
+17
+00:01:55,640 --> 00:01:57,640
+ok
+
+18
+00:01:57,640 --> 00:01:59,640
+so
+
+19
+00:01:59,640 --> 00:02:01,640
+this one
+
+20
+00:02:01,640 --> 00:02:03,640
+ok
+
+21
+00:02:03,640 --> 00:02:05,640
+so
+
+22
+00:02:05,640 --> 00:02:07,640
+so
+
+23
+00:02:07,640 --> 00:02:09,639
+so

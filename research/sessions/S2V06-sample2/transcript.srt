@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:27,560
+So moving next, I'm almost done with my grid system, I want another grid at 15.0 inches from grid B, I have down fill, downside, now I want it start bubble, I don't want it, sorry, I want it hand bubble, okay, and I want to,
+
+2
+00:00:30,000 --> 00:00:43,439
+because the grids which are running across all the plants usually make some mess so that's why
+
+3
+00:00:43,439 --> 00:00:51,120
+we have this option dragging them down dragging them up left and right okay so now
+
+4
+00:00:51,119 --> 00:00:58,119
+Now, I want another grid also here, add these with the name of t.1.
+
+5
+00:00:58,119 --> 00:01:08,120
+This will be marked as c.1 and I want it at a distance of 12 feet, 9 and 6 from c.3.
+
+6
+00:01:08,120 --> 00:01:35,560
+key for these I want bubble head board hands so now the next one is going for
+
+7
+00:01:35,560 --> 00:01:43,879
+the columns so you need to make sure that you install all AIAC series dimensioning tool and
+
+8
+00:01:43,879 --> 00:01:51,640
+libraries in the software so you can pick the column designation format for example now let's
+
+9
+00:01:51,640 --> 00:01:58,680
+start with the column I have one column here you can see and then the next column is at grid 1.9
+
+10
+00:01:58,680 --> 00:02:16,780
+Next column is at grip 2.9 and next column is at grip 3.6 and next column is at grip
+
+11
+00:02:16,780 --> 00:02:30,400
+grid 4 and next column is at grid 2 or 3.9 and the next column is at grid P okay so
+
+12
+00:02:30,400 --> 00:02:39,900
+So, now I will move to good C, there is only one column at good C, so I will drag this
+
+13
+00:02:39,900 --> 00:02:43,900
+down and drag this back here.
+
+14
+00:02:43,900 --> 00:02:51,900
+Now, the next column, the next grid is C.3 here, to this side.
+
+15
+00:02:51,900 --> 00:03:03,900
+Now I will, this is my one and these columns add, let's see, on this script, okay, script 4.
+
+16
+00:03:03,900 --> 00:03:07,900
+So it will pick first script, script 4.
+
+17
+00:03:07,900 --> 00:03:13,900
+And regarding these columns, these are posts that are running above the bin.
+
+18
+00:03:13,900 --> 00:03:22,900
+I don't need them right now but if I want I can draw these columns also.
+
+19
+00:03:22,900 --> 00:03:28,900
+So this is D.1 only there is one column at D.1 and now at D.
+
+20
+00:03:28,900 --> 00:03:36,900
+There is one column at D and if I move down towards D, then it's E.
+
+21
+00:03:36,900 --> 00:03:41,900
+So there is there two columns at grid E3 and E2.
+
+22
+00:03:41,900 --> 00:03:46,900
+Ok, so this is my grid E3 and this is my position E2.
+
+23
+00:03:46,900 --> 00:03:52,900
+Now I am having my last column at this position.
+
+24
+00:03:52,900 --> 00:03:56,900
+Ok, so this is E.9 and 1.
+
+25
+00:03:56,900 --> 00:04:00,900
+So E.9 and 1. Ok, so it has two.
+
+26
+00:04:00,900 --> 00:04:20,399
+Next column is at this F and 2. So I have my next column at F and 2. Now the next column is below G and 2 and G and 2. Now 3 and G.
+
+27
+00:04:20,399 --> 00:04:49,399
+this is how I basically place these parts. This is another column, this is also at f and 2, f and 3 and if I move next, pause here and the next column will be at this point.
+
+28
+00:04:49,399 --> 00:04:56,399
+So this is 319 and F.
+
+29
+00:04:56,399 --> 00:04:59,399
+And last but not least.

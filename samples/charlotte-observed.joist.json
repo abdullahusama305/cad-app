@@ -1,0 +1,5238 @@
+{
+  "SchemaVersion": 1,
+  "ProjectName": "Charlotte evidence fixture",
+  "Joists": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000001",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P6",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000002",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P6",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000003",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000004",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000005",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000006",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000007",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000008",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000009",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000010",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J3",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000011",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J3",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000012",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ4",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 3.5
+          }
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 288.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000013",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000014",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000015",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000016",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000017",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000018",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000019",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 297.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000020",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ6",
+      "Definition": {
+        "Designation": "16K168/84",
+        "ReferenceLength": {
+          "Inches": 288.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 3.5
+          }
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD1",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 288.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000021",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J7",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 66
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 7.125
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 72.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000022",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J7",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 66
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 7.125
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 72.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000023",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J7",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 66
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 7.125
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 72.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000024",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000025",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000026",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000027",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000028",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000029",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000030",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000031",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000032",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000033",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000034",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "12K154/77",
+        "ReferenceLength": {
+          "Inches": 158.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 4.5
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 3.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 181.25
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000035",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J9",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 64.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 81.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000036",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J9",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 64.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 81.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000037",
+      "PlanId": "low_roof",
+      "SequenceId": "01",
+      "PieceMark": "J9",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 64.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 18
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU1",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 81.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000038",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J10",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 43
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 521.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000039",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J10",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 43
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 521.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000040",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000041",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000042",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000043",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000044",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000045",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000046",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000047",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000048",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000049",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 66
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 489.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000050",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ12",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 419
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000051",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ12",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 419
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000052",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ12",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 419
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000053",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "TJ12",
+      "Definition": {
+        "Designation": "24K230/115",
+        "ReferenceLength": {
+          "Inches": 412.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 11
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 8.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 6.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5.5
+          }
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "DT",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 419
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000054",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000055",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000056",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000057",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000058",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000059",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000060",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000061",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000062",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000063",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000064",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000065",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000066",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J13",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.5
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.5
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000067",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000068",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000069",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000070",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000071",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000072",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000073",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000074",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000075",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000076",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000077",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000078",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000079",
+      "PlanId": "high_roof",
+      "SequenceId": "01",
+      "PieceMark": "J14",
+      "Definition": {
+        "Designation": "2.5K1",
+        "ReferenceLength": {
+          "Inches": 49.125
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 48
+          },
+          "SeatType": "S",
+          "Clearance": {
+            "Inches": 4.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -1
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": -1.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 96.125
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000080",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J15",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000081",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J15",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000082",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J16",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000083",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J16",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000084",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J17",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000085",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J17",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000086",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000087",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000088",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000089",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000090",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000091",
+      "PlanId": "car_wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      }
+    }
+  ],
+  "ReferenceSystems": [],
+  "NoteLibrary": [
+    {
+      "Id": "a5828db3-54fa-5f8c-a041-a8ab9054260e",
+      "Code": "NU1",
+      "Description": "NET UPLIFT = 105 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "6af2d514-714d-58b7-9d2b-8b5f04bde952",
+      "Code": "NU2",
+      "Description": "NET UPLIFT =  132 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "cd963c25-ab05-5a5b-906f-e5098577b22a",
+      "Code": "NU3",
+      "Description": "NET UPLIFT = 91 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "be743285-5d10-5293-8446-022ad56891df",
+      "Code": "P1",
+      "Description": "ADD'L (2) 0.6 KIP @  ANYWHERE ALONG THE JOIST.(DOAS-1/RTU-1)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "a36875eb-644a-525b-a080-9ca82c65d874",
+      "Code": "P3",
+      "Description": "ADD'L (2) 0.1 KIP  ANYWHERE ALONG THE JOIST.(KEF-1A/1B)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "08037311-0e64-51c2-b6e6-28d54774069e",
+      "Code": "P4",
+      "Description": "DESIGN JOIST FOR ADD'L 1.08KIP ON TOP CHORD & 0.75KIP ON BOTTOM CHORD AXIAL LOAD.(WIND)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "134c13ac-7cb0-556f-bd16-8f4f5e54aec8",
+      "Code": "P5",
+      "Description": "ADD'L0.35KIP ON TOP CHORD @  2'-8\" FROM TE. (SCREEN WALL)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "b91359e9-16e7-5806-a314-b564cb6aeeda",
+      "Code": "P6",
+      "Description": "ADD'L 24PLF UNIFROM LOAD FOR 2'-8\" TO 16'-8\" FROM TE. (SCREEN WALL)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "ccd2b9f3-dae8-5913-9153-958e650a9ab0",
+      "Code": "P7",
+      "Description": "DESIGN JOIST BOTTOM CHORD FOR 0.16KIP AXIAL LAOD.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "c0acade0-177b-5198-ae83-125c368d0945",
+      "Code": "SD1",
+      "Description": "ADD'L  SNOW DRIFT OF 84 TO 0 PLF FOR  2'-8\" TO 9'-6\" FROM TE & 84 PLF TO 0 PLF FOR 6'-10\" FROM NON-TE . (SNOW DRIFT)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "b83044da-5822-52dc-a4f0-450474ec6122",
+      "Code": "SD3",
+      "Description": "ADD'L UNIFRM SNOW LOAD OF 70 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "2b06bcbf-c6fd-5565-a229-cf8cf612d353",
+      "Code": "SD4",
+      "Description": "ADD'L UNIFRM SNOW LOAD OF 45 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "63fe1238-992f-55a2-a4b2-8d0cf791c07f",
+      "Code": "SD5",
+      "Description": "ADD'L UNIFRM SNOW LOAD OF 20 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    },
+    {
+      "Id": "62bf7990-b3d0-5e9f-a02a-316e38b9b1a1",
+      "Code": "SD2",
+      "Description": "ADD'L SNOW DRIFT OF 110PLF TO 0 PLF FOR 5'-3\" FROM BOTH ENDS.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true
+    }
+  ]
+}

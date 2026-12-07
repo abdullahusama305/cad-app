@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "manifest_sha256": "c39ea98dcdd06c443fb22cfa667122230c72f4d4f7d265d23968be3860569f4d",
+  "source_sha256": "3a5b97e40febaec005febf483d9b09972d70d989d6662e29bfb3068b36ea3306",
+  "files": 5,
+  "drawings": 2,
+  "workbook_sheets": 10,
+  "members": 36,
+  "checks": [
+    "every file byte count and SHA256",
+    "complete manifest membership",
+    "exact source snapshot",
+    "ordinary export readiness and per-plan member counts",
+    "full BOM quantities",
+    "all workbook cells match individual export"
+  ]
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "file": "completion-workflow-demo.xlsx",
+    "sha256": "e0abe680a385680068873a359b2f26679f89e7664e22f365406c73747620265f",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 10,
+    "members": 18,
+    "bom_groups": 9,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "detailing-workflow-demo.xlsx",
+    "sha256": "5b9277cab51da04e5190220d91d20e9fc1258fcd6cab6ea549d7705a4631ac46",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 10,
+    "members": 18,
+    "bom_groups": 10,
+    "support_rows": 4,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "deliverables-workflow-demo.xlsx",
+    "sha256": "02a4f9926e4c2e236e0f66de2a9894a13c6b3439e8ad3452f41ca4f6d485bed0",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 11,
+    "members": 36,
+    "bom_groups": 10,
+    "support_rows": 8,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "assembly-workflow-demo.xlsx",
+    "sha256": "d5917d49d70cae75b41570e4740251670bb680569e408cd31089ffa4070e79e5",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 11,
+    "members": 36,
+    "bom_groups": 10,
+    "support_rows": 8,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "girder-workflow-demo.xlsx",
+    "sha256": "d0a80a658f48209daa05ecfcb0b97e6d017f1a468247802a76082b24ed6661c4",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 13,
+    "members": 18,
+    "bom_groups": 8,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "markup-workflow-demo.xlsx",
+    "sha256": "8c925284ab68b268ce5365069572a99e4d03c338ec90215d2aeac298342215b2",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 14,
+    "members": 18,
+    "bom_groups": 8,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "canvas-detail-workflow-demo.xlsx",
+    "sha256": "fe9428faf1473c907c6b488efce389f1da69e08acf7cd0b436721eaa04ad5d1f",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 14,
+    "members": 18,
+    "bom_groups": 8,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "reference-workflow-demo.xlsx",
+    "sha256": "ab38bb4f267812e09e6df7e5b41d59173e87f309147a83b49392e6d75e8a6587",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 11,
+    "members": 18,
+    "bom_groups": 9,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "slope-skew-workflow-demo.xlsx",
+    "sha256": "25e7346977acca24a4f29e56c2ea2b3613978f2d3eb4acef3a370d15b0db6999",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 12,
+    "members": 8,
+    "bom_groups": 5,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "connection-workflow-demo.xlsx",
+    "sha256": "4c8301fe8973c0a3906c9cc81ab44c3732f63c6544c5dde3dc2e681226bff9ed",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 20,
+    "members": 4,
+    "bom_groups": 4,
+    "support_rows": 3,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "review-workflow-demo.xlsx",
+    "sha256": "9428826cc36214f6a5bf21b4b22b88782dd4dbf24c557f03e9406e1918e2055d",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 12,
+    "members": 5,
+    "bom_groups": 1,
+    "support_rows": 6,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "samples": 128,
+  "checks": [
+    "independent reader success",
+    "exact Unicode titles for 128 page-boundary residues",
+    "writer metadata property retained"
+  ]
+}

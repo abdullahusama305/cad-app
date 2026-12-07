@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "conditions-AutoCad2013.dwg",
+      "sha256": "85978a0cba6bc2860a7af226c556519a9d124ff1a28ce6c5c0e7b20417781af8",
+      "status": "passed",
+      "native_section_labels": 6,
+      "exact_positions_rotation_height": "passed",
+      "reattached_full_size_reference_lines": 3
+    },
+    {
+      "file": "conditions-AutoCad2018.dwg",
+      "sha256": "cace3c73f1f635872a4473cb385a853f26b68174102fd1d1c6238661a9675c43",
+      "status": "passed",
+      "native_section_labels": 6,
+      "exact_positions_rotation_height": "passed",
+      "reattached_full_size_reference_lines": 3
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "conditions-attachments.xlsx",
+      "sha256": "616e5bef5768bdb518c1a38b8117f9165378d46e4e20a2004ba0a73ec117ed8d",
+      "status": "passed",
+      "family_rows": 14,
+      "assigned_ends": 6,
+      "bom_rows": 3,
+      "raw_resolved_values_quantity_lengths": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

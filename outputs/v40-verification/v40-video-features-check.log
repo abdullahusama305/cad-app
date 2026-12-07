@@ -1,0 +1,15 @@
+PASS: All XLSX archives and XML parts parse; all cached SUM totals independently recomputed; no cached Excel errors
+PASS: Entered deck schedule exact area/weight, unknown weight, extra-page styling and six native editable tables
+PASS: Deck zone: independent 4 strips × 2 segments, 2-inch overlap, 8 sheets, bundle assignments and native strip geometry
+PASS: Start Deck editable arcs and EOD/EOS linked dimensions retain 12/24-inch measurements
+PASS: Picked deck perimeter, five sheets, per-bundle supplier/type/division/gage, live 12/6-inch EOD/EOS and zero-offset editable witness
+PASS: Native circular annotation/grid/construction arcs and persisted second curved-grid crossing
+PASS: Arched beam independently reconstructed from three points; native ARC and curve XData match saved geometry
+PASS: Positive-shortens beam continuation: controller36..180, adjoining beams follow, workbook and XData retain both datums
+PASS: Split beam retains three120-inch physical spans and four native joists
+PASS: Dimension snapshots retain exact100.25-inch geometry with old/new imperial and metric precision, plus automatic leader
+PASS: Column and separate wall-end elevations independently resolved from level + offset in workbook and native metadata
+PASS: Shared structural axis remains unchanged; Lower and Upper DWGs use their own extents and bubble positions
+PASS: Joist80% and girder50% drawing presentation leaves physical lengths and schedules intact
+PASS: Native import/selected metric list, manual deck labels, ellipses, linked dimensions, personalized offsets, leader paths and bridging metadata
+PASS: 47 V40 native drawings; 45 total workbooks; 14 focused groups.

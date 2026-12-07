@@ -1,0 +1,5 @@
+PASS Plan-Grouped.dwg: 37 model entities, 0 joists, 2 dimensions; SUCCESS 0x0
+PASS Plan-Above.dwg: 39 model entities, 0 joists, 2 dimensions; SUCCESS 0x0
+PASS TB1.dwg: 0 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS TB2.dwg: 0 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS Plan-WithReference.dwg: 38 model entities, 0 joists, 2 dimensions; SUCCESS 0x0

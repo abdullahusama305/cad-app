@@ -1,0 +1,14 @@
+PASS cad-interaction-demo.dwg: 52 model entities, 2 joists, 3 dimensions; SUCCESS 0x0
+PASS sample2-grid-study.dwg: 54 model entities, 0 joists, 8 dimensions; SUCCESS 0x0
+PASS marking-workflow-demo.dwg: 40 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS cad-interaction-demo-2018.dwg: 52 model entities, 2 joists, 3 dimensions; SUCCESS 0x0
+PASS completion-workflow-demo.dwg: 95 model entities, 18 joists, 2 dimensions; SUCCESS 0x0
+PASS detailing-workflow-demo.dwg: 112 model entities, 18 joists, 3 dimensions; SUCCESS 0x0
+PASS deliverables-lower-roof.dwg: 380 model entities, 18 joists, 3 dimensions; SUCCESS 0x0
+PASS deliverables-upper-roof.dwg: 380 model entities, 18 joists, 3 dimensions; SUCCESS 0x0
+PASS assembly-workflow-demo.dwg: 281 model entities, 36 joists, 6 dimensions; SUCCESS 0x0
+PASS girder-workflow-demo.dwg: 424 model entities, 18 joists, 2 dimensions; SUCCESS 0x0
+PASS markup-workflow-demo.dwg: 456 model entities, 18 joists, 6 dimensions; SUCCESS 0x0
+PASS canvas-detail-workflow-demo.dwg: 456 model entities, 18 joists, 6 dimensions; SUCCESS 0x0
+PASS reference-workflow-demo.dwg: 41 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS slope-skew-workflow-demo.dwg: 77 model entities, 8 joists, 4 dimensions; SUCCESS 0x0

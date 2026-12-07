@@ -1,0 +1,1429 @@
+{
+  "SchemaVersion": 1,
+  "ProjectName": "Marking workflow demo \u2014 synthetic geometry",
+  "Joists": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000001",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P1",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 50
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 50
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000002",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P2",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000003",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P3",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 150
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 150
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000004",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P4",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 200
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 200
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000005",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P5",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 250
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 250
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000006",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P6",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        }
+      },
+      "IsTieJoist": true,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000007",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P7",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 350
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 350
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000008",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P8",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 400
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 400
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000009",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P9",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 450
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 450
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000010",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P10",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 500
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 500
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000011",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P11",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 550
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 550
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000012",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P12",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P5",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000013",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P13",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P5",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 650
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 650
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000014",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P14",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P6",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 700
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 700
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000015",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P15",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P6",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 750
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 750
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000016",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P16",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P7",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 800
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 800
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000017",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P17",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P8",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 850
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 850
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000018",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P18",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P8",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 900
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 900
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null
+    }
+  ],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000100",
+      "PlanId": "Demo",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "1",
+      "Section": "DEMO",
+      "Thickness": null,
+      "RotationDegrees": 0
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000101",
+      "PlanId": "Demo",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "1",
+      "Section": "DEMO",
+      "Thickness": null,
+      "RotationDegrees": 0
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#B09020",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D84FA3",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#63B56E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#D0D0D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#55C9D9",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFF00",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#909090",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#E69A4B",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#E3B34E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Center",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#A7B0BA",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      }
+    ],
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000201",
+      "Code": "P1",
+      "Description": "Demonstration note 1; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000202",
+      "Code": "P2",
+      "Description": "Demonstration note 2; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000203",
+      "Code": "P3",
+      "Description": "Demonstration note 3; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000204",
+      "Code": "P4",
+      "Description": "Demonstration note 4; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000205",
+      "Code": "P5",
+      "Description": "Demonstration note 5; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000206",
+      "Code": "P6",
+      "Description": "Demonstration note 6; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000207",
+      "Code": "P7",
+      "Description": "Demonstration note 7; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000208",
+      "Code": "P8",
+      "Description": "Demonstration note 8; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    }
+  ],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  }
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "preview": "deck-interaction-sheets-preview.png",
+    "crops": [
+      {
+        "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-1.png",
+        "box": [
+          0,
+          0,
+          1700,
+          240
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-2.png",
+        "box": [
+          1700,
+          0,
+          3400,
+          240
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-3.png",
+        "box": [
+          3400,
+          0,
+          3734,
+          240
+        ]
+      }
+    ]
+  },
+  {
+    "preview": "deck-interaction-eod-preview.png",
+    "crops": [
+      {
+        "path": "workbook-visual-crops/deck-interaction-eod-preview-part-1.png",
+        "box": [
+          0,
+          0,
+          1700,
+          163
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/deck-interaction-eod-preview-part-2.png",
+        "box": [
+          1700,
+          0,
+          3043,
+          163
+        ]
+      }
+    ]
+  },
+  {
+    "preview": "wall-elevations-preview.png",
+    "crops": [
+      {
+        "path": "workbook-visual-crops/wall-elevations-preview-part-1.png",
+        "box": [
+          0,
+          0,
+          1700,
+          72
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/wall-elevations-preview-part-2.png",
+        "box": [
+          1700,
+          0,
+          3274,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "preview": "beam-continuations-preview.png",
+    "crops": [
+      {
+        "path": "workbook-visual-crops/beam-continuations-preview-part-1.png",
+        "box": [
+          0,
+          0,
+          1700,
+          96
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/beam-continuations-preview-part-2.png",
+        "box": [
+          1700,
+          0,
+          2352,
+          96
+        ]
+      }
+    ]
+  },
+  {
+    "preview": "curved-supports-preview.png",
+    "crops": [
+      {
+        "path": "workbook-visual-crops/curved-supports-preview-part-1.png",
+        "box": [
+          0,
+          0,
+          1700,
+          72
+        ]
+      },
+      {
+        "path": "workbook-visual-crops/curved-supports-preview-part-2.png",
+        "box": [
+          1700,
+          0,
+          2352,
+          72
+        ]
+      }
+    ]
+  }
+]

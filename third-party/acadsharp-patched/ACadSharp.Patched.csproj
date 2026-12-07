@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>ACadSharp</AssemblyName>
+    <RootNamespace>ACadSharp</RootNamespace>
+    <Version>3.8.0</Version>
+    <InformationalVersion>3.8.0-jd-attrib-1</InformationalVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <NoWarn>$(NoWarn);CS1591;CS0162</NoWarn>
+  </PropertyGroup>
+</Project>

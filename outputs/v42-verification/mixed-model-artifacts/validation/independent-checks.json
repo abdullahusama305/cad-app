@@ -1,0 +1,28 @@
+[
+  {
+    "file": "mixed-model-AutoCad2018.dwg",
+    "sha256": "ec9e6e60e4cbc0846e7332e5c071308b3e39f31a5e3066941f319d54c7e85058",
+    "reader": "LibreDWG 0.14",
+    "reader_status": "SUCCESS 0x0",
+    "model_entities": 3718,
+    "placed_joists": 500,
+    "dimensions": 21,
+    "header_crc_and_counts": "passed",
+    "inch_units_layers_media_locked_scale": "passed",
+    "warnings": [
+      "Warning: TODO TABLESTYLE r2010+ missing fields",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/0",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/2C",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/0",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/2E",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/36",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/37",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/38",
+      "Warning: summaryinfo_address mismatch: 1792 != 2368"
+    ],
+    "autocad_open_edit_save_reopen": "pending"
+  }
+]

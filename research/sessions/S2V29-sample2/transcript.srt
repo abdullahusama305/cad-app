@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:28,000
+So hello, see, this is how my notes and my piece marking works now. I will go to my libraries, note libraries and I will assign some, write some notes here as per my loads, okay. For example, I have snow drift, okay, so I have a snow drift on these joists, 1, 2, 3, 4 and 5 joists.
+
+2
+00:00:28,000 --> 00:00:34,000
+So I calculated this Snodrift to be as 147PLF
+
+3
+00:00:34,000 --> 00:00:37,000
+So I will add a node here
+
+4
+00:00:37,000 --> 00:00:42,000
+Additional Snodrift of 147PLF to 0PLF
+
+5
+00:00:42,000 --> 00:00:44,000
+For 7.0 inches at both ends
+
+6
+00:00:44,000 --> 00:00:48,000
+So we have Snodrift at this end also
+
+7
+00:00:48,000 --> 00:00:50,000
+And you can see at this end also
+
+8
+00:00:50,000 --> 00:00:53,000
+So I have assigned it a node of choice nodes only
+
+9
+00:00:53,000 --> 00:01:01,000
+So similarly for these joys 1,2,3,4 these 4 joys have small drift at tag end only the lower end
+
+10
+00:01:01,000 --> 00:01:12,000
+So I will assign a I will add a note additional small drift of additional of 147 PLF20 PLF for 7.0 inches at tag end
+
+11
+00:01:12,000 --> 00:01:20,640
+ok so now I will select these joys first ok and update joys and girder and this dialog box
+
+12
+00:01:20,640 --> 00:01:30,719
+this dialog box is for nodes now I will assign them these all of these joys a node as T4 ok
+
+13
+00:01:30,719 --> 00:01:44,719
+I will press ok and apply and ok ok for these choice I will assign another node which will be SD3 ok
+
+14
+00:01:44,719 --> 00:01:58,719
+apply apply apply ok ok to these two choice ok the value will be bit different so let's calculate it and I will let you know
+
+15
+00:01:58,719 --> 00:02:07,719
+after I complete it but first we then before that I guess I will calculate all the values
+
+16
+00:02:07,719 --> 00:02:11,719
+and then make another video because it will take time so wait

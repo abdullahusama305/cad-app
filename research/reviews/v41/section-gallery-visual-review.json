@@ -1,0 +1,47 @@
+{
+  "reviewed_on": "2026-11-11",
+  "scope": "66 shared vector section illustrations rasterized with librsvg; not Windows UI execution",
+  "result": "PASS: all six contact sheets visually inspected after the final artwork corrections",
+  "source": "src/JoistDetailer.Core/SectionIllustrations.cs",
+  "source_sha256": "c840820c7e5fe88022ae14d42be3b71fc223edd6e63714f4c3ed171d8145961f",
+  "compiled_core_sha256": "c5eefa42c3d824f14236429af437fdd8068f749741d96ebb839dd85ff60d1475",
+  "illustrations": 66,
+  "contact_sheets": [
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-01.png",
+      "sha256": "9411b0e3bda5f086bc66d63f731df1df84e2d9cd42b43a487fde50c3b0b1ec3b"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-02.png",
+      "sha256": "239f45807a3ed5c0632948e17947a7778ad3f147ddce57a734d96edfd409e882"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-03.png",
+      "sha256": "7e4dc57be98cc12fd805f3caf2276a564b7a16f687e05c0b27b6bcb1ec386274"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-04.png",
+      "sha256": "771412ee7708debbff7dee82a71ddf014170892180a46e888d0b4cc17926184a"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-05.png",
+      "sha256": "3194a46a981d5f54b9b76432b11df5d6bfb8c4e5a41a1f442b9b47b292e901ab"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-rendered/contact-06.png",
+      "sha256": "a15578ad75f1dc2b4c881a9b58d03906d11f6e1959ddff36af058be7630e193a"
+    }
+  ],
+  "manifest": "research/reviews/v41/section-gallery-rendered/render-manifest.json",
+  "verified": [
+    "Opposed EXT/SH captions do not overlap.",
+    "EDGE and Min Clear labels use separate readable rows.",
+    "Single joist-on-girder pictures do not show the opposite-side girder web.",
+    "All 66 picture codes have complete bounded images; wall pockets, paired faces, edge seats, bottom bearings, I-column webs and side plates remain distinct.",
+    "Uniform aspect ratio and vector Arial labels; no distorted image or missing glyph blocks observed."
+  ],
+  "boundaries": [
+    "Unitless selection schematics; not manufacturer-approved fabrication geometry.",
+    "Windows/DPI and AutoCAD acceptance are separate release checks."
+  ]
+}

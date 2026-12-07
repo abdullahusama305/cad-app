@@ -1,0 +1,6 @@
+PASS StudyTitle-AutoCad2013.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS AlternateTitle-AutoCad2013.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS StudyTitle-AutoCad2018.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS AlternateTitle-AutoCad2018.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS MetricTitle-AutoCad2013.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0
+PASS MetricTitle-AutoCad2018.dwg: 112 model entities, 18 joists, 0 dimensions; SUCCESS 0x0

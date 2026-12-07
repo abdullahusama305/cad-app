@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../tools/MixedModelWorkflowVerifier/MixedModelStudy.cs" Link="MixedModelStudy.cs" />
+    <Compile Include="../../src/JoistDetailer.Setup/PackageInstaller.cs" Link="PackageInstaller.cs" />
+    <None Include="../../samples/charlotte-observed.joist.json" Link="charlotte-observed.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../../src/JoistDetailer.Core/JoistDetailer.Core.csproj" />
+    <ProjectReference Include="../../src/JoistDetailer.Export/JoistDetailer.Export.csproj" />
+    <ProjectReference Include="../../src/JoistDetailer.Workspace/JoistDetailer.Workspace.csproj" />
+    <None Include="../../research/benchmarks/charlotte-observed.json" Link="charlotte-observed.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/sample2-grid-study.joist.json" Link="sample2-grid-study.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/cad-interaction-demo.joist.json" Link="cad-interaction-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

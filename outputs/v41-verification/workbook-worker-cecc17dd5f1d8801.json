@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "file": "phase1/phase1-workflows.xlsx",
+  "formulas": [
+    {
+      "file": "phase1/phase1-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [],
+  "original_unchanged": true
+}

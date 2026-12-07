@@ -1,0 +1,3048 @@
+{
+  "SchemaVersion": 24,
+  "ProjectName": "Charlotte car-wash observed placement replay \u2014 software review",
+  "Joists": [
+    {
+      "Id": "51000000-0000-0000-0000-000000000100",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J15",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.066495+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J15",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 10
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 10
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J15",
+        "Signature": "00933C62D1AAE5007DA8B5ECB02F7D86465979411D1AC9FB82748A11AE1F5AEB"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000101",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J16",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.066637+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J16",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 40
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 40
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J16",
+        "Signature": "0D23C196D5B5FF8AFD1B532A50E6FF917A48C7E3C29ED3AD761FA48FB785CF6F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000102",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J17",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.066819+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J17",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 70
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 70
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J17",
+        "Signature": "8509A4B25E3A8EA768279C93857CF2D9EE79CFBC5E8DDB068C749344097F9030"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000103",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.067061+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 131.25
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 131.25
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000104",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.067373+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 192.5
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 192.5
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000105",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.067759+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 253.75
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 253.75
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000106",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.068204+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 315
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 315
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000107",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.06874+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 376.25
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 376.25
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000108",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J18",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.069346+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J18",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 437.5
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 437.5
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J18",
+        "Signature": "E42ECB734F18E756D1301C63019687E9531B374D246D981400DBDFD9B20A4B18"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000109",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J17",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD5",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.069964+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J17",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 498.75
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 498.75
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J17",
+        "Signature": "8509A4B25E3A8EA768279C93857CF2D9EE79CFBC5E8DDB068C749344097F9030"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000110",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J16",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD4",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.070655+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J16",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 528.75
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 528.75
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J16",
+        "Signature": "0D23C196D5B5FF8AFD1B532A50E6FF917A48C7E3C29ED3AD761FA48FB785CF6F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000111",
+      "PlanId": "Charlotte car wash",
+      "SequenceId": "01",
+      "PieceMark": "J15",
+      "Definition": {
+        "Designation": "18KCS2",
+        "ReferenceLength": {
+          "Inches": 320.75
+        },
+        "ReferenceBasis": 2,
+        "Left": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 0.0
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "NU3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "P7",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD3",
+            "ContentRevision": "observed-sample-pending-review"
+          },
+          {
+            "Code": "SD2",
+            "ContentRevision": "observed-sample-pending-review"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18KCS2",
+          "Category": "KCS",
+          "Status": 0,
+          "RecordId": "SJI45:18KCS2",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.071444+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 330.75
+        }
+      },
+      "DesignMark": "J15",
+      "Placement": {
+        "Start": {
+          "SupportId": "51000000-0000-0000-0000-000000000002",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 558.75
+          },
+          "NormalOffset": {
+            "Inches": 4
+          }
+        },
+        "End": {
+          "SupportId": "51000000-0000-0000-0000-000000000001",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 558.75
+          },
+          "NormalOffset": {
+            "Inches": -4
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J15",
+        "Signature": "00933C62D1AAE5007DA8B5ECB02F7D86465979411D1AC9FB82748A11AE1F5AEB"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 0,
+        "ShowMark": true,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": -60
+          },
+          "Y": {
+            "Inches": 8
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "51000000-0000-0000-0000-000000000005",
+      "Name": "Charlotte car wash",
+      "Title": "CHARLOTTE CAR WASH \u2014 OBSERVED PLACEMENT REPLAY",
+      "SheetNumber": "JE3.03-R",
+      "Revision": "TEST",
+      "ReferenceSystemId": null,
+      "Elevation": null,
+      "ScaleDenominator": 48,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "51000000-0000-0000-0000-000000000001",
+      "PlanId": "Charlotte car wash",
+      "Name": "West 8-inch wall",
+      "Kind": 2,
+      "Start": {
+        "X": {
+          "Inches": -4
+        },
+        "Y": {
+          "Inches": -4
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -4
+        },
+        "Y": {
+          "Inches": 564.75
+        }
+      },
+      "DivisionId": "01",
+      "Section": null,
+      "Thickness": {
+        "Inches": 8
+      },
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000002",
+      "PlanId": "Charlotte car wash",
+      "Name": "East 8-inch wall",
+      "Kind": 2,
+      "Start": {
+        "X": {
+          "Inches": 324.75
+        },
+        "Y": {
+          "Inches": -4
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 324.75
+        },
+        "Y": {
+          "Inches": 564.75
+        }
+      },
+      "DivisionId": "01",
+      "Section": null,
+      "Thickness": {
+        "Inches": 8
+      },
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000003",
+      "PlanId": "Charlotte car wash",
+      "Name": "South 8-inch wall",
+      "Kind": 2,
+      "Start": {
+        "X": {
+          "Inches": -4
+        },
+        "Y": {
+          "Inches": -4
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 324.75
+        },
+        "Y": {
+          "Inches": -4
+        }
+      },
+      "DivisionId": "01",
+      "Section": null,
+      "Thickness": {
+        "Inches": 8
+      },
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000004",
+      "PlanId": "Charlotte car wash",
+      "Name": "North 8-inch wall",
+      "Kind": 2,
+      "Start": {
+        "X": {
+          "Inches": -4
+        },
+        "Y": {
+          "Inches": 564.75
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 324.75
+        },
+        "Y": {
+          "Inches": 564.75
+        }
+      },
+      "DivisionId": "01",
+      "Section": null,
+      "Thickness": {
+        "Inches": 8
+      },
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [
+    {
+      "Id": "a5828db3-54fa-5f8c-a041-a8ab9054260e",
+      "Code": "NU1",
+      "Description": "NET UPLIFT = 105 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "6af2d514-714d-58b7-9d2b-8b5f04bde952",
+      "Code": "NU2",
+      "Description": "NET UPLIFT =  132 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "cd963c25-ab05-5a5b-906f-e5098577b22a",
+      "Code": "NU3",
+      "Description": "NET UPLIFT = 91 PLF.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "be743285-5d10-5293-8446-022ad56891df",
+      "Code": "P1",
+      "Description": "ADD\u0027L (2) 0.6 KIP @  ANYWHERE ALONG THE JOIST.(DOAS-1/RTU-1)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "a36875eb-644a-525b-a080-9ca82c65d874",
+      "Code": "P3",
+      "Description": "ADD\u0027L (2) 0.1 KIP  ANYWHERE ALONG THE JOIST.(KEF-1A/1B)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "08037311-0e64-51c2-b6e6-28d54774069e",
+      "Code": "P4",
+      "Description": "DESIGN JOIST FOR ADD\u0027L 1.08KIP ON TOP CHORD \u0026 0.75KIP ON BOTTOM CHORD AXIAL LOAD.(WIND)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "134c13ac-7cb0-556f-bd16-8f4f5e54aec8",
+      "Code": "P5",
+      "Description": "ADD\u0027L0.35KIP ON TOP CHORD @  2\u0027-8\u0022 FROM TE. (SCREEN WALL)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "b91359e9-16e7-5806-a314-b564cb6aeeda",
+      "Code": "P6",
+      "Description": "ADD\u0027L 24PLF UNIFROM LOAD FOR 2\u0027-8\u0022 TO 16\u0027-8\u0022 FROM TE. (SCREEN WALL)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "ccd2b9f3-dae8-5913-9153-958e650a9ab0",
+      "Code": "P7",
+      "Description": "DESIGN JOIST BOTTOM CHORD FOR 0.16KIP AXIAL LAOD.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "c0acade0-177b-5198-ae83-125c368d0945",
+      "Code": "SD1",
+      "Description": "ADD\u0027L  SNOW DRIFT OF 84 TO 0 PLF FOR  2\u0027-8\u0022 TO 9\u0027-6\u0022 FROM TE \u0026 84 PLF TO 0 PLF FOR 6\u0027-10\u0022 FROM NON-TE . (SNOW DRIFT)",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "b83044da-5822-52dc-a4f0-450474ec6122",
+      "Code": "SD3",
+      "Description": "ADD\u0027L UNIFRM SNOW LOAD OF 70 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "2b06bcbf-c6fd-5565-a229-cf8cf612d353",
+      "Code": "SD4",
+      "Description": "ADD\u0027L UNIFRM SNOW LOAD OF 45 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "63fe1238-992f-55a2-a4b2-8d0cf791c07f",
+      "Code": "SD5",
+      "Description": "ADD\u0027L UNIFRM SNOW LOAD OF 20 PLF THROUGH JOIST.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "62bf7990-b3d0-5e9f-a02a-316e38b9b1a1",
+      "Code": "SD2",
+      "Description": "ADD\u0027L SNOW DRIFT OF 110PLF TO 0 PLF FOR 5\u0027-3\u0022 FROM BOTH ENDS.",
+      "Type": 1,
+      "Revision": "observed-sample-pending-review",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    }
+  ],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "JE3.03-REPLAY",
+    "Location": "Charlotte, NC",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "51000000-0000-0000-0000-000000000200",
+      "Plan": "Charlotte car wash",
+      "Kind": 17,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -30
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -30
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [
+        {
+          "MemberId": null,
+          "Location": 0,
+          "Position": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "MemberId": null,
+          "Location": 2,
+          "Position": {
+            "X": {
+              "Inches": 320.75
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DIMENSIONS",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000201",
+      "Plan": "Charlotte car wash",
+      "Kind": 17,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -55
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -55
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [
+        {
+          "MemberId": null,
+          "Location": 0,
+          "Position": {
+            "X": {
+              "Inches": -8
+            },
+            "Y": {
+              "Inches": -8
+            }
+          }
+        },
+        {
+          "MemberId": null,
+          "Location": 2,
+          "Position": {
+            "X": {
+              "Inches": 328.75
+            },
+            "Y": {
+              "Inches": -8
+            }
+          }
+        }
+      ],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DIMENSIONS",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000202",
+      "Plan": "Charlotte car wash",
+      "Kind": 17,
+      "Start": {
+        "X": {
+          "Inches": -35
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -35
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [
+        {
+          "MemberId": null,
+          "Location": 0,
+          "Position": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "MemberId": null,
+          "Location": 2,
+          "Position": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 560.75
+            }
+          }
+        }
+      ],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 1,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DIMENSIONS",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000203",
+      "Plan": "Charlotte car wash",
+      "Kind": 17,
+      "Start": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [
+        {
+          "MemberId": null,
+          "Location": 0,
+          "Position": {
+            "X": {
+              "Inches": -8
+            },
+            "Y": {
+              "Inches": -8
+            }
+          }
+        },
+        {
+          "MemberId": null,
+          "Location": 2,
+          "Position": {
+            "X": {
+              "Inches": -8
+            },
+            "Y": {
+              "Inches": 568.75
+            }
+          }
+        }
+      ],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 1,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DIMENSIONS",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000210",
+      "Plan": "Charlotte car wash",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 610
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 610
+        }
+      },
+      "Text": "SOFTWARE REPLAY \u2014 12 OBSERVED CAR-WASH JOISTS; NOT A CONSTRUCTION ISSUE",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 5
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000211",
+      "Plan": "Charlotte car wash",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 650
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 650
+        }
+      },
+      "Text": "Source: Charlotte IFC PDF page 4 / JE3.03; BOM page 2, J15\u2013J18. Dimensions and mark order transcribed from visible source.",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 5
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000212",
+      "Plan": "Charlotte car wash",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 690
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 690
+        }
+      },
+      "Text": "Observed slope note: 5/16 inch : 12 inch. Numeric rise is unassigned; source BOM slope is blank.",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 5
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000213",
+      "Plan": "Charlotte car wash",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 730
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -65
+        },
+        "Y": {
+          "Inches": 730
+        }
+      },
+      "Text": "H2 bridging / 400 end attachments appear in the source. Exact row stations and connection fabrication values remain unverified and are not reconstructed.",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 5
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    }
+  ]
+}

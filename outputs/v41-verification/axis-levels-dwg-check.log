@@ -1,0 +1,4 @@
+PASS axis-levels-demo-Lower-AutoCad2013.dwg: 25 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS axis-levels-demo-Lower-AutoCad2018.dwg: 25 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS axis-levels-demo-Upper-AutoCad2013.dwg: 10 model entities, 0 joists, 0 dimensions; SUCCESS 0x0
+PASS axis-levels-demo-Upper-AutoCad2018.dwg: 10 model entities, 0 joists, 0 dimensions; SUCCESS 0x0

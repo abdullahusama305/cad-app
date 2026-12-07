@@ -1,0 +1,372 @@
+{
+  "status": "awaiting_visual_inspection",
+  "items": [
+    {
+      "kind": "native",
+      "source_file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "source_sha256": "806db7d2f071f36d9d9c6d9c05e57a690637b46ca2b722d0f87ff8eed6ddd3ee",
+      "preview": "deck-interactions-AutoCad2018-native-preview.png",
+      "preview_sha256": "e7e2ad16b350ab2a302160b9e7d33dab53ed7fe50903757d7c995a8c859f9c3c",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "source_sha256": "25a74e4bf14f9267e4ae40b6f0943ed18694d26018935ed47043aaa5e4e12b38",
+      "preview": "deck-zones-AutoCad2018-native-preview.png",
+      "preview_sha256": "7cc778260a3d0f92243f8f9d454fe886059e48cde20f57e2e4094ba45b435cf0",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "source_sha256": "694e814d6e9bb2f6d837ecdec50eda807764c3221ee1a1ededc6f359784c19f6",
+      "preview": "deck-drafting-AutoCad2018-native-preview.png",
+      "preview_sha256": "41e728ba6c4140bab33dd2a1f27d1b9426381c6107f241537feb7cd644ab2daf",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "source_sha256": "fd2c3f515a6f1bfdb430d3a73e7eb624d1f5eaa0c3da8102e350cadc54036e43",
+      "preview": "deck-page-1-AutoCad2018-native-preview.png",
+      "preview_sha256": "09fc756626fff1fb990b18530b7afaa8a000c27af9059eaf4b0078a750b71177",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "source_sha256": "dd4af51c0b3ea597514930d33c3e2088c05e1d9606b033f43e8a5edae5e20f51",
+      "preview": "circular-arcs-AutoCad2018-native-preview.png",
+      "preview_sha256": "44b6bf936cf7e5c329a9a378cbf3c158e985d42c2c75a48932c202bfe6caf06e",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "curved-supports/curved-support-demo.dwg",
+      "source_sha256": "0f610700ce6c169316f5a7e07d4d014b8609a108c7fedb53ec2562fcd1276173",
+      "preview": "curved-support-demo-native-preview.png",
+      "preview_sha256": "dd9dbd8e316765dcf4a272a376e3d538f5889ecedf4ea68efbd0775614d6726b",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "beam-continuations/beam-continuation-demo.dwg",
+      "source_sha256": "be5bad0b138f50b5eaa8590dd78d7e2506e513adbe0b8aea933e663f52c33f88",
+      "preview": "beam-continuation-demo-native-preview.png",
+      "preview_sha256": "adc4b9be564921bf5ad964eea4cc302feca4f0e46bcf473dfd18f68c51ff79a6",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "split-beam/split-beam-AutoCad2018.dwg",
+      "source_sha256": "a970eb46825a1818846dfbfe88a243cf178663a32c66db8c4c6e9fddb6487755",
+      "preview": "split-beam-AutoCad2018-native-preview.png",
+      "preview_sha256": "6733895afdbc95d1a9ff8d6fb7282cce99b182960193cb3c806ee315ee182f2a",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "source_sha256": "c4e3eca81f409b81efce7015068639cf6c976cee2b1b244f14aefb004b5da3d6",
+      "preview": "dimension-preferences-AutoCad2018-native-preview.png",
+      "preview_sha256": "1a4ca77bfa4d5faff6bbd554ef76e8c2e458189c913c0d54d376c5763dde5618",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "support-elevations/support-elevation-demo.dwg",
+      "source_sha256": "23ccf25a2786592e0bd2eee71c43964c635ed9390c544dad5f9e66a303d7cf3c",
+      "preview": "support-elevation-demo-native-preview.png",
+      "preview_sha256": "72f77e7674e8f360c59a126d54562d0eb21dd9aa5866b5c294d62322bb7d8fa8",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "source_sha256": "6af1070ffb018a623d67eb2b493127ad2ab1584571f8c1ad95296128f4395b90",
+      "preview": "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+      "preview_sha256": "da8ce7473b19992a059aa18f04a12f8ebe2e5d8f217d02e389bcfd9b81b22b2d",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "source_sha256": "649dd8210712f21cdf1489fb94b017d7129d43d521ddaff688400f0f2fe96510",
+      "preview": "axis-levels-demo-Upper-AutoCad2018-native-preview.png",
+      "preview_sha256": "d8d558d4d892d7ad7bd06a47cc8a2dd56610e6738ee96458e54b451de88865b1",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "drawn-length/drawn-length-demo.dwg",
+      "source_sha256": "703aac6b311ec4a11f2d839978f5006f2c04b881087ee2c1ef0487cbd42d265a",
+      "preview": "drawn-length-demo-native-preview.png",
+      "preview_sha256": "b0d7f756bd5178f9a7d7ffba5af4057c006fc45050ad60990a4ce39bcdffe22f",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/charlotte-reference-list.xlsx",
+      "source_sha256": "c0c36d65bc52a2283f7e1dcd977127c3a66305582106717a566f3327d6d6aa93",
+      "preview": "v41-charlotte-bom-preview.png",
+      "preview_sha256": "65e1f1f6a2bc92bd3ac7e801fea508fdf2ed5ecff145185cb480833d817a3930",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/reference-joist-list.xlsx",
+      "source_sha256": "9b829ee583391bb0419aa8523621b8ead1b4ad6355fe3152343253e47f13340e",
+      "preview": "v41-reference-bom-preview.png",
+      "preview_sha256": "d9bca7185136db26cfafde5200d7405e599149e13289844d2bf02092ef942297",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/selected-division.xlsx",
+      "source_sha256": "2642a62368a01f2046e5b5a8729d6800fac0f3cb61a43efddc000c61a7a62c62",
+      "preview": "v41-selected-bom-preview.png",
+      "preview_sha256": "e1019365c9397e2e8f690f3ef9ca0b86e3456cffb4d3bd5bb01bb21b175c3a4f",
+      "sheet": "Division B",
+      "range": "A1:W29"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "preview": "v41-overflow-bom-preview.png",
+      "preview_sha256": "9e86900a527c9c5b76cf2031e033498696d37fa3c657bfb0142928ddd42d13a7",
+      "sheet": "Division A",
+      "range": "A1:W29"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "preview": "v41-notes-page-preview.png",
+      "preview_sha256": "2140527bd459371f78168461be2ca95cc2741efb37c149fdf344efa238fdd213",
+      "sheet": "Notes",
+      "range": "A1:A18"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "file-workflows/selected-metric.xlsx",
+      "source_sha256": "44aceda9ea6c3dd1cb449fb20d994ec136587860814d53aaed8b87dad1b3f2fe",
+      "preview": "selected-metric-preview.png",
+      "preview_sha256": "96028d9c72f64f70f2d4950a49de1e874ba8593b6b9cb5a5d97f7fb926a9e94e",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W9"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-sheets-preview.png",
+      "preview_sha256": "585824ac5cb8131238adce12781ec407891d9aa3d78ba70ab1cc561c0327f9ec",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:P7"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-eod-preview.png",
+      "preview_sha256": "844e0efd25fd5c756400c22eee43633b6c170705d2ef3efa238cdfd41e296add",
+      "sheet": "Deck Drafting",
+      "range": "A2:M5"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-bundles-preview.png",
+      "preview_sha256": "7336f868456bef8a7aefa51423d6b5fcce83c7359356e6b4b1e5930bf533c087",
+      "sheet": "Deck Takeoff Links",
+      "range": "A2:I4"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "6148c0c72e612005347be1e3c256ec51952ecff8f34b93fdaf6192f0bb333eb7",
+      "preview": "deck-bundle-list-preview.png",
+      "preview_sha256": "b385634e671b64b3518c0fdc5c4e967cdaf4d787c5e5c3d5ef8ec079834b1572",
+      "sheet": "Deck 1",
+      "range": "A1:J17"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "6148c0c72e612005347be1e3c256ec51952ecff8f34b93fdaf6192f0bb333eb7",
+      "preview": "deck-extra-list-preview.png",
+      "preview_sha256": "b7e24e1086237a280a961e78c774c3d9f407dbc89ee65824039fe2af587e4e09",
+      "sheet": "Deck 2 Extra",
+      "range": "A1:J11"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zones.xlsx",
+      "source_sha256": "0aaee11fcda66b6dfe9ea2e8d5f491da8886b0f169a958444f79ed9177bd0d22",
+      "preview": "deck-zone-sheets-preview.png",
+      "preview_sha256": "38187f914b3d4d50c162ccc304c70038b50fc398b84057f5f7396accbb689163",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:K10"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zone-bundles.xlsx",
+      "source_sha256": "33c3ddc7de9849116d60c4776526ce6fb281e2f8c5be190274839b9c715a4f5f",
+      "preview": "deck-zone-bundles-preview.png",
+      "preview_sha256": "eeb17e7f7f87ab4116f2825c2674ca27b7b6c1d27c258772fac912d16023405c",
+      "sheet": "Deck 1",
+      "range": "A1:J12"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "beam-continuations/beam-continuation-demo.xlsx",
+      "source_sha256": "d52463ce43f737804103b554dacca28b79de653f4ab9380ea8c42aa43d362ec4",
+      "preview": "beam-continuations-preview.png",
+      "preview_sha256": "d3ec2210c04637e26734b3ae7f9aee4d280df9234fdc170ab8a3d75db5dbbad9",
+      "sheet": "Beam Continuations",
+      "range": "A2:J4"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "curved-supports/curved-support-demo.xlsx",
+      "source_sha256": "e9e8a0217241d98f509c7a7a2c05257fe1edb1020452d3ce9917394ffde3a439",
+      "preview": "curved-supports-preview.png",
+      "preview_sha256": "d4ae38d942047989beacedf8c4d1fcdfe04fa04bf074cee774ae3d5e0e17022b",
+      "sheet": "Curved Supports",
+      "range": "A2:J3"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "5016c397a100c4002250e72059c4145b6bd324a257830107d17fb00ea2f6e699",
+      "preview": "wall-elevations-preview.png",
+      "preview_sha256": "dd0a5f5563b17d5b9d9c94e57e4cbced7dea4cc92f14cb597580b0c616091657",
+      "sheet": "Wall Elevations",
+      "range": "A2:N3"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "5016c397a100c4002250e72059c4145b6bd324a257830107d17fb00ea2f6e699",
+      "preview": "column-elevations-preview.png",
+      "preview_sha256": "4d262c9a428f685de8717b7d24666113af6253f85d0db2b7147aec15c6afba05",
+      "sheet": "Column Elevations",
+      "range": "A2:H3"
+    },
+    {
+      "kind": "workbook",
+      "source_file": "axis-levels/axis-levels-demo.xlsx",
+      "source_sha256": "ed0acc68137090799790c191c4dff5a86849642968526a3ec908a4954a026973",
+      "preview": "axis-levels-preview.png",
+      "preview_sha256": "d99cd810480234916205c5d7195432d1ca9561fd062dea25b211d86c7b2d114b",
+      "sheet": "Axis Level Display",
+      "range": "A2:H3"
+    }
+  ],
+  "contacts": [
+    {
+      "file": "v41-final-native-contact-01.png",
+      "sha256": "ff4e2580b20c6f306a87c96f87ccc1ad108c4beea82faec2fafb59ad751bc296",
+      "previews": [
+        "deck-interactions-AutoCad2018-native-preview.png",
+        "deck-zones-AutoCad2018-native-preview.png",
+        "deck-drafting-AutoCad2018-native-preview.png",
+        "deck-page-1-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-native-contact-02.png",
+      "sha256": "02efb58477f42ddb8336a963e037df24f7ba3de2c49140ea416719b8e78cc3ae",
+      "previews": [
+        "circular-arcs-AutoCad2018-native-preview.png",
+        "curved-support-demo-native-preview.png",
+        "beam-continuation-demo-native-preview.png",
+        "split-beam-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-native-contact-03.png",
+      "sha256": "814212d14183e74cd86297eb9f255d14dc8ac6f800379812bde22b926071e6b8",
+      "previews": [
+        "dimension-preferences-AutoCad2018-native-preview.png",
+        "support-elevation-demo-native-preview.png",
+        "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+        "axis-levels-demo-Upper-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-native-contact-04.png",
+      "sha256": "280e913b7adcf933ec329945214ffe3f9e6f2161c6a090ca8892779c451d1220",
+      "previews": [
+        "drawn-length-demo-native-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-workbook-contact-01.png",
+      "sha256": "16ac3d8f882e886f3d2f9b3fef2d195cdac8903786e19f1c36bc23cf2daae24a",
+      "previews": [
+        "v41-charlotte-bom-preview.png",
+        "v41-reference-bom-preview.png",
+        "v41-selected-bom-preview.png",
+        "v41-overflow-bom-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-workbook-contact-02.png",
+      "sha256": "334860a50f1d8ad64aa890f92cf7a55d266d259a2a7722062097d7cda9ce8d98",
+      "previews": [
+        "v41-notes-page-preview.png",
+        "selected-metric-preview.png",
+        "deck-interaction-sheets-preview.png",
+        "deck-interaction-eod-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-workbook-contact-03.png",
+      "sha256": "e9eeae391740807d2fba11ed63cfa2c4df17816c9b797e4fb0c7a2b27499e121",
+      "previews": [
+        "deck-interaction-bundles-preview.png",
+        "deck-bundle-list-preview.png",
+        "deck-extra-list-preview.png",
+        "deck-zone-sheets-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-workbook-contact-04.png",
+      "sha256": "be726e5eb33fa6b30353ff099cbda872c03816421f51511dd090cfa5951b6d4f",
+      "previews": [
+        "deck-zone-bundles-preview.png",
+        "beam-continuations-preview.png",
+        "curved-supports-preview.png",
+        "wall-elevations-preview.png"
+      ]
+    },
+    {
+      "file": "v41-final-workbook-contact-05.png",
+      "sha256": "041bb12a23f0bf312077529617adec1b7a61e6d7de3335163f05f911555604d2",
+      "previews": [
+        "column-elevations-preview.png",
+        "axis-levels-preview.png"
+      ]
+    }
+  ],
+  "scope": "Independent reader geometry and workbook previews; native fonts/line patterns approximate, not AutoCAD or Windows UI execution."
+}

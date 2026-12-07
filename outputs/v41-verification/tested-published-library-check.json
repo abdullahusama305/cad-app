@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "library": "JoistDetailer.Core.dll",
+      "tested_sha256": "c5eefa42c3d824f14236429af437fdd8068f749741d96ebb839dd85ff60d1475",
+      "published_sha256": "c5eefa42c3d824f14236429af437fdd8068f749741d96ebb839dd85ff60d1475"
+    },
+    {
+      "library": "JoistDetailer.Workspace.dll",
+      "tested_sha256": "e0a0152af3c4244df0b85fe83cb05711f74c8ec2567393ded0cc5f916e93c2dc",
+      "published_sha256": "e0a0152af3c4244df0b85fe83cb05711f74c8ec2567393ded0cc5f916e93c2dc"
+    },
+    {
+      "library": "JoistDetailer.Export.dll",
+      "tested_sha256": "3d958b5770522c09fde3c655e360df88899053ed82abd067debbb2feec066cd4",
+      "published_sha256": "3d958b5770522c09fde3c655e360df88899053ed82abd067debbb2feec066cd4"
+    },
+    {
+      "library": "ACadSharp.dll",
+      "tested_sha256": "261c9a09a1c52f810351c65d94d811c6f8e9a1518c6e094d8ef18b2d8c933704",
+      "published_sha256": "261c9a09a1c52f810351c65d94d811c6f8e9a1518c6e094d8ef18b2d8c933704"
+    }
+  ]
+}

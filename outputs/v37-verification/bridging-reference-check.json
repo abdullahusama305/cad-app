@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "bridging-reference-AutoCad2013.dwg",
+      "sha256": "4058911051b9641c8beb8f28df97f220e53d6e8bd05c6b3efb22b6601e3a9998",
+      "status": "passed",
+      "checks": "four editable transverse rows at four stations, pinned source hash, exact spacing/counts/force demands, explicit property source and current run metadata"
+    },
+    {
+      "file": "bridging-reference-AutoCad2018.dwg",
+      "sha256": "d63626c7efd2f1991c1bbfbb6f1a34510c78996cf331097c0d3ece68b6e862f3",
+      "status": "passed",
+      "checks": "four editable transverse rows at four stations, pinned source hash, exact spacing/counts/force demands, explicit property source and current run metadata"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "bridging-reference.xlsx",
+      "sha256": "28ac6bdc72df3e73262d8237ac850cab95598e4057f9612027963a4f6622de86",
+      "status": "passed",
+      "checks": "four saved reference records, exact row/spacing/force values, quantity four per row and print total three"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

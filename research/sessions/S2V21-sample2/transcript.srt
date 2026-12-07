@@ -1,0 +1,171 @@
+1
+00:00:00,000 --> 00:00:29,800
+So as for now, options, library, smart section library, I have filled my information for the Joy Section here, these are the bearing depth of LSE series, this is bearing depth of K series, this side is for K series, this side is for LSE series, the extension is constant for both, so now,
+
+2
+00:00:30,000 --> 00:00:34,000
+I don't want this type option, okay, exclude this, I don't want this
+
+3
+00:00:34,000 --> 00:00:38,000
+and this is the bottom code extension, bottom code extension is basically the
+
+4
+00:00:38,000 --> 00:00:42,000
+the distance of the support, center line of the support
+
+5
+00:00:42,000 --> 00:00:46,000
+to the start of the bottom
+
+6
+00:00:46,000 --> 00:00:50,000
+code extension, bottom code basically, okay, so this distance is bottom extension
+
+7
+00:00:50,000 --> 00:00:54,000
+in cases of beam, we basically do not need bottom code extension
+
+8
+00:00:54,000 --> 00:00:58,000
+so I will click apply and close this
+
+9
+00:00:58,000 --> 00:01:02,000
+Now I want to assign this device section number 1.
+
+10
+00:01:02,000 --> 00:01:06,000
+Because as per my structure drawing this was 5S 5.0
+
+11
+00:01:06,000 --> 00:01:14,000
+and in my 5S 5.0 I can see that my device is resting at the top of the beam and it is extended from the beam center line.
+
+12
+00:01:14,000 --> 00:01:24,000
+So I will select double click on this device and assign it section 1.
+
+13
+00:01:24,000 --> 00:01:31,439
+as it is left side ok so i will press ok so it will automatically fill out the information
+
+14
+00:01:31,439 --> 00:01:39,920
+from the section the extension the the full and the bearing depth the center to center
+
+15
+00:01:39,920 --> 00:01:46,960
+1 by 2 inches and similarly in the on the right side i will select the section 1 and it will
+
+16
+00:01:46,960 --> 00:01:50,319
+change the overall length and center to center length now you can see that the center to center
+
+17
+00:01:50,319 --> 00:01:55,679
+length is 40 feet as from a plan you can see this this is 40 feet the center to center distance
+
+18
+00:01:55,679 --> 00:02:03,439
+center to center distance means from the uh grid b to grid f okay it was 40 feet so it has uh it
+
+19
+00:02:03,439 --> 00:02:09,120
+is 40 feet 1 by 2 1 by 2 extension at left side and 1 1 by 2 extension and right side makes it
+
+20
+00:02:09,120 --> 00:02:15,359
+3 inches so it will be 40 feet 3 inches i will press ok so my section 1 is assigned to this
+
+21
+00:02:15,360 --> 00:02:21,040
+section you can see that the section 1 marks appear here similarly on the right side it is
+
+22
+00:02:21,040 --> 00:02:29,040
+section 1 so for the joyser 2 i will again assign the section 1 it has picked all it has picked all
+
+23
+00:02:29,040 --> 00:02:37,760
+information from the section basically if you are getting confused that why this information was
+
+24
+00:02:37,760 --> 00:02:43,600
+already there because uh before demo video i already assigned the in this joyser section
+
+25
+00:02:43,599 --> 00:02:49,439
+so that's why it was showing here when i will assign a section to the next one you will see
+
+26
+00:02:50,000 --> 00:02:55,680
+the change i will click ok so my one inch extension is assigned to this choice and one inch extension
+
+27
+00:02:55,680 --> 00:03:02,639
+is assigned to this choice now for these choice these are 420 k10 choice okay so when i go to my
+
+28
+00:03:02,639 --> 00:03:09,280
+structure drawings 2s 5.1 i will go to the sheet 2s 5.1 i will go to the section number 2 you can see
+
+29
+00:03:09,280 --> 00:03:17,400
+that this is a beam that is resting on this beam and this device is coming from our left
+
+30
+00:03:17,400 --> 00:03:26,620
+hand and the device is resting on top of the beam basically ok so this is basically this
+
+31
+00:03:26,620 --> 00:03:34,780
+show that the device is extended up to the end of this beam ok so if I have a beam here
+
+32
+00:03:34,780 --> 00:03:41,900
+with 5 1 by 2 inches of flange width I can assign it a new section ok if I double click
+
+33
+00:03:41,900 --> 00:03:48,340
+this you can see that the center to center length is 34 feet 8 inches for these guys
+
+34
+00:03:48,340 --> 00:03:56,219
+library smart section length I will go and I will select the section that will be without
+
+35
+00:03:56,219 --> 00:04:02,400
+the shoe hole basically see this was shoe hole and now I want a section that will be
+
+36
+00:04:02,400 --> 00:04:07,920
+without shoe hole I will select this I will name this 2 I will add this ok so now see
+
+37
+00:04:07,920 --> 00:04:14,920
+I cannot edit anything add or edit the shoe hole section here ok so I will change the
+
+38
+00:04:14,920 --> 00:04:24,780
+value what is the half of 5 1 by 2 inches 2 3 by 4 inches ok and I will select F type
+
+39
+00:04:24,779 --> 00:04:32,539
+type box extension and apply I still do not need bottom extension so I will select this
+
+40
+00:04:32,539 --> 00:04:41,659
+double twice squared okay so if I now you see if I assign on the left side the section number 2
+
+41
+00:04:41,659 --> 00:04:46,619
+you will see now it has picked the values it is still giving me the shoe hole value but I don't
+
+42
+00:04:46,620 --> 00:04:54,000
+want to enter it here and on the right side sorry so this was for the left side
+
+43
+00:04:54,000 --> 00:04:59,939
+I will press ok ok so this was the one way similar for the next voice I can assign it

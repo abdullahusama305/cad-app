@@ -1,0 +1,1239 @@
+{
+  "SchemaVersion": 11,
+  "ProjectName": "Review improvements",
+  "Joists": [
+    {
+      "Id": "587990d6-7be7-45aa-a5f3-c6f9c274776b",
+      "PlanId": "Roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K8",
+        "ReferenceLength": {
+          "Inches": 480.000000
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K8",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K8",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.297894+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": {
+          "LeftRatio": -0.000000000417,
+          "RightRatio": -0.000000000417
+        },
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "2676c984-5d92-401f-bdee-de33495ba6df",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 60
+          }
+        },
+        "End": {
+          "SupportId": "43bf45fe-faec-4167-8203-ca5160553c21",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 60
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "111F75A1504FC48A4639A946C024A369E3517CFB175646DBE096BCEBE7BEF3A7"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "6b7e251a-87e1-4b11-a953-9ee264ac191c",
+      "PlanId": "Roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K8",
+        "ReferenceLength": {
+          "Inches": 480.000000
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K8",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K8",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.297896+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": {
+          "LeftRatio": -0.000000000417,
+          "RightRatio": -0.000000000417
+        },
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "2676c984-5d92-401f-bdee-de33495ba6df",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 180
+          }
+        },
+        "End": {
+          "SupportId": "43bf45fe-faec-4167-8203-ca5160553c21",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 180
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "111F75A1504FC48A4639A946C024A369E3517CFB175646DBE096BCEBE7BEF3A7"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "5b81aa92-85b2-4c10-ba02-1677205b33ca",
+      "PlanId": "Roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K8",
+        "ReferenceLength": {
+          "Inches": 480.000000
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K8",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K8",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.297899+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": {
+          "LeftRatio": -0.000000000417,
+          "RightRatio": -0.000000000417
+        },
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "2676c984-5d92-401f-bdee-de33495ba6df",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        },
+        "End": {
+          "SupportId": "43bf45fe-faec-4167-8203-ca5160553c21",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "111F75A1504FC48A4639A946C024A369E3517CFB175646DBE096BCEBE7BEF3A7"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "23ad607d-82b2-479a-b319-a8d2d95d22e8",
+      "PlanId": "Roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K8",
+        "ReferenceLength": {
+          "Inches": 480.000000
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K8",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K8",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.297902+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": {
+          "LeftRatio": -0.000000000417,
+          "RightRatio": -0.000000000417
+        },
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "2676c984-5d92-401f-bdee-de33495ba6df",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 420
+          }
+        },
+        "End": {
+          "SupportId": "43bf45fe-faec-4167-8203-ca5160553c21",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 420
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "111F75A1504FC48A4639A946C024A369E3517CFB175646DBE096BCEBE7BEF3A7"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "d7716c01-c8ae-4be9-9185-28e340dd6fdc",
+      "PlanId": "Roof",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K8",
+        "ReferenceLength": {
+          "Inches": 480.000000
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K8",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K8",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.297904+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": {
+          "LeftRatio": -0.000000000417,
+          "RightRatio": -0.000000000417
+        },
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "2676c984-5d92-401f-bdee-de33495ba6df",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 540
+          }
+        },
+        "End": {
+          "SupportId": "43bf45fe-faec-4167-8203-ca5160553c21",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 540
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "111F75A1504FC48A4639A946C024A369E3517CFB175646DBE096BCEBE7BEF3A7"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [
+    {
+      "Id": "1c97dcb6-019f-4d0b-84e8-a61f8ec065fe",
+      "PlanId": "Roof",
+      "Name": "CL-ANGLE",
+      "Start": {
+        "X": {
+          "Inches": -100
+        },
+        "Y": {
+          "Inches": -100
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 731.491579
+        },
+        "Y": {
+          "Inches": 244.415089
+        }
+      },
+      "Visible": true
+    }
+  ],
+  "HiddenDrawingLayers": [
+    "CONSTRUCTION"
+  ],
+  "Plans": [
+    {
+      "Id": "a4e5c699-0d50-4613-8b04-c98b24fd58d0",
+      "Name": "Roof",
+      "Title": "Review improvements \u2014 synthetic geometry",
+      "SheetNumber": "J-221",
+      "Revision": "",
+      "ReferenceSystemId": "d73ac62a-6a83-4c5c-9eba-02bcf26d8b7a",
+      "Elevation": null,
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [
+    {
+      "Id": "d73ac62a-6a83-4c5c-9eba-02bcf26d8b7a",
+      "Name": "Global",
+      "OriginX": {
+        "Inches": 0
+      },
+      "OriginY": {
+        "Inches": 0
+      },
+      "Axes": [
+        {
+          "Id": "6ff2955c-7374-43e0-9193-41205ff7f7e8",
+          "Name": "A1",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 30,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "ffacbd1f-efc1-483a-bccb-78e39bf974d5",
+          "Name": "1",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 30,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "417054d9-484c-43e3-bda5-6a9630d1c7ac",
+          "Name": "B1",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 600
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 30,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "631a9788-2442-4d1e-ad76-0d231c47f0d4",
+          "Name": "2",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 480
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 30,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [
+    {
+      "Id": "595fed4f-acd4-4101-98cc-ca0180c7449b",
+      "ReferenceSystemId": "d73ac62a-6a83-4c5c-9eba-02bcf26d8b7a",
+      "FirstAxisId": "6ff2955c-7374-43e0-9193-41205ff7f7e8",
+      "SecondAxisId": "417054d9-484c-43e3-bda5-6a9630d1c7ac",
+      "LineCoordinate": {
+        "Inches": -60
+      },
+      "LabelOffset": {
+        "Inches": 8
+      }
+    }
+  ],
+  "Supports": [
+    {
+      "Id": "a100561b-93a2-4092-ba46-5f627609bfaf",
+      "PlanId": "Roof",
+      "Name": "C1",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0.000000
+        },
+        "Y": {
+          "Inches": 0.000000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0.000000
+        },
+        "Y": {
+          "Inches": 0.000000
+        }
+      },
+      "DivisionId": "1",
+      "Section": "HSS8x8x3/8",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "HSS8x8x3/8",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:HSS500sq8.aspx:HSS8x8x3/8",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/HSS500sq8.aspx \u2014 exact selection option HSS8x8x3/8",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.297376+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": {
+        "FirstId": "6ff2955c-7374-43e0-9193-41205ff7f7e8",
+        "SecondId": "ffacbd1f-efc1-483a-bccb-78e39bf974d5"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "f99f8a1a-0a64-44ff-81f5-347e6b654cbe",
+      "PlanId": "Roof",
+      "Name": "C2",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 519.615242
+        },
+        "Y": {
+          "Inches": 300.000000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 519.615242
+        },
+        "Y": {
+          "Inches": 300.000000
+        }
+      },
+      "DivisionId": "1",
+      "Section": "HSS8x8x3/8",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "HSS8x8x3/8",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:HSS500sq8.aspx:HSS8x8x3/8",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/HSS500sq8.aspx \u2014 exact selection option HSS8x8x3/8",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.29741+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": {
+        "FirstId": "ffacbd1f-efc1-483a-bccb-78e39bf974d5",
+        "SecondId": "417054d9-484c-43e3-bda5-6a9630d1c7ac"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "b3c4fff0-d510-4f70-851e-2e1550021606",
+      "PlanId": "Roof",
+      "Name": "C3",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": -240.000000
+        },
+        "Y": {
+          "Inches": 415.692194
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -240.000000
+        },
+        "Y": {
+          "Inches": 415.692194
+        }
+      },
+      "DivisionId": "1",
+      "Section": "HSS8x8x3/8",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "HSS8x8x3/8",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:HSS500sq8.aspx:HSS8x8x3/8",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/HSS500sq8.aspx \u2014 exact selection option HSS8x8x3/8",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.297445+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": {
+        "FirstId": "6ff2955c-7374-43e0-9193-41205ff7f7e8",
+        "SecondId": "631a9788-2442-4d1e-ad76-0d231c47f0d4"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "5b1df9b4-0265-4424-8fda-2ec188920e20",
+      "PlanId": "Roof",
+      "Name": "C4",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 279.615242
+        },
+        "Y": {
+          "Inches": 715.692194
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 279.615242
+        },
+        "Y": {
+          "Inches": 715.692194
+        }
+      },
+      "DivisionId": "1",
+      "Section": "HSS8x8x3/8",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "HSS8x8x3/8",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:HSS500sq8.aspx:HSS8x8x3/8",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/HSS500sq8.aspx \u2014 exact selection option HSS8x8x3/8",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.297479+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": {
+        "FirstId": "417054d9-484c-43e3-bda5-6a9630d1c7ac",
+        "SecondId": "631a9788-2442-4d1e-ad76-0d231c47f0d4"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "2676c984-5d92-401f-bdee-de33495ba6df",
+      "PlanId": "Roof",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 519.615242
+        },
+        "Y": {
+          "Inches": 300
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W24x55",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "W24x55",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:W24.aspx:W24x55",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/W24.aspx \u2014 exact selection option W24x55",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.297592+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "a100561b-93a2-4092-ba46-5f627609bfaf",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": {
+        "ColumnId": "f99f8a1a-0a64-44ff-81f5-347e6b654cbe",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "43bf45fe-faec-4167-8203-ca5160553c21",
+      "PlanId": "Roof",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": -240
+        },
+        "Y": {
+          "Inches": 415.692194
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 279.615242
+        },
+        "Y": {
+          "Inches": 715.692194
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W24x55",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "W24x55",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:W24.aspx:W24x55",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/W24.aspx \u2014 exact selection option W24x55",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-10-26T15:58:37.29771+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "b3c4fff0-d510-4f70-851e-2e1550021606",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": {
+        "ColumnId": "5b1df9b4-0265-4424-8fda-2ec188920e20",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#B09020",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D84FA3",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#63B56E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#D0D0D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#55C9D9",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFF00",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#909090",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#E69A4B",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#E3B34E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Center",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#A7B0BA",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      }
+    ],
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": []
+}

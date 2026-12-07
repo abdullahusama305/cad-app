@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:18,500
+So in accuracy, the next option we have is general information. This is the general information we fill for the project. The project name, location, customer, architect, PM basically. The interior's number here and the project number.
+
+2
+00:00:18,500 --> 00:00:23,500
+and these are the plants option
+
+3
+00:00:23,500 --> 00:00:27,500
+accuracy for joistine by 1 by 8 inches
+
+4
+00:00:27,500 --> 00:00:30,500
+keep this detailing method
+
+5
+00:00:30,500 --> 00:00:33,500
+we have two detailing methods
+
+6
+00:00:33,500 --> 00:00:36,500
+so keep these options same
+
+7
+00:00:36,500 --> 00:00:39,500
+ok
+
+8
+00:00:45,500 --> 00:00:47,500
+so read these out
+
+9
+00:00:47,500 --> 00:01:01,500
+the following general information is required for a project and how this works
+
+10
+00:01:17,500 --> 00:01:47,480
+Thank you.
+
+11
+00:01:47,500 --> 00:01:56,500
+This is the editable joist list. The bill of material basically. This is what we need in the end.
+
+12
+00:01:56,500 --> 00:02:18,539
+This is how add it is so good that I will use it in this case.
+
+13
+00:02:18,539 --> 00:02:24,039
+Addible items are good and look at the size and look at the size and look at the size.
+
+14
+00:02:24,039 --> 00:02:41,039
+go back you'll see present preferences as would view this earlier view these out
+
+15
+00:02:41,039 --> 00:03:02,039
+This is what we want to display on his drawings. If you want to hide all columns, he will uncheck this. But if you want marks also, he will take this.
+
+16
+00:03:02,039 --> 00:03:09,039
+If you need section designation, you will check this also.
+
+17
+00:03:09,039 --> 00:03:26,039
+This is column property from AISC Steel Dimensioning Tools.
+
+18
+00:03:26,039 --> 00:03:35,039
+You have to install all the designations or columns, reads and each elements in it.
+
+19
+00:03:35,039 --> 00:03:42,039
+in this field you are mentioning tool basically
+
+20
+00:03:50,859 --> 00:03:54,500
+ok so it's all libraries
+
+21
+00:03:54,500 --> 00:03:59,500
+the next is clean property dialog
+
+22
+00:03:59,500 --> 00:04:02,699
+if it's in i section
+
+23
+00:04:02,699 --> 00:04:10,879
+21 by etc so make sure that from aijc table you all designations in this software at your
+
+24
+00:04:10,879 --> 00:04:23,199
+backend so if i give a beam a section w 21 x 48 so this table will contain all properties
+
+25
+00:04:23,199 --> 00:04:36,159
+of that we know the flange okay the mark and etc this is choice property dialogue as i showed you
+
+26
+00:04:36,159 --> 00:04:46,159
+this earlier from sdi you have to make sure that each and every designation is available here in
+
+27
+00:04:46,159 --> 00:04:52,959
+your library so if i want to give this designation you will see when i will do a sample project
+
+28
+00:04:52,959 --> 00:04:56,959
+it will pick braking automatically

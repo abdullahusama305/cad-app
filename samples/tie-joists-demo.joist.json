@@ -1,0 +1,762 @@
+{
+  "SchemaVersion": 25,
+  "ProjectName": "Tie preferences study",
+  "Joists": [
+    {
+      "Id": "e485da7b-6e1d-487b-94e4-d955e0caad64",
+      "PlanId": "Roof",
+      "SequenceId": "1",
+      "PieceMark": "TJ1",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K10",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:50.450179+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "1b2d80fd-0c9d-4488-ba67-f1b5b73f37d2",
+          "Position": 0,
+          "DistanceFromStart": null
+        },
+        "End": {
+          "SupportId": "633bc720-390d-4cb4-9631-5af7fbaab32b",
+          "Position": 0,
+          "DistanceFromStart": null
+        }
+      },
+      "IsTieJoist": true,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "TJ1",
+        "Signature": "DB33902D76682180F48F086BFAB7A78B4ED5480D733A1258BDE9804687E8966D"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "93ee23f9-0ecd-4237-a8f9-02459045121a",
+      "Name": "Roof",
+      "Title": "Tie study",
+      "SheetNumber": "T1",
+      "Revision": "",
+      "ReferenceSystemId": "6cc6c305-c540-4824-bd5f-702f1882f8e7",
+      "Elevation": null,
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [
+    {
+      "Id": "6cc6c305-c540-4824-bd5f-702f1882f8e7",
+      "Name": "Tie support grid",
+      "OriginX": {
+        "Inches": 0
+      },
+      "OriginY": {
+        "Inches": 0
+      },
+      "Axes": [
+        {
+          "Id": "4a8e3ce1-583f-47b0-b269-1f53426b0408",
+          "Name": "A",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -20
+          },
+          "End": {
+            "Inches": 380
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "936f9231-08bf-49fd-af15-43d20421654b",
+          "Name": "1",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -140
+          },
+          "End": {
+            "Inches": 140
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "badac427-2644-4010-a383-896d5565024c",
+          "Name": "2",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 360
+          },
+          "Start": {
+            "Inches": -140
+          },
+          "End": {
+            "Inches": 140
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "1b2d80fd-0c9d-4488-ba67-f1b5b73f37d2",
+      "PlanId": "Roof",
+      "Name": "C1",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0.00
+        },
+        "Y": {
+          "Inches": 0.00
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0.00
+        },
+        "Y": {
+          "Inches": 0.00
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": {
+        "FirstId": "4a8e3ce1-583f-47b0-b269-1f53426b0408",
+        "SecondId": "936f9231-08bf-49fd-af15-43d20421654b"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "633bc720-390d-4cb4-9631-5af7fbaab32b",
+      "PlanId": "Roof",
+      "Name": "C2",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0.00
+        },
+        "Y": {
+          "Inches": 360.00
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0.00
+        },
+        "Y": {
+          "Inches": 360.00
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": {
+        "FirstId": "4a8e3ce1-583f-47b0-b269-1f53426b0408",
+        "SecondId": "badac427-2644-4010-a383-896d5565024c"
+      },
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "3cc2aada-6cae-475e-8145-3325be55cda7",
+      "PlanId": "Roof",
+      "Name": "GL1",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -120
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "1b2d80fd-0c9d-4488-ba67-f1b5b73f37d2",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "a95ba979-4657-41fa-8e2c-e06b75efa6c2",
+      "PlanId": "Roof",
+      "Name": "GR1",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "1b2d80fd-0c9d-4488-ba67-f1b5b73f37d2",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "5224bc6d-55ce-422f-aad3-99ce478e73f3",
+      "PlanId": "Roof",
+      "Name": "GL2",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -120
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "633bc720-390d-4cb4-9631-5af7fbaab32b",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "064a09e4-eb1a-4201-a8c3-97e69fa34e7f",
+      "PlanId": "Roof",
+      "Name": "GR2",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "DivisionId": "1",
+      "Section": null,
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "633bc720-390d-4cb4-9631-5af7fbaab32b",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "TieJoistPreferences": {
+    "Bearing": 1,
+    "PlanIds": [
+      "93ee23f9-0ecd-4237-a8f9-02459045121a"
+    ]
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": []
+}

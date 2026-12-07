@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:15,240
+And to the left hand, I have assigned section number 4, basically, with some different extension to library, smart section library, I will go to section number 4 and change the bearing depth of twice to five inches.
+
+2
+00:00:18,039 --> 00:00:23,240
+Okay, so I'm done with my assigning this section.
+
+3
+00:00:23,239 --> 00:00:41,239
+Okay, done, every smart section, every game, 1 must be 5 inches, 2 must be 5 inches, only
+
+4
+00:00:41,240 --> 00:00:48,240
+only section 3 will be added with 212 inches of bearing depth the rest will be added with 5 inches
+
+5
+00:00:48,240 --> 00:00:54,240
+ok so i am done with my section and this is how my below hoody restrooms alike
+
+6
+00:00:54,240 --> 00:00:56,240
+peace

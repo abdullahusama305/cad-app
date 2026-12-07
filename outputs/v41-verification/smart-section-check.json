@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "smart-sections-AutoCad2013.dwg",
+      "sha256": "80af3e787ad04e6fd0d63e92e3a12a4312c4915b203b7154d65c9f2e4dc0f012",
+      "status": "passed",
+      "native_section_labels": 6,
+      "exact_positions_rotation_height_color": "passed",
+      "full_size_reference_lines": 3,
+      "style_contract": "fixed-v41"
+    },
+    {
+      "file": "smart-sections-AutoCad2018.dwg",
+      "sha256": "dbeea3a8f83478ca163bf39bf1e53c47139057f950a80188ad079113b4249bae",
+      "status": "passed",
+      "native_section_labels": 6,
+      "exact_positions_rotation_height_color": "passed",
+      "full_size_reference_lines": 3,
+      "style_contract": "fixed-v41"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "smart-sections.xlsx",
+      "sha256": "32557f353bf44f9c16f4e2fcde7cbc0b4a50db47dcbeb0d7074fb9f4dba79925",
+      "status": "passed",
+      "family_rows": 4,
+      "assigned_ends": 6,
+      "bom_rows": 3,
+      "raw_resolved_values_quantity_lengths": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

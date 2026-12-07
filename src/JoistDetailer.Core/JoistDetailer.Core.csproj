@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><EmbeddedResource Include="ReferenceData/sji-2020-asd.csv" /><EmbeddedResource Include="ReferenceData/approved-designations.json" /><EmbeddedResource Include="ReferenceData/sji-2020-kcs-asd.csv" /><EmbeddedResource Include="ReferenceData/sji-2020-dlh-asd.csv" /><EmbeddedResource Include="ReferenceData/sji-2020-dlh-short-spans.csv" /></ItemGroup>
+</Project>

@@ -1,0 +1,441 @@
+[
+  {
+    "source_id": "P543-BOM",
+    "source_path": "/Users/abdullahusama/Downloads/543 Bill of Material Joist & Deck MCU (WASHINGTON).pdf",
+    "sha256": "43492c67853e5ddb04ea01bf23b18f978f64d764bdbcedf32787371a319b5dc8",
+    "page_count": 12,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-04.txt"
+      },
+      {
+        "page": 5,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-05.txt"
+      },
+      {
+        "page": 6,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-06.txt"
+      },
+      {
+        "page": 7,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-07.txt"
+      },
+      {
+        "page": 8,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-08.txt"
+      },
+      {
+        "page": 9,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-09.txt"
+      },
+      {
+        "page": 10,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-10.txt"
+      },
+      {
+        "page": 11,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-11.txt"
+      },
+      {
+        "page": 12,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-BOM/page-12.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [
+      1,
+      2
+    ],
+    "engineering_review_status": "pending"
+  },
+  {
+    "source_id": "P543-DRAW",
+    "source_path": "/Users/abdullahusama/Downloads/543 MCU (Washington).pdf",
+    "sha256": "b30cd82edd0e73fd98ae8ab580bb8b611b3c41ea5c2950b36b24d743b4513f92",
+    "page_count": 12,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 5,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 4627,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 715,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 4940,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-04.txt"
+      },
+      {
+        "page": 5,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 6671,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-05.txt"
+      },
+      {
+        "page": 6,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 498,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-06.txt"
+      },
+      {
+        "page": 7,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-07.txt"
+      },
+      {
+        "page": 8,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 4707,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-08.txt"
+      },
+      {
+        "page": 9,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 1180,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-09.txt"
+      },
+      {
+        "page": 10,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 4725,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-10.txt"
+      },
+      {
+        "page": 11,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 7276,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-11.txt"
+      },
+      {
+        "page": 12,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P543-DRAW/page-12.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [],
+    "engineering_review_status": "pending"
+  },
+  {
+    "source_id": "P759-BOM",
+    "source_path": "/Users/abdullahusama/Downloads/759 Joist Bill of Materials.pdf",
+    "sha256": "8121cfeb2f7be6f868a558db1ffae515bd92829e47622bbacc531306c6756ab4",
+    "page_count": 6,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-04.txt"
+      },
+      {
+        "page": 5,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-05.txt"
+      },
+      {
+        "page": 6,
+        "width_inches": 8.5,
+        "height_inches": 14.0,
+        "rotation": 90,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-BOM/page-06.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [
+      2
+    ],
+    "engineering_review_status": "pending"
+  },
+  {
+    "source_id": "P759-DRAW",
+    "source_path": "/Users/abdullahusama/Downloads/759-Joist & Deck (WISCONSIN DELLS,WI).pdf",
+    "sha256": "0cde21f3efb66a730ee1177454a83b7fd957e016dcd74cba5c5b5e0f515923af",
+    "page_count": 6,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 5,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 22754,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-04.txt"
+      },
+      {
+        "page": 5,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 9370,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-05.txt"
+      },
+      {
+        "page": 6,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/P759-DRAW/page-06.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [],
+    "engineering_review_status": "pending"
+  },
+  {
+    "source_id": "PCLT-BOM",
+    "source_path": "/Users/abdullahusama/Downloads/CHARLOTTE, NC BILL OF MATERIAL.pdf",
+    "sha256": "eb347daab3cda898e1815f8267f4775ec17a0c327511320920da747ec331d131",
+    "page_count": 4,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 14.0,
+        "height_inches": 8.5,
+        "rotation": 0,
+        "text_characters": 0,
+        "text_file": "research/artifacts/sample-projects/PCLT-BOM/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 14.0,
+        "height_inches": 8.5,
+        "rotation": 0,
+        "text_characters": 5282,
+        "text_file": "research/artifacts/sample-projects/PCLT-BOM/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 14.0,
+        "height_inches": 8.5,
+        "rotation": 0,
+        "text_characters": 280,
+        "text_file": "research/artifacts/sample-projects/PCLT-BOM/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 14.0,
+        "height_inches": 8.5,
+        "rotation": 0,
+        "text_characters": 842,
+        "text_file": "research/artifacts/sample-projects/PCLT-BOM/page-04.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [
+      2,
+      4
+    ],
+    "engineering_review_status": "pending",
+    "extraction_warning": "Rendered SD2 note and row references are missing from extracted text. Visually transcribed benchmark includes them."
+  },
+  {
+    "source_id": "PCLT-DRAW",
+    "source_path": "/Users/abdullahusama/Downloads/CHARLOTTE, NC IFC's.pdf",
+    "sha256": "27d2e047b76e1c06d0ee5f5325e20d98470d72c3883f8cf3bab5adc54271fdef",
+    "page_count": 5,
+    "pages": [
+      {
+        "page": 1,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 5,
+        "text_file": "research/artifacts/sample-projects/PCLT-DRAW/page-01.txt"
+      },
+      {
+        "page": 2,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 3370,
+        "text_file": "research/artifacts/sample-projects/PCLT-DRAW/page-02.txt"
+      },
+      {
+        "page": 3,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 2642,
+        "text_file": "research/artifacts/sample-projects/PCLT-DRAW/page-03.txt"
+      },
+      {
+        "page": 4,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 1190,
+        "text_file": "research/artifacts/sample-projects/PCLT-DRAW/page-04.txt"
+      },
+      {
+        "page": 5,
+        "width_inches": 24.0,
+        "height_inches": 36.0,
+        "rotation": 270,
+        "text_characters": 55,
+        "text_file": "research/artifacts/sample-projects/PCLT-DRAW/page-05.txt"
+      }
+    ],
+    "review_status": "all pages rendered and inspected at overview level; listed pages reviewed at readable scale",
+    "readable_scale_review_pages": [
+      2,
+      3,
+      4
+    ],
+    "engineering_review_status": "pending"
+  }
+]

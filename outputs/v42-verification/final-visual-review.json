@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "Scoped independent native-preview and selected workbook-range regression inspection; limitations retained in each source report.",
+  "reports": [
+    {
+      "report": "outputs/v42-verification/native-visual-review.json",
+      "sha256": "d131d0cab9487a30a774eb2df797dfba2d6bb03be14e2bc5fb79dcedfd3d4ee5",
+      "status": "passed"
+    },
+    {
+      "report": "outputs/v42-verification/final-workbook-visual-review.json",
+      "sha256": "6db99e40f82bc6249de75efe80428cd3a0b0324dd7d6334a2e16ca33572554e4",
+      "status": "passed_selected_rendered_ranges"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

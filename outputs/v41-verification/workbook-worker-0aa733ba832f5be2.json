@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "file": "deck-zones/deck-zone-bundles.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "deck-zones/deck-zone-bundles.xlsx",
+      "sheet": "Deck 1",
+      "range": "A1:J12",
+      "preview": "deck-zone-bundles-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

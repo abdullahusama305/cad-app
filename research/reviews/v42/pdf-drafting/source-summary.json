@@ -1,0 +1,528 @@
+[
+  {
+    "name": "washington",
+    "path": "/Users/abdullahusama/Downloads/543 MCU (Washington).pdf",
+    "sha256": "b30cd82edd0e73fd98ae8ab580bb8b611b3c41ea5c2950b36b24d743b4513f92",
+    "pages": 12,
+    "inspected_object_summary": [
+      {
+        "page": 1,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            11534
+          ],
+          [
+            "ArialNarrow",
+            158
+          ],
+          [
+            "Helvetica",
+            86
+          ],
+          [
+            "Arial-BoldMT",
+            47
+          ],
+          [
+            "Arial-ItalicMT",
+            41
+          ],
+          [
+            "Impact",
+            18
+          ],
+          [
+            "SymbolMT",
+            5
+          ],
+          [
+            "SansSerifBold",
+            4
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.72,
+            7206
+          ],
+          [
+            0.0,
+            5204
+          ],
+          [
+            1.02,
+            393
+          ],
+          [
+            1.0,
+            26
+          ],
+          [
+            1.00536,
+            6
+          ]
+        ],
+        "characters": 11893
+      },
+      {
+        "page": 2,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            2956
+          ],
+          [
+            "Arial-BoldMT",
+            236
+          ],
+          [
+            "Impact",
+            18
+          ],
+          [
+            "SansSerifBold",
+            4
+          ],
+          [
+            "ISOCPEUR",
+            1
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            6288
+          ],
+          [
+            0.72,
+            3800
+          ],
+          [
+            1.14,
+            287
+          ],
+          [
+            1.02,
+            185
+          ],
+          [
+            1.68,
+            50
+          ],
+          [
+            0.54,
+            29
+          ],
+          [
+            1.0,
+            4
+          ],
+          [
+            2.28,
+            1
+          ]
+        ],
+        "characters": 3215
+      },
+      {
+        "page": 12,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            3382
+          ],
+          [
+            "ArialNarrow",
+            476
+          ],
+          [
+            "SansSerifBold",
+            64
+          ],
+          [
+            "Impact",
+            18
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            7446
+          ],
+          [
+            0.72,
+            4335
+          ],
+          [
+            1.02,
+            341
+          ],
+          [
+            0.54,
+            154
+          ],
+          [
+            2.28,
+            37
+          ],
+          [
+            1.0,
+            18
+          ]
+        ],
+        "characters": 3940
+      }
+    ]
+  },
+  {
+    "name": "wisconsin",
+    "path": "/Users/abdullahusama/Downloads/759-Joist & Deck (WISCONSIN DELLS,WI).pdf",
+    "sha256": "0cde21f3efb66a730ee1177454a83b7fd957e016dcd74cba5c5b5e0f515923af",
+    "pages": 6,
+    "inspected_object_summary": [
+      {
+        "page": 1,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            12789
+          ],
+          [
+            "ArialNarrow",
+            1013
+          ],
+          [
+            "Arial-BoldMT",
+            79
+          ],
+          [
+            "Arial-ItalicMT",
+            41
+          ],
+          [
+            "Impact",
+            34
+          ],
+          [
+            "SymbolMT",
+            5
+          ],
+          [
+            "SansSerifBold",
+            4
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            4356
+          ],
+          [
+            0.72,
+            4063
+          ],
+          [
+            1.02,
+            2519
+          ],
+          [
+            1.08,
+            1367
+          ],
+          [
+            0.6,
+            228
+          ],
+          [
+            2.16,
+            18
+          ]
+        ],
+        "characters": 13965
+      },
+      {
+        "page": 2,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            4232
+          ],
+          [
+            "Arial-BoldMT",
+            636
+          ],
+          [
+            "Impact",
+            34
+          ],
+          [
+            "SansSerifBold",
+            4
+          ],
+          [
+            "ISOCPEUR",
+            2
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            6375
+          ],
+          [
+            0.72,
+            4543
+          ],
+          [
+            0.6,
+            1507
+          ],
+          [
+            1.08,
+            1398
+          ],
+          [
+            1.02,
+            872
+          ],
+          [
+            1.8,
+            60
+          ],
+          [
+            2.16,
+            15
+          ]
+        ],
+        "characters": 4908
+      },
+      {
+        "page": 6,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            1906
+          ],
+          [
+            "ArialNarrow",
+            725
+          ],
+          [
+            "Impact",
+            34
+          ],
+          [
+            "SansSerifBold",
+            4
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            4397
+          ],
+          [
+            0.72,
+            2761
+          ],
+          [
+            0.6,
+            1862
+          ],
+          [
+            1.08,
+            1150
+          ],
+          [
+            1.02,
+            498
+          ],
+          [
+            2.16,
+            38
+          ],
+          [
+            1.8,
+            32
+          ]
+        ],
+        "characters": 2669
+      }
+    ]
+  },
+  {
+    "name": "charlotte",
+    "path": "/Users/abdullahusama/Downloads/CHARLOTTE, NC IFC's.pdf",
+    "sha256": "27d2e047b76e1c06d0ee5f5325e20d98470d72c3883f8cf3bab5adc54271fdef",
+    "pages": 5,
+    "inspected_object_summary": [
+      {
+        "page": 1,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            5352
+          ],
+          [
+            "Impact",
+            18
+          ],
+          [
+            "SansSerifBold",
+            4
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            4486
+          ],
+          [
+            0.72,
+            3552
+          ],
+          [
+            1.02,
+            235
+          ]
+        ],
+        "characters": 5374
+      },
+      {
+        "page": 2,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            2765
+          ],
+          [
+            "Arial-BoldMT",
+            90
+          ],
+          [
+            "Impact",
+            18
+          ],
+          [
+            "SansSerifBold",
+            4
+          ],
+          [
+            "ISOCPEUR",
+            1
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            7201
+          ],
+          [
+            0.72,
+            3875
+          ],
+          [
+            1.14,
+            183
+          ],
+          [
+            1.02,
+            118
+          ],
+          [
+            1.68,
+            16
+          ],
+          [
+            0.54,
+            15
+          ],
+          [
+            2.28,
+            1
+          ]
+        ],
+        "characters": 2878
+      },
+      {
+        "page": 5,
+        "width_points": 2592,
+        "height_points": 1728,
+        "fonts": [
+          [
+            "ArialMT",
+            2197
+          ],
+          [
+            "ArialNarrow",
+            140
+          ],
+          [
+            "Impact",
+            18
+          ],
+          [
+            "TrebuchetMS",
+            8
+          ],
+          [
+            "SansSerifBold",
+            4
+          ]
+        ],
+        "stroke_width_tokens": [
+          [
+            0.0,
+            5210
+          ],
+          [
+            0.72,
+            3295
+          ],
+          [
+            1.02,
+            256
+          ],
+          [
+            0.54,
+            224
+          ],
+          [
+            0.24,
+            129
+          ],
+          [
+            0.36,
+            8
+          ],
+          [
+            2.28,
+            7
+          ],
+          [
+            1.14,
+            4
+          ]
+        ],
+        "characters": 2367
+      }
+    ]
+  }
+]

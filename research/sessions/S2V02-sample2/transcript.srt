@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:21,240
+So, okay, so now I want another grid, I will just select this grid, right click offset, I can get 8 inch of offset and I want to select 2.
+
+2
+00:00:21,239 --> 00:00:27,699
+So now see when I am giving it an 8 inch offset the both bubbles are merging up.
+
+3
+00:00:27,699 --> 00:00:32,679
+So I will click Edit Access Bubble.
+
+4
+00:00:32,679 --> 00:00:40,359
+Ok and Ctrl Shift and I can drag it down anywhere like this.
+
+5
+00:00:40,359 --> 00:00:46,159
+Ok and now I will click Edit Labels Off.
+
+6
+00:00:46,159 --> 00:00:49,879
+For Edit Labels I can also add some Preferences shortcut keys.
+
+7
+00:00:49,880 --> 00:00:56,880
+I will go to preferences user function keys this is how I create some shortcut keys for
+
+8
+00:00:56,880 --> 00:01:07,879
+example for editing labels I want F2 I will double click this edit edit labels oh right
+
+9
+00:01:07,879 --> 00:01:18,680
+again edit edit labels okay now for F4 I want edit axis bubbles okay so this will automatically
+
+10
+00:01:18,680 --> 00:01:30,180
+set shortcut keys now F2 F4 F4 mean I can drag this down ok so this is back by pressing
+
+11
+00:01:30,180 --> 00:01:38,560
+ESC if I press F4 this will turn those edit access bubble off turn down turn off turn
+
+12
+00:01:38,560 --> 00:01:51,560
+Now I want my next grid at 16 feet and this will be 2.9.
+
+13
+00:01:51,560 --> 00:02:15,960
+Ok so this is to go on. On my next grid add 2 feet 1 inches and this is grid C. Ok so you see this is merging in. Now I will press F4 just press F, Ctrl Shift drag it right and this is how this function works. F4 to close it again.
+
+14
+00:02:15,960 --> 00:02:27,960
+Now if I give another offset of 12 feet 8 inches, this will be 3.6.
+
+15
+00:02:27,960 --> 00:02:34,960
+You can see I am watching these from the structure box.
+
+16
+00:02:34,960 --> 00:02:41,960
+So, okay now offset again up to 3.6 I need another grid at 9.311 inches and this should
+
+17
+00:02:41,960 --> 00:02:55,960
+be 3.9 okay so the other grid offset should be at 2 inches and should be at 3.4.
+
+18
+00:02:55,960 --> 00:03:01,960
+So, in this merger, I will press F4 and move it to the right side.
+
+19
+00:03:01,960 --> 00:03:03,960
+I will avoid overlapping.
+
+20
+00:03:03,960 --> 00:03:05,960
+I will get another offset.
+
+21
+00:03:05,960 --> 00:03:09,960
+And the last offset is 3 feet, 6 inches.
+
+22
+00:03:09,960 --> 00:03:13,960
+And I want this to be 3.5.
+
+23
+00:03:13,960 --> 00:03:16,960
+So, this is my grid says Y axis.
+
+24
+00:03:16,960 --> 00:03:20,960
+Now, same if I move towards X axis.
+
+25
+00:03:20,960 --> 00:03:32,460
+So I am starting from G as you can see, great at 0,0 is 1 and G this one.
+
+26
+00:03:32,460 --> 00:03:40,460
+So I will double click this change its name to G.
+
+27
+00:03:40,460 --> 00:03:49,500
+okay so if i double click this so if i double click this now you can see that along my y-axis
+
+28
+00:03:49,500 --> 00:04:00,140
+which it's it call at xs you can see that my grid one is at zero zero okay and its start value
+
+29
+00:04:00,139 --> 00:04:05,819
+maybe i can change it
+
+30
+00:04:19,819 --> 00:04:25,019
+okay so my start and yeah this was the start this is my end value this become
+
+31
+00:04:25,019 --> 00:04:35,339
+same and similar to the other trees now okay so you can see one grade number one here at zero inch
+
+32
+00:04:35,339 --> 00:04:45,019
+and zero inch spacing uh at starting from minus 21 in my global axis and ending at 10285 by 8 inches
+
+33
+00:04:45,019 --> 00:04:53,259
+okay this point now the total length will be uh 123 117 by 8 inches i want to show bubble at
+
+34
+00:04:53,259 --> 00:04:59,980
+n bubble okay if i want to bubble at portend i can turn this on so this function works value well in rk

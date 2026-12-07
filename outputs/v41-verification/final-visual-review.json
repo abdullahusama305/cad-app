@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "version": "0.41.0",
+  "reviewed_utc": "2026-11-11T03:37:06.733280+00:00",
+  "scope": "13 native reader previews, 18 workbook ranges including5cleanBOM/Notes views, and66 shared section illustrations. Visual inspection has the stated reader/rendering limits; Windows/AutoCAD and exact source-app equivalence are not established.",
+  "reports": [
+    {
+      "file": "outputs/v41-verification/native-visual-review.json",
+      "sha256": "7bed1c12a64ca1df0b4757e758e7468b0fe202506d02b92895b4302d38ce4e8d"
+    },
+    {
+      "file": "outputs/v41-verification/final-workbook-visual-review.json",
+      "sha256": "4711f8a62f8fe7a2eca5e7acb74bef9399e6b6fb4f822699a5b07755f6176a0c"
+    },
+    {
+      "file": "outputs/v41-verification/engineer-feedback-visual-review.json",
+      "sha256": "0c646556d13151ca30b8bb437437188009b8b732cb5d2909b5690360921d45f0"
+    },
+    {
+      "file": "research/reviews/v41/section-gallery-visual-review.json",
+      "sha256": "2476f2a9307fde213d2b638f639818376bd81446aa7a0156f907f153d9379379"
+    }
+  ],
+  "candidates_sha256": "87edd5f54a843cce80d13048430e412c14e78ccbe12d033d17f16e406f509c84",
+  "windows_execution": "not run",
+  "autocad_execution": "not run",
+  "continuous_video_rewatch": "not claimed; coverage is documented sampled frames"
+}

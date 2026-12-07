@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "AutoCad2013/Plan-Grouped.dwg",
+      "sha256": "562266356e42ecd22923a8e7de65134fda428fde567fcb311fbab67b6d6dbbfb",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 37,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2013/Plan-Above.dwg",
+      "sha256": "3d00a99016f2e6f84f1f1adfd3240e5781124318aeace79147ce8b103cbfd147",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 39,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2013/TB1.dwg",
+      "sha256": "716d4ba784332a89b0cad8f025605604a932ad1777e10de8bc912cc284eaf547",
+      "status": "passed",
+      "kind": "AdditionalTitleBox",
+      "model_entities": 0,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2013/TB2.dwg",
+      "sha256": "c9e296e71f8d91a9effa95350c2f6add007d52d43d2878432c1afe03177caf1e",
+      "status": "passed",
+      "kind": "AdditionalTitleBox",
+      "model_entities": 0,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2013/Plan-WithReference.dwg",
+      "sha256": "304d184262071a1af588239ded4478b34d4f268ef62a9fb0f1844e1261d044bd",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 38,
+      "native_xrefs": 1,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2013-ReferencesOnly/Only-References.dwg",
+      "sha256": "4b32f0393371a7add17312afc694ebd1587a1eb8972971b66635d765ff9ca8c7",
+      "status": "passed",
+      "kind": "ExternalReferencesOnly",
+      "model_entities": 1,
+      "native_xrefs": 1,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018/Plan-Grouped.dwg",
+      "sha256": "d006edf7592ec4ef3ad697fd1ed01640828aa87674399fd0494500962da235fa",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 37,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018/Plan-Above.dwg",
+      "sha256": "cb3db70033f769c2cd7d78cffb59e50aeead97a2780574179f351c9292b50f65",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 39,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018/TB1.dwg",
+      "sha256": "2762bf2cbdfda6cfedde7ca0f5d067be1f4745b83f12c911d814bd34672177e8",
+      "status": "passed",
+      "kind": "AdditionalTitleBox",
+      "model_entities": 0,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018/TB2.dwg",
+      "sha256": "661415fd9bc05b69c1d09b6e25cee02685e54dcba3d9b3638eacf63079828b85",
+      "status": "passed",
+      "kind": "AdditionalTitleBox",
+      "model_entities": 0,
+      "native_xrefs": 0,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018/Plan-WithReference.dwg",
+      "sha256": "fcf2f904107775fac0bc3c4f3fbc6f4a18ecda5ade40a9b6dbac3acc6740f733",
+      "status": "passed",
+      "kind": "Drawing",
+      "model_entities": 38,
+      "native_xrefs": 1,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    },
+    {
+      "file": "AutoCad2018-ReferencesOnly/Only-References.dwg",
+      "sha256": "9e5476200b1faeed68213d3900fa2bdcf4a75bdafce11c833c9906a811ec725b",
+      "status": "passed",
+      "kind": "ExternalReferencesOnly",
+      "model_entities": 1,
+      "native_xrefs": 1,
+      "page_metadata": "passed",
+      "dimension_labels": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

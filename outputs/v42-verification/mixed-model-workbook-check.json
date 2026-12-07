@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "source": "outputs/v42-verification/mixed-model-artifacts/mixed-model-final.joist.json",
+  "source_sha256": "00c46b9e1767c0efc7fd6c4de17a21b9693992f454377ec14a5a4b1452d2203f",
+  "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model.xlsx",
+  "sha256": "8fefe3ab675664313fb5f498ab7038a96eee6fd3dc7cb9cbbfcaf41298a5e643",
+  "reader": "Python standard-library ZIP/OpenXML parser; independent of .NET exporter",
+  "worksheets": 22,
+  "cells_checked": 44136,
+  "formulas": 0,
+  "joists": 500,
+  "girders": 5,
+  "deck_sheets": 340,
+  "checks": [
+    "All22 raw OpenXML worksheets parse; no error cells or broken references; audit export has0 formulas (snapshot data)",
+    "Joist BOM reconciles400 J1/18K4 in division01 plus100 J2/18K5 in division02; every reference/OAL is360in and extensions0",
+    "All500 unique member-detail IDs retain current mark/plan/division, with no dropped or duplicated instance",
+    "Support schedule matches42 member identities/coordinates; girder BOM keeps5 detailed girders and entered36-inch depth",
+    "All21 bridging rows retain quantities, division,50 member associations and exact per-member stations",
+    "500 incomplete engineering checks remain explicit; missing service loads are blank rather than invented capacities or approvals",
+    "10 deck bundles/zone provenance links reconcile340 unique sheets; independently recalculated full-strip area30600sf versus30000sf perimeter coverage, with weight left unknown",
+    "Drawing register preserves revised sheetS1/A,1:480 scale,500 joists and42 supports"
+  ],
+  "limitations": "Read-only semantic/count check of explicit audit workbook. No Excel desktop execution or visual-layout acceptance is claimed."
+}

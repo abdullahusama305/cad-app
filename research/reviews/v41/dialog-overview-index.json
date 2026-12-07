@@ -1,0 +1,3011 @@
+[
+  {
+    "tag": "G01-grids",
+    "video": "research/videos/joist-deck-2026-09/Sample Project (Grids Layout_1) MP4.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/G01-grids/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 29.5,
+        "path": "research/sessions/G01-grids/frames/f0007_00h00m29s.png"
+      },
+      {
+        "time": 54.5,
+        "path": "research/sessions/G01-grids/frames/f0012_00h00m54s.png"
+      },
+      {
+        "time": 82.0,
+        "path": "research/sessions/G01-grids/frames/f0020_00h01m22s.png"
+      },
+      {
+        "time": 109.5,
+        "path": "research/sessions/G01-grids/frames/f0027_00h01m49s.png"
+      },
+      {
+        "time": 134.5,
+        "path": "research/sessions/G01-grids/frames/f0035_00h02m14s.png"
+      },
+      {
+        "time": 163.0,
+        "path": "research/sessions/G01-grids/frames/f0042_00h02m43s.png"
+      },
+      {
+        "time": 193.0,
+        "path": "research/sessions/G01-grids/frames/f0045_00h03m13s.png"
+      },
+      {
+        "time": 220.0,
+        "path": "research/sessions/G01-grids/frames/f0051_00h03m40s.png"
+      },
+      {
+        "time": 249.5,
+        "path": "research/sessions/G01-grids/frames/f0059_00h04m09s.png"
+      },
+      {
+        "time": 273.5,
+        "path": "research/sessions/G01-grids/frames/f0065_00h04m33s.png"
+      },
+      {
+        "time": 298.0,
+        "path": "research/sessions/G01-grids/frames/f0073_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-00.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "G02-grids",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Sample Project (Grids Layout_2) MP4.mp4",
+    "duration": 300.01,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/G02-grids/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 27.0,
+        "path": "research/sessions/G02-grids/frames/f0008_00h00m27s.png"
+      },
+      {
+        "time": 55.5,
+        "path": "research/sessions/G02-grids/frames/f0016_00h00m55s.png"
+      },
+      {
+        "time": 82.0,
+        "path": "research/sessions/G02-grids/frames/f0026_00h01m22s.png"
+      },
+      {
+        "time": 109.5,
+        "path": "research/sessions/G02-grids/frames/f0036_00h01m49s.png"
+      },
+      {
+        "time": 139.5,
+        "path": "research/sessions/G02-grids/frames/f0044_00h02m19s.png"
+      },
+      {
+        "time": 162.5,
+        "path": "research/sessions/G02-grids/frames/f0050_00h02m42s.png"
+      },
+      {
+        "time": 190.0,
+        "path": "research/sessions/G02-grids/frames/f0059_00h03m10s.png"
+      },
+      {
+        "time": 219.0,
+        "path": "research/sessions/G02-grids/frames/f0068_00h03m39s.png"
+      },
+      {
+        "time": 245.0,
+        "path": "research/sessions/G02-grids/frames/f0073_00h04m05s.png"
+      },
+      {
+        "time": 265.5,
+        "path": "research/sessions/G02-grids/frames/f0079_00h04m25s.png"
+      },
+      {
+        "time": 298.5,
+        "path": "research/sessions/G02-grids/frames/f0086_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-00.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "G03-grids",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Sample Project (Grids Layout_3) MP4.mp4",
+    "duration": 239.366633,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/G03-grids/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 24.0,
+        "path": "research/sessions/G03-grids/frames/f0007_00h00m24s.png"
+      },
+      {
+        "time": 45.0,
+        "path": "research/sessions/G03-grids/frames/f0010_00h00m45s.png"
+      },
+      {
+        "time": 67.5,
+        "path": "research/sessions/G03-grids/frames/f0016_00h01m07s.png"
+      },
+      {
+        "time": 86.0,
+        "path": "research/sessions/G03-grids/frames/f0020_00h01m26s.png"
+      },
+      {
+        "time": 109.0,
+        "path": "research/sessions/G03-grids/frames/f0026_00h01m49s.png"
+      },
+      {
+        "time": 127.5,
+        "path": "research/sessions/G03-grids/frames/f0031_00h02m07s.png"
+      },
+      {
+        "time": 154.5,
+        "path": "research/sessions/G03-grids/frames/f0035_00h02m34s.png"
+      },
+      {
+        "time": 172.5,
+        "path": "research/sessions/G03-grids/frames/f0044_00h02m52s.png"
+      },
+      {
+        "time": 195.5,
+        "path": "research/sessions/G03-grids/frames/f0050_00h03m15s.png"
+      },
+      {
+        "time": 218.0,
+        "path": "research/sessions/G03-grids/frames/f0059_00h03m38s.png"
+      },
+      {
+        "time": 237.5,
+        "path": "research/sessions/G03-grids/frames/f0068_00h03m57s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-00.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V01-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_1.mp4",
+    "duration": 300.16,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.74,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.74,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.47,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.21,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.21,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.95,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.95,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.69,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.42,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.42,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.16,
+        "path": "research/sessions/S2V01-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-00.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V02-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_2.mp4",
+    "duration": 300.055688,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.44,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.17,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.17,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.89,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.89,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.61,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.33,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.33,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.06,
+        "path": "research/sessions/S2V02-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-01.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V03-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_3.mp4",
+    "duration": 170.197,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 24.17,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h00m24s.png"
+      },
+      {
+        "time": 24.17,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h00m24s.png"
+      },
+      {
+        "time": 48.34,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h00m48s.png"
+      },
+      {
+        "time": 72.51,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h01m12s.png"
+      },
+      {
+        "time": 72.51,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h01m12s.png"
+      },
+      {
+        "time": 96.68,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h01m36s.png"
+      },
+      {
+        "time": 96.68,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h01m36s.png"
+      },
+      {
+        "time": 120.86,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h02m00s.png"
+      },
+      {
+        "time": 145.03,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h02m25s.png"
+      },
+      {
+        "time": 145.03,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h02m25s.png"
+      },
+      {
+        "time": 169.2,
+        "path": "research/sessions/S2V03-sample2/frames/overview_00h02m49s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-01.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V04-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_4.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V04-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-01.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V05-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_5.mp4",
+    "duration": 148.26675,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 21.04,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h00m21s.png"
+      },
+      {
+        "time": 21.04,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h00m21s.png"
+      },
+      {
+        "time": 42.08,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 63.11,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h01m03s.png"
+      },
+      {
+        "time": 63.11,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h01m03s.png"
+      },
+      {
+        "time": 84.15,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h01m24s.png"
+      },
+      {
+        "time": 84.15,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h01m24s.png"
+      },
+      {
+        "time": 105.19,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h01m45s.png"
+      },
+      {
+        "time": 126.23,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h02m06s.png"
+      },
+      {
+        "time": 126.23,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h02m06s.png"
+      },
+      {
+        "time": 147.27,
+        "path": "research/sessions/S2V05-sample2/frames/overview_00h02m27s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-01.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V06-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_6.mp4",
+    "duration": 300.010938,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V06-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-02.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V07-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_7.mp4",
+    "duration": 123.671875,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 17.52,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m17s.png"
+      },
+      {
+        "time": 17.52,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m17s.png"
+      },
+      {
+        "time": 35.05,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m35s.png"
+      },
+      {
+        "time": 52.57,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m52s.png"
+      },
+      {
+        "time": 52.57,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h00m52s.png"
+      },
+      {
+        "time": 70.1,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h01m10s.png"
+      },
+      {
+        "time": 70.1,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h01m10s.png"
+      },
+      {
+        "time": 87.62,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h01m27s.png"
+      },
+      {
+        "time": 105.15,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h01m45s.png"
+      },
+      {
+        "time": 105.15,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h01m45s.png"
+      },
+      {
+        "time": 122.67,
+        "path": "research/sessions/S2V07-sample2/frames/overview_00h02m02s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-02.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V08-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_8.mp4",
+    "duration": 300.010563,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V08-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-02.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V09-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_9.mp4",
+    "duration": 288.533521,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 41.08,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h00m41s.png"
+      },
+      {
+        "time": 41.08,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h00m41s.png"
+      },
+      {
+        "time": 82.15,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h01m22s.png"
+      },
+      {
+        "time": 123.23,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h02m03s.png"
+      },
+      {
+        "time": 123.23,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h02m03s.png"
+      },
+      {
+        "time": 164.3,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h02m44s.png"
+      },
+      {
+        "time": 164.3,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h02m44s.png"
+      },
+      {
+        "time": 205.38,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h03m25s.png"
+      },
+      {
+        "time": 246.46,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h04m06s.png"
+      },
+      {
+        "time": 246.46,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h04m06s.png"
+      },
+      {
+        "time": 287.53,
+        "path": "research/sessions/S2V09-sample2/frames/overview_00h04m47s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-02.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V10-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_10.mp4",
+    "duration": 299.988813,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.85,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.85,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.56,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.28,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.28,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 298.99,
+        "path": "research/sessions/S2V10-sample2/frames/overview_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-03.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V11-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_11.mp4",
+    "duration": 300.010667,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V11-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-03.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V12-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_12.mp4",
+    "duration": 300.01,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V12-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-03.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V13-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_13.mp4",
+    "duration": 131.733646,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 18.68,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 18.68,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 37.35,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m37s.png"
+      },
+      {
+        "time": 56.03,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 56.03,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 74.7,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h01m14s.png"
+      },
+      {
+        "time": 74.7,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h01m14s.png"
+      },
+      {
+        "time": 93.38,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h01m33s.png"
+      },
+      {
+        "time": 112.06,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h01m52s.png"
+      },
+      {
+        "time": 112.06,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h01m52s.png"
+      },
+      {
+        "time": 130.73,
+        "path": "research/sessions/S2V13-sample2/frames/overview_00h02m10s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-03.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V14-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_14.mp4",
+    "duration": 128.853625,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 18.26,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 18.26,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 36.53,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m36s.png"
+      },
+      {
+        "time": 54.79,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m54s.png"
+      },
+      {
+        "time": 54.79,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h00m54s.png"
+      },
+      {
+        "time": 73.06,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h01m13s.png"
+      },
+      {
+        "time": 73.06,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h01m13s.png"
+      },
+      {
+        "time": 91.32,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h01m31s.png"
+      },
+      {
+        "time": 109.59,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h01m49s.png"
+      },
+      {
+        "time": 109.59,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h01m49s.png"
+      },
+      {
+        "time": 127.85,
+        "path": "research/sessions/S2V14-sample2/frames/overview_00h02m07s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-04.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V15-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_15.mp4",
+    "duration": 300.010917,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V15-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-04.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V16-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_16.mp4",
+    "duration": 300.010688,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V16-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-04.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V17-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V17-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-04.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V18-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+    "duration": 107.946729,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 15.28,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m15s.png"
+      },
+      {
+        "time": 15.28,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m15s.png"
+      },
+      {
+        "time": 30.56,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m30s.png"
+      },
+      {
+        "time": 45.83,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m45s.png"
+      },
+      {
+        "time": 45.83,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h00m45s.png"
+      },
+      {
+        "time": 61.11,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m01s.png"
+      },
+      {
+        "time": 61.11,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m01s.png"
+      },
+      {
+        "time": 76.39,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m16s.png"
+      },
+      {
+        "time": 91.67,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m31s.png"
+      },
+      {
+        "time": 91.67,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m31s.png"
+      },
+      {
+        "time": 106.95,
+        "path": "research/sessions/S2V18-sample2/frames/overview_00h01m46s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-05.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V19-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V19-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-05.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V20-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_20.mp4",
+    "duration": 79.658,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 11.24,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m11s.png"
+      },
+      {
+        "time": 11.24,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m11s.png"
+      },
+      {
+        "time": 22.47,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m22s.png"
+      },
+      {
+        "time": 33.71,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m33s.png"
+      },
+      {
+        "time": 33.71,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m33s.png"
+      },
+      {
+        "time": 44.95,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m44s.png"
+      },
+      {
+        "time": 56.18,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 56.18,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 67.42,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h01m07s.png"
+      },
+      {
+        "time": 67.42,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h01m07s.png"
+      },
+      {
+        "time": 78.66,
+        "path": "research/sessions/S2V20-sample2/frames/overview_00h01m18s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-05.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V21-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_21.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V21-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-05.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V22-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V22-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-06.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V23-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_23.mp4",
+    "duration": 300.011,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.3,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V23-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-06.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V24-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_24.mp4",
+    "duration": 300.01,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V24-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-06.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V25-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_25.mp4",
+    "duration": 300.010563,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.72,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.15,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.58,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.01,
+        "path": "research/sessions/S2V25-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-06.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V26-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_26.mp4",
+    "duration": 59.391646,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 8.34,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m08s.png"
+      },
+      {
+        "time": 8.34,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m08s.png"
+      },
+      {
+        "time": 16.68,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m16s.png"
+      },
+      {
+        "time": 25.02,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m25s.png"
+      },
+      {
+        "time": 25.02,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m25s.png"
+      },
+      {
+        "time": 33.37,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m33s.png"
+      },
+      {
+        "time": 41.71,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m41s.png"
+      },
+      {
+        "time": 41.71,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m41s.png"
+      },
+      {
+        "time": 50.05,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m50s.png"
+      },
+      {
+        "time": 50.05,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m50s.png"
+      },
+      {
+        "time": 58.39,
+        "path": "research/sessions/S2V26-sample2/frames/overview_00h00m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-07.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V27-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_27.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V27-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-07.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V28-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_28.mp4",
+    "duration": 283.094,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 40.3,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h00m40s.png"
+      },
+      {
+        "time": 40.3,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h00m40s.png"
+      },
+      {
+        "time": 80.6,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h01m20s.png"
+      },
+      {
+        "time": 120.9,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h02m00s.png"
+      },
+      {
+        "time": 120.9,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h02m00s.png"
+      },
+      {
+        "time": 161.2,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h02m41s.png"
+      },
+      {
+        "time": 161.2,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h02m41s.png"
+      },
+      {
+        "time": 201.5,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h03m21s.png"
+      },
+      {
+        "time": 241.79,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h04m01s.png"
+      },
+      {
+        "time": 241.79,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h04m01s.png"
+      },
+      {
+        "time": 282.09,
+        "path": "research/sessions/S2V28-sample2/frames/overview_00h04m42s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-07.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V29-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_29.mp4",
+    "duration": 131.797,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 18.69,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 18.69,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m18s.png"
+      },
+      {
+        "time": 37.37,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m37s.png"
+      },
+      {
+        "time": 56.06,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 56.06,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h00m56s.png"
+      },
+      {
+        "time": 74.74,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h01m14s.png"
+      },
+      {
+        "time": 74.74,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h01m14s.png"
+      },
+      {
+        "time": 93.43,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h01m33s.png"
+      },
+      {
+        "time": 112.11,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h01m52s.png"
+      },
+      {
+        "time": 112.11,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h01m52s.png"
+      },
+      {
+        "time": 130.8,
+        "path": "research/sessions/S2V29-sample2/frames/overview_00h02m10s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-07.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V30-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_30.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 42.71,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h00m42s.png"
+      },
+      {
+        "time": 85.43,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h01m25s.png"
+      },
+      {
+        "time": 105,
+        "path": "research/sessions/S2V30-sample2/frames/marking_105s.png"
+      },
+      {
+        "time": 128.14,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h02m08s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 170.86,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h02m50s.png"
+      },
+      {
+        "time": 213.57,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h03m33s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 256.29,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h04m16s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/S2V30-sample2/frames/overview_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-08.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "S2V31-sample2",
+    "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_31.mp4",
+    "duration": 160.366633,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h00m00s.png"
+      },
+      {
+        "time": 22.77,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h00m22s.png"
+      },
+      {
+        "time": 22.77,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h00m22s.png"
+      },
+      {
+        "time": 45.53,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h00m45s.png"
+      },
+      {
+        "time": 68.3,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h01m08s.png"
+      },
+      {
+        "time": 68.3,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h01m08s.png"
+      },
+      {
+        "time": 91.07,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h01m31s.png"
+      },
+      {
+        "time": 91.07,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h01m31s.png"
+      },
+      {
+        "time": 113.83,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h01m53s.png"
+      },
+      {
+        "time": 136.6,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h02m16s.png"
+      },
+      {
+        "time": 136.6,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h02m16s.png"
+      },
+      {
+        "time": 159.37,
+        "path": "research/sessions/S2V31-sample2/frames/overview_00h02m39s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-08.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V01-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_1.mp4",
+    "duration": 299.989,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V01-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 16.0,
+        "path": "research/sessions/V01-intro/frames/f0003_00h00m16s.png"
+      },
+      {
+        "time": 16.0,
+        "path": "research/sessions/V01-intro/frames/f0003_00h00m16s.png"
+      },
+      {
+        "time": 110.5,
+        "path": "research/sessions/V01-intro/frames/f0004_00h01m50s.png"
+      },
+      {
+        "time": 110.5,
+        "path": "research/sessions/V01-intro/frames/f0004_00h01m50s.png"
+      },
+      {
+        "time": 137.0,
+        "path": "research/sessions/V01-intro/frames/f0008_00h02m17s.png"
+      },
+      {
+        "time": 162.0,
+        "path": "research/sessions/V01-intro/frames/f0015_00h02m42s.png"
+      },
+      {
+        "time": 192.5,
+        "path": "research/sessions/V01-intro/frames/f0019_00h03m12s.png"
+      },
+      {
+        "time": 214.5,
+        "path": "research/sessions/V01-intro/frames/f0027_00h03m34s.png"
+      },
+      {
+        "time": 252.5,
+        "path": "research/sessions/V01-intro/frames/f0032_00h04m12s.png"
+      },
+      {
+        "time": 270.0,
+        "path": "research/sessions/V01-intro/frames/f0038_00h04m30s.png"
+      },
+      {
+        "time": 298.0,
+        "path": "research/sessions/V01-intro/frames/f0041_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-08.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V01-sample",
+    "video": "/Users/abdullahusama/Downloads/bandicam 2026-09-10 23-35-31-296_exported.mp4",
+    "duration": 299.994546,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V01-sample/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 16.0,
+        "path": "research/sessions/V01-sample/frames/f0003_00h00m16s.png"
+      },
+      {
+        "time": 16.0,
+        "path": "research/sessions/V01-sample/frames/f0003_00h00m16s.png"
+      },
+      {
+        "time": 110.5,
+        "path": "research/sessions/V01-sample/frames/f0004_00h01m50s.png"
+      },
+      {
+        "time": 110.5,
+        "path": "research/sessions/V01-sample/frames/f0004_00h01m50s.png"
+      },
+      {
+        "time": 137.0,
+        "path": "research/sessions/V01-sample/frames/f0008_00h02m17s.png"
+      },
+      {
+        "time": 162.0,
+        "path": "research/sessions/V01-sample/frames/f0015_00h02m42s.png"
+      },
+      {
+        "time": 192.5,
+        "path": "research/sessions/V01-sample/frames/f0019_00h03m12s.png"
+      },
+      {
+        "time": 214.5,
+        "path": "research/sessions/V01-sample/frames/f0027_00h03m34s.png"
+      },
+      {
+        "time": 252.5,
+        "path": "research/sessions/V01-sample/frames/f0032_00h04m12s.png"
+      },
+      {
+        "time": 270.0,
+        "path": "research/sessions/V01-sample/frames/f0038_00h04m30s.png"
+      },
+      {
+        "time": 298.0,
+        "path": "research/sessions/V01-sample/frames/f0041_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-08.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V02-intro",
+    "video": "research/videos/joist-deck-2026-09/Software Introduction_2.mp4",
+    "duration": 299.989646,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V02-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 30.5,
+        "path": "research/sessions/V02-intro/frames/f0006_00h00m30s.png"
+      },
+      {
+        "time": 53.5,
+        "path": "research/sessions/V02-intro/frames/f0013_00h00m53s.png"
+      },
+      {
+        "time": 80.0,
+        "path": "research/sessions/V02-intro/frames/f0018_00h01m20s.png"
+      },
+      {
+        "time": 109.0,
+        "path": "research/sessions/V02-intro/frames/f0024_00h01m49s.png"
+      },
+      {
+        "time": 136.5,
+        "path": "research/sessions/V02-intro/frames/f0030_00h02m16s.png"
+      },
+      {
+        "time": 165.0,
+        "path": "research/sessions/V02-intro/frames/f0036_00h02m45s.png"
+      },
+      {
+        "time": 193.0,
+        "path": "research/sessions/V02-intro/frames/f0042_00h03m13s.png"
+      },
+      {
+        "time": 216.5,
+        "path": "research/sessions/V02-intro/frames/f0053_00h03m36s.png"
+      },
+      {
+        "time": 245.0,
+        "path": "research/sessions/V02-intro/frames/f0058_00h04m05s.png"
+      },
+      {
+        "time": 275.5,
+        "path": "research/sessions/V02-intro/frames/f0064_00h04m35s.png"
+      },
+      {
+        "time": 298.5,
+        "path": "research/sessions/V02-intro/frames/f0072_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-09.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V03-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_3.mp4",
+    "duration": 300.032,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V03-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 29.5,
+        "path": "research/sessions/V03-intro/frames/f0008_00h00m29s.png"
+      },
+      {
+        "time": 49.0,
+        "path": "research/sessions/V03-intro/frames/f0014_00h00m49s.png"
+      },
+      {
+        "time": 92.5,
+        "path": "research/sessions/V03-intro/frames/f0018_00h01m32s.png"
+      },
+      {
+        "time": 92.5,
+        "path": "research/sessions/V03-intro/frames/f0018_00h01m32s.png"
+      },
+      {
+        "time": 136.5,
+        "path": "research/sessions/V03-intro/frames/f0020_00h02m16s.png"
+      },
+      {
+        "time": 165.0,
+        "path": "research/sessions/V03-intro/frames/f0029_00h02m45s.png"
+      },
+      {
+        "time": 193.5,
+        "path": "research/sessions/V03-intro/frames/f0034_00h03m13s.png"
+      },
+      {
+        "time": 219.5,
+        "path": "research/sessions/V03-intro/frames/f0039_00h03m39s.png"
+      },
+      {
+        "time": 246.5,
+        "path": "research/sessions/V03-intro/frames/f0045_00h04m06s.png"
+      },
+      {
+        "time": 273.0,
+        "path": "research/sessions/V03-intro/frames/f0051_00h04m33s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/V03-intro/frames/f0060_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-09.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V04-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_4.mp4",
+    "duration": 300.032,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V04-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 21.0,
+        "path": "research/sessions/V04-intro/frames/f0004_00h00m21s.png"
+      },
+      {
+        "time": 54.5,
+        "path": "research/sessions/V04-intro/frames/f0007_00h00m54s.png"
+      },
+      {
+        "time": 85.5,
+        "path": "research/sessions/V04-intro/frames/f0011_00h01m25s.png"
+      },
+      {
+        "time": 112.5,
+        "path": "research/sessions/V04-intro/frames/f0015_00h01m52s.png"
+      },
+      {
+        "time": 139.0,
+        "path": "research/sessions/V04-intro/frames/f0020_00h02m19s.png"
+      },
+      {
+        "time": 166.5,
+        "path": "research/sessions/V04-intro/frames/f0030_00h02m46s.png"
+      },
+      {
+        "time": 186.0,
+        "path": "research/sessions/V04-intro/frames/f0036_00h03m06s.png"
+      },
+      {
+        "time": 212.5,
+        "path": "research/sessions/V04-intro/frames/f0041_00h03m32s.png"
+      },
+      {
+        "time": 242.0,
+        "path": "research/sessions/V04-intro/frames/f0043_00h04m02s.png"
+      },
+      {
+        "time": 272.0,
+        "path": "research/sessions/V04-intro/frames/f0049_00h04m32s.png"
+      },
+      {
+        "time": 296.5,
+        "path": "research/sessions/V04-intro/frames/f0056_00h04m56s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-09.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V05-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_5.mp4",
+    "duration": 300.032,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V05-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 22.5,
+        "path": "research/sessions/V05-intro/frames/f0005_00h00m22s.png"
+      },
+      {
+        "time": 59.0,
+        "path": "research/sessions/V05-intro/frames/f0007_00h00m59s.png"
+      },
+      {
+        "time": 81.5,
+        "path": "research/sessions/V05-intro/frames/f0012_00h01m21s.png"
+      },
+      {
+        "time": 108.0,
+        "path": "research/sessions/V05-intro/frames/f0021_00h01m48s.png"
+      },
+      {
+        "time": 137.5,
+        "path": "research/sessions/V05-intro/frames/f0027_00h02m17s.png"
+      },
+      {
+        "time": 163.0,
+        "path": "research/sessions/V05-intro/frames/f0036_00h02m43s.png"
+      },
+      {
+        "time": 195.0,
+        "path": "research/sessions/V05-intro/frames/f0037_00h03m15s.png"
+      },
+      {
+        "time": 233.5,
+        "path": "research/sessions/V05-intro/frames/f0039_00h03m53s.png"
+      },
+      {
+        "time": 236.0,
+        "path": "research/sessions/V05-intro/frames/f0040_00h03m56s.png"
+      },
+      {
+        "time": 272.0,
+        "path": "research/sessions/V05-intro/frames/f0041_00h04m32s.png"
+      },
+      {
+        "time": 298.0,
+        "path": "research/sessions/V05-intro/frames/f0046_00h04m58s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-09.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V06-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_6.mp4",
+    "duration": 300.053,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V06-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 7.0,
+        "path": "research/sessions/V06-intro/frames/f0003_00h00m07s.png"
+      },
+      {
+        "time": 96.5,
+        "path": "research/sessions/V06-intro/frames/f0004_00h01m36s.png"
+      },
+      {
+        "time": 96.5,
+        "path": "research/sessions/V06-intro/frames/f0004_00h01m36s.png"
+      },
+      {
+        "time": 105.5,
+        "path": "research/sessions/V06-intro/frames/f0007_00h01m45s.png"
+      },
+      {
+        "time": 146.0,
+        "path": "research/sessions/V06-intro/frames/f0013_00h02m26s.png"
+      },
+      {
+        "time": 173.5,
+        "path": "research/sessions/V06-intro/frames/f0015_00h02m53s.png"
+      },
+      {
+        "time": 190.5,
+        "path": "research/sessions/V06-intro/frames/f0017_00h03m10s.png"
+      },
+      {
+        "time": 218.0,
+        "path": "research/sessions/V06-intro/frames/f0020_00h03m38s.png"
+      },
+      {
+        "time": 245.5,
+        "path": "research/sessions/V06-intro/frames/f0029_00h04m05s.png"
+      },
+      {
+        "time": 262.0,
+        "path": "research/sessions/V06-intro/frames/f0034_00h04m22s.png"
+      },
+      {
+        "time": 296.5,
+        "path": "research/sessions/V06-intro/frames/f0037_00h04m56s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-10.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V07-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_7.mp4",
+    "duration": 299.989,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V07-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 30.5,
+        "path": "research/sessions/V07-intro/frames/f0004_00h00m30s.png"
+      },
+      {
+        "time": 55.5,
+        "path": "research/sessions/V07-intro/frames/f0015_00h00m55s.png"
+      },
+      {
+        "time": 69.0,
+        "path": "research/sessions/V07-intro/frames/f0020_00h01m09s.png"
+      },
+      {
+        "time": 118.5,
+        "path": "research/sessions/V07-intro/frames/f0024_00h01m58s.png"
+      },
+      {
+        "time": 134.0,
+        "path": "research/sessions/V07-intro/frames/f0026_00h02m14s.png"
+      },
+      {
+        "time": 163.0,
+        "path": "research/sessions/V07-intro/frames/f0031_00h02m43s.png"
+      },
+      {
+        "time": 195.0,
+        "path": "research/sessions/V07-intro/frames/f0038_00h03m15s.png"
+      },
+      {
+        "time": 223.0,
+        "path": "research/sessions/V07-intro/frames/f0040_00h03m43s.png"
+      },
+      {
+        "time": 246.0,
+        "path": "research/sessions/V07-intro/frames/f0048_00h04m06s.png"
+      },
+      {
+        "time": 282.0,
+        "path": "research/sessions/V07-intro/frames/f0055_00h04m42s.png"
+      },
+      {
+        "time": 289.0,
+        "path": "research/sessions/V07-intro/frames/f0058_00h04m49s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-10.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V08-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_8.mp4",
+    "duration": 289.728,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V08-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 26.0,
+        "path": "research/sessions/V08-intro/frames/f0008_00h00m26s.png"
+      },
+      {
+        "time": 52.5,
+        "path": "research/sessions/V08-intro/frames/f0016_00h00m52s.png"
+      },
+      {
+        "time": 79.0,
+        "path": "research/sessions/V08-intro/frames/f0030_00h01m19s.png"
+      },
+      {
+        "time": 105.0,
+        "path": "research/sessions/V08-intro/frames/f0038_00h01m45s.png"
+      },
+      {
+        "time": 132.0,
+        "path": "research/sessions/V08-intro/frames/f0046_00h02m12s.png"
+      },
+      {
+        "time": 159.5,
+        "path": "research/sessions/V08-intro/frames/f0050_00h02m39s.png"
+      },
+      {
+        "time": 194.0,
+        "path": "research/sessions/V08-intro/frames/f0051_00h03m14s.png"
+      },
+      {
+        "time": 210.5,
+        "path": "research/sessions/V08-intro/frames/f0062_00h03m30s.png"
+      },
+      {
+        "time": 235.0,
+        "path": "research/sessions/V08-intro/frames/f0074_00h03m55s.png"
+      },
+      {
+        "time": 265.0,
+        "path": "research/sessions/V08-intro/frames/f0081_00h04m25s.png"
+      },
+      {
+        "time": 288.0,
+        "path": "research/sessions/V08-intro/frames/f0084_00h04m48s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-10.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V09-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_9.mp4",
+    "duration": 300.053,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V09-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 29.5,
+        "path": "research/sessions/V09-intro/frames/f0002_00h00m29s.png"
+      },
+      {
+        "time": 56.0,
+        "path": "research/sessions/V09-intro/frames/f0004_00h00m56s.png"
+      },
+      {
+        "time": 86.0,
+        "path": "research/sessions/V09-intro/frames/f0008_00h01m26s.png"
+      },
+      {
+        "time": 107.5,
+        "path": "research/sessions/V09-intro/frames/f0014_00h01m47s.png"
+      },
+      {
+        "time": 137.0,
+        "path": "research/sessions/V09-intro/frames/f0023_00h02m17s.png"
+      },
+      {
+        "time": 157.0,
+        "path": "research/sessions/V09-intro/frames/f0031_00h02m37s.png"
+      },
+      {
+        "time": 182.5,
+        "path": "research/sessions/V09-intro/frames/f0035_00h03m02s.png"
+      },
+      {
+        "time": 219.0,
+        "path": "research/sessions/V09-intro/frames/f0036_00h03m39s.png"
+      },
+      {
+        "time": 248.5,
+        "path": "research/sessions/V09-intro/frames/f0039_00h04m08s.png"
+      },
+      {
+        "time": 278.0,
+        "path": "research/sessions/V09-intro/frames/f0042_00h04m38s.png"
+      },
+      {
+        "time": 294.5,
+        "path": "research/sessions/V09-intro/frames/f0045_00h04m54s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-10.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V10-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_10.mp4",
+    "duration": 299.989563,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V10-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 27.5,
+        "path": "research/sessions/V10-intro/frames/f0004_00h00m27s.png"
+      },
+      {
+        "time": 54.5,
+        "path": "research/sessions/V10-intro/frames/f0009_00h00m54s.png"
+      },
+      {
+        "time": 82.5,
+        "path": "research/sessions/V10-intro/frames/f0011_00h01m22s.png"
+      },
+      {
+        "time": 109.5,
+        "path": "research/sessions/V10-intro/frames/f0013_00h01m49s.png"
+      },
+      {
+        "time": 138.0,
+        "path": "research/sessions/V10-intro/frames/f0020_00h02m18s.png"
+      },
+      {
+        "time": 163.0,
+        "path": "research/sessions/V10-intro/frames/f0025_00h02m43s.png"
+      },
+      {
+        "time": 190.5,
+        "path": "research/sessions/V10-intro/frames/f0032_00h03m10s.png"
+      },
+      {
+        "time": 224.0,
+        "path": "research/sessions/V10-intro/frames/f0035_00h03m44s.png"
+      },
+      {
+        "time": 245.5,
+        "path": "research/sessions/V10-intro/frames/f0041_00h04m05s.png"
+      },
+      {
+        "time": 272.0,
+        "path": "research/sessions/V10-intro/frames/f0050_00h04m32s.png"
+      },
+      {
+        "time": 295.0,
+        "path": "research/sessions/V10-intro/frames/f0055_00h04m55s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-11.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V11-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_11.mp4",
+    "duration": 247.5095,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V11-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 25.0,
+        "path": "research/sessions/V11-intro/frames/f0004_00h00m25s.png"
+      },
+      {
+        "time": 49.5,
+        "path": "research/sessions/V11-intro/frames/f0009_00h00m49s.png"
+      },
+      {
+        "time": 64.5,
+        "path": "research/sessions/V11-intro/frames/f0012_00h01m04s.png"
+      },
+      {
+        "time": 90.0,
+        "path": "research/sessions/V11-intro/frames/f0017_00h01m30s.png"
+      },
+      {
+        "time": 114.0,
+        "path": "research/sessions/V11-intro/frames/f0022_00h01m54s.png"
+      },
+      {
+        "time": 134.0,
+        "path": "research/sessions/V11-intro/frames/f0026_00h02m14s.png"
+      },
+      {
+        "time": 154.5,
+        "path": "research/sessions/V11-intro/frames/f0032_00h02m34s.png"
+      },
+      {
+        "time": 182.0,
+        "path": "research/sessions/V11-intro/frames/f0038_00h03m02s.png"
+      },
+      {
+        "time": 202.5,
+        "path": "research/sessions/V11-intro/frames/f0042_00h03m22s.png"
+      },
+      {
+        "time": 224.0,
+        "path": "research/sessions/V11-intro/frames/f0048_00h03m44s.png"
+      },
+      {
+        "time": 242.0,
+        "path": "research/sessions/V11-intro/frames/f0057_00h04m02s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-11.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V12-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_12.mp4",
+    "duration": 300.010729,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V12-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 30.0,
+        "path": "research/sessions/V12-intro/frames/f0007_00h00m30s.png"
+      },
+      {
+        "time": 55.0,
+        "path": "research/sessions/V12-intro/frames/f0013_00h00m55s.png"
+      },
+      {
+        "time": 83.5,
+        "path": "research/sessions/V12-intro/frames/f0018_00h01m23s.png"
+      },
+      {
+        "time": 92.5,
+        "path": "research/sessions/V12-intro/frames/f0021_00h01m32s.png"
+      },
+      {
+        "time": 135.5,
+        "path": "research/sessions/V12-intro/frames/f0023_00h02m15s.png"
+      },
+      {
+        "time": 164.0,
+        "path": "research/sessions/V12-intro/frames/f0032_00h02m44s.png"
+      },
+      {
+        "time": 190.5,
+        "path": "research/sessions/V12-intro/frames/f0037_00h03m10s.png"
+      },
+      {
+        "time": 216.5,
+        "path": "research/sessions/V12-intro/frames/f0045_00h03m36s.png"
+      },
+      {
+        "time": 244.0,
+        "path": "research/sessions/V12-intro/frames/f0052_00h04m04s.png"
+      },
+      {
+        "time": 272.5,
+        "path": "research/sessions/V12-intro/frames/f0058_00h04m32s.png"
+      },
+      {
+        "time": 299.0,
+        "path": "research/sessions/V12-intro/frames/f0068_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-11.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V13-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+    "duration": 299.989,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V13-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 25.5,
+        "path": "research/sessions/V13-intro/frames/f0008_00h00m25s.png"
+      },
+      {
+        "time": 51.5,
+        "path": "research/sessions/V13-intro/frames/f0019_00h00m51s.png"
+      },
+      {
+        "time": 83.5,
+        "path": "research/sessions/V13-intro/frames/f0024_00h01m23s.png"
+      },
+      {
+        "time": 110.5,
+        "path": "research/sessions/V13-intro/frames/f0030_00h01m50s.png"
+      },
+      {
+        "time": 136.0,
+        "path": "research/sessions/V13-intro/frames/f0035_00h02m16s.png"
+      },
+      {
+        "time": 165.0,
+        "path": "research/sessions/V13-intro/frames/f0042_00h02m45s.png"
+      },
+      {
+        "time": 191.0,
+        "path": "research/sessions/V13-intro/frames/f0051_00h03m11s.png"
+      },
+      {
+        "time": 217.5,
+        "path": "research/sessions/V13-intro/frames/f0056_00h03m37s.png"
+      },
+      {
+        "time": 250.0,
+        "path": "research/sessions/V13-intro/frames/f0061_00h04m10s.png"
+      },
+      {
+        "time": 272.0,
+        "path": "research/sessions/V13-intro/frames/f0065_00h04m32s.png"
+      },
+      {
+        "time": 296.0,
+        "path": "research/sessions/V13-intro/frames/f0068_00h04m56s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-11.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V14-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_14.mp4",
+    "duration": 300.053,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V14-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 28.0,
+        "path": "research/sessions/V14-intro/frames/f0012_00h00m28s.png"
+      },
+      {
+        "time": 57.0,
+        "path": "research/sessions/V14-intro/frames/f0021_00h00m57s.png"
+      },
+      {
+        "time": 83.5,
+        "path": "research/sessions/V14-intro/frames/f0029_00h01m23s.png"
+      },
+      {
+        "time": 109.0,
+        "path": "research/sessions/V14-intro/frames/f0037_00h01m49s.png"
+      },
+      {
+        "time": 136.0,
+        "path": "research/sessions/V14-intro/frames/f0045_00h02m16s.png"
+      },
+      {
+        "time": 166.0,
+        "path": "research/sessions/V14-intro/frames/f0054_00h02m46s.png"
+      },
+      {
+        "time": 193.0,
+        "path": "research/sessions/V14-intro/frames/f0060_00h03m13s.png"
+      },
+      {
+        "time": 223.0,
+        "path": "research/sessions/V14-intro/frames/f0062_00h03m43s.png"
+      },
+      {
+        "time": 246.0,
+        "path": "research/sessions/V14-intro/frames/f0067_00h04m06s.png"
+      },
+      {
+        "time": 274.0,
+        "path": "research/sessions/V14-intro/frames/f0073_00h04m34s.png"
+      },
+      {
+        "time": 288.0,
+        "path": "research/sessions/V14-intro/frames/f0078_00h04m48s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-12.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V15-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+    "duration": 299.999967,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V15-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 28.5,
+        "path": "research/sessions/V15-intro/frames/f0004_00h00m28s.png"
+      },
+      {
+        "time": 54.0,
+        "path": "research/sessions/V15-intro/frames/f0016_00h00m54s.png"
+      },
+      {
+        "time": 84.5,
+        "path": "research/sessions/V15-intro/frames/f0027_00h01m24s.png"
+      },
+      {
+        "time": 107.5,
+        "path": "research/sessions/V15-intro/frames/f0040_00h01m47s.png"
+      },
+      {
+        "time": 141.0,
+        "path": "research/sessions/V15-intro/frames/f0041_00h02m21s.png"
+      },
+      {
+        "time": 163.0,
+        "path": "research/sessions/V15-intro/frames/f0049_00h02m43s.png"
+      },
+      {
+        "time": 190.0,
+        "path": "research/sessions/V15-intro/frames/f0058_00h03m10s.png"
+      },
+      {
+        "time": 218.5,
+        "path": "research/sessions/V15-intro/frames/f0064_00h03m38s.png"
+      },
+      {
+        "time": 245.5,
+        "path": "research/sessions/V15-intro/frames/f0076_00h04m05s.png"
+      },
+      {
+        "time": 273.5,
+        "path": "research/sessions/V15-intro/frames/f0084_00h04m33s.png"
+      },
+      {
+        "time": 299.5,
+        "path": "research/sessions/V15-intro/frames/f0086_00h04m59s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-12.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  },
+  {
+    "tag": "V16-intro",
+    "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_16.mp4",
+    "duration": 300.032,
+    "frames": [
+      {
+        "time": 0.0,
+        "path": "research/sessions/V16-intro/frames/f0001_00h00m00s.png"
+      },
+      {
+        "time": 28.0,
+        "path": "research/sessions/V16-intro/frames/f0011_00h00m28s.png"
+      },
+      {
+        "time": 56.5,
+        "path": "research/sessions/V16-intro/frames/f0015_00h00m56s.png"
+      },
+      {
+        "time": 82.5,
+        "path": "research/sessions/V16-intro/frames/f0027_00h01m22s.png"
+      },
+      {
+        "time": 109.5,
+        "path": "research/sessions/V16-intro/frames/f0046_00h01m49s.png"
+      },
+      {
+        "time": 135.5,
+        "path": "research/sessions/V16-intro/frames/f0058_00h02m15s.png"
+      },
+      {
+        "time": 157.0,
+        "path": "research/sessions/V16-intro/frames/f0066_00h02m37s.png"
+      },
+      {
+        "time": 191.5,
+        "path": "research/sessions/V16-intro/frames/f0077_00h03m11s.png"
+      },
+      {
+        "time": 217.5,
+        "path": "research/sessions/V16-intro/frames/f0087_00h03m37s.png"
+      },
+      {
+        "time": 245.0,
+        "path": "research/sessions/V16-intro/frames/f0098_00h04m05s.png"
+      },
+      {
+        "time": 265.0,
+        "path": "research/sessions/V16-intro/frames/f0106_00h04m25s.png"
+      },
+      {
+        "time": 297.5,
+        "path": "research/sessions/V16-intro/frames/f0112_00h04m57s.png"
+      }
+    ],
+    "scope": "12 chronological source frames from start to end; not continuous playback",
+    "reviewed": true,
+    "contact": "dialogs/overview-12.jpg",
+    "review_pass": "V41 fresh contact-sheet overview; selected dialogs separately opened at full resolution"
+  }
+]

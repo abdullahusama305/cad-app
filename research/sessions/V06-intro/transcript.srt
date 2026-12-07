@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:04,240
+Okay, so next is Gerded Property Dialogues Box.
+
+2
+00:00:06,040 --> 00:00:09,200
+This is US Gerded Property Dialogues Box.
+
+3
+00:00:10,120 --> 00:00:11,720
+And these are all properties.
+
+4
+00:00:12,460 --> 00:00:15,519
+And this is all information we need to fill.
+
+5
+00:00:16,000 --> 00:00:18,719
+So if I give a Gerded Identification
+
+6
+00:00:18,719 --> 00:00:23,519
+14 and 3.1K
+
+7
+00:00:23,519 --> 00:00:27,359
+So I can give it a designation here.
+
+8
+00:00:27,359 --> 00:00:37,359
+okay if I want boards at BS, NS, FS as per OSHA here you will see when I will do a sample job
+
+9
+00:00:37,359 --> 00:00:46,359
+so if the girdle is attached to a column here or a beam if it's column you will see it's a C12 here
+
+10
+00:00:46,359 --> 00:00:55,359
+it can be C13, C14 any column and here is the section I want to assign it to a wall section or a girdle section
+
+11
+00:00:55,359 --> 00:01:02,359
+Maybe it's a girder to wall section, a girder to column section or a girder to beam section.
+
+12
+00:01:02,359 --> 00:01:07,359
+The section will be assigned from the section library basically.
+
+13
+00:01:07,359 --> 00:01:16,359
+This information, when I will assign it a section on a left side or a right side,
+
+14
+00:01:16,359 --> 00:01:23,359
+these dialog boxes will be filled automatically as per the section assigned.
+
+15
+00:01:23,359 --> 00:01:31,359
+or if i gave the section a 3-inch extension or a 4-inch extension the extension will be displayed here
+
+16
+00:01:31,359 --> 00:01:35,359
+okay so this is how it works
+
+17
+00:01:35,359 --> 00:01:41,359
+okay make sure this is a parallel mount
+
+18
+00:01:41,359 --> 00:01:45,359
+information
+
+19
+00:01:45,359 --> 00:01:51,359
+this is a parallel that will display up here
+
+20
+00:01:51,359 --> 00:02:06,359
+okay so this is about curders now the next is concrete wall properties
+
+21
+00:02:06,359 --> 00:02:13,360
+wall properties okay if i want to change the thickness i must change it division is same
+
+22
+00:02:13,360 --> 00:02:22,360
+As I told you in one of our video that we can change the division of our elements.
+
+23
+00:02:22,360 --> 00:02:30,360
+For example, if I want to send some of my choice after one month, so I will keep giving
+
+24
+00:02:30,360 --> 00:02:33,360
+the next division, division 2.
+
+25
+00:02:33,360 --> 00:02:41,360
+So when I will present Bill of materials, the choice in division 2 will be displayed
+
+26
+00:02:41,360 --> 00:02:47,000
+as a separate slice in division 2 basically so we can differentiate what we are sending
+
+27
+00:02:47,000 --> 00:02:50,600
+in division 1 and what we are sending in division 2 ok
+
+28
+00:02:50,600 --> 00:02:56,600
+keep noticing this
+
+29
+00:02:56,599 --> 00:03:15,379
+Okay so make sure here is the copyright C, 2 to the 1 to 2 to the canon right or right
+
+30
+00:03:15,379 --> 00:03:23,379
+to the make sure that our software never looks the same we want it in a different look but
+
+31
+00:03:23,379 --> 00:03:30,379
+the end result must remain the same
+
+32
+00:03:35,079 --> 00:03:42,079
+we resolve ok
+
+33
+00:03:53,379 --> 00:04:00,379
+This is about accuracy we need in each case.
+
+34
+00:04:23,379 --> 00:04:30,379
+Now these are also the actions, some tricks.
+
+35
+00:04:53,379 --> 00:05:23,360
+Thank you.

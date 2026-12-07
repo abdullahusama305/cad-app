@@ -1,0 +1,328 @@
+{
+  "video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_9.mp4",
+  "info": {
+    "duration": 300.053,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "size_bytes": 25074159,
+    "has_audio": true
+  },
+  "frames": [
+    {
+      "n": 1,
+      "t": 0.0,
+      "ts": "00h00m00s",
+      "kind": "change",
+      "file": "f0001_00h00m00s.png"
+    },
+    {
+      "n": 2,
+      "t": 29.5,
+      "ts": "00h00m29s",
+      "kind": "change",
+      "file": "f0002_00h00m29s.png"
+    },
+    {
+      "n": 3,
+      "t": 37.5,
+      "ts": "00h00m37s",
+      "kind": "change",
+      "file": "f0003_00h00m37s.png"
+    },
+    {
+      "n": 4,
+      "t": 56.0,
+      "ts": "00h00m56s",
+      "kind": "change",
+      "file": "f0004_00h00m56s.png"
+    },
+    {
+      "n": 5,
+      "t": 58.5,
+      "ts": "00h00m58s",
+      "kind": "change",
+      "file": "f0005_00h00m58s.png"
+    },
+    {
+      "n": 6,
+      "t": 60.5,
+      "ts": "00h01m00s",
+      "kind": "change",
+      "file": "f0006_00h01m00s.png"
+    },
+    {
+      "n": 7,
+      "t": 75.5,
+      "ts": "00h01m15s",
+      "kind": "change",
+      "file": "f0007_00h01m15s.png"
+    },
+    {
+      "n": 8,
+      "t": 86.0,
+      "ts": "00h01m26s",
+      "kind": "change",
+      "file": "f0008_00h01m26s.png"
+    },
+    {
+      "n": 9,
+      "t": 87.5,
+      "ts": "00h01m27s",
+      "kind": "change",
+      "file": "f0009_00h01m27s.png"
+    },
+    {
+      "n": 10,
+      "t": 90.0,
+      "ts": "00h01m30s",
+      "kind": "change",
+      "file": "f0010_00h01m30s.png"
+    },
+    {
+      "n": 11,
+      "t": 91.5,
+      "ts": "00h01m31s",
+      "kind": "change",
+      "file": "f0011_00h01m31s.png"
+    },
+    {
+      "n": 12,
+      "t": 93.5,
+      "ts": "00h01m33s",
+      "kind": "change",
+      "file": "f0012_00h01m33s.png"
+    },
+    {
+      "n": 13,
+      "t": 100.0,
+      "ts": "00h01m40s",
+      "kind": "change",
+      "file": "f0013_00h01m40s.png"
+    },
+    {
+      "n": 14,
+      "t": 107.5,
+      "ts": "00h01m47s",
+      "kind": "change",
+      "file": "f0014_00h01m47s.png"
+    },
+    {
+      "n": 15,
+      "t": 111.5,
+      "ts": "00h01m51s",
+      "kind": "change",
+      "file": "f0015_00h01m51s.png"
+    },
+    {
+      "n": 16,
+      "t": 121.0,
+      "ts": "00h02m01s",
+      "kind": "change",
+      "file": "f0016_00h02m01s.png"
+    },
+    {
+      "n": 17,
+      "t": 122.0,
+      "ts": "00h02m02s",
+      "kind": "change",
+      "file": "f0017_00h02m02s.png"
+    },
+    {
+      "n": 18,
+      "t": 123.5,
+      "ts": "00h02m03s",
+      "kind": "change",
+      "file": "f0018_00h02m03s.png"
+    },
+    {
+      "n": 19,
+      "t": 125.0,
+      "ts": "00h02m05s",
+      "kind": "change",
+      "file": "f0019_00h02m05s.png"
+    },
+    {
+      "n": 20,
+      "t": 126.0,
+      "ts": "00h02m06s",
+      "kind": "change",
+      "file": "f0020_00h02m06s.png"
+    },
+    {
+      "n": 21,
+      "t": 133.0,
+      "ts": "00h02m13s",
+      "kind": "change",
+      "file": "f0021_00h02m13s.png"
+    },
+    {
+      "n": 22,
+      "t": 135.5,
+      "ts": "00h02m15s",
+      "kind": "change",
+      "file": "f0022_00h02m15s.png"
+    },
+    {
+      "n": 23,
+      "t": 137.0,
+      "ts": "00h02m17s",
+      "kind": "change",
+      "file": "f0023_00h02m17s.png"
+    },
+    {
+      "n": 24,
+      "t": 140.0,
+      "ts": "00h02m20s",
+      "kind": "change",
+      "file": "f0024_00h02m20s.png"
+    },
+    {
+      "n": 25,
+      "t": 143.0,
+      "ts": "00h02m23s",
+      "kind": "change",
+      "file": "f0025_00h02m23s.png"
+    },
+    {
+      "n": 26,
+      "t": 145.5,
+      "ts": "00h02m25s",
+      "kind": "change",
+      "file": "f0026_00h02m25s.png"
+    },
+    {
+      "n": 27,
+      "t": 152.0,
+      "ts": "00h02m32s",
+      "kind": "change",
+      "file": "f0027_00h02m32s.png"
+    },
+    {
+      "n": 28,
+      "t": 153.0,
+      "ts": "00h02m33s",
+      "kind": "change",
+      "file": "f0028_00h02m33s.png"
+    },
+    {
+      "n": 29,
+      "t": 154.0,
+      "ts": "00h02m34s",
+      "kind": "change",
+      "file": "f0029_00h02m34s.png"
+    },
+    {
+      "n": 30,
+      "t": 155.5,
+      "ts": "00h02m35s",
+      "kind": "change",
+      "file": "f0030_00h02m35s.png"
+    },
+    {
+      "n": 31,
+      "t": 157.0,
+      "ts": "00h02m37s",
+      "kind": "change",
+      "file": "f0031_00h02m37s.png"
+    },
+    {
+      "n": 32,
+      "t": 175.5,
+      "ts": "00h02m55s",
+      "kind": "change",
+      "file": "f0032_00h02m55s.png"
+    },
+    {
+      "n": 33,
+      "t": 178.5,
+      "ts": "00h02m58s",
+      "kind": "change",
+      "file": "f0033_00h02m58s.png"
+    },
+    {
+      "n": 34,
+      "t": 180.0,
+      "ts": "00h03m00s",
+      "kind": "change",
+      "file": "f0034_00h03m00s.png"
+    },
+    {
+      "n": 35,
+      "t": 182.5,
+      "ts": "00h03m02s",
+      "kind": "change",
+      "file": "f0035_00h03m02s.png"
+    },
+    {
+      "n": 36,
+      "t": 219.0,
+      "ts": "00h03m39s",
+      "kind": "change",
+      "file": "f0036_00h03m39s.png"
+    },
+    {
+      "n": 37,
+      "t": 225.5,
+      "ts": "00h03m45s",
+      "kind": "change",
+      "file": "f0037_00h03m45s.png"
+    },
+    {
+      "n": 38,
+      "t": 232.5,
+      "ts": "00h03m52s",
+      "kind": "change",
+      "file": "f0038_00h03m52s.png"
+    },
+    {
+      "n": 39,
+      "t": 248.5,
+      "ts": "00h04m08s",
+      "kind": "change",
+      "file": "f0039_00h04m08s.png"
+    },
+    {
+      "n": 40,
+      "t": 262.5,
+      "ts": "00h04m22s",
+      "kind": "change",
+      "file": "f0040_00h04m22s.png"
+    },
+    {
+      "n": 41,
+      "t": 266.5,
+      "ts": "00h04m26s",
+      "kind": "change",
+      "file": "f0041_00h04m26s.png"
+    },
+    {
+      "n": 42,
+      "t": 278.0,
+      "ts": "00h04m38s",
+      "kind": "change",
+      "file": "f0042_00h04m38s.png"
+    },
+    {
+      "n": 43,
+      "t": 288.5,
+      "ts": "00h04m48s",
+      "kind": "change",
+      "file": "f0043_00h04m48s.png"
+    },
+    {
+      "n": 44,
+      "t": 291.0,
+      "ts": "00h04m51s",
+      "kind": "change",
+      "file": "f0044_00h04m51s.png"
+    },
+    {
+      "n": 45,
+      "t": 294.5,
+      "ts": "00h04m54s",
+      "kind": "change",
+      "file": "f0045_00h04m54s.png"
+    }
+  ]
+}

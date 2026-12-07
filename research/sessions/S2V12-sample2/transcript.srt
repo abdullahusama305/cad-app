@@ -1,0 +1,235 @@
+1
+00:00:00,000 --> 00:00:00,040
+that, the.
+
+2
+00:00:00,020 --> 00:00:00,080
+s
+
+3
+00:00:00,000 --> 00:00:00,000
+
+
+4
+00:00:00,040 --> 00:00:00,040
+
+
+5
+00:00:30,000 --> 00:00:38,280
+If I try to put some unstandard delineations that are not in AIC table, I am pressing 54.
+
+6
+00:00:38,280 --> 00:00:40,280
+It is not picking the value.
+
+7
+00:00:40,280 --> 00:00:41,280
+I am pressing 22.
+
+8
+00:00:41,280 --> 00:00:45,880
+That means for W4 section do not exist basically.
+
+9
+00:00:45,880 --> 00:00:46,879
+Okay.
+
+10
+00:00:46,879 --> 00:00:48,879
+So if I press 13, yes it exists.
+
+11
+00:00:48,879 --> 00:00:49,879
+So I press 12.
+
+12
+00:00:49,879 --> 00:00:53,500
+That is, that do not exist basically.
+
+13
+00:00:53,500 --> 00:01:05,359
+So of course I have to go with W4x13 or W14x22.
+
+14
+00:01:05,359 --> 00:01:07,359
+So my beam was W14x22.
+
+15
+00:01:07,359 --> 00:01:11,740
+Similar if I can compare this position.
+
+16
+00:01:11,740 --> 00:01:13,740
+These are W16.
+
+17
+00:01:13,740 --> 00:01:16,740
+Both have W16x31.
+
+18
+00:01:16,740 --> 00:01:19,740
+Update element W16x31.
+
+19
+00:01:19,739 --> 00:01:39,739
+now this beam i will do that x22 now w16 x22 26 and this beam will be w again 16 x 26
+
+20
+00:01:40,459 --> 00:01:47,659
+so i have two beams here one is at the higher end and one is at the lower end this beam is probably
+
+21
+00:01:47,659 --> 00:01:54,379
+the lower end the beam at low side so this is our down side a lower side of our building so what i
+
+22
+00:01:54,379 --> 00:02:01,979
+will do i will just go to the text option i am having here i will just give another designation
+
+23
+00:02:03,739 --> 00:02:15,900
+okay and i will just write l w and front of it annotate it by 90 degree here now see i will
+
+24
+00:02:15,900 --> 00:02:25,500
+place it here so i want to reduce the text size so the both look the same okay so we have allowed
+
+25
+00:02:25,500 --> 00:02:34,780
+in w14x22 and lower side now at this time okay i hope you understood this uh this is just to show
+
+26
+00:02:34,780 --> 00:02:41,180
+on drawings now this mean this beam is basically in same situation here i am showing my higher beams
+
+27
+00:02:41,180 --> 00:02:46,180
+and the lower beams will be shown with the text forward.
+
+28
+00:02:46,180 --> 00:02:53,180
+Same here, I will copy this, I will paste this here, I will double click this, is it going to again?
+
+29
+00:02:53,180 --> 00:02:58,180
+I will just rotate it to 0 degree and I will paste it here.
+
+30
+00:02:58,180 --> 00:03:05,180
+So the inner side is lower and the outer side is higher.
+
+31
+00:03:05,180 --> 00:03:15,340
+So, what I will do, Ctrl C, Ctrl V, I will, and, uh, textbook write high and I will place
+
+32
+00:03:15,340 --> 00:03:16,340
+it here.
+
+33
+00:03:16,340 --> 00:03:17,340
+So, see.
+
+34
+00:03:17,340 --> 00:03:22,340
+So, this is how, how the software works.
+
+35
+00:03:22,340 --> 00:03:34,780
+We want also, a software, which we have very good hands and we can, uh, work very fast
+
+36
+00:03:34,780 --> 00:03:47,780
+So, I can check the flange width for this frame is 0.5 so I can change to 5.
+
+37
+00:03:47,780 --> 00:03:54,780
+So I have updated my text, same, I will check my beam flange width.
+
+38
+00:03:54,780 --> 00:04:00,780
+This is how we are placing, giving the beam resolution.
+
+39
+00:04:00,780 --> 00:04:05,780
+So I hope you understood about the beam design conditions now.
+
+40
+00:04:05,780 --> 00:04:09,780
+This is the beam properties when I double click any beam.
+
+41
+00:04:09,780 --> 00:04:12,780
+So this dialog box must be there.
+
+42
+00:04:12,780 --> 00:04:14,780
+And
+
+43
+00:04:14,780 --> 00:04:16,779
+Okay, okay.
+
+44
+00:04:16,779 --> 00:04:18,779
+And
+
+45
+00:04:18,779 --> 00:04:19,779
+W14
+
+46
+00:04:19,779 --> 00:04:20,779
+X32
+
+47
+00:04:20,779 --> 00:04:21,779
+And
+
+48
+00:04:21,779 --> 00:04:22,779
+We have this beam
+
+49
+00:04:22,779 --> 00:04:23,779
+WSOLA
+
+50
+00:04:23,779 --> 00:04:25,779
+X ECUCTUS
+
+51
+00:04:25,779 --> 00:04:26,779
+X31
+
+52
+00:04:26,779 --> 00:04:27,779
+And
+
+53
+00:04:27,779 --> 00:04:28,779
+W16
+
+54
+00:04:28,779 --> 00:04:29,779
+X31
+
+55
+00:04:29,779 --> 00:04:41,779
+W1, W16, X1, W14, X22, W14, X22.
+
+56
+00:04:41,779 --> 00:04:43,779
+So we are done with the beam placement.
+
+57
+00:04:43,779 --> 00:04:47,779
+The designation ref is these two.
+
+58
+00:04:47,779 --> 00:04:51,779
+W24, X55.
+
+59
+00:04:51,779 --> 00:04:59,779
+and this beam is W. So we have another beam.

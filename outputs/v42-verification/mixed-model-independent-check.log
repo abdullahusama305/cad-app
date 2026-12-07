@@ -1,0 +1,2 @@
+PASS native: 3718 model entities,500 joists,13 axes,21 dimensions; 8 semantic checks
+PASS workbook: 22 worksheets,500 joists,340 deck sheets; 8 semantic checks

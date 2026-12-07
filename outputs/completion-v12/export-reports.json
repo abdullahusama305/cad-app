@@ -1,0 +1,19 @@
+{
+  "completion-workflow-demo": {
+    "Plan": "Demo",
+    "Version": "AC1027",
+    "PlacedJoists": 18,
+    "UnplacedJoists": 0,
+    "Supports": 2,
+    "GridAxes": 4,
+    "Dimensions": 2,
+    "PendingMarks": 0,
+    "ModelEntities": 76,
+    "SheetWidthInches": 36,
+    "SheetHeightInches": 24,
+    "ScaleDenominator": 96,
+    "FitsSheet": true,
+    "CanExport": true,
+    "Warnings": []
+  }
+}

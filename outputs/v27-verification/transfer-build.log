@@ -1,0 +1,13 @@
+  JoistDetailer.Core -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Core/bin/Release/net10.0/JoistDetailer.Core.dll
+  JoistDetailer.Export -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Export/bin/Release/net10.0/JoistDetailer.Export.dll
+  JoistDetailer.Workspace -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Workspace/bin/Release/net10.0/JoistDetailer.Workspace.dll
+/Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/DwgTransferDialog.cs(78,36): error CS0136: A local or parameter named 's' cannot be declared in this scope because that name is used in an enclosing local scope to define a local or parameter [/Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/JoistDetailer.Desktop_vgs3hbbx_wpftmp.csproj]
+  JoistDetailer.Specs -> /Users/abdullahusama/Desktop/cad-app/tests/JoistDetailer.Specs/bin/Release/net10.0/JoistDetailer.Specs.dll
+
+Build FAILED.
+
+/Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/DwgTransferDialog.cs(78,36): error CS0136: A local or parameter named 's' cannot be declared in this scope because that name is used in an enclosing local scope to define a local or parameter [/Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/JoistDetailer.Desktop_vgs3hbbx_wpftmp.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:04.53

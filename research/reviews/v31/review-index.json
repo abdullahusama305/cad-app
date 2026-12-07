@@ -1,0 +1,176 @@
+{
+  "version": "V31",
+  "date": "2026-10-29",
+  "frames": [
+    {
+      "file": "frames/S2V11-0042.png",
+      "tag": "S2V11-sample2",
+      "time": "0:42",
+      "sha256": "2935c9d3ba54ac2bc1ab98ef2da170f28d3972f02334d47d4f935d90d3bc6d45",
+      "observation": "Beam General, Attaches and Positions grouping; both column endpoints",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_11.mp4",
+      "source_sha256": "dfff420069ff96bbba6e0427921c88bc45be232e97a1901b9694e460d63bf872"
+    },
+    {
+      "file": "frames/S2V11-0416.png",
+      "tag": "S2V11-sample2",
+      "time": "4:16",
+      "sha256": "d0dd49a93fc7b06e750facfbb98c6b47a09162912be306d45740450e536bde02",
+      "observation": "Beam W18x35, gauge and flange width; orientation/stud/level/drawn-length controls visible",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_11.mp4",
+      "source_sha256": "dfff420069ff96bbba6e0427921c88bc45be232e97a1901b9694e460d63bf872"
+    },
+    {
+      "file": "frames/S2V19-0125.png",
+      "tag": "S2V19-sample2",
+      "time": "1:25",
+      "sha256": "ec0fb611d288f3501c10aa4511b0625bd01a2e22edc27d656731de4d29c188b6",
+      "observation": "Smart Sections Library groups and K/LH fields",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0130.png",
+      "tag": "S2V19-sample2",
+      "time": "1:30",
+      "sha256": "9175f686cf328b6f99acd7ab4036382e5f0e53efeaa8dc7343f8e12963926514",
+      "observation": "Library empty state",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0138.png",
+      "tag": "S2V19-sample2",
+      "time": "1:38",
+      "sha256": "97288982e3c28f663ece6155889a643d8d9a0869ff542d49fb80ac65636544d7",
+      "observation": "Library add controls before picture selection",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0145.png",
+      "tag": "S2V19-sample2",
+      "time": "1:45",
+      "sha256": "0affc27535d7ae17950f83030f66ebfe7fe3f400a02841cf47a287e311762381",
+      "observation": "Two-column picture selector; beam family",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0148.png",
+      "tag": "S2V19-sample2",
+      "time": "1:48",
+      "sha256": "1f109245d93e38a16c5d4f0bf527250a15328ea5c12d0805b1c01bdb8d293431",
+      "observation": "External PDF viewer; not an app control",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0150.png",
+      "tag": "S2V19-sample2",
+      "time": "1:50",
+      "sha256": "0cad9e0847232aedbb4d1c4a195bac9e394dc077b0a7b6fbd05d41a5f0413eae",
+      "observation": "External PDF viewer; not an app control",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0152.png",
+      "tag": "S2V19-sample2",
+      "time": "1:52",
+      "sha256": "f28b5d023d203457b5a5aca204781f819e2a0b1159a14058ce420753ceaa198a",
+      "observation": "Scrolled picture selection",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0155.png",
+      "tag": "S2V19-sample2",
+      "time": "1:55",
+      "sha256": "2caa9d674dcfc395ad7d77792d6634ee94ccfd113ed9743eb4b0e86b96159039",
+      "observation": "Additional picture codes 706a, 707, 707a, 707b, 708a, 709a visible; semantics not recovered",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0203.png",
+      "tag": "S2V19-sample2",
+      "time": "2:03",
+      "sha256": "933a1adf6b045763efd3b4d471f9ea3fdea8974f4448ab431c6c8586a6bf80ae",
+      "observation": "Beam gallery tiles 600 through 600e",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0212.png",
+      "tag": "S2V19-sample2",
+      "time": "2:12",
+      "sha256": "7ef943214d4ab3d7924b36026633f06b0c201097334318b234b5860813c3c604",
+      "observation": "Beam condition selection",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0312.png",
+      "tag": "S2V19-sample2",
+      "time": "3:12",
+      "sha256": "d1cd9a95d389923894e8850355dd9dddfd8f3534d5e52708002ad7e784c19668",
+      "observation": "Seat Type dropdown; S/R/C/F/S and numbered entries",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V19-0333.png",
+      "tag": "S2V19-sample2",
+      "time": "3:33",
+      "sha256": "54368d3f29f4342dec01352d32eed604c9dcf852636c52efcb93dcf1dc71bf75",
+      "observation": "Named section 1, picture 600, shared EXT/Type, separate K/LH values",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+      "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3"
+    },
+    {
+      "file": "frames/S2V21-0408.png",
+      "tag": "S2V21-sample2",
+      "time": "4:08",
+      "sha256": "79891036ea1eba2edeaa42a1a57fb7c0b269f051a33310cc4cd2e7b32972da59",
+      "observation": "No-hole picture 600b; disabled SH fields",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_21.mp4",
+      "source_sha256": "e56fd2bdf0321f0c128f8377db3aa34c5740fcbc8d1443f51cb65aa047857d6e"
+    },
+    {
+      "file": "frames/S2V22-0419.png",
+      "tag": "S2V22-sample2",
+      "time": "4:19",
+      "sha256": "b731a313293c2aa4ebd5876ce35698f1557bd627557bed43dc07486c3a7ccf9e",
+      "observation": "External PDF viewer; not an app control",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_22.mp4",
+      "source_sha256": "fdb1ec9ce92512be70b5d23671c50cf64e6da0e24b7b1e4c2a449ec64c02903c"
+    },
+    {
+      "file": "frames/S2V23-0020.png",
+      "tag": "S2V23-sample2",
+      "time": "0:20",
+      "sha256": "b0fa082779814c150d3e01b71ff5fecbc275f2bf765a8e74bf106f00cb24d4e1",
+      "observation": "Column-face picture 607 and named K/LH fields",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_23.mp4",
+      "source_sha256": "5717d50cf28cbe043d7451ab57dfeb48b8a213d2da97268cd4247586e32b1776"
+    },
+    {
+      "file": "frames/S2V23-0100.png",
+      "tag": "S2V23-sample2",
+      "time": "1:00",
+      "sha256": "6ee6711fbcc62f3c5ad4f3845535554a99694847ede67398087f8a5efb63981c",
+      "observation": "Only applicable column section in end-assignment picture selector; T.J. tile visible",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_23.mp4",
+      "source_sha256": "5717d50cf28cbe043d7451ab57dfeb48b8a213d2da97268cd4247586e32b1776"
+    }
+  ],
+  "additional_extracted_frames": [
+    "S2V19-0315.png",
+    "S2V22-0249.png",
+    "S2V19-0222.png"
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run",
+  "note": "Observed picture layouts are redrawn as schematics. Narrated sample dimensions are not production engineering defaults."
+}

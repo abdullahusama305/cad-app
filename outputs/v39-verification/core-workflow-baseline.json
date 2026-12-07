@@ -1,0 +1,26 @@
+[
+  {
+    "count": 100,
+    "markMs": 74.9536,
+    "editMs": 86.8524,
+    "undoMs": 33.8393,
+    "recoveryMs": 108.275,
+    "bytes": 3514071
+  },
+  {
+    "count": 1000,
+    "markMs": 186.405,
+    "editMs": 385.0456,
+    "undoMs": 72.801,
+    "recoveryMs": 153.7875,
+    "bytes": 6096175
+  },
+  {
+    "count": 2000,
+    "markMs": 228.0689,
+    "editMs": 344.8034,
+    "undoMs": 38.7709,
+    "recoveryMs": 177.5855,
+    "bytes": 8967176
+  }
+]

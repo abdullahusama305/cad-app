@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "source": "outputs/v42-verification/mixed-model-artifacts/mixed-model-final.joist.json",
+  "source_sha256": "00c46b9e1767c0efc7fd6c4de17a21b9693992f454377ec14a5a4b1452d2203f",
+  "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model-AutoCad2018.dwg",
+  "sha256": "ec9e6e60e4cbc0846e7332e5c071308b3e39f31a5e3066941f319d54c7e85058",
+  "reader": "LibreDWG0.14",
+  "reader_report": "outputs/v42-verification/mixed-model-artifacts/validation/independent-checks.json",
+  "reader_report_sha256": "31c8980ea68037eef57e5bae819e11eb361494684e636a05d85af75acfb68eab",
+  "model_entities": 3718,
+  "placed_joists": 500,
+  "grid_axes": 13,
+  "dimensions": 21,
+  "checks": [
+    "500 unique native joist IDs and both endpoints exactly match saved bearing attachments; no duplicate physical segment",
+    "500 editable member labels retain current fabrication marks and exact18K4/18K5 designations",
+    "15 beam and5 girder native centerlines retain IDs/endpoints;22 column symbols retain their actual centers",
+    "All13 exact grid centerlines and26 endpoint bubbles/labels are present",
+    "10 grid and11 member dimensions remain editable native dimensions with independently expected1200-inch measurements",
+    "21 linked bridging rows retain all1029 exact anchored segments and21 editable tags",
+    "10 deck boundaries and340 full-width sheet rectangles match independent36-inch strip coverage:40 outline and1360 strip edges",
+    "Locked1:480 paper-space viewport contains every model endpoint, circle center and text insertion; generic reader also verified inch units/media/header CRC"
+  ],
+  "limitations": "Independent native decoding and geometry/identity checks. AutoCAD open/edit/save/reopen and Windows layout printing not executed."
+}

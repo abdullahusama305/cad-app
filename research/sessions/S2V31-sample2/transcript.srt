@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:29,359
+I want my build of material in same pattern, keep this in mind, okay, same build of material is required, design, quantity, mark, designation, slope, I can assign these some slopes, if I assign some, if I assign this device a slope, you can see, okay, I can assign, for example, I have 5, 5, 5, ok, ok, now you will see that there will be 2J1 now,
+
+2
+00:00:29,359 --> 00:00:42,359
+so I need to re-purchase my device again because of what you can see that this device is not similar to this device because of this cell opener
+
+3
+00:00:42,359 --> 00:00:56,359
+ok so I will press control Z so go back after the devices so this is my final final bill of material ok
+
+4
+00:00:56,359 --> 00:01:05,060
+ok now I can print it in the same way in my Excel ok this is what I had all I need
+
+5
+00:01:05,060 --> 00:01:16,599
+nothing else ok so I see I there's no node assigned to choice K1 so and I guess I
+
+6
+00:01:16,599 --> 00:01:30,599
+I will go and assign it choice node from here and remember it was p1 for this choice and p2 for this choice
+
+7
+00:01:30,599 --> 00:01:35,599
+choice. Ok. So,
+
+8
+00:01:44,599 --> 00:01:50,599
+now again as the piece mark is different, if I go to additables
+
+9
+00:01:52,599 --> 00:01:56,599
+tools and similar choice,
+
+10
+00:01:56,599 --> 00:02:01,599
+If I go to my editable choice list, you can see the piece marking
+
+11
+00:02:01,599 --> 00:02:07,599
+They are 2J1, I don't want 2J1 being shown like this
+
+12
+00:02:07,599 --> 00:02:11,599
+So what I will do, tools, choice created piece marker
+
+13
+00:02:11,599 --> 00:02:16,599
+I will replace existing mark, I will click this and you can see this
+
+14
+00:02:16,599 --> 00:02:19,599
+It will revise all piece marking again
+
+15
+00:02:19,599 --> 00:02:27,099
+Okay, so on the basis of that one node this is my J1 now and this is my J2 now
+
+16
+00:02:27,099 --> 00:02:33,099
+with the J3, J4, J5 and J6, J7, J8 and J9
+
+17
+00:02:33,099 --> 00:02:39,500
+Okay, based on nodes and all properties my piece marking has been done.

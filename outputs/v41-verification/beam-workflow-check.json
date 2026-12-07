@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "beam-workflows-AutoCad2013.dwg",
+      "sha256": "ded556166cecb46efa61800b2f06a4f13c245fdfd638418fede8b4d738b49cd7",
+      "status": "passed",
+      "studs_total": 10,
+      "stud_symbols_visible": 8,
+      "checks": "shortened display / full references, stud centers, linked levels, inverted HSS edges and unchanged joists"
+    },
+    {
+      "file": "beam-workflows-AutoCad2018.dwg",
+      "sha256": "6a601ceb8d99c93e4fe1ffecf2244d8b657c4a6c7f6a5f2f86caa53148ed3e91",
+      "status": "passed",
+      "studs_total": 10,
+      "stud_symbols_visible": 8,
+      "checks": "shortened display / full references, stud centers, linked levels, inverted HSS edges and unchanged joists"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "beam-workflows.xlsx",
+      "sha256": "a7fb30d6be76c22ab6b44140c91ff0a74f054806092e972ffd52d8b26cbaea2e",
+      "status": "passed",
+      "checks": "published gauge, manual/derived quantity, all ten stations, linked absolute elevations, reference names/offsets, inverted width and print total"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

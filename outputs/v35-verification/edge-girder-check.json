@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "edge-girder-sections-AutoCad2013.dwg",
+      "sha256": "c2199819b9fc47361f72f9b7443dbd8e60a7a0ba5c8b9db594b500d8d5f64477",
+      "status": "passed",
+      "girder_labels": 4,
+      "joist_labels": 6,
+      "exact_positions_height_rotation": "passed",
+      "recorded_parameters": "passed"
+    },
+    {
+      "file": "edge-girder-sections-AutoCad2018.dwg",
+      "sha256": "001df5a884bd99afe0601d50c3e1df099f7d0f9d64542e0764f34f53859c18b1",
+      "status": "passed",
+      "girder_labels": 4,
+      "joist_labels": 6,
+      "exact_positions_height_rotation": "passed",
+      "recorded_parameters": "passed"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "edge-girder-sections.xlsx",
+      "sha256": "219846e08386892d626ca892fe4db89f2eb93a45083741711d52f30d31b9e92c",
+      "status": "passed",
+      "profiles": 19,
+      "assigned_girder_ends": 4,
+      "parameter_rows": 5,
+      "grouped_girder_quantity": 2,
+      "raw_resolved_values_quantity_lengths": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

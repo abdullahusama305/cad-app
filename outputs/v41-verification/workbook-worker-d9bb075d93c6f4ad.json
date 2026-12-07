@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "file": "connected-workflows/connected-workflows.xlsx",
+  "formulas": [
+    {
+      "file": "connected-workflows/connected-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [],
+  "original_unchanged": true
+}

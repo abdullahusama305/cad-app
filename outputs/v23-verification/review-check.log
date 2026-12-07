@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "source_records": 2250,
+  "aisc_pages": 238,
+  "aisc_records": 1904,
+  "sji_records": 346,
+  "columns": 4,
+  "joists": 5,
+  "workbook_sheets": 12,
+  "audit_rows": 11,
+  "project_sha256": "6ffe7530b9f3a80a80a07588a86fd7180a3646b4ed947f922e0f8defd14523ff",
+  "workbook_sha256": "a82dd53444408a40c7f41771a4a29eb07d722763c14b47ab2ae5137c0fac5598",
+  "dwg_sha256": "71777cf3356fc6664d642384e44ef0c0fb747f5c04aaa07300117ca55e2ecf01",
+  "checks": [
+    "complete captured source-name multiplicities",
+    "independently reconciled published AISC physical properties",
+    "exact source hashes and names",
+    "independently rotated intersections",
+    "beam-column linkage",
+    "600-inch dimension at 30 degrees",
+    "finite geometry in all sample dimension blocks",
+    "off/nonplot construction layer",
+    "full-name labels and audit rows",
+    "published widths and manual overrides remain separate"
+  ],
+  "windows_ui_execution": "pending",
+  "autocad_acceptance": "pending"
+}

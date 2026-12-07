@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "reviewed_utc": "2026-11-11T03:35:59.493582+00:00",
+  "scope": "13 independent LibreDWG reader previews; model geometry presence, palette, stroke hierarchy and annotation content only. Not AutoCAD or WPF rendering.",
+  "previews": [
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "sha256": "806db7d2f071f36d9d9c6d9c05e57a690637b46ca2b722d0f87ff8eed6ddd3ee",
+      "preview": "deck-interactions-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-interactions/validation/deck-interactions-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 28,
+        "MTEXT": 3,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "e7e2ad16b350ab2a302160b9e7d33dab53ed7fe50903757d7c995a8c859f9c3c"
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "25a74e4bf14f9267e4ae40b6f0943ed18694d26018935ed47043aaa5e4e12b38",
+      "preview": "deck-zones-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-zones/validation/deck-zones-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 36,
+        "MTEXT": 3
+      },
+      "rendered_text_entities": 3,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "7cc778260a3d0f92243f8f9d454fe886059e48cde20f57e2e4094ba45b435cf0"
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "694e814d6e9bb2f6d837ecdec50eda807764c3221ee1a1ededc6f359784c19f6",
+      "preview": "deck-drafting-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-drafting/validation/deck-drafting-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 9,
+        "TEXT": 1,
+        "ARC": 4,
+        "MTEXT": 2,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "41e728ba6c4140bab33dd2a1f27d1b9426381c6107f241537feb7cd644ab2daf"
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "sha256": "fd2c3f515a6f1bfdb430d3a73e7eb624d1f5eaa0c3da8102e350cadc54036e43",
+      "preview": "deck-page-1-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-schedules/validation/deck-page-1-AutoCad2018.json",
+      "model_entities": {
+        "MTEXT": 53,
+        "LINE": 62
+      },
+      "rendered_text_entities": 53,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "09fc756626fff1fb990b18530b7afaa8a000c27af9059eaf4b0078a750b71177"
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "sha256": "dd4af51c0b3ea597514930d33c3e2088c05e1d9606b033f43e8a5edae5e20f51",
+      "preview": "circular-arcs-AutoCad2018-native-preview.png",
+      "source_reader_json": "circular-arcs/validation/circular-arcs-AutoCad2018.json",
+      "model_entities": {
+        "ARC": 4,
+        "CIRCLE": 4,
+        "TEXT": 5,
+        "LINE": 6
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "44b6bf936cf7e5c329a9a378cbf3c158e985d42c2c75a48932c202bfe6caf06e"
+    },
+    {
+      "file": "curved-supports/curved-support-demo.dwg",
+      "sha256": "0f610700ce6c169316f5a7e07d4d014b8609a108c7fedb53ec2562fcd1276173",
+      "preview": "curved-support-demo-native-preview.png",
+      "source_reader_json": "curved-supports/validation/curved-support-demo.json",
+      "model_entities": {
+        "ARC": 3,
+        "CIRCLE": 9,
+        "LINE": 24,
+        "TEXT": 7
+      },
+      "rendered_text_entities": 7,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "dd9dbd8e316765dcf4a272a376e3d538f5889ecedf4ea68efbd0775614d6726b"
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.dwg",
+      "sha256": "be5bad0b138f50b5eaa8590dd78d7e2506e513adbe0b8aea933e663f52c33f88",
+      "preview": "beam-continuation-demo-native-preview.png",
+      "source_reader_json": "beam-continuations/validation/beam-continuation-demo.json",
+      "model_entities": {
+        "LINE": 19,
+        "TEXT": 5
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "adc4b9be564921bf5ad964eea4cc302feca4f0e46bcf473dfd18f68c51ff79a6"
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2018.dwg",
+      "sha256": "a970eb46825a1818846dfbfe88a243cf178663a32c66db8c4c6e9fddb6487755",
+      "preview": "split-beam-AutoCad2018-native-preview.png",
+      "source_reader_json": "split-beam/validation/split-beam-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 60,
+        "TEXT": 12,
+        "CIRCLE": 16,
+        "DIMENSION_LINEAR": 1
+      },
+      "rendered_text_entities": 13,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "6733895afdbc95d1a9ff8d6fb7282cce99b182960193cb3c806ee315ee182f2a"
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "sha256": "c4e3eca81f409b81efce7015068639cf6c976cee2b1b244f14aefb004b5da3d6",
+      "preview": "dimension-preferences-AutoCad2018-native-preview.png",
+      "source_reader_json": "dimension-preferences/validation/dimension-preferences-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 3,
+        "CIRCLE": 4,
+        "TEXT": 4,
+        "DIMENSION_LINEAR": 5
+      },
+      "rendered_text_entities": 9,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "1a4ca77bfa4d5faff6bbd554ef76e8c2e458189c913c0d54d376c5763dde5618"
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.dwg",
+      "sha256": "23ccf25a2786592e0bd2eee71c43964c635ed9390c544dad5f9e66a303d7cf3c",
+      "preview": "support-elevation-demo-native-preview.png",
+      "source_reader_json": "support-elevations/validation/support-elevation-demo.json",
+      "model_entities": {
+        "LINE": 11,
+        "TEXT": 2
+      },
+      "rendered_text_entities": 2,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "72f77e7674e8f360c59a126d54562d0eb21dd9aa5866b5c294d62322bb7d8fa8"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "sha256": "6af1070ffb018a623d67eb2b493127ad2ab1584571f8c1ad95296128f4395b90",
+      "preview": "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Lower-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 15,
+        "CIRCLE": 4,
+        "TEXT": 6
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "da8ce7473b19992a059aa18f04a12f8ebe2e5d8f217d02e389bcfd9b81b22b2d"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "sha256": "649dd8210712f21cdf1489fb94b017d7129d43d521ddaff688400f0f2fe96510",
+      "preview": "axis-levels-demo-Upper-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Upper-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 2,
+        "CIRCLE": 4,
+        "TEXT": 4
+      },
+      "rendered_text_entities": 4,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "d8d558d4d892d7ad7bd06a47cc8a2dd56610e6738ee96458e54b451de88865b1"
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.dwg",
+      "sha256": "703aac6b311ec4a11f2d839978f5006f2c04b881087ee2c1ef0487cbd42d265a",
+      "preview": "drawn-length-demo-native-preview.png",
+      "source_reader_json": "drawn-length/validation/drawn-length-demo.json",
+      "model_entities": {
+        "LINE": 8,
+        "TEXT": 6
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "reviewed for geometry presence and stored palette hierarchy",
+      "preview_sha256": "b0d7f756bd5178f9a7d7ffba5af4057c006fc45050ad60990a4ce39bcdffe22f"
+    }
+  ],
+  "contact_sheets": [
+    {
+      "file": "outputs/v41-verification/native-review-contact-01.png",
+      "sha256": "e126f8c6bd30bfc0242671e40e536683994046bb0da44a969949b538896f70b7"
+    },
+    {
+      "file": "outputs/v41-verification/native-review-contact-02.png",
+      "sha256": "f2f62f81a3565e691e5298ccac9c7ccbb42108241c9b95075a71438bd212c2aa"
+    },
+    {
+      "file": "outputs/v41-verification/native-review-contact-03.png",
+      "sha256": "caa9cf53b6b85657d09dbeac9355d12b85197cfe09c7deef8b5916f11382123a"
+    },
+    {
+      "file": "outputs/v41-verification/native-review-contact-04.png",
+      "sha256": "7f5614184bb834afff69ba9f4736c1668c06fca23a9566e20681ca2222ae8803"
+    }
+  ],
+  "findings": [
+    "Viewed all four contact sheets and full-size dimension, support-elevation, deck-interaction and curved-support images.",
+    "Fixed magenta joists, blue beams, light labels/grid bubbles and gray deck/reference geometry visible in source-derived previews.",
+    "Independent numeric checks, rather than preview raster pixels, establish the requested physical lineweights.",
+    "Corrected preview-only ACI7 decoding and TEXT insertion alignment; no export mutation was needed."
+  ],
+  "limitations": [
+    "Renderer approximates text metrics, rotation and patterns. It cannot establish native CAD appearance or printing.",
+    "Dense synthetic split-beam labels remain crowded at overview scale; native drawing label placement needs the documented target-CAD review. No automatic label collision-avoidance claim."
+  ]
+}

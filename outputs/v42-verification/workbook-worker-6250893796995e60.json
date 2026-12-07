@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "file": "feedback-bom/reference-joist-list.xlsx",
+  "formulas": [
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E10",
+      "expected": 4,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "preview": "v42-reference-bom-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

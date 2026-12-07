@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "file": "JoistDetailer.Core.dll",
+      "published": "d10ee8265604b2fcabdef3b6c72e273db8e898d769613959f8cf6e85df302ead",
+      "tested": "d10ee8265604b2fcabdef3b6c72e273db8e898d769613959f8cf6e85df302ead"
+    },
+    {
+      "file": "JoistDetailer.Workspace.dll",
+      "published": "20fd2ca54b2824cf7202000e1363642fcb2427e12e6569f52960b060f283d565",
+      "tested": "20fd2ca54b2824cf7202000e1363642fcb2427e12e6569f52960b060f283d565"
+    },
+    {
+      "file": "JoistDetailer.Export.dll",
+      "published": "6932813bd04519cad7bace2a61b9efb599db266e58853937c9987d4980e34d41",
+      "tested": "6932813bd04519cad7bace2a61b9efb599db266e58853937c9987d4980e34d41"
+    },
+    {
+      "file": "ACadSharp.dll",
+      "published": "261c9a09a1c52f810351c65d94d811c6f8e9a1518c6e094d8ef18b2d8c933704",
+      "tested": "261c9a09a1c52f810351c65d94d811c6f8e9a1518c6e094d8ef18b2d8c933704"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "Pure screen-space selection; not WPF frame rate or Windows interaction acceptance",
+  "members": 600,
+  "queries": 10000,
+  "indexBuildMs": 3.0352,
+  "indexedQueryMs": 31.3036,
+  "linearQueryMs": 576.7312,
+  "indexedHits": 2800,
+  "linearHits": 2800,
+  "environment": "macOS 26.5.1"
+}

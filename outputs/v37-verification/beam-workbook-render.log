@@ -1,0 +1,4 @@
+Beam Details rendered and inspected
+Beam Layout rendered and inspected
+Beam Stud Layout rendered and inspected
+PASS: print total 3 → 4 → 3 recalculates in an in-memory inspection copy; original XLSX unchanged.

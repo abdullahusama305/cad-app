@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "file": "JoistDetailer.Core.dll",
+      "sha256": "6b9ce9c9e05c01d9c546b572c91a72d6ef1ac1375d2215b53ad4e95538cfc552"
+    },
+    {
+      "file": "JoistDetailer.Workspace.dll",
+      "sha256": "b152ad68165476c83174a344adb44b9bd3c3ffe9d4145f03138541ff36e2a41e"
+    },
+    {
+      "file": "JoistDetailer.Export.dll",
+      "sha256": "62e1f1ec09b9e9254b64d0b410d4d977e921f797adc2a9e553bc069aaf773a8d"
+    },
+    {
+      "file": "ACadSharp.dll",
+      "sha256": "261c9a09a1c52f810351c65d94d811c6f8e9a1518c6e094d8ef18b2d8c933704"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "file": "deck-zones/deck-zones.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "deck-zones/deck-zones.xlsx",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:K10",
+      "preview": "deck-zone-sheets-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

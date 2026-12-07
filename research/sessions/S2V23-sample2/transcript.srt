@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:29,839
+So if I click F, type extension, and you can see, for column, these are my typical and, typical details for column section, and these set to remain same, okay, so, okay, for LS series, the minimum clear will be, the value of C, minimum clear will be 6 inches, and for case series, in case of, the joist dressing and the fist of the column on an angle, the minimum clear will be 4 inches, typically, and the shoehole location,
+
+2
+00:00:30,000 --> 00:00:39,500
+from the center from the sure location of the face of the column will be 2 1 by 2 inches and 3 1 by 2 inches in case of LH and 2 1 by 2 inches in case of K series.
+
+3
+00:00:39,500 --> 00:00:48,000
+So I don't want this typical type. So one important thing this will remain always always remain same.
+
+4
+00:00:48,000 --> 00:00:59,500
+The bottom code extension from the face of column will be always one face 1 by 2 inches and I will click apply or close and if I click this I will select.
+
+5
+00:00:59,500 --> 00:01:09,000
+now you can see section 2 is appearing here and section 1 do not appear here because I cannot assign the right side of the column a beam section
+
+6
+00:01:09,000 --> 00:01:14,000
+because it is connected to a column so it will only show me a column section I will select ok
+
+7
+00:01:14,000 --> 00:01:20,000
+so you can see this the extension is automatically changed to 1 by 2 inches from minus 1 by 2 inches
+
+8
+00:01:20,000 --> 00:01:30,620
+by 3 inches from center line of beam or column to the face of the column and 1 by 2 inches
+
+9
+00:01:30,620 --> 00:01:38,420
+again we will cut it 1 by 2 inches and totally making it minus 3 1 by 2 inches ok so the
+
+10
+00:01:38,420 --> 00:01:43,480
+overall length will be 34 feet 8 inches center to center 2 inches were extended at the right
+
+11
+00:01:43,480 --> 00:01:50,480
+making it 34 feet 10 inches minus 3 1 by 2 inches means that we are subtracting 34 feet
+
+12
+00:01:50,480 --> 00:01:57,359
+minus 3 1 by 2 inches from 34 feet 10 inches making it 34 feet 6 1 by 2 inches so this
+
+13
+00:01:57,359 --> 00:02:04,200
+is the column section I have assigned the depth remain the same 24 feet and the series
+
+14
+00:02:04,200 --> 00:02:11,960
+and this is again the position of the joist and I press ok ok so now if I go to editable
+
+15
+00:02:11,960 --> 00:02:18,960
+and in my library you can see that my billy-on material is being prepared at the back end
+
+16
+00:02:18,960 --> 00:02:25,960
+ok so this was my column column column column joist ok the joist in column 24k10 it has
+
+17
+00:02:25,960 --> 00:02:29,960
+given him it given it an extension of 2 inches on left side minus 3 1 by 2 inches on right
+
+18
+00:02:29,960 --> 00:02:39,960
+side the type was F in my section so the type is F and CR and CL will be as per my
+
+19
+00:02:39,960 --> 00:02:47,879
+uh dissection and the shoe hole padding depth you can do so we are done with this
+
+20
+00:02:47,879 --> 00:02:55,800
+and you can see this the bottom chord uh bcx r value now three inches from this value is from
+
+21
+00:02:55,800 --> 00:03:01,159
+the center line of the column basically okay three inches from the half of the column width
+
+22
+00:03:01,159 --> 00:03:06,360
+minus one one by two inches making it four one by two inches okay so this will make the bottom
+
+23
+00:03:06,360 --> 00:03:14,600
+code bcx r value at 41 by 12 as this bottom code extension will be at right side because
+
+24
+00:03:14,600 --> 00:03:22,440
+we have right side connection with column column so it will be displayed here in bcx r so i don't
+
+25
+00:03:22,440 --> 00:03:31,160
+want bcxl as they will not need okay so refresh close this is how it assign the section to this
+
+26
+00:03:31,159 --> 00:03:39,879
+column okay so now if i move next to these two joys okay again i will assign them to section 1
+
+27
+00:03:39,879 --> 00:03:46,199
+as per my structure points i will assign section 1 to the right side okay for the left side i will
+
+28
+00:03:46,199 --> 00:03:52,840
+move down i will see what section is 1 as 5.0 in the side so i will go to 1 as 5.0 i will see
+
+29
+00:03:52,840 --> 00:03:58,759
+what the section details say the section details says that the joys are seen at the top of the beam
+
+30
+00:03:58,759 --> 00:04:04,759
+I will click this update twice where left and just click the update update update
+
+31
+00:04:04,759 --> 00:04:14,759
+so it has assigned data section 1 now okay so now if I move to this device same I can assign it 1
+
+32
+00:04:14,759 --> 00:04:27,759
+1 okay okay okay these two drives same condition exists I can assign them in one go but
+
+33
+00:04:27,759 --> 00:04:31,759
+for your understanding i am assigning them 1 by 1
+
+34
+00:04:31,759 --> 00:04:39,759
+ok so for you can see that the section here is 1 over s 5.2
+
+35
+00:04:39,759 --> 00:04:43,759
+1 over s 5.2 i will go to this section 1 over s 5.2
+
+36
+00:04:43,759 --> 00:04:47,759
+the same condition exist here the device has had the beam
+
+37
+00:04:47,759 --> 00:04:51,759
+and i have extended it 2 inches ok so
+
+38
+00:04:51,759 --> 00:04:55,759
+this beam was w18 pro 16
+
+39
+00:04:55,759 --> 00:04:58,259
+on which my choice was recent.

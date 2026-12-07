@@ -1,0 +1,20 @@
+{"kind":"sheet","id":"ws/ycmi87","name":"Joist BOM Print","index":0,"range":"A1:W9","address":"A1:W9"}
+{"kind":"sheet","id":"ws/0hqg02","name":"Joist BOM","index":1,"range":"A1:J6","address":"A1:J6"}
+{"kind":"sheet","id":"ws/qbhan9","name":"Note Library","index":2,"range":"A1:E1","address":"A1:E1"}
+{"kind":"sheet","id":"ws/b9mdgj","name":"End Detail Library","index":3,"range":"A1:L13","address":"A1:L13"}
+{"kind":"sheet","id":"ws/pfktid","name":"Support Schedule","index":4,"range":"A1:Q11","address":"A1:Q11"}
+{"kind":"sheet","id":"ws/lt6feu","name":"Reference Checks","index":5,"range":"A1:L5","address":"A1:L5"}
+{"kind":"sheet","id":"ws/aauz4n","name":"Issue History","index":6,"range":"A1:L2","address":"A1:L2"}
+{"kind":"sheet","id":"ws/pzlp0d","name":"Bridging Schedule","index":7,"range":"A1:V2","address":"A1:V2"}
+{"kind":"sheet","id":"ws/3jidsn","name":"Drawing Annotations","index":8,"range":"A1:K4","address":"A1:K4"}
+{"kind":"sheet","id":"ws/rrfgk8","name":"Member Details","index":9,"range":"A1:T5","address":"A1:T5"}
+{"kind":"sheet","id":"ws/00bdzg","name":"Girder BOM","index":10,"range":"A1:V4","address":"A1:V4"}
+{"kind":"sheet","id":"ws/vlawe4","name":"Girder Panels","index":11,"range":"A1:I4","address":"A1:I4"}
+{"kind":"sheet","id":"ws/j1wf7u","name":"Detail References","index":12,"range":"A1:R3","address":"A1:R3"}
+{"kind":"sheet","id":"ws/lfzmlr","name":"Smart Sections","index":13,"range":"A1:T22","address":"A1:T22"}
+{"kind":"sheet","id":"ws/f7xq5g","name":"Smart Section Assignments","index":14,"range":"A1:N8","address":"A1:N8"}
+{"kind":"sheet","id":"ws/8mt1g1","name":"Section Parameters","index":15,"range":"A1:J7","address":"A1:J7"}
+{"kind":"sheet","id":"ws/qxl2gp","name":"Girder Section Assignments","index":16,"range":"A1:P6","address":"A1:P6"}
+{"kind":"sheet","id":"ws/cb0zft","name":"Section Rules","index":17,"range":"A1:F3","address":"A1:F3"}
+{"kind":"sheet","id":"ws/mp768l","name":"Beam Details","index":18,"range":"A1:L3","address":"A1:L3"}
+{"kind":"sheet","id":"ws/6volwc","name":"Designation Audit","index":19,"range":"A1:Q13","address":"A1:Q13"}

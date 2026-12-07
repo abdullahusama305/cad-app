@@ -1,0 +1,74 @@
+AutoCad2013-ReferencesOnly-dwg-check passed
+AutoCad2018-ReferencesOnly-dwg-check passed
+AutoCad2013-dwg-check passed
+AutoCad2018-dwg-check passed
+angular-offset-dwg-check passed
+arbitrary-assembly-dwg-check passed
+beam-continuations-dwg-check passed
+axis-levels-dwg-check passed
+baseline-v27-drafting-dwg-check passed
+beam-symbols-dwg-check passed
+beam-workflows-dwg-check passed
+bridging-dwg-check passed
+baseline-v27-dwg-check passed
+bridging-materials-dwg-check passed
+bridging-orientations-dwg-check passed
+circular-arcs-dwg-check passed
+bridging-reference-dwg-check passed
+conditions-dwg-check passed
+continuous-leader-dwg-check passed
+connected-workflows-dwg-check passed
+curved-supports-dwg-check passed
+customer-replay-dwg-check passed
+deck-drafting-dwg-check passed
+deck-zones-dwg-check passed
+deck-schedules-dwg-check passed
+dimension-preferences-dwg-check passed
+draft-shapes-dwg-check passed
+drafting-extensions-dwg-check passed
+drawn-length-dwg-check passed
+file-workflows-dwg-check passed
+extended-reference-dwg-check passed
+edge-girder-dwg-check passed
+manual-deck-labels-dwg-check passed
+linked-dimensions-dwg-check passed
+personalized-offset-dwg-check passed
+phase1-dwg-check passed
+support-elevations-dwg-check passed
+smart-sections-dwg-check passed
+split-beam-dwg-check passed
+video-detailing-dwg-check passed
+text-bars-dwg-check passed
+tie-joists-dwg-check passed
+video-drafting-dwg-check passed
+customer-replay-Package-dwg-check passed
+text-bar-check passed
+page-check passed
+smart-section-check passed
+bridging-check passed
+condition-attachment-check passed
+transfer-check passed
+edge-girder-check passed
+beam-workflow-check passed
+connected-workflow-check passed
+bridging-orientation-check passed
+beam-symbol-check passed
+phase1-check passed
+customer-replay-check passed
+bridging-reference-check passed
+deck-zone-check passed
+extended-reference-check passed
+v40-video-features-check passed
+beam-workbook-render passed
+workbook-render passed
+bridging-reference-render passed
+connected-workbook-render passed
+v39-workbook-render passed
+v40-workbook-render FAILED
+Traceback (most recent call last):
+  File "/Users/abdullahusama/Desktop/cad-app/outputs/v40-verification/verify-outputs.py", line 82, in <module>
+    batch([(log,[NODE,str(OUT/(script+'.mjs'))]) for script,log in RENDERS],2)
+  File "/Users/abdullahusama/Desktop/cad-app/outputs/v40-verification/verify-outputs.py", line 31, in batch
+    assert all(r['returncode']==0 for r in results), [r for r in results if r['returncode']]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [{'name': 'v40-workbook-render', 'returncode': -15, 'log': 'outputs/v40-verification/v40-workbook-render.log'}]

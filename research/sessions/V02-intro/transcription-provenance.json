@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f432fca7edb6bc339b22953a77f7dea256cd50c275f35d94f16e88087ddbd0c3",
+  "model": "/Users/abdullahusama/Desktop/cad-app/models/whisper-large-v3-mlx",
+  "word_timestamps": false,
+  "status": "machine transcript; not fully verified against source audio"
+}

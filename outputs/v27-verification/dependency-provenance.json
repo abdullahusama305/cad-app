@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "upstream_cs_files": 829,
+  "modified_files": [
+    "ACadSharp/Entities/AttributeEntity.cs",
+    "ACadSharp/IO/DWG/DwgStreamReaders/DwgObjectReader.cs",
+    "ACadSharp/IO/DWG/DwgStreamWriters/DwgObjectWriter.Entities.cs"
+  ],
+  "patch_sha256": "56f53b3fbe4646e64ce8757ebb019f599fa94865013cddfe470fdd25d371212a"
+}

@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Joist Detailer reference catalog schemas 1 and 2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "SchemaVersion",
+    "Id",
+    "Edition",
+    "Source",
+    "ReviewedBy",
+    "ReviewedOn",
+    "Rows",
+    "Shapes"
+  ],
+  "properties": {
+    "SchemaVersion": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "Id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Edition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ReviewedBy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ReviewedOn": {
+      "type": "string",
+      "format": "date"
+    },
+    "Rows": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/loadRow"
+      }
+    },
+    "Shapes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/shape"
+      }
+    },
+    "DemonstrationOnly": {
+      "type": "boolean",
+      "default": false
+    },
+    "Calculation": {
+      "enum": [
+        0,
+        1
+      ],
+      "default": 0,
+      "description": "0 = legacy exact recorded row; 1 = SJI 2020 ASD K/LH published-span screening, schema 2 only"
+    },
+    "SourceSha256": {
+      "type": "string",
+      "pattern": "^[A-Fa-f0-9]{64}$"
+    },
+    "RulesReference": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "length": {
+      "type": "object",
+      "required": [
+        "Inches"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "Inches": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "loadRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Designation",
+        "Series",
+        "Span",
+        "SpanBasis",
+        "TotalCapacityPlf",
+        "LiveCapacityPlf",
+        "SourcePage",
+        "SelectionOrder"
+      ],
+      "properties": {
+        "Designation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Series": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Span": {
+          "$ref": "#/$defs/length"
+        },
+        "SpanBasis": {
+          "type": "integer",
+          "enum": [
+            0,
+            1,
+            2
+          ],
+          "description": "Legacy: 1=GridCenterToCenter, 2=InsideWallFaces. SJI profile: 0=published span, explicitly mapped with per-member TableInputs."
+        },
+        "TotalCapacityPlf": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "LiveCapacityPlf": {
+          "type": "number",
+          "minimum": 0
+        },
+        "SourcePage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "SelectionOrder": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ApproximateWeightPlf": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "NominalDepth": {
+          "$ref": "#/$defs/length"
+        }
+      }
+    },
+    "shape": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "Designation",
+        "Depth",
+        "Width",
+        "SourcePage"
+      ],
+      "properties": {
+        "Designation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "Depth": {
+          "$ref": "#/$defs/length"
+        },
+        "Width": {
+          "$ref": "#/$defs/length"
+        },
+        "SourcePage": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "description": "At least one row or shape is required. The app also rejects duplicate designation/span/basis rows, duplicate shapes, invalid dates and live capacities greater than total capacities. This schema contains no engineering values.",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "Calculation": {
+            "const": 1
+          }
+        },
+        "required": [
+          "Calculation"
+        ]
+      },
+      "then": {
+        "properties": {
+          "SchemaVersion": {
+            "const": 2
+          },
+          "Rows": {
+            "items": {
+              "required": [
+                "ApproximateWeightPlf",
+                "NominalDepth"
+              ],
+              "properties": {
+                "SpanBasis": {
+                  "const": 0
+                },
+                "Series": {
+                  "enum": [
+                    "K",
+                    "LH"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "required": [
+          "SourceSha256",
+          "RulesReference"
+        ]
+      },
+      "else": {
+        "properties": {
+          "Rows": {
+            "items": {
+              "properties": {
+                "SpanBasis": {
+                  "enum": [
+                    1,
+                    2
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

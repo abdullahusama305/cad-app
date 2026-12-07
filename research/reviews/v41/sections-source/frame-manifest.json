@@ -1,0 +1,82 @@
+[
+  {
+    "file": "research/reviews/v31/frames/S2V19-0145.png",
+    "sha256": "0affc27535d7ae17950f83030f66ebfe7fe3f400a02841cf47a287e311762381",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V19-0159.png",
+    "sha256": "4ec969aeaba6c296808a940b25e5bb4a3d2c86c3fbcda67a70edc23101d9dba2",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V22-0405.png",
+    "sha256": "93a2d884f3cb1ced31d2b020a59dcd0bd9c6e7ecb8702626181b90491c0f6f2c",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V22-0408.png",
+    "sha256": "6a89d0aa4dd646b8c275fe94be1cb8399888bc1ee07f3b39a7f68367b3550f41",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V22-0411.png",
+    "sha256": "1498c1e40e1d709be61c57987afaa37074e1b04becbdef3806122671029daa83",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V22-0413.png",
+    "sha256": "bab44258e1d537938840b3f553ffc707f47036fec7fc5f5cad506bf052898f3f",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V22-0417.png",
+    "sha256": "110fe7fe5773fe007634cb623b271f04c682f7e1c54f4ad4d18dc71e8bcef3cb",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.1.png",
+    "sha256": "eea5a4f4bbe122168eedc981e625019bb523baa7883b03672d472f375585f522",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V19-0158.png",
+    "sha256": "10ea0b11c52e96cdeb3fe47f8f189d02b98b47680ff542923bc2e160c291fe79",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.17.png",
+    "sha256": "156abb018557e096d25b4e4146b1bbfd46c849d95938469e41cff1bcd619e628",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.20.png",
+    "sha256": "1f663859a7fa7add41189abec15eadd38aec3aafaea1b2f6e665643b3380555a",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.40.png",
+    "sha256": "01e86290eb8ec7b2871a49e799f6eb42a938a82bd7a44be431332331ca894007",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.45.png",
+    "sha256": "28af4627f3ab8e1fb31f46e77d3401f7ab294460639e7cc454d10f235b33df71",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v33/frames/S2V19-113.5.png",
+    "sha256": "0b596449cbce7399f47d42430dd5c3dfb680ef63028c7fdc90316b5c47765a5d",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v32/frames/S2V19-0154.png",
+    "sha256": "e6b372cb2413aa96e85bf7c37ad60c3eaa65ccddfdd287ef154f7b20736eea11",
+    "review": "V41 full-resolution visual inspection"
+  },
+  {
+    "file": "research/reviews/v31/frames/S2V19-0155.png",
+    "sha256": "2caa9d674dcfc395ad7d77792d6634ee94ccfd113ed9743eb4b0e86b96159039",
+    "review": "V41 full-resolution visual inspection"
+  }
+]

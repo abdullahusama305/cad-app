@@ -1,0 +1,45 @@
+{
+  "version": "V29",
+  "date": "2026-10-28",
+  "frames": [
+    {
+      "file": "frames/S2V12-0212.png",
+      "tag": "S2V12-sample2",
+      "time": "2:12",
+      "sha256": "9ce53099f0b8f905b6a6e182fdf58738955e3604d1c77372c2d1b303b4722f43",
+      "observation": "Text Editor groups and controls",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_12.mp4",
+      "source_sha256": "0a97a65812b9ddd2a5b2f4e86194208f8eb921740390ed11c35ddb0d06dc3762"
+    },
+    {
+      "file": "frames/S2V12-0225.png",
+      "tag": "S2V12-sample2",
+      "time": "2:25",
+      "sha256": "d88ec593d23ef1b03c418a6805cdf7e3ed8fbbd5575bcc124f1353a256c3c073",
+      "observation": "Rotated LOW text beside beam",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_12.mp4",
+      "source_sha256": "0a97a65812b9ddd2a5b2f4e86194208f8eb921740390ed11c35ddb0d06dc3762"
+    },
+    {
+      "file": "frames/S2V17-0042.png",
+      "tag": "S2V17-sample2",
+      "time": "0:42",
+      "sha256": "819eb807eff60f70396c8124e0a5a52ed6a4574d4826b394d475afa5f2a4f6a3",
+      "observation": "Separate contiguous designation bars with outward filled arrows",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468"
+    },
+    {
+      "file": "frames/S2V17-0110.png",
+      "tag": "S2V17-sample2",
+      "time": "1:10",
+      "sha256": "7fe9dc22ff789560ce47409f9b16d3053362706192a151da8ae4ef7f0228f29c",
+      "observation": "Vertical bar text and Depth or Designation tool tip",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468"
+    }
+  ],
+  "additional_extracted_frames": "Context frames retained; not all claimed visually inspected.",
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

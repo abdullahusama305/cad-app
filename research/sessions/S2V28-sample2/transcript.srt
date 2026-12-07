@@ -1,0 +1,115 @@
+1
+00:00:00,000 --> 00:00:29,980
+Hello, so I am done with my drawings, okay, so this is my final output of my drawings, but there are few things, and that I will, I will, when I will assign them notes, then I will do the piece marking of these joists also, so for now, I am transferring my deck, my, this job, I have done the deck, but for now we want only joists, so I will let you know how we transfer it to,
+
+2
+00:00:30,000 --> 00:00:37,119
+the calendar now okay so this is a general information box when i open this i will
+
+3
+00:00:37,759 --> 00:00:46,399
+enter the name of my project which is jpm.39095 okay and
+
+4
+00:00:46,399 --> 00:00:58,500
+and the customer name is
+
+5
+00:00:58,500 --> 00:01:08,200
+okay and the architect and the number in this box i will write the name of the architect
+
+6
+00:01:08,200 --> 00:01:19,200
+For example, it's Honda and in this box I will write this for contact.
+
+7
+00:01:19,200 --> 00:01:23,200
+Okay, so plus the one dash dash dash.
+
+8
+00:01:23,200 --> 00:01:26,200
+And here is the name of the detailers.
+
+9
+00:01:26,200 --> 00:01:33,200
+His pseudonym Mac and the checker is PRM, Brian Williams.
+
+10
+00:01:33,200 --> 00:01:52,200
+and project starting date, so I started this project on Tuesday and the checking date is 24 and the date sent for approval will be also 24. So I have set these dates. What is the fabrication prompt?
+
+11
+00:01:52,200 --> 00:01:58,200
+add these states and our software also
+
+12
+00:01:58,200 --> 00:02:03,200
+accuracy of length will remain to 1 by 8 inches and grade will remain to 550 ksi
+
+13
+00:02:03,200 --> 00:02:10,199
+and detailing method will be US mark to display will be erection and load
+
+14
+00:02:10,199 --> 00:02:16,199
+the loading will be as per ASD so now I click OK
+
+15
+00:02:16,199 --> 00:02:21,199
+and you can see that how many additional number of pages you want to transfer to CAD
+
+16
+00:02:21,199 --> 00:02:31,159
+to CAD I want 5 ok file now I will come to CAD transfer and then plan in this I will write
+
+17
+00:02:31,159 --> 00:02:38,299
+the output name of my Joyce drawings ok for example I am assigning it as CPM and where
+
+18
+00:02:38,299 --> 00:02:48,620
+you want to place this place that drawings I have assigned the directory here ok I want
+
+19
+00:02:48,620 --> 00:02:55,099
+to transfer with layers ok when I uncheck this it will be delivered as white and black
+
+20
+00:02:55,099 --> 00:03:04,219
+only in white and black ok but I want in layers and the base size is set to 24 x 36 and I
+
+21
+00:03:04,219 --> 00:03:12,860
+have assigned it deck plan page and the deck plan page is basically a type the cover page
+
+22
+00:03:12,860 --> 00:03:19,860
+so this is my tag
+
+23
+00:03:34,860 --> 00:03:40,860
+tag plan, ok, so these are the sheet numbers, these are not important for right, for now
+
+24
+00:03:40,860 --> 00:03:46,860
+for now, ok, now see I will select these number of shields 1,2,3,4,5 are additional,
+
+25
+00:03:46,860 --> 00:03:58,860
+1 is for tech and 2 are for the joys as I assign 2 divisions to this project, ok, now I will
+
+26
+00:03:58,860 --> 00:04:09,860
+click the transfer, so as I have clicked the transfer button now, you will see, this is
+
+27
+00:04:09,860 --> 00:04:18,819
+see this is taking time but it must not take this much of time but you will see that this CAD file
+
+28
+00:04:18,819 --> 00:04:26,740
+this drawing will be transferred into an AutoCAD file and the AutoCAD file will appear in my
+
+29
+00:04:26,740 --> 00:04:32,579
+assign directory okay this directory

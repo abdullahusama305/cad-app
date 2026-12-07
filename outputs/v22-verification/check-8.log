@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "members": 18,
+  "workbook_sheets": 11,
+  "interpolated": 3,
+  "self_weight_added": 15,
+  "stricter_deflection": 3,
+  "designations": {
+    "24K5": 12,
+    "24K6": 3,
+    "24K8": 3
+  },
+  "source_rows": 6158,
+  "csv_sha256": "7f92cba732633dc2ab7ba27f541fe02f29cdb11a9839865436ffaef3617685a0",
+  "project_sha256": "b6258d21ecc3506dab4fe4c9be4e99eeea8c527edf4b41a3c6b18ecacb1952a8",
+  "workbook_sha256": "59aa90b32e3434dfad758c0c3d881cadac3222c322f063e1e836eb281a86ba65",
+  "dwg_sha256": "5f504ae2b351defce81a42d573b7392e412bd4b055d94344db0a978876ded3ae",
+  "checks": [
+    "decimal load/deflection interpolation",
+    "self-weight treatment",
+    "lowest-weight 24K candidate within specified limits",
+    "standard seat values",
+    "workbook numeric values and source hash",
+    "independent DWG member count"
+  ]
+}

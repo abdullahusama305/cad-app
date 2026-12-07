@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "version": "0.39.0",
+  "regression": {
+    "passed": 986,
+    "failed": 0
+  },
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "independent_native_dwgs": 48,
+  "independent_workbooks": 15,
+  "focused_checks": {
+    "page": "passed",
+    "transfer": "passed",
+    "text-bar": "passed",
+    "bridging": "passed",
+    "smart-section": "passed",
+    "condition-attachment": "passed",
+    "edge-girder": "passed",
+    "phase1": "passed",
+    "beam-workflow": "passed",
+    "connected-workflow": "passed",
+    "bridging-reference": "passed",
+    "bridging-orientation": "passed",
+    "beam-symbol": "passed",
+    "extended-reference": "passed",
+    "customer-replay": "passed",
+    "sustained-workflow": "passed"
+  },
+  "render_checks": "5 scripts passed; regenerated Charlotte car-wash and full91 BOM print previews plus bridging orientation schedule visually inspected",
+  "windows_execution": "not available; not run",
+  "autocad_execution": "not available; not run",
+  "phase1_scope": "Software scope implemented; external Windows, AutoCAD, team/engineering and exact visual acceptance remain unverified."
+}

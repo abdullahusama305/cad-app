@@ -1,0 +1,4 @@
+PASS video-grid-48-AutoCad2013.dwg: 55 model entities, 0 joists, 8 dimensions; SUCCESS 0x0
+PASS video-grid-48-AutoCad2018.dwg: 55 model entities, 0 joists, 8 dimensions; SUCCESS 0x0
+PASS video-grid-96-AutoCad2013.dwg: 55 model entities, 0 joists, 8 dimensions; SUCCESS 0x0
+PASS video-grid-96-AutoCad2018.dwg: 55 model entities, 0 joists, 8 dimensions; SUCCESS 0x0

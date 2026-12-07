@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:28,000
+So, as you know, that I was in Smart Section Library Options, as you know, as you know, I have filled this information for my section, okay, so for, the beam with flange in less than 5 inches, it will, we will use the value of 1, 1 by 2 inches, these are editable, I can edit this, as per my,
+
+2
+00:00:28,000 --> 00:00:44,320
+requirements and if I close this now see I want to assign this choice my section 1 at
+
+3
+00:00:44,320 --> 00:00:56,240
+its left side because the condition is the choice is dressing at the the choice is dressing
+
+4
+00:00:56,240 --> 00:01:04,939
+at the beam so when i will double click this choice i will select section 1 and ok so it
+
+5
+00:01:04,939 --> 00:01:11,240
+will automatically pick those values but i will do this again upload choice but it will
+
+6
+00:01:11,239 --> 00:01:13,239
+Reset ok
+
+7
+00:01:13,239 --> 00:01:15,239
+Reset ok

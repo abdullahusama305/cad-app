@@ -1,0 +1,20 @@
+{
+  "version": "0.12.0",
+  "architecture": "PE AMD64",
+  "regressions_passed": 188,
+  "regressions_failed": 0,
+  "release_build": "passed, zero warnings/errors",
+  "publish": "passed",
+  "zip_crc": "passed",
+  "packaged_hashes": "passed",
+  "independent_dwg_reads": "5 SUCCESS 0x0; see diagnostic warnings",
+  "independent_excel_read": "9 sheets and 18-member reconciliation passed",
+  "windows_ui_execution": "pending",
+  "autocad_acceptance": "pending",
+  "archive": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Windows-CAD-v12.zip",
+  "archive_bytes": 59761226,
+  "archive_sha256": "519c336c6184c844e62d89fbf0f795068155ca224aaaf2bcfb97cc48820d2012",
+  "exe_sha256": "38a0822a7fca4ba8a55c2c7f3074cc77748671f7b36215364b9fc0c90436e443",
+  "dwg_sample_zip": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-DWG-Samples-v12.zip",
+  "dwg_sample_zip_sha256": "240a068255037b10d30f492f75247de97323c10ba69d610658e5524c7186e129"
+}

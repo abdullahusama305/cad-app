@@ -1,0 +1,18 @@
+# V42 feedback closure audit
+
+Read-only integration audit against `/Users/abdullahusama/.codex/attachments/23f46a64-2a99-4e68-8592-76ebfc027745/Pasted text.txt`. Code paths below are implementation evidence, not a claim that Windows interactive acceptance has run. The parent release ledger owns final test counts and packaging status.
+
+| Feedback cluster | Implementation / evidence | Residual distinction |
+|---|---|---|
+| Clean toolbar; common actions nearby; command search | `MainWindow.xaml`, `MainWindow.CommandSearch.cs`, `CommandSearch.cs`; `interface-and-copy.md` | Logical modules respond to cleanup request; not pixel-identical source toolbar layout. |
+| Source joist-copy interaction; fast multiple copies; mark integrity | `ItemOffsetDialog`, `MemberOffsets`, `CommandAndCopySpecs` | Multiple parallel joists now share quantity/spacing/pick-side; original Item Offset's other conversion targets are separate tools/explicit parity limits. Equal fabrication pieces intentionally may share marks. |
+| Immediate selected properties; direct edit; Delete simplicity; context actions; move associations | Root `MainWindow.QuickEditing.cs`, `MainWindow.xaml.cs`, `DrawingDeletionImpact`; viewport context/selection work | Material dependency/group deletes still confirm; ordinary deletes do not use preview dialogs. These exceptions are requested data-loss protection. |
+| Smooth pan/zoom; nearby-object selection; smart crosshair; no decorative animation | Viewport agent `GridPreview.Performance.cs`, interaction/index/camera/selection modules; `viewport-and-selection.md` | Core math/cache checks are distinct from observed Windows frame-time and DPI results. |
+| 300–500+ members and complete real workflow | `WorkflowPerformanceSpecs`, `workflow-and-performance.md` | Parent/other agent records actual timings and workflow output. Do not claim measured Windows responsiveness from a Mac core benchmark. |
+| Multi-edit designation/spacing/bridging; real-time redraw; no restart | Existing batch/run/linked bridging plus Refresh and selection integration | Unsupported engineering table/rule cases remain explicit; refreshing presentation does not approve an unknown rule. |
+| Escape/cancel; standard keys | `ShowJoistRun` now returns to selection on Cancel; offset preview is transient; root keys + viewport cancel routes | Escape now cancels every pending command without committing. Enter completes leader paths and curved-wall point sequences; this is the new explicit interaction policy rather than the source's earlier Escape-to-finish behavior. |
+| Autosave/recovery; quick save/open | Root background-save queue, recovery storage and `QuickEditingAndPersistenceSpecs`; other agent benchmark | Pending-save identity must remain tied to the saved snapshot, including edits made during an in-flight save. |
+| Duplicate objects | Existing transform/offset overlap checks; new duplicate audit path coordinated by root | Intentional same fabrication marks are not duplicate member IDs; no blanket unique-mark-per-instance rule. |
+| PDF drafting standards | `pdf-drafting-review.md`, source manifests, 23 page renders and targeted typography regression | Project samples establish visual conventions, not every engineering rule or universal CTB. |
+
+No additional concrete blocker was identified in the owned copy/search paths during this audit. The source's unused Item Offset conversion combinations, external Windows/AutoCAD acceptance, project-specific template/detail content and unsupported engineering rules must stay named boundaries rather than being covered by a “100% identical/approved” claim.

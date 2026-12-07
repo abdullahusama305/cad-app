@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:29,980
+So basically I am done with my assigning the notes. I will go to the notes library. First I input my all notes here in these boxes. After that I selected my choice one by one and assign them the notes according to their conditions.
+
+2
+00:00:30,000 --> 00:00:39,179
+as i told you earlier this is all about assigning the nodes i will save this now for example i want
+
+3
+00:00:39,179 --> 00:00:47,280
+my piece marks to be shown at the right of this twice because the lower end is always the tag
+
+4
+00:00:47,280 --> 00:00:54,760
+end so i will select these twice i will change this left to right from left to right okay i
+
+5
+00:00:54,759 --> 00:01:01,759
+already changed it so piece mark will be at this position when I will do the piece marking
+
+6
+00:01:01,759 --> 00:01:09,759
+for this this is over the end ok so these are already the mark side is already left
+
+7
+00:01:09,759 --> 00:01:16,759
+and for these I want at right ok so this is assigned to right as I did it earlier so now
+
+8
+00:01:16,759 --> 00:01:23,759
+I will go to tools, Joyce cutter piece marker this is my piece marking tool please please
+
+9
+00:01:23,760 --> 00:01:35,520
+please see this carefully this is for Joyce this is for Gurdjieff and from which end do
+
+10
+00:01:35,520 --> 00:01:40,320
+you want to start of this building I want to start from this end okay so piece marking
+
+11
+00:01:40,320 --> 00:01:48,719
+will go like this and then above on upper side okay and orientation will be bottom top
+
+12
+00:01:48,719 --> 00:01:54,640
+and you can take this and uncheck this and keep 4 options
+
+13
+00:01:54,640 --> 00:01:57,900
+ok sometimes we want only piece marks for selected items
+
+14
+00:01:57,900 --> 00:02:01,219
+sometimes we want to replace the existing marks of the selected items
+
+15
+00:02:01,219 --> 00:02:05,219
+sometimes regroup with other items so keep these marks here
+
+16
+00:02:05,219 --> 00:02:09,479
+so i press ok now you will see that
+
+17
+00:02:09,479 --> 00:02:13,479
+my piece marking has been done
+
+18
+00:02:13,479 --> 00:02:17,439
+ok so it has assigned
+
+19
+00:02:17,439 --> 00:02:21,439
+same mark to the joists with the same nodes for example
+
+20
+00:02:21,439 --> 00:02:25,439
+same nodes and same properties update joists created
+
+21
+00:02:25,439 --> 00:02:29,439
+these both joists are similar so to similar joists
+
+22
+00:02:29,439 --> 00:02:33,439
+same piece mark is assigned now if I go to my
+
+23
+00:02:33,439 --> 00:02:37,439
+dimensioning tool you can see this
+
+24
+00:02:37,439 --> 00:02:41,439
+this tool joists mark from this tool
+
+25
+00:02:41,439 --> 00:02:45,439
+I can combine my similar joists ok so if I drag
+
+26
+00:02:45,439 --> 00:02:50,439
+from first twice to last twice you will see that the piece mark will combine similar to
+
+27
+00:02:50,439 --> 00:03:01,439
+the way we combine our designations ok so for this i will go here for this i will go
+
+28
+00:03:01,439 --> 00:03:07,439
+at this one ok so you now you can see that the piece marking has been done i will do
+
+29
+00:03:07,439 --> 00:03:26,439
+So I want some adjustments here so the drawing looks neat.
+
+30
+00:03:26,439 --> 00:03:49,439
+and let's keep it here.
+
+31
+00:03:49,439 --> 00:03:56,439
+So this is all about piece marking. So as I assign my column section that T is tie-wise.
+
+32
+00:03:56,439 --> 00:04:07,439
+So now you can see that before piece marking it is showing TJ. So now I will click F2,
+
+33
+00:04:07,439 --> 00:04:15,439
+Ctrl Shift and place somewhere so T looks aligned. So in order to avoid the overlapping
+
+34
+00:04:15,439 --> 00:04:25,839
+I will adjust some deadlines some text and this is I'm done with my piece marking so this is the
+
+35
+00:04:25,839 --> 00:04:32,879
+end result of the software now if I go to editable choice list this is my complete choice list this
+
+36
+00:04:32,879 --> 00:04:41,680
+is how it looks like now you can see the quantities has been changed as per the marks okay so for j1
+
+37
+00:04:41,680 --> 00:04:50,680
+I have 2 joys for J2 you can see for J1 I have 2 joys I have 3 joys for J2 mark and
+
+38
+00:04:50,680 --> 00:04:57,680
+see ok so this is how it has done the piece marking OSHA DT is only assigned to the tie
+
+39
+00:04:57,680 --> 00:04:59,680
+joys I want my bill of material in

@@ -1,0 +1,1319 @@
+{
+  "SchemaVersion": 11,
+  "ProjectName": "Slope skew study",
+  "Joists": [
+    {
+      "Id": "8c467ed3-7ab4-48b4-acef-71144f9f4d13",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 494.772675
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051138+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": 20
+          },
+          "LeftSeatRun": {
+            "Inches": 4
+          },
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.25,
+          "RightRatio": -0.25
+        },
+        "HorizontalOverallLength": {
+          "Inches": 503.772675
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 30
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 30
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "85FF8EF1A6D5A37AE0D0FC9F6C09ADD64D39F69ADCD84035D1943E3F23BBC09F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "544b9f05-fbe5-41bf-923a-b9176aca84f7",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 494.772675
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051141+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": 20
+          },
+          "LeftSeatRun": {
+            "Inches": 4
+          },
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.25,
+          "RightRatio": -0.25
+        },
+        "HorizontalOverallLength": {
+          "Inches": 503.772675
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 130
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 130
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "85FF8EF1A6D5A37AE0D0FC9F6C09ADD64D39F69ADCD84035D1943E3F23BBC09F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "9375cd85-5729-4c55-a97b-0b65fa9dd411",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 494.772675
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051143+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": 20
+          },
+          "LeftSeatRun": {
+            "Inches": 4
+          },
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.25,
+          "RightRatio": -0.25
+        },
+        "HorizontalOverallLength": {
+          "Inches": 503.772675
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 230
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 230
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "85FF8EF1A6D5A37AE0D0FC9F6C09ADD64D39F69ADCD84035D1943E3F23BBC09F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "ab40b97d-b9ce-4c05-ac3a-b8126511f424",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 494.772675
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051145+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": 20
+          },
+          "LeftSeatRun": {
+            "Inches": 4
+          },
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.25,
+          "RightRatio": -0.25
+        },
+        "HorizontalOverallLength": {
+          "Inches": 503.772675
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 330
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 330
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "85FF8EF1A6D5A37AE0D0FC9F6C09ADD64D39F69ADCD84035D1943E3F23BBC09F"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "6f0f3928-f150-494d-b1bc-d2a5ba499a35",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 502.891638
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051769+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -36
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.3125,
+          "RightRatio": -0.3125
+        },
+        "HorizontalOverallLength": {
+          "Inches": 511.891638
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 60
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 90
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J2",
+        "Signature": "E47E2BA611B2B25D6F69E47625B5FD201975A1F51848F9A0E2646EC2536DEAD2"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "a1700c77-aa7b-4b30-8e66-af2b8f9ba2fc",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J3",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 505.964426
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051771+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -36
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.333333333333,
+          "RightRatio": -0.333333333333
+        },
+        "HorizontalOverallLength": {
+          "Inches": 514.964426
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 160
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 200
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J3",
+        "Signature": "4EBFF08C60833C36CAF6EAA433A9B1316E3542FF0352D6A0A43EDFD1C8DA3F42"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "1e441ed1-a03e-4eb8-b65c-bd82b40e048e",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J4",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 509.215082
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051774+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -36
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.354166666667,
+          "RightRatio": -0.354166666667
+        },
+        "HorizontalOverallLength": {
+          "Inches": 518.215082
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 260
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 310
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J4",
+        "Signature": "803A0C0834DB7B36F3ADA2794D2E16C44CBCF75659A111B68497472546A166F6"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "4610c2b7-456e-4244-b7d7-df595622f780",
+      "PlanId": "Slope skew",
+      "SequenceId": "01",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "24K4",
+        "ReferenceLength": {
+          "Inches": 512.640225
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 3
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 6
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K4",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K4",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-10-26T15:58:37.051776+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -36
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": {
+            "Inches": 6
+          },
+          "LeftSeatWidth": {
+            "Inches": 6
+          },
+          "RightSeatWidth": {
+            "Inches": 8
+          }
+        },
+        "EndSkew": {
+          "LeftRatio": -0.375,
+          "RightRatio": -0.375
+        },
+        "HorizontalOverallLength": {
+          "Inches": 521.640225
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 360
+          }
+        },
+        "End": {
+          "SupportId": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 420
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J5",
+        "Signature": "7F32C2D440F01F6E3A3C2D339E97B0599EB9A829ED6D3484B952B0CC657D47BF"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "Plans": [],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "5c4f4410-3314-4e67-9a2f-08ce8169ddbf",
+      "PlanId": "Slope skew",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 600
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "W12",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "4790839b-fb2d-4948-b399-85ddbf41ebe1",
+      "PlanId": "Slope skew",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "01",
+      "Section": "W12",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A7C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D84FA3",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D84FA3",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#63B56E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#55C9D9",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#A7B0BA",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#F2D45C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#9AA6B2",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#E69A4B",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#E3B34E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Center",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#A7B0BA",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      }
+    ],
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "9279e777-0f6f-4ee1-bb1f-9b1c9213913d",
+      "Plan": "Slope skew",
+      "Kind": 18,
+      "Start": {
+        "X": {
+          "Inches": 900
+        },
+        "Y": {
+          "Inches": 400
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "8c467ed3-7ab4-48b4-acef-71144f9f4d13"
+      ],
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "be8c13b9-c792-4524-a695-b77ced0a9bf3",
+      "Plan": "Slope skew",
+      "Kind": 18,
+      "Start": {
+        "X": {
+          "Inches": 900
+        },
+        "Y": {
+          "Inches": -100
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "6f0f3928-f150-494d-b1bc-d2a5ba499a35"
+      ],
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "e0140be3-2f0f-44e6-9b44-70a48448ae59",
+      "Plan": "Slope skew",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 650
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "V20 SYNTHETIC SLOPE / SKEW STUDY - GEOMETRY ONLY",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<Window x:Class="JoistDetailer.Desktop.ReferenceSystemDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Reference system" Width="450" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+  <StackPanel Margin="24">
+    <TextBlock Text="Reference system" FontSize="24" FontWeight="SemiBold" />
+    <TextBlock Text="The origin controls displayed running coordinates. Existing axis geometry keeps its stored project coordinates when the origin changes."
+               Foreground="#526172" TextWrapping="Wrap" Margin="0,6,0,18" />
+    <TextBlock Text="Name" /><TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+    <TextBlock Text="Origin X" /><TextBox Text="{Binding OriginX, UpdateSourceTrigger=PropertyChanged}" />
+    <TextBlock Text="Origin Y" /><TextBox Text="{Binding OriginY, UpdateSourceTrigger=PropertyChanged}" />
+    <TextBlock x:Name="Error" Foreground="#A32929" TextWrapping="Wrap" Margin="0,2,0,12" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button Content="Cancel" IsCancel="True" />
+      <Button Content="Apply" IsDefault="True" Click="Apply" />
+    </StackPanel>
+  </StackPanel>
+</Window>

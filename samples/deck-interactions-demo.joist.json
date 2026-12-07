@@ -1,0 +1,901 @@
+{
+  "SchemaVersion": 25,
+  "ProjectName": "Deck canvas interactions \u2014 synthetic",
+  "Joists": [],
+  "ConstructionLines": [
+    {
+      "Id": "bd00e980-921a-46b8-bb22-5862590d9797",
+      "PlanId": "Deck",
+      "Name": "Bottom",
+      "Start": {
+        "X": {
+          "Inches": -20
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 260
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Visible": true
+    },
+    {
+      "Id": "6fb2e1cf-5aed-49f3-8bbc-4a1dd8d449b8",
+      "PlanId": "Deck",
+      "Name": "Right",
+      "Start": {
+        "X": {
+          "Inches": 240
+        },
+        "Y": {
+          "Inches": -20
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 240
+        },
+        "Y": {
+          "Inches": 140
+        }
+      },
+      "Visible": true
+    },
+    {
+      "Id": "bcc36db1-1cfc-46a3-ade5-3d71cbbdb180",
+      "PlanId": "Deck",
+      "Name": "Top",
+      "Start": {
+        "X": {
+          "Inches": 260
+        },
+        "Y": {
+          "Inches": 120
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": -20
+        },
+        "Y": {
+          "Inches": 120
+        }
+      },
+      "Visible": true
+    },
+    {
+      "Id": "160c81a5-aa3c-49c0-bb19-e949269eb3f8",
+      "PlanId": "Deck",
+      "Name": "Left",
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 140
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -20
+        }
+      },
+      "Visible": true
+    }
+  ],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "ed798509-e9a6-4243-9aa6-f909e7a97ceb",
+      "Name": "Deck",
+      "Title": "Deck interactions",
+      "SheetNumber": "D3",
+      "Revision": "",
+      "ReferenceSystemId": null,
+      "Elevation": null,
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DeckSchedule": {
+    "Pages": [
+      {
+        "Id": "9e611fc0-d262-4f18-a37a-187a349e58f9",
+        "Supplier": "Entered supplier",
+        "Product": "Entered deck type",
+        "Division": "01",
+        "Width": {
+          "Inches": 36
+        },
+        "Bundles": [
+          {
+            "Id": "a6b8e346-cc7d-47e6-ba2e-fe1f60df930a",
+            "BundleNumber": "1",
+            "Mark": "D1",
+            "Quantity": 3,
+            "Length": {
+              "Inches": 240
+            },
+            "SourceZoneId": "90461150-60b7-4481-87d4-ee221eea303a"
+          }
+        ],
+        "Accessories": [],
+        "WeightPsf": null,
+        "Ventilation": 0,
+        "DomesticMaterial": false,
+        "UnderwritersLaboratories": false,
+        "FactoryMutual": false,
+        "Notes": [],
+        "IsExtra": false,
+        "Revision": "",
+        "RevisionDate": null,
+        "Prefix": "",
+        "AreaSquareFeet": 180,
+        "Squares": 1.8,
+        "WeightPounds": null
+      },
+      {
+        "Id": "740d0639-814a-4de2-a80c-51e31d55f69a",
+        "Supplier": "Bundle supplier",
+        "Product": "Bundle deck type",
+        "Division": "02",
+        "Width": {
+          "Inches": 36
+        },
+        "Bundles": [
+          {
+            "Id": "92eb3f99-a7c4-42c1-98fc-8ea0a6e0321b",
+            "BundleNumber": "B2",
+            "Mark": "D1",
+            "Quantity": 2,
+            "Length": {
+              "Inches": 240
+            },
+            "SourceZoneId": "90461150-60b7-4481-87d4-ee221eea303a"
+          }
+        ],
+        "Accessories": [],
+        "WeightPsf": null,
+        "Ventilation": 0,
+        "DomesticMaterial": false,
+        "UnderwritersLaboratories": false,
+        "FactoryMutual": false,
+        "Notes": [],
+        "IsExtra": false,
+        "Revision": "",
+        "RevisionDate": null,
+        "Prefix": "",
+        "AreaSquareFeet": 120,
+        "Squares": 1.2,
+        "WeightPounds": null
+      }
+    ],
+    "Fasteners": {
+      "Screws10": 0,
+      "Screws12": 0,
+      "Washers": 0,
+      "SumpPans": 0
+    },
+    "LastShopOrder": false
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "90461150-60b7-4481-87d4-ee221eea303a",
+      "Plan": "Deck",
+      "Kind": 30,
+      "Start": {
+        "X": {
+          "Inches": 0.000000
+        },
+        "Y": {
+          "Inches": -12.0000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 240.000000
+        },
+        "Y": {
+          "Inches": -12.000
+        }
+      },
+      "Text": "Picked perimeter",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": {
+        "Boundary": [
+          {
+            "X": {
+              "Inches": 0.000
+            },
+            "Y": {
+              "Inches": 0.000
+            }
+          },
+          {
+            "X": {
+              "Inches": 240.000000
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          {
+            "X": {
+              "Inches": 240.000
+            },
+            "Y": {
+              "Inches": 120.000
+            }
+          },
+          {
+            "X": {
+              "Inches": 0.000000
+            },
+            "Y": {
+              "Inches": 120
+            }
+          }
+        ],
+        "SheetDirectionDegrees": 0,
+        "SheetWidth": {
+          "Inches": 36
+        },
+        "Preferences": {
+          "ZoneOffset": {
+            "Inches": 0
+          },
+          "OffsetStep": {
+            "Inches": 2
+          },
+          "Supplier": "Entered supplier",
+          "Product": "Entered deck type",
+          "Division": "01",
+          "SheetLengthRounding": {
+            "Inches": 1
+          },
+          "UseAtAbbreviation": false,
+          "Ventilation": 0,
+          "DomesticMaterial": false,
+          "UnderwritersLaboratories": false,
+          "FactoryMutual": false,
+          "EndLap": {
+            "Inches": 2
+          },
+          "SlopeRise": null,
+          "SlopeRun": null,
+          "SlopeOrientation": 0,
+          "SlopeFactor": 1
+        },
+        "StartingNode": 0,
+        "EdgeOffsets": [
+          {
+            "Inches": 12
+          },
+          {
+            "Inches": 0
+          },
+          {
+            "Inches": -6
+          },
+          {
+            "Inches": 0
+          }
+        ],
+        "ForcedEndStations": [],
+        "BundleAssignments": [
+          {
+            "BundleNumber": "B2",
+            "SheetKeys": [
+              "0:0",
+              "1:0"
+            ],
+            "Properties": {
+              "Supplier": "Bundle supplier",
+              "Product": "Bundle deck type",
+              "Division": "02",
+              "ShowGauge": true,
+              "Gauge": "22"
+            }
+          }
+        ],
+        "MaximumSheetLength": null,
+        "WeightPsf": null,
+        "MarkPrefix": "D",
+        "DefaultBundleNumber": "1",
+        "ShowGridLines": true,
+        "ShowLabels": true,
+        "ShowGauge": false,
+        "Gauge": "",
+        "BoundarySources": [
+          {
+            "ElementId": "bd00e980-921a-46b8-bb22-5862590d9797",
+            "SegmentIndex": 0
+          },
+          {
+            "ElementId": "6fb2e1cf-5aed-49f3-8bbc-4a1dd8d449b8",
+            "SegmentIndex": 0
+          },
+          {
+            "ElementId": "bcc36db1-1cfc-46a3-ade5-3d71cbbdb180",
+            "SegmentIndex": 0
+          },
+          {
+            "ElementId": "160c81a5-aa3c-49c0-bb19-e949269eb3f8",
+            "SegmentIndex": 0
+          }
+        ]
+      },
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DECK",
+      "IsBridging": false
+    },
+    {
+      "Id": "8098969f-3a98-455f-891b-2a2c3637c5b6",
+      "Plan": "Deck",
+      "Kind": 32,
+      "Start": {
+        "X": {
+          "Inches": 60.000000
+        },
+        "Y": {
+          "Inches": 0.00000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 60.000000
+        },
+        "Y": {
+          "Inches": 0.00000
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": {
+        "Length": {
+          "Inches": 4
+        },
+        "Right": false,
+        "UseEos": false,
+        "StationFraction": 0.25,
+        "ZoneEdge": {
+          "ZoneId": "90461150-60b7-4481-87d4-ee221eea303a",
+          "EdgeIndex": 0
+        }
+      },
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DECK",
+      "IsBridging": false
+    },
+    {
+      "Id": "980cba8d-e359-4d83-9e4a-8aacf0d7f1ec",
+      "Plan": "Deck",
+      "Kind": 32,
+      "Start": {
+        "X": {
+          "Inches": 240.000000
+        },
+        "Y": {
+          "Inches": 60.0000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 240.000000
+        },
+        "Y": {
+          "Inches": 60.0000
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": {
+        "Length": {
+          "Inches": 0
+        },
+        "Right": false,
+        "UseEos": false,
+        "StationFraction": 0.5,
+        "ZoneEdge": {
+          "ZoneId": "90461150-60b7-4481-87d4-ee221eea303a",
+          "EdgeIndex": 1
+        }
+      },
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DECK",
+      "IsBridging": false
+    },
+    {
+      "Id": "b9c7b6c3-4c3c-4e74-8be4-8abf2d75fcaa",
+      "Plan": "Deck",
+      "Kind": 32,
+      "Start": {
+        "X": {
+          "Inches": 60.000000
+        },
+        "Y": {
+          "Inches": 120.00000
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 60.000000
+        },
+        "Y": {
+          "Inches": 120.00000
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": {
+        "Length": {
+          "Inches": 6
+        },
+        "Right": false,
+        "UseEos": true,
+        "StationFraction": 0.75,
+        "ZoneEdge": {
+          "ZoneId": "90461150-60b7-4481-87d4-ee221eea303a",
+          "EdgeIndex": 2
+        }
+      },
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "DECK",
+      "IsBridging": false
+    }
+  ]
+}

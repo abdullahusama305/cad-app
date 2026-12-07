@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:04,500
+So these all are the breathing sizes.
+
+2
+00:00:04,500 --> 00:00:10,000
+And I've added them into my breathing material.
+
+3
+00:00:10,000 --> 00:00:15,000
+Okay.
+
+4
+00:00:15,000 --> 00:00:16,000
+Okay.
+
+5
+00:00:16,000 --> 00:00:19,000
+I'll move over now.
+
+6
+00:00:19,000 --> 00:00:23,000
+Okay.
+
+7
+00:00:23,000 --> 00:00:26,000
+Export smooth.
+
+8
+00:00:26,000 --> 00:00:28,000
+I don't need this.
+
+9
+00:00:28,000 --> 00:00:33,899
+The next is more killed.
+
+10
+00:00:58,000 --> 00:01:27,980
+I don't know.
+
+11
+00:01:28,000 --> 00:01:57,980
+Okay, this is selecting deck bar next.
+
+12
+00:01:58,000 --> 00:02:27,979
+I'm sorry.
+
+13
+00:02:28,000 --> 00:02:46,000
+I have covered all these options.
+
+14
+00:02:46,000 --> 00:02:51,000
+Now this is all about transferring the plans to the AutoCAD.
+
+15
+00:02:51,000 --> 00:03:11,000
+Okay, so make sure you are working in layers. As in first document, I have defined the colors of each element among columns in white colors and bridging in green and etc. Go and look into that document, the PDF beside you.
+
+16
+00:03:21,000 --> 00:03:50,979
+Thank you.
+
+17
+00:03:51,000 --> 00:04:19,000
+So this is add distance between headsets.
+
+18
+00:04:19,000 --> 00:04:26,000
+This is how our general box looks like when we fill each information.
+
+19
+00:04:26,000 --> 00:04:38,000
+Make sure these are imperial and the scale is set to 1 by 8 inches equals 1 feet in each case.
+
+20
+00:04:38,000 --> 00:04:45,000
+So this is very important video.
+
+21
+00:04:45,000 --> 00:04:48,000
+So, and the next video I will record this.
+
+22
+00:04:48,000 --> 00:04:50,000
+Let's end this here.

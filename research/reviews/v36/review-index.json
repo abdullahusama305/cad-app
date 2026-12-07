@@ -1,0 +1,37 @@
+{
+  "version": "V36",
+  "date": "2026-11-02",
+  "frames": [
+    {
+      "file": "frames/S2V17-0110.png",
+      "sha256": "7fe9dc22ff789560ce47409f9b16d3053362706192a151da8ae4ef7f0228f29c",
+      "citation": "S2V17-sample2@1:10",
+      "review": "visually inspected full frame",
+      "evidence": "observed",
+      "notes": "Depth or Designation toolbar; contiguous quantity/designation bars; numeric depth algorithm not demonstrated"
+    },
+    {
+      "file": "frames/S2V18-0101.png",
+      "sha256": "593ff81b0464aa477668fafd1fde26280baaa759e3163727851a84090d913cf6",
+      "citation": "S2V18-sample2@1:01",
+      "review": "visually inspected full frame",
+      "evidence": "observed",
+      "notes": "Nine X bridging types with code, model and attachment type"
+    },
+    {
+      "file": "frames/S2V30-0145.png",
+      "sha256": "bef9869bb117d06ea9668d54609c218c9dd4aff24531f18286be2c6ae766099a",
+      "citation": "S2V30-sample2@1:45",
+      "review": "visually inspected full frame",
+      "evidence": "observed",
+      "notes": "Use design marks checkbox is visible and unchecked; no mapping demonstrated"
+    }
+  ],
+  "stated": "S2V18-sample2@1:12: narrator says bridging type helps piece marking",
+  "inferred": [
+    "Explicit user-entered design labels with property and issue checks",
+    "Numeric nominal-depth grouping with unknowns separate",
+    "Opt-in linked bridging station/side/bay/category/plane/type/material/quantity included in identity",
+    "Linear beam-datum interpolation plus entered bearing offsets"
+  ]
+}

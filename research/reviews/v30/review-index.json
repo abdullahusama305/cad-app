@@ -1,0 +1,63 @@
+{
+  "version": "V30",
+  "date": "2026-10-29",
+  "frames": [
+    {
+      "file": "frames/S2V17-0250.png",
+      "tag": "S2V17-sample2",
+      "time": "2:50",
+      "sha256": "76c5dfaa2492bfbf59d8dcf58ef0cdd3699d02056a53216fdce35bc18074b5c9",
+      "observation": "Bridging Creation category list and control grouping",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468"
+    },
+    {
+      "file": "frames/S2V17-0333.png",
+      "tag": "S2V17-sample2",
+      "time": "3:33",
+      "sha256": "31564116d9d778ec67296d6c9961a32dcab08dcde46105d6a5456dfb37b6d2f8",
+      "observation": "Horizontal settings, long dashed green row and white H2 label",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468"
+    },
+    {
+      "file": "frames/S2V17-0422.png",
+      "tag": "S2V17-sample2",
+      "time": "4:22",
+      "sha256": "a4852b030105bf1d494227dfe5aefea5349e766b42a461934bb2c469d61a4802",
+      "observation": "Uplift Bottom subtype and visible material descriptions",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468"
+    },
+    {
+      "file": "frames/S2V18-0101.png",
+      "tag": "S2V18-sample2",
+      "time": "1:01",
+      "sha256": "593ff81b0464aa477668fafd1fde26280baaa759e3163727851a84090d913cf6",
+      "observation": "Select Bridging Type table: nine descriptive X codes",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+      "source_sha256": "c90abad57f193102ea4f6e2f277136b0966be3588fe1f111b7195b73228c336e"
+    },
+    {
+      "file": "frames/S2V18-0115.png",
+      "tag": "S2V18-sample2",
+      "time": "1:15",
+      "sha256": "ab3d04b15b207773c6f9284308616ffd0050f6de5114a5472c877d5fea2b4d69",
+      "observation": "X type 001, Regular subtype and orientation controls",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+      "source_sha256": "c90abad57f193102ea4f6e2f277136b0966be3588fe1f111b7195b73228c336e"
+    },
+    {
+      "file": "frames/S2V18-0122.png",
+      "tag": "S2V18-sample2",
+      "time": "1:22",
+      "sha256": "2d0fed0b792a04ed635a8e265a21f45f685759199c81682712d66f8427a2782b",
+      "observation": "X diagonals, horizontal long dashes, uplift dotted lines and white tags",
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+      "source_sha256": "c90abad57f193102ea4f6e2f277136b0966be3588fe1f111b7195b73228c336e"
+    }
+  ],
+  "additional_extracted_frames": "S2V17-0058.png retained as context; not claimed visually inspected.",
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

@@ -1,0 +1,183 @@
+1
+00:00:00,000 --> 00:00:29,980
+So, you can see that, this error, see, if I am, I want to place it here, at this point, but, this software is automatically picking the midpoint of this column, and I don't want, a beam, an, an incline page, so what I will do, I will, I will place a construction line here, okay, so in this case, now I will start, pick, okay, alright,
+
+2
+00:00:30,000 --> 00:00:37,679
+So, see I want it here but it is picking the upper point.
+
+3
+00:00:37,679 --> 00:00:44,219
+The solution for this is that I will double click the beam.
+
+4
+00:00:44,219 --> 00:00:46,920
+So this is the beam properties that you want.
+
+5
+00:00:46,920 --> 00:00:48,179
+Make sure we have all this.
+
+6
+00:00:48,179 --> 00:00:53,000
+So this is the left side of the beam and this is the right side of the beam.
+
+7
+00:00:53,000 --> 00:00:59,439
+So you can see that our x-axis, this is y-axis.
+
+8
+00:00:59,439 --> 00:01:18,640
+So we will pick 3 feet from here on y-axis and copy it here. So this side will move down now. Okay. So the left end point of this beam move 2 inches down now. Okay.
+
+9
+00:01:18,640 --> 00:01:26,400
+as we change its reference system as per our requirements so we have beam here now
+
+10
+00:01:26,400 --> 00:01:32,040
+okay so I hope you understood what I was trying to explain
+
+11
+00:01:32,040 --> 00:01:40,719
+are we done with our beam part? almost yes we have a beam here at this position
+
+12
+00:01:40,719 --> 00:01:54,719
+So you can see that this beam was from the center of this column.
+
+13
+00:01:54,719 --> 00:01:56,719
+So we placed another wrong beam.
+
+14
+00:01:56,719 --> 00:01:59,719
+So I will press escape and delete this.
+
+15
+00:01:59,719 --> 00:02:02,719
+And now it select from this point.
+
+16
+00:02:02,719 --> 00:02:10,719
+See this is again beam with inclined geometry.
+
+17
+00:02:10,719 --> 00:02:13,719
+Now this is my right side and this is my left side.
+
+18
+00:02:13,719 --> 00:02:16,719
+Ok so I will pick the X now.
+
+19
+00:02:16,719 --> 00:02:22,719
+Ok the X of my right reference system and I will paste it here.
+
+20
+00:02:22,719 --> 00:02:27,719
+So you will see that from left end it moved 2 inches inside.
+
+21
+00:02:27,719 --> 00:02:29,719
+So this is a straight beam now.
+
+22
+00:02:29,719 --> 00:02:36,719
+same location above
+
+23
+00:02:36,719 --> 00:02:42,719
+two beams one is at the higher end and one is at the lower end
+
+24
+00:02:42,719 --> 00:02:47,719
+but they will be at the center
+
+25
+00:02:47,719 --> 00:02:58,719
+we are fine with this part
+
+26
+00:02:58,719 --> 00:03:00,719
+So we are done with the beam part.
+
+27
+00:03:02,719 --> 00:03:05,719
+The next video will be about assigning the designation to...
+
+28
+00:03:05,719 --> 00:03:08,719
+So in this video now we will assign the designation.
+
+29
+00:03:08,719 --> 00:03:11,719
+We have enough time so I will try.
+
+30
+00:03:11,719 --> 00:03:13,719
+The process will be same.
+
+31
+00:03:13,719 --> 00:03:15,719
+I will double click this.
+
+32
+00:03:15,719 --> 00:03:19,719
+W, see it is automatically picking the beam properties now.
+
+33
+00:03:19,719 --> 00:03:23,719
+Its gauge, its flange width and its length.
+
+34
+00:03:23,719 --> 00:03:25,719
+Center to center length.
+
+35
+00:03:25,719 --> 00:03:31,080
+So if I double click this, the length is here, the mark is in it.
+
+36
+00:03:31,080 --> 00:03:39,120
+It will automatically assign the marks as per v1, v2, v3, v4 as in a sequence.
+
+37
+00:03:39,120 --> 00:03:46,900
+So now I will mark here W14x22.
+
+38
+00:03:46,900 --> 00:03:53,300
+So the flange width, it is automatically picking the flange widths of this piece from the AISC
+
+39
+00:03:53,300 --> 00:03:59,380
+steel dimensioning tool okay you need to install that library this is how it works okay so now
+
+40
+00:03:59,380 --> 00:04:11,620
+i want designation of this choice w16 w16 x51 now this pin this pin means w18
+
+41
+00:04:11,620 --> 00:04:25,459
+w18 x46 ok so this is how I will add designation mark now see the text is overlapping so I
+
+42
+00:04:25,459 --> 00:04:33,340
+will press to edit labels and move or drag this down here at this position ok so now
+
+43
+00:04:33,339 --> 00:04:43,179
+Now I will press F2 back again and see ok so this is how we avoid the overlapping.
+
+44
+00:04:43,179 --> 00:04:53,659
+Now which is our next beam this is W14X22 so if some beams have same designations ok
+
+45
+00:04:53,659 --> 00:04:59,539
+I can select them and assign them same designations for example control shift this beam and this
+
+46
+00:04:59,540 --> 00:05:00,040
+with diesel.

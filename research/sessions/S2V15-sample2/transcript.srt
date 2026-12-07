@@ -1,0 +1,427 @@
+1
+00:00:00,000 --> 00:00:04,040
+So this is also our next and very important video.
+
+2
+00:00:05,660 --> 00:00:11,480
+So as we are done with our basic framing and our grids now we will add the dimensions.
+
+3
+00:00:11,960 --> 00:00:18,320
+So I will use the dimension between axis tool and just drag from first grid number one to grid number five.
+
+4
+00:00:19,039 --> 00:00:25,960
+And so now I want dimension between grid one and grid five so I will use this tool.
+
+5
+00:00:25,960 --> 00:00:26,359
+Okay.
+
+6
+00:00:26,920 --> 00:00:27,100
+So.
+
+7
+00:00:30,000 --> 00:00:53,799
+Now same here on Y axis and along this end. Now on this end I will repeat and you can see we are done with the dimensioning. How quick this software is worked.
+
+8
+00:00:53,799 --> 00:01:00,799
+Now I want the spacing between these beams so I will see the equidistance dimension
+
+9
+00:01:00,799 --> 00:01:12,799
+This dimension is basically, this tool is basically for the dimensions between beam to beam, beam to joist or joist to joist
+
+10
+00:01:12,799 --> 00:01:33,000
+So if I drag from first beam which is this and drag to my last beam which is this then I release my mouse then you can see I have 3 dimensions now. Now I press shift I can I will press ctrl shift and I can move them down here ok.
+
+11
+00:01:33,000 --> 00:01:40,760
+So this is how my dimensioning basically works. Now the main and most important part, the
+
+12
+00:01:40,760 --> 00:01:46,659
+joist part. I want my first joist here as for structure drawings you can see this is
+
+13
+00:01:46,659 --> 00:01:56,200
+the spacing given. So I want my first joist at 4 to 2 inches. Now I want to as I am giving
+
+14
+00:01:56,200 --> 00:02:06,200
+this an offset I want to offset to joist so this will make this a joist this time okay I can offset
+
+15
+00:02:08,759 --> 00:02:15,400
+I can offset offset it to beam also okay so it will give me a similar beam in front of it at
+
+16
+00:02:15,400 --> 00:02:24,819
+at 4 by 2 inches but right now i want joists here so this has given me the joists ok so
+
+17
+00:02:24,819 --> 00:02:34,300
+the next is again i need other joists at 4 by 2 inches ok so i can give you can see
+
+18
+00:02:34,300 --> 00:02:43,080
+so now if i want 2 joists at 4 by 2 inches i will increase the quantity 2 and offset
+
+19
+00:02:43,080 --> 00:02:50,080
+2 joists, this will place 2 joists here. Ok, so the next is offset again at 2 joists
+
+20
+00:02:50,080 --> 00:03:01,080
+at 4 feet 5 inches. Ok, so as I am offsetting the joists, it will automatically, as I am
+
+21
+00:03:01,080 --> 00:03:10,080
+offsetting the joists, so this will automatically now place 2 joists at these 2 joists. I want
+
+22
+00:03:10,080 --> 00:03:17,080
+I want one device at 4 feet 2 inches, 1 joint.
+
+23
+00:03:17,080 --> 00:03:22,080
+Now again I want one device at 4 feet 8 inches.
+
+24
+00:03:22,080 --> 00:03:29,080
+Now I want one device at 4 feet 9 inches.
+
+25
+00:03:29,080 --> 00:03:32,080
+So I am just placing these device one by one.
+
+26
+00:03:32,080 --> 00:03:36,080
+Now I want 4 feet 0 inches.
+
+27
+00:03:36,080 --> 00:03:43,080
+Now I want joists at 4 feet 6 inches. Now I want joists at 3 feet 7 inches.
+
+28
+00:03:43,080 --> 00:03:51,080
+Okay. So 3 feet as 7 inches. And I want my one joists at 4 feet now.
+
+29
+00:03:51,080 --> 00:03:59,080
+Okay. So I am done with this. Now I want joists at this location.
+
+30
+00:03:59,080 --> 00:04:06,080
+between grid B and G.3 I will give an offset first choice is at 2 feet 5 inches I want
+
+31
+00:04:06,080 --> 00:04:14,080
+an offset of choice so we give an offset now I want another offset this will be at 4 feet
+
+32
+00:04:14,080 --> 00:04:25,080
+so I want the next offset to be at 4 feet 4 inches ok so G.3 choice at this location
+
+33
+00:04:25,079 --> 00:04:44,680
+I want to offset it twice, it will offset it twice, now I want the other offset to at
+
+34
+00:04:44,680 --> 00:04:47,680
+is
+
+35
+00:04:47,680 --> 00:04:50,680
+is
+
+36
+00:04:50,680 --> 00:04:53,680
+is
+
+37
+00:04:53,680 --> 00:04:55,680
+is
+
+38
+00:04:55,680 --> 00:04:56,680
+is
+
+39
+00:04:56,680 --> 00:04:57,680
+is
+
+40
+00:04:57,680 --> 00:04:58,680
+is
+
+41
+00:04:58,680 --> 00:04:59,680
+is
+
+42
+00:04:59,680 --> 00:05:00,680
+is
+
+43
+00:05:00,680 --> 00:05:01,680
+is
+
+44
+00:05:01,680 --> 00:05:02,680
+is
+
+45
+00:05:02,680 --> 00:05:02,680
+
+
+46
+00:05:02,680 --> 00:05:03,680
+is
+
+47
+00:05:03,680 --> 00:05:03,680
+
+
+48
+00:05:03,680 --> 00:05:04,680
+is
+
+49
+00:05:04,680 --> 00:05:04,680
+
+
+50
+00:05:04,680 --> 00:05:05,500
+is
+
+51
+00:05:05,500 --> 00:05:05,680
+is
+
+52
+00:05:05,680 --> 00:05:05,960
+is
+
+53
+00:05:05,960 --> 00:05:06,340
+is
+
+54
+00:05:06,340 --> 00:05:06,540
+is
+
+55
+00:05:06,540 --> 00:05:06,780
+is
+
+56
+00:05:06,780 --> 00:05:07,040
+is
+
+57
+00:05:07,040 --> 00:05:07,180
+is
+
+58
+00:05:07,180 --> 00:05:07,340
+is
+
+59
+00:05:07,340 --> 00:05:07,500
+is
+
+60
+00:05:07,500 --> 00:05:07,560
+is
+
+61
+00:05:07,560 --> 00:05:07,639
+is
+
+62
+00:05:07,639 --> 00:05:07,800
+is
+
+63
+00:05:07,800 --> 00:05:07,960
+is
+
+64
+00:05:07,960 --> 00:05:08,079
+is
+
+65
+00:05:08,079 --> 00:05:08,180
+is
+
+66
+00:05:08,180 --> 00:05:08,259
+is
+
+67
+00:05:08,259 --> 00:05:08,340
+is
+
+68
+00:05:08,340 --> 00:05:08,460
+is
+
+69
+00:05:08,460 --> 00:05:08,600
+is
+
+70
+00:05:08,600 --> 00:05:08,680
+is
+
+71
+00:05:08,680 --> 00:05:08,879
+is
+
+72
+00:05:08,879 --> 00:05:08,980
+is
+
+73
+00:05:08,980 --> 00:05:09,000
+is
+
+74
+00:05:09,000 --> 00:05:09,060
+is
+
+75
+00:05:09,060 --> 00:05:09,100
+is
+
+76
+00:05:09,100 --> 00:05:09,120
+is
+
+77
+00:05:09,120 --> 00:05:09,139
+is
+
+78
+00:05:09,139 --> 00:05:09,139
+
+
+79
+00:05:09,139 --> 00:05:09,139
+
+
+80
+00:05:09,139 --> 00:05:09,139
+
+
+81
+00:05:09,139 --> 00:05:09,139
+
+
+82
+00:05:09,139 --> 00:05:09,139
+
+
+83
+00:05:09,139 --> 00:05:09,139
+
+
+84
+00:05:09,139 --> 00:05:09,139
+
+
+85
+00:05:09,139 --> 00:05:09,139
+
+
+86
+00:05:09,139 --> 00:05:09,139
+
+
+87
+00:05:09,139 --> 00:05:09,139
+
+
+88
+00:05:09,139 --> 00:05:09,139
+
+
+89
+00:05:09,139 --> 00:05:09,139
+
+
+90
+00:05:09,139 --> 00:05:09,139
+
+
+91
+00:05:09,139 --> 00:05:09,139
+
+
+92
+00:05:09,139 --> 00:05:09,139
+
+
+93
+00:05:09,139 --> 00:05:09,139
+
+
+94
+00:05:09,139 --> 00:05:09,139
+
+
+95
+00:05:09,139 --> 00:05:09,139
+
+
+96
+00:05:09,139 --> 00:05:09,139
+
+
+97
+00:05:09,139 --> 00:05:09,139
+
+
+98
+00:05:09,139 --> 00:05:09,139
+
+
+99
+00:05:09,139 --> 00:05:09,139
+
+
+100
+00:05:09,139 --> 00:05:09,139
+
+
+101
+00:05:09,139 --> 00:05:09,139
+
+
+102
+00:05:09,139 --> 00:05:09,139
+
+
+103
+00:05:09,139 --> 00:05:09,139
+
+
+104
+00:05:09,139 --> 00:05:09,139
+
+
+105
+00:05:09,139 --> 00:05:09,139
+
+
+106
+00:05:09,139 --> 00:05:09,139
+
+
+107
+00:05:09,139 --> 00:05:09,139
+

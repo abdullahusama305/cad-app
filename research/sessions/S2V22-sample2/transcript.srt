@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:29,980
+Similar, okay, and for this second joist, I have also assigned it a section 2, but I can also assign them section like this way, I played, I played twice together, I want to assign it a section on its left hand, okay, so this block or the box is for assigning the section to two joists at same time to the left hand, it will be section 2, I assign this, okay, and I click apply, I apply,
+
+2
+00:00:30,000 --> 00:00:35,000
+click okay you can see that when I double click this twice the whole information from
+
+3
+00:00:35,000 --> 00:00:39,579
+the section has been picked and the twice overall length has been changed according
+
+4
+00:00:39,579 --> 00:00:45,159
+to the section assigned for example the center to center length was 34 feet 8 inches and
+
+5
+00:00:45,159 --> 00:00:49,879
+when I assigned it a section of 2 inch 3 by 4 inches the overall length will become 34
+
+6
+00:00:49,879 --> 00:00:57,960
+feet 8 inches plus 2 3 by 4 is equal to 34 feet less than 3 by 4 inches okay so now for
+
+7
+00:00:57,960 --> 00:01:07,460
+this part okay on its right side you can see that the again the section is 1s 5.0 or 5s 5.0
+
+8
+00:01:07,460 --> 00:01:16,560
+let's see 5s 5.0 is same and when I go to 1s 5.0 section like build is same and so so so so
+
+9
+00:01:16,560 --> 00:01:25,560
+I will assign it an other section and I will assign them a section of update twice greater
+
+10
+00:01:25,560 --> 00:01:31,560
+and let's make it 5 section number 2 line
+
+11
+00:01:31,560 --> 00:01:37,560
+ok so now I basically want some changes in my section number 1 F
+
+12
+00:01:37,560 --> 00:01:43,560
+I will go to smart section library I want it as 2 inches for example
+
+13
+00:01:43,560 --> 00:02:00,560
+So if I want it as 2 inches you see I have changed this. Now the extension has been increased to 2 inches. If I measure this extension you can see this. This is 2 inches.
+
+14
+00:02:00,560 --> 00:02:08,560
+So let's stick with the 2 inches and same section here 1 with the 2 inches.
+
+15
+00:02:08,560 --> 00:02:11,560
+There is no need to separate them.
+
+16
+00:02:11,560 --> 00:02:18,560
+Section has been revised to 1 and again I am revising the section on this side.
+
+17
+00:02:18,560 --> 00:02:21,560
+Section 1, 1, 2.
+
+18
+00:02:21,560 --> 00:02:24,560
+Okay I will change this section here.
+
+19
+00:02:24,560 --> 00:02:34,560
+So, library, smart section library, there was an union, I will delete this section, I have
+
+20
+00:02:34,560 --> 00:02:35,560
+deleted this.
+
+21
+00:02:35,560 --> 00:02:44,680
+So basically see, if I want to assign this choice, a section, update choice, you can
+
+22
+00:02:44,680 --> 00:02:49,120
+see that this choice is, has basically a column section.
+
+23
+00:02:49,120 --> 00:02:55,120
+So if I double click this and I want to assign this section on its right side
+
+24
+00:02:55,120 --> 00:03:01,120
+As I have added no section of column in my library so no section will appear here
+
+25
+00:03:01,120 --> 00:03:04,120
+So I cannot assign any section to this side
+
+26
+00:03:04,120 --> 00:03:11,120
+Unless until I go to library smart section library and add another section for my joys at this end
+
+27
+00:03:11,120 --> 00:03:18,120
+at this end ok so what I believe that device will be resting at the face of the column
+
+28
+00:03:18,120 --> 00:03:25,120
+and but still we need to Wi-Fi that you see that
+
+29
+00:03:25,120 --> 00:03:41,120
+ok so for example see section 6s 6.2 for
+
+30
+00:03:41,120 --> 00:03:43,120
+connection typical detail of
+
+31
+00:03:45,120 --> 00:03:47,120
+so i will go to section 6s 6.2
+
+32
+00:03:47,120 --> 00:03:49,120
+this is my section 6s 6.2
+
+33
+00:03:49,120 --> 00:03:51,120
+the joist is resting at the face of the column
+
+34
+00:03:51,120 --> 00:03:55,120
+so in my section library i will search for the section
+
+35
+00:03:55,120 --> 00:03:57,120
+in which joist is resting at the face of the column
+
+36
+00:03:57,120 --> 00:03:59,120
+keep taking pictures of these joists
+
+37
+00:03:59,120 --> 00:04:01,120
+you need these joists
+
+38
+00:04:01,120 --> 00:04:03,120
+ok
+
+39
+00:04:03,120 --> 00:04:05,120
+all these sections
+
+40
+00:04:05,120 --> 00:04:07,120
+so i will assign it a section of
+
+41
+00:04:07,120 --> 00:04:09,120
+joist resting at the face of the column
+
+42
+00:04:09,120 --> 00:04:13,439
+face of the column so these are walls basically hatched and these are the
+
+43
+00:04:13,439 --> 00:04:18,720
+columns okay so I want choice resting at the face of the column you can see this
+
+44
+00:04:18,720 --> 00:04:23,519
+the face of the column so I will add a section this section okay
+
+45
+00:04:23,519 --> 00:04:29,579
+choice resting at the one angle at the face of the column so if I have press this
+
+46
+00:04:29,579 --> 00:04:38,819
+okay I will press okay add now extension this extension mean 1 by 2 inches from
+
+47
+00:04:38,819 --> 00:04:46,819
+from where? from the face of the column ok so if my column is 10 by 6 means this is 3 inches
+
+48
+00:04:46,819 --> 00:04:52,819
+half of this column will be 3 inches and from 3 inches again 1 by 2 minus
+
+49
+00:04:52,819 --> 00:05:00,819
+minus 1 by 2 will be the extension of this slice ok so if I will

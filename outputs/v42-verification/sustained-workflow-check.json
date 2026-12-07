@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "runtime": ".NET 10.0.12",
+  "host": "macOS 26.5.1",
+  "scope": "Core/workspace sustained edit, BOM, engineering projection, history, file save and recovery; no Windows UI or AutoCAD execution; timings are measurements, not performance acceptance thresholds.",
+  "sizes": [
+    {
+      "count": 100,
+      "initializeMs": 220.6621,
+      "editMs": 99.6232,
+      "undoMs": 37.9202,
+      "recoveryMs": 146.4961,
+      "recoveryBytes": 3516264
+    },
+    {
+      "count": 1000,
+      "initializeMs": 338.8333,
+      "editMs": 375.5613,
+      "undoMs": 94.673,
+      "recoveryMs": 316.8314,
+      "recoveryBytes": 6098366
+    },
+    {
+      "count": 2000,
+      "initializeMs": 275.5486,
+      "editMs": 322.2081,
+      "undoMs": 64.7969,
+      "recoveryMs": 334.656,
+      "recoveryBytes": 8969368
+    }
+  ],
+  "session": {
+    "joists": 100,
+    "committedEdits": 120,
+    "undoRedoPairs": 132,
+    "saveRecoveryCheckpoints": 12,
+    "elapsedMs": 17082.6495
+  }
+}

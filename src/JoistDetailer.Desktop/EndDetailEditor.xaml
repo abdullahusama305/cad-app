@@ -1,0 +1,13 @@
+<UserControl x:Class="JoistDetailer.Desktop.EndDetailEditor"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="40"/><ColumnDefinition/></Grid.ColumnDefinitions>
+ <Grid.RowDefinitions><RowDefinition Height="29"/><RowDefinition Height="29"/><RowDefinition Height="29"/><RowDefinition Height="29"/><RowDefinition Height="29"/><RowDefinition Height="29"/><RowDefinition Height="34"/></Grid.RowDefinitions>
+ <TextBlock Grid.Row="0" Text="EXT:" ToolTip="Signed top extension" VerticalAlignment="Center"/><TextBox Grid.Row="0" Grid.Column="1" ToolTip="Signed top extension" Text="{Binding TopExtension, UpdateSourceTrigger=PropertyChanged}"/>
+<TextBlock Grid.Row="1" Text="Type:" ToolTip="Seat / detail type" VerticalAlignment="Center"/><TextBox Grid.Row="1" Grid.Column="1" ToolTip="Seat / detail type" Text="{Binding SeatType, UpdateSourceTrigger=PropertyChanged}"/>
+<TextBlock Grid.Row="2" Text="BD:" ToolTip="Bearing depth" VerticalAlignment="Center"/><TextBox Grid.Row="2" Grid.Column="1" ToolTip="Bearing depth" Text="{Binding BearingDepth, UpdateSourceTrigger=PropertyChanged}"/>
+<TextBlock Grid.Row="3" Text="C:" ToolTip="Clearance" VerticalAlignment="Center"/><TextBox Grid.Row="3" Grid.Column="1" ToolTip="Clearance" Text="{Binding Clearance, UpdateSourceTrigger=PropertyChanged}"/>
+<TextBlock Grid.Row="4" Text="SH:" ToolTip="Seat hole / slot" VerticalAlignment="Center"/><TextBox x:Name="ShoeHoleField" Grid.Row="4" Grid.Column="1" ToolTip="Seat hole / slot" Text="{Binding SeatHole, UpdateSourceTrigger=PropertyChanged}"/>
+<TextBlock Grid.Row="5" Text="BCX:" ToolTip="Bottom chord extension" VerticalAlignment="Center"/><TextBox Grid.Row="5" Grid.Column="1" ToolTip="Bottom chord extension" Text="{Binding BottomChordExtension, UpdateSourceTrigger=PropertyChanged}"/>
+ <Grid Grid.Row="6" Grid.ColumnSpan="2"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions><Button Content="Seat…" Click="EditConnection" Padding="3,1" ToolTip="Seat dimensions, bolts, holes/slots and fillet welds"/><Button Grid.Column="1" Content="Edge / more…" Click="EditSectionParameters" Padding="3,1" ToolTip="Recorded Edge, Offset and girder TH fields"/></Grid>
+ </Grid>
+</UserControl>

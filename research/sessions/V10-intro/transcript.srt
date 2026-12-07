@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:27,320
+So this is all about the column creation.
+
+2
+00:00:27,320 --> 00:00:34,320
+how we create columns and in our software here is the option
+
+3
+00:00:40,320 --> 00:00:47,320
+so if I want a column at this position I will select this column dialog box and just click it at this position
+
+4
+00:00:47,320 --> 00:00:54,320
+ok so it will automatically draw a column here
+
+5
+00:00:54,320 --> 00:01:01,320
+If we assign this W4-13, we assign it here and give it a certain angle.
+
+6
+00:01:01,320 --> 00:01:06,319
+So this column seems rotated at the angle of 30 degree.
+
+7
+00:01:06,319 --> 00:01:09,319
+If I don't want any rotation, I will just give it 0.
+
+8
+00:01:09,319 --> 00:01:15,319
+If I want it vertical here, like this, I will give it a 90 degree angle.
+
+9
+00:01:15,319 --> 00:01:24,319
+So once I have created these columns, I will go towards the beam option now.
+
+10
+00:01:24,319 --> 00:01:29,319
+From between two columns, I will add another beam.
+
+11
+00:01:29,319 --> 00:01:32,319
+Okay, so like this.
+
+12
+00:01:32,319 --> 00:01:38,319
+This is how I will create the complete wall.
+
+13
+00:01:45,319 --> 00:01:46,319
+Okay?
+
+14
+00:02:15,319 --> 00:02:45,299
+Thank you.
+
+15
+00:02:45,319 --> 00:02:52,319
+So this is all about concrete walls, we can change the thickness as for all structure joints
+
+16
+00:03:01,319 --> 00:03:08,319
+So you now know about columns and concrete walls
+
+17
+00:03:08,319 --> 00:03:15,319
+Next, it's all about the beams, joys and girders.
+
+18
+00:03:15,319 --> 00:03:20,319
+This is all about beams.
+
+19
+00:03:20,319 --> 00:03:26,319
+Very important, this is a beam dial box.
+
+20
+00:03:26,319 --> 00:03:40,319
+um
+
+21
+00:03:56,319 --> 00:04:26,300
+Thank you.
+
+22
+00:04:26,319 --> 00:04:33,459
+There is another shot that was ?
+
+23
+00:04:33,459 --> 00:04:38,959
+No, this is the other off screen beam.
+
+24
+00:04:56,319 --> 00:05:26,300
+Thank you.

@@ -1,0 +1,525 @@
+<Window x:Class="JoistDetailer.Desktop.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:local="clr-namespace:JoistDetailer.Desktop"
+ Title="Joist Detailer" Width="1280" Height="820" MinWidth="800" MinHeight="520"
+ WindowStartupLocation="CenterScreen" WindowState="Maximized" Closing="OnClosing" PreviewKeyDown="WindowKeyDown">
+ <DockPanel>
+  <Menu DockPanel.Dock="Top" x:Name="MainMenu">
+   <MenuItem Header="_File">
+    <MenuItem Header="_New…" InputGestureText="Ctrl+N" Click="NewProject"/>
+    <MenuItem Header="_Open…" InputGestureText="Ctrl+O" Click="OpenProject"/>
+    <MenuItem x:Name="RecentProjectsMenu" Header="Recent projects"/>
+    <MenuItem Header="_Close" Click="CloseProject"/><Separator/>
+    <MenuItem Header="_Save" InputGestureText="Ctrl+S" Click="SaveProject"/>
+    <MenuItem Header="Save _as…" Click="SaveProjectAs"/>
+    <MenuItem Header="Save as _Template…" Click="SaveSettingsTemplate"/>
+    <MenuItem Header="New from template…" Click="NewFromTemplate"/><Separator/>
+    <MenuItem Header="_Properties…" Click="OpenDocumentProperties"/>
+    <MenuItem Header="Recover autosave…" Click="RecoverAutosave"/>
+    <MenuItem Header="_Import DWG drafting…" Click="ImportNativeDwg"/>
+    <MenuItem Header="_Export"><MenuItem Header="Native DWG drawing…" Click="ExportNativeDwg"/><MenuItem Header="Excel joist list…" Click="ExportSelectedExcelLists"/><MenuItem Header="Complete drawing package…" Click="ExportDrawingPackage"/></MenuItem>
+    <MenuItem Header="_List"><MenuItem Header="Deck bundles…" Click="EditDeckBundleList"/><MenuItem Header="Joists…" Tag="Bom" Click="ShowEditorPanel"/></MenuItem>
+    <MenuItem Header="_Print"><MenuItem Header="Current drawing preview…" Click="PrintCurrentDrawing"/><MenuItem Header="Selected joist lists…" Click="PrintSelectedJoistLists"/></MenuItem>
+    <MenuItem Header="CAD software transfer…" Click="TransferDwg"/>
+    <Separator/><MenuItem Header="_Quit" Click="QuitApplication"/>
+   </MenuItem>
+   <MenuItem Header="_Edit">
+    <MenuItem Header="Find command…" InputGestureText="Ctrl+K" Click="OpenCommandSearch"/><Separator/>
+    <MenuItem Header="Copy Joist…" Click="CopySelectedJoists"/><MenuItem Header="Move selected members…" InputGestureText="M" Click="StartQuickMove"/><Separator/>
+    <MenuItem x:Name="EditBubblesMenu" Header="Edit axis bubbles" InputGestureText="F4" Click="ToggleAxisBubbleEditing"/>
+    <MenuItem Header="_Undo" InputGestureText="Ctrl+Z" IsEnabled="{Binding IsEnabled, ElementName=UndoButton}" Click="Undo"/>
+    <MenuItem Header="_Redo" InputGestureText="Ctrl+Y" IsEnabled="{Binding IsEnabled, ElementName=RedoButton}" Click="Redo"/>
+    <Separator/><MenuItem Header="Select all" InputGestureText="Ctrl+A" Click="SelectAllDrawingItems"/><MenuItem Header="Group Selection…" Click="GroupSelection"/><Separator/><MenuItem Header="Cut selected items" InputGestureText="Ctrl+X" Click="CutDrawingItems"/><MenuItem Header="Copy selected items" InputGestureText="Ctrl+C" Click="CopyDrawingItem"/><MenuItem Header="Paste items" InputGestureText="Ctrl+V" Click="PasteDrawingItem"/>
+    <Separator/><MenuItem Header="_Properties of selected item…" InputGestureText="Enter" Click="EditCanvasSelection"/>
+    <MenuItem Header="_Delete selected item" InputGestureText="Del" Click="DeleteCanvasSelection"/>
+    <Separator/><MenuItem Header="Editable Joist List…" Tag="Joists" Click="ShowEditorPanel"/>
+   </MenuItem>
+   <MenuItem Header="_Option">
+    <MenuItem Header="Joists…" Tag="Joists" Click="ShowEditorPanel"/>
+    <MenuItem Header="Joist girders (manual geometry)…" Tag="JoistGirder" Click="AddTypedSupport"/><MenuItem Header="Bridgings and annotations…" Click="DrawingAnnotations"/>
+    <MenuItem Header="Deck bundle list…" Click="EditDeckBundleList"/>
+    <MenuItem Header="Concrete Wall / Beam / Column…" Tag="Supports" Click="ShowEditorPanel"/>
+    <Separator/><MenuItem Header="Axes…" Tag="Grids" Click="ShowEditorPanel"/>
+    <MenuItem Header="Axis Management by Level…" Click="ManageAxisLevel"/><MenuItem Header="Add dimensions between axes…" Click="AddDimensionsBetweenAxes"/><MenuItem Header="Dimensions…" Click="EditDimensionCreationPreferences"/>
+    <MenuItem Header="Drawing Parameters…" Click="EditProjectSettings"/>
+   </MenuItem>
+   <MenuItem Header="_Libraries">
+    <MenuItem Header="Notes Library…" Click="OpenNotesLibrary"/><MenuItem Header="Bridging materials…" Click="EditBridgingMaterialLibrary"/>
+    <MenuItem Header="Smart sections gallery…" Click="OpenSmartSectionGallery"/>
+   </MenuItem>
+   <MenuItem Header="_Preferences">
+    <MenuItem Header="General Information…" InputGestureText="Ctrl+I" Click="EditProjectInformation"/>
+    <MenuItem Header="Drawing Parameters…" Click="EditProjectSettings"/>
+    <Separator/><MenuItem Header="Dimensions…" Click="EditDimensionCreationPreferences"/>
+    <MenuItem Header="Tie Joists…" Click="EditTieJoistPreferences"/><MenuItem Header="Deck…" Click="EditDeckCreationPreferences"/>
+    <MenuItem Header="Revision Clouds…" Click="EditCloudPreferences"/>
+    <Separator/><MenuItem Header="User"><MenuItem Header="General Preferences…" Click="EditApplicationPreferences"/><MenuItem Header="Function keys…" Click="EditFunctionKeys"/></MenuItem>
+   </MenuItem>
+   <MenuItem Header="_Update">
+    <MenuItem Header="Selected elements…" InputGestureText="Ctrl+E" Click="BulkEditSelection"/>
+    <MenuItem Header="Re-mark joists…" Click="MarkJoists"/>
+    <MenuItem Header="Joist bearing elevations…" Click="EditBeamSlopeLinks"/>
+    <MenuItem Header="Apply tie-joist preferences to selection…" Click="ApplySelectedTieJoistPreferences"/><MenuItem Header="Beam cantilevers…" Click="UpdateBeamCantilevers"/>
+    <MenuItem Header="Refresh lists" Click="RefreshLists"/>
+    <MenuItem Header="SJI reference data and checks…" Click="ReferenceChecks"/>
+   </MenuItem>
+   <MenuItem Header="_Tools">
+    <MenuItem Header="Review duplicate geometry…" Click="ReviewDuplicates"/>
+    <MenuItem Header="Split beam at intermediate columns" Click="SplitSelectedBeam"/><MenuItem Header="Beam continuation attachment…" Click="EditBeamContinuation"/>
+    <MenuItem Header="Rotate grid / reference system…" Click="RotateReferenceGrid"/>
+    <MenuItem Header="Construction lines…" Click="ManageConstructionLines"/>
+    <MenuItem Header="Substitute selected axis with construction line" Click="SubstituteAxis"/>
+     <MenuItem Header="Seat / connection details…" Click="EditSeatConnections"/>
+    <MenuItem Header="Detail annotations"><MenuItem Header="Place on drawing…" Click="StartCanvasDetail"/><Separator/><MenuItem Header="Linked leader note…" Click="AddLeaderNote"/><MenuItem Header="Detail / sheet callout…" Click="AddDetailCallout"/><MenuItem Header="Point-to-point dimension…" Click="AddPointDimension"/><MenuItem Header="Joist end-detail diagram…" Click="AddJoistEndDiagram"/></MenuItem>
+     <MenuItem Header="Seat connection diagram…" Click="AddConnectionDiagram"/>
+    <MenuItem Header="Girder detailing and marks…" Click="ManageGirders"/><MenuItem Header="Mark / re-mark girders…" Click="MarkGirders"/><Separator/>
+    <MenuItem Header="Rotate / mirror framing assembly…" Click="TransformAssembly"/><MenuItem Header="Reverse joist ends…" Click="ReverseJoistEnds"/><MenuItem Header="Place linked bridging rows…" Click="PlaceBridgingRows"/><Separator/>
+    <MenuItem Header="Plans and drawing sheets…" Click="ManagePlans"/><MenuItem Header="Add live drawing schedule…" Click="AddDrawingSchedule"/><MenuItem Header="Delete selection with dependencies…" Click="DeleteSelectedMembers"/><Separator/><MenuItem Header="Move / copy / offset members…" Click="TransformMembers"/><MenuItem Header="Create joist run from beam…" Click="ConvertBeamToJoists"/><MenuItem Header="Member labels and display…" Click="EditMemberLabels"/><MenuItem x:Name="EditLabelsMenu" Header="Edit labels (members and dimensions)" InputGestureText="F2" Click="ToggleMemberLabelEditing"/><MenuItem Header="Attach support endpoint to column…" Click="AttachToColumn"/><MenuItem Header="Smart sections gallery…" Click="OpenSmartSectionGallery"/><Separator/><MenuItem Header="Joists and girders piecemarker…" Click="MarkJoists"/><MenuItem Header="Automatic re-marking after edits…" Click="ConfigureAutomaticMarking"/><MenuItem Header="Attach selected support to grids…" Click="AttachSupportToGrid"/><MenuItem Header="Steel section catalog…" Click="SteelSectionCatalog"/><MenuItem Header="Drawing issues and changes…" Click="DrawingIssues"/><MenuItem Header="Annotations, member dimensions and group bars…" Click="DrawingAnnotations"/><MenuItem Header="Move selected joist labels…" Click="MoveMemberLabels"/><Separator/>
+    <MenuItem Header="Select" Click="SelectViewportTool"/>
+    <MenuItem Header="Add axis…" Click="AddAxis"/>
+    <MenuItem Header="Item Offset…" InputGestureText="O" Click="OffsetSelectedItem"/>
+    <MenuItem Header="Substitution…" Click="SubstituteMember"/><MenuItem Header="Angular item offset…" Click="AngularOffsetSelectedItem"/><MenuItem Header="Personalized Offset" Click="StartPersonalizedOffset"/><MenuItem Header="Continue dimension" Click="StartContinueDimension"/><MenuItem Header="Angle dimension" Click="StartAngleDimension"/><MenuItem Header="Wall thickness dimension" Click="StartWallThicknessDimension"/><MenuItem Header="Dimension" InputGestureText="D" Click="DimensionViewportTool"/>
+    <MenuItem Header="Align">
+     <MenuItem Header="Align axes left" Tag="Left" Click="AlignSelectedDrawing"/><MenuItem Header="Align axes right" Tag="Right" Click="AlignSelectedDrawing"/>
+     <MenuItem Header="Align axes top" Tag="Top" Click="AlignSelectedDrawing"/><MenuItem Header="Align axes bottom" Tag="Bottom" Click="AlignSelectedDrawing"/>
+     <Separator/><MenuItem Header="Align dimensions" Tag="Dimensions" Click="AlignSelectedDrawing"/>
+    </MenuItem>
+    <MenuItem Header="Drawing">
+     <MenuItem Header="Trim selected line / arc" InputGestureText="T" Click="StartQuickTrim"/><MenuItem Header="Extend selected line" InputGestureText="E" Click="StartQuickExtend"/>
+     <MenuItem Header="Freehand revision cloud" Tag="Freehand" Click="StartRevisionCloud"/><MenuItem Header="Rectangle revision cloud" Tag="Rectangle" Click="StartRevisionCloud"/><MenuItem Header="Polygon revision cloud" Tag="Polygon" Click="StartRevisionCloud"/><MenuItem Header="Continuous leader" Click="StartContinuousLeader"/><MenuItem Header="Arc" Click="StartArcTool"/><MenuItem Header="Arched concrete wall" Click="StartCurvedWallPlacement"/><MenuItem Header="Deck zone" Click="StartDeckZone"/><MenuItem Header="Deck zone by nodes" Click="StartDeckZoneNodes"/><MenuItem Header="Steel Deck bundle…" Click="StartDeckBundles"/><MenuItem Header="Force sheet end" Click="ForceDeckSheetEnd"/><MenuItem Header="Extend deck zone edges" Click="OffsetDeckZoneEdges"/><MenuItem Header="Show / hide deck grid" Click="ToggleDeckGrid"/><MenuItem Header="Start Deck" Click="StartDeckSymbol"/><MenuItem Header="Edge of Deck / Slab" Click="StartEdgeOfDeck"/><MenuItem Header="Manual deck label" Click="StartManualDeckLabel"/><MenuItem Header="Line" Tag="DraftLine" Click="StartPrimitive"/><MenuItem Header="Rectangle" Tag="DraftRectangle" Click="StartPrimitive"/>
+     <MenuItem Header="Ellipse" Tag="DraftEllipse" Click="StartPrimitive"/><MenuItem Header="Reference point (dot)" Tag="DraftPoint" Click="StartPrimitive"/>
+    </MenuItem>
+    <MenuItem Header="Bridging…" Click="StartBridging"/>
+    <MenuItem Header="Text…" Click="AddDrawingText"/>
+    <MenuItem Header="Member spacing chain (beams / joists)" Click="StartMemberDimensionChain"/>
+    <MenuItem Header="Depth or Designation" Click="StartMemberGroupBar"/><MenuItem Header="Joists mark" Click="StartMemberPieceMarkBar"/>
+    <MenuItem Header="Dimension chain between axes" Click="StartDimensionChain"/>
+    <MenuItem Header="Customized dimension text…" Click="EditDimensionText"/>
+    <MenuItem Header="Place columns on drawing" Click="StartColumnPlacement"/>
+    <MenuItem Header="Arched beam on arc / circle" Click="StartCurvedBeamPlacement"/><MenuItem Header="Convert selected beam / wall to Arc…" Click="ConvertSelectedBeamToArc"/><MenuItem Header="Convert selected beam / wall to Line" Click="ConvertSelectedBeamToLine"/>
+    <MenuItem Header="Draw repeated beams…" Click="StartBeamPlacement"/>
+    <MenuItem Header="Place joist runs on drawing" Click="StartJoistRunPlacement"/>
+    <MenuItem Header="Repeat selected joist…" Click="RepeatSelectedJoist"/>
+    <Separator/>
+   </MenuItem>
+   <MenuItem Header="_Display">
+    <MenuItem Header="Display Management…" Click="ManageElementDisplay"/><MenuItem Header="Hide on this level" Click="HideElementOnLevel"/><MenuItem Header="Bridging reference points" IsCheckable="True" IsChecked="True" Click="ToggleBridgingReferencePoints"/><MenuItem Header="Elements to display…" Click="ManageDrawingLayers"/>
+    <MenuItem x:Name="ZoomExtentsMenu" Header="Zoom extents" InputGestureText="F8" Click="ZoomViewportExtents"/>
+    <MenuItem Header="Axes…" Tag="Grids" Click="ShowEditorPanel"/>
+    <MenuItem Header="Reference systems and dimensions…" Click="ShowGridManager"/>
+    <MenuItem Header="Supports and placements…" Tag="Supports" Click="ShowEditorPanel"/>
+   </MenuItem>
+   <MenuItem Header="_Administration"><MenuItem Header="Application information…" Click="ShowBuildInformation"/></MenuItem>
+   <MenuItem Header="_?">
+    <MenuItem Header="Sample studies">
+<MenuItem Header="Drawing tools"><MenuItem Header="Circular arcs and arched axes" Tag="circular-arcs-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Curved beams and walls" Tag="curved-supports-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Beam continuations and cantilevers" Tag="beam-continuations-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Column and wall elevations" Tag="support-elevations-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Dimension creation preferences" Tag="dimension-preferences-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Deck zone takeoff" Tag="deck-zones-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Deck perimeter and bundle tools" Tag="deck-interactions-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Start Deck and EOD / EOS" Tag="deck-drafting-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Split beam" Tag="split-beam-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Axis lengths by level" Tag="axis-levels-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Tie-joist creation" Tag="tie-joists-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Member drawn lengths" Tag="drawn-length-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Continuing dimensions and revision clouds" Tag="drafting-extensions-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Rotated rectangles and ellipses" Tag="draft-shapes-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Piece-mark bars and dimension labels" Tag="video-drafting-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Bridging properties and mark display" Tag="video-detailing-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Angle, wall thickness and spacing dimensions" Tag="linked-dimensions-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Personalized offsets" Tag="personalized-offset-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Continuous leaders" Tag="continuous-leader-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Manual deck labels" Tag="manual-deck-labels-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Deck bundle lists" Tag="deck-schedules-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Angular offsets" Tag="angular-offset-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Connected assembly rotation" Tag="assembly-rotation-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Reusable bridging materials" Tag="bridging-materials-demo.joist.json" Click="LoadPhaseOneStudy"/><MenuItem Header="Native DWG drafting import" Tag="file-workflows-demo.joist.json" Click="LoadPhaseOneStudy"/></MenuItem>
+    <MenuItem Header="Load smart-section and attachment study" Click="LoadSmartSectionDemo"/>
+    <MenuItem Header="Load additional conditions and reattachment study" Click="LoadConditionAttachmentDemo"/>
+    <MenuItem Header="Load beam spacing and levels study" Click="LoadBeamWorkflowDemo"/>
+    <MenuItem Header="Load connected detailing study" Click="LoadConnectedWorkflowStudy"/>
+    <MenuItem Header="Load Phase 1 rules and beam study" Click="LoadPhaseOneDemo"/>
+    <MenuItem Header="Load edge and girder sections study" Click="LoadEdgeGirderSectionDemo"/>
+    <MenuItem Header="Load bridging drawing study" Click="LoadBridgingDrawingDemo"/>
+    <MenuItem Header="Load Charlotte car-wash replay" Tag="charlotte-car-wash-replay.joist.json" Click="LoadPhaseOneStudy"/>
+    <MenuItem Header="Load H / V bridging study" Tag="bridging-orientations-demo.joist.json" Click="LoadPhaseOneStudy"/>
+    <MenuItem Header="Load extended SJI reference study" Tag="extended-reference-demo.joist.json" Click="LoadPhaseOneStudy"/>
+    <MenuItem Header="Load beam symbols study" Tag="beam-symbols-demo.joist.json" Click="LoadPhaseOneStudy"/>
+    <MenuItem Header="Load bridging reference study" Click="LoadBridgingReferenceDemo"/>
+    <MenuItem Header="Load text and designation bars study" Click="LoadTextBarsDemo"/>
+    <MenuItem Header="Load V22 review improvements demo" Click="LoadReviewDemo"/>
+    <MenuItem Header="Load V21 seat and connection demo" Click="LoadConnectionDemo"/>
+    <MenuItem Header="Load V20 slope and skew demo" Click="LoadSlopeSkewDemo"/>
+    <MenuItem Header="Load V19 SJI reference demo" Click="LoadReferenceDemo"/>
+    <MenuItem Header="Load V18 canvas detailing demo" Click="LoadCanvasDetailDemo"/>
+    <MenuItem Header="Load V17 detail annotation demo" Click="LoadMarkupDemo"/>
+    <MenuItem Header="Load V16 girder demo" Click="LoadGirderDemo"/>
+    <MenuItem Header="Load V15 assembly demo" Click="LoadAssemblyDemo"/>
+    <MenuItem Header="Load V14 deliverables demo" Click="LoadDeliverablesDemo"/><MenuItem Header="Load V13 detailing demo" Click="LoadDetailingDemo"/><MenuItem Header="Load V12 workflow demo" Click="LoadCompletionDemo"/>
+    <MenuItem Header="Load marking workflow demo" Click="LoadMarkingDemo"/>
+    <MenuItem Header="Load CAD demo" Click="LoadCadDemo"/>
+    <MenuItem Header="Load additional drawing pages study" Click="LoadDrawingPagesStudy"/>
+    <MenuItem Header="Load combined marking and template study" Click="LoadCombinedTransferStudy"/>
+    <MenuItem Header="Load alignment and drafting study" Click="LoadDraftingStudy"/>
+    <MenuItem Header="Load grid and dimension interaction study" Click="LoadInteractionStudy"/>
+    <MenuItem Header="Load Sample 2 grid study" Click="LoadSample2Study"/>
+    <MenuItem Header="Load Charlotte sample" Click="LoadSample"/>
+    </MenuItem>
+    <MenuItem Header="Advanced tools">
+     <MenuItem Header="Export complete audit workbook…" Click="ExportExcelBom"/>
+     <MenuItem Header="Engineering reference catalog…" Click="ReferenceChecks"/>
+     <MenuItem Header="End-detail template table…" Tag="Ends" Click="ShowEditorPanel"/>
+     <MenuItem Header="Approved designation library and verification…" Click="OpenApprovedDesignations"/>
+     <MenuItem Header="Bridging reference layout…" Click="PlanReferenceBridging"/>
+     <MenuItem Header="Bridging reference runs…" Click="ReviewReferenceBridging"/>
+     <MenuItem Header="Match video gridlines" Click="MatchVideoGridlines"/>
+     <MenuItem Header="Align by table…" Click="AlignGridItems"/>
+     <MenuItem Header="Joist run by support names…" Click="OpenJoistRun"/>
+     <MenuItem Header="Add support…" Click="AddSupport"/>
+     <MenuItem Header="Add joist…" Click="AddJoist"/>
+     <MenuItem Header="Place selected joist…" Click="PlaceJoist"/>
+    </MenuItem>
+    <Separator/><MenuItem Header="About Joist Detailer…" Click="ShowBuildInformation"/>
+   </MenuItem>  </Menu>
+  <ToolBarTray DockPanel.Dock="Top" Background="#F0F0F0" IsLocked="True">
+   <ToolBar Band="0" BandIndex="0" ToolTipService.ShowOnDisabled="True">
+    <Button ToolTip="New (Ctrl+N)" Click="NewProject"><local:CadIcon Kind="New"/></Button>
+    <Button ToolTip="Open (Ctrl+O)" Click="OpenProject"><local:CadIcon Kind="Open"/></Button>
+    <Button ToolTip="Save (Ctrl+S)" Click="SaveProject"><local:CadIcon Kind="Save"/></Button><Separator/>
+    <Button x:Name="UndoButton" ToolTip="Undo (Ctrl+Z)" Click="Undo"><local:CadIcon Kind="Undo"/></Button>
+    <Button x:Name="RedoButton" ToolTip="Redo (Ctrl+Y)" Click="Redo"><local:CadIcon Kind="Redo"/></Button><Separator/>
+    <Button ToolTip="Select (Esc)" Click="SelectViewportTool"><local:CadIcon Kind="Select"/></Button>
+    <Button ToolTip="Place joists between bearing supports" Click="StartJoistRunPlacement"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Joist"/><TextBlock Text="Joist" Margin="4,0"/></StackPanel></Button>
+    <Button ToolTip="Copy selected joists: quantity, spacing, then click the copy side (O)" Click="CopySelectedJoists"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Copy"/><TextBlock Text="Copy" Margin="4,0"/></StackPanel></Button>
+    <Button ToolTip="Move selected members (M)" Click="StartQuickMove"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Move"/><TextBlock Text="Move" Margin="4,0"/></StackPanel></Button>
+    <Button ToolTip="Edit selected item (Enter)" Click="EditCanvasSelection"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Edit"/><TextBlock Text="Edit" Margin="4,0"/></StackPanel></Button>
+    <Button ToolTip="Delete selection (Del)" Click="DeleteCanvasSelection"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Delete"/><TextBlock Text="Delete" Margin="4,0"/></StackPanel></Button><Separator/>
+    <Button ToolTip="Place bridging" Click="StartBridging"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Bridging"/><TextBlock Text="Bridging" Margin="4,0"/></StackPanel></Button>
+    <Button ToolTip="Dimension (D)" Click="DimensionViewportTool"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Dimension"/><TextBlock Text="Dimension" Margin="4,0"/></StackPanel></Button><Separator/>
+    <Button ToolTip="Find any menu command (Ctrl+K)" Click="OpenCommandSearch"><StackPanel Orientation="Horizontal"><local:CadIcon Kind="Search"/><TextBlock Text="Find command" Margin="4,0"/></StackPanel></Button>
+   </ToolBar>
+   <ToolBar Band="1" BandIndex="0">
+    <Menu Background="Transparent">
+     <MenuItem Header="Framing">
+      <MenuItem Header="Column…" Tag="Column" Click="AddTypedSupport"/><MenuItem Header="Beam…" Tag="Beam" Click="AddTypedSupport"/><MenuItem Header="Concrete wall…" Tag="ConcreteWall" Click="AddTypedSupport"/>
+      <MenuItem Header="Place joists" Click="StartJoistRunPlacement"/><MenuItem Header="Copy Joist…" Click="CopySelectedJoists"/><MenuItem Header="Item Offset…" InputGestureText="O" Click="OffsetSelectedItem"/><MenuItem Header="Repeat selected joist…" Click="RepeatSelectedJoist"/>
+      <Separator/><MenuItem Header="Update selection…" InputGestureText="Ctrl+E" Click="BulkEditSelection"/><MenuItem Header="Re-mark joists…" Click="MarkJoists"/>
+      <MenuItem Header="Joist list…" Tag="Joists" Click="ShowEditorPanel"/><MenuItem Header="Smart sections gallery…" Click="OpenSmartSectionGallery"/>
+     </MenuItem>
+     <MenuItem Header="Drafting">
+      <MenuItem Header="Text" Click="AddDrawingText"/><MenuItem Header="Continuous leader" Click="StartContinuousLeader"/><MenuItem Header="Line" Tag="DraftLine" Click="StartPrimitive"/><MenuItem Header="Rectangle" Tag="DraftRectangle" Click="StartPrimitive"/><MenuItem Header="Ellipse" Tag="DraftEllipse" Click="StartPrimitive"/><MenuItem Header="Arc" Click="StartArcTool"/><MenuItem Header="Reference point" Tag="DraftPoint" Click="StartPrimitive"/>
+      <Separator/><MenuItem Header="Revision cloud" Tag="Freehand" Click="StartRevisionCloud"/>
+      <MenuItem Header="Align"><MenuItem Header="Axes left" Tag="Left" Click="AlignSelectedDrawing"/><MenuItem Header="Axes right" Tag="Right" Click="AlignSelectedDrawing"/><MenuItem Header="Axes top" Tag="Top" Click="AlignSelectedDrawing"/><MenuItem Header="Axes bottom" Tag="Bottom" Click="AlignSelectedDrawing"/><MenuItem Header="Dimensions" Tag="Dimensions" Click="AlignSelectedDrawing"/></MenuItem>
+     </MenuItem>
+     <MenuItem Header="Dimensions">
+      <MenuItem Header="Dimension" InputGestureText="D" Click="DimensionViewportTool"/><MenuItem Header="Continue dimension" Click="StartContinueDimension"/><MenuItem Header="Member spacing chain" Click="StartMemberDimensionChain"/><MenuItem Header="Angle dimension" Click="StartAngleDimension"/><MenuItem Header="Wall thickness" Click="StartWallThicknessDimension"/><MenuItem Header="Personalized Offset" Click="StartPersonalizedOffset"/>
+      <Separator/><MenuItem Header="Depth or Designation" Click="StartMemberGroupBar"/><MenuItem Header="Joists mark" Click="StartMemberPieceMarkBar"/>
+     </MenuItem>
+     <MenuItem Header="Deck">
+      <MenuItem Header="Deck zone" Click="StartDeckZone"/><MenuItem Header="Deck zone by nodes" Click="StartDeckZoneNodes"/><MenuItem Header="Steel Deck bundle…" Click="StartDeckBundles"/><MenuItem Header="Force sheet end" Click="ForceDeckSheetEnd"/><Separator/><MenuItem Header="Deck bundle list…" Click="EditDeckBundleList"/>
+     </MenuItem>
+    </Menu><Separator/>
+    <TextBlock Text="Reference:" VerticalAlignment="Center" Margin="3,0"/>
+    <ComboBox x:Name="CanvasReferencePicker" Width="110" DisplayMemberPath="Name" SelectionChanged="CanvasReferenceChanged"/>
+    <TextBlock Text="Plan:" VerticalAlignment="Center" Margin="6,0,3,0"/>
+    <ComboBox x:Name="CanvasPlanPicker" Width="110" SelectionChanged="CanvasPlanChanged"/>
+    <TextBlock Text="Axes:" VerticalAlignment="Center" Margin="6,0,3,0"/>
+    <ComboBox x:Name="ViewportFilter" Width="85" SelectionChanged="ViewportFilterChanged"/><Separator/>
+    <CheckBox x:Name="ObjectSnapToggle" Content="Snap" ToolTip="Object snap" Click="ToggleObjectSnap" VerticalAlignment="Center" Margin="3,0"/>
+    <CheckBox x:Name="GridSnapToggle" Content="Grid" ToolTip="Grid snap" Click="ToggleGridSnap" VerticalAlignment="Center" Margin="3,0"/>
+    <Button ToolTip="Pan: middle mouse or Space + drag" Click="PanViewportTool"><local:CadIcon Kind="Pan"/></Button>
+    <Button ToolTip="Zoom extents" Click="ZoomViewportExtents"><local:CadIcon Kind="Extents"/></Button>
+   </ToolBar>
+  </ToolBarTray>
+  <Border x:Name="EngineeringBanner" DockPanel.Dock="Top" Background="#FFF2CC" BorderBrush="#C8A654" BorderThickness="0,0,0,1" Visibility="Collapsed" Padding="8,3">
+   <DockPanel>
+    <Button DockPanel.Dock="Right" Content="Review…" Click="ReviewEngineeringStatus" Padding="10,2"/>
+    <Button x:Name="EngineeringUndo" DockPanel.Dock="Right" Content="Undo last edit" Click="UndoEngineeringEdit" Padding="10,2" Margin="4,0"/>
+    <TextBlock x:Name="EngineeringBannerText" VerticalAlignment="Center" TextWrapping="Wrap" Foreground="#6B4300"/>
+   </DockPanel>
+  </Border>
+  <DockPanel DockPanel.Dock="Bottom" Background="#F0F0F0">
+   <TextBlock x:Name="SelectionPropertiesText" DockPanel.Dock="Top" Margin="5,2" Foreground="#334155" TextTrimming="CharacterEllipsis" ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}">
+    <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed"/></Trigger></Style.Triggers></Style></TextBlock.Style>
+   </TextBlock>
+  <Grid Height="25" Margin="2,0">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+   <TextBlock x:Name="Status" Text="Ready" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+   <TextBlock x:Name="Summary" Grid.Column="1" Margin="12,0" VerticalAlignment="Center"/>
+   <TextBlock x:Name="CoordinateStatus" Grid.Column="2" Width="245" VerticalAlignment="Center" Text="X: 0&quot;   Y: 0&quot;"/>
+  </Grid>
+  </DockPanel>
+  <Grid>
+   <local:GridPreview x:Name="GridPreview"
+    AxisSelected="ViewportAxisSelected" DimensionSelected="ViewportDimensionSelected"
+    AxisSubstitutionRequested="CanvasAxisSubstitutionRequested" DimensionRequested="ViewportDimensionRequested" DimensionLabelMoved="ViewportDimensionLabelMoved"
+    StatusChanged="ViewportStatusChanged" ObjectSelected="CanvasObjectSelected"
+    EditRequested="CanvasEditRequested" OffsetSideChosen="CanvasOffsetSideChosen"
+    AxisEdited="CanvasAxisEdited" OffsetRequested="CanvasOffsetRequested" ColumnPointChosen="CanvasColumnPointChosen"
+    BeamPointsChosen="CanvasBeamPointsChosen" RunSupportsChosen="CanvasRunSupportsChosen"
+    CoordinatesChanged="CanvasCoordinatesChanged"/>
+   <TabControl x:Name="EditorsHost" Visibility="Collapsed">
+      <TabItem Header="Grids" Tag="Axes">
+        <Grid Margin="12">
+          <Grid.ColumnDefinitions><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <DockPanel>
+            <StackPanel DockPanel.Dock="Top">
+              <WrapPanel Margin="0,0,0,10">
+                <TextBlock Text="Reference system" VerticalAlignment="Center" Margin="0,0,8,0" />
+                <ComboBox x:Name="ReferenceSystemPicker" MinWidth="180" DisplayMemberPath="Name"
+                          SelectionChanged="ReferenceSystemChanged" Margin="0,0,6,0" />
+                <Button Content="Add system…" Click="AddReferenceSystem" />
+                <Button x:Name="EditSystemButton" Content="Edit system…" Click="EditReferenceSystem" />
+                <Button x:Name="DeleteSystemButton" Content="Delete system" Click="DeleteReferenceSystem" />
+              </WrapPanel>
+              <WrapPanel Margin="0,0,0,6">
+                <Button x:Name="AddAxisButton" Content="Add axis…" Click="AddAxis" />
+                <Button x:Name="OffsetAxisButton" Content="Offset selected…" Click="OffsetAxis" />
+                <Button x:Name="EditAxisButton" Content="Edit selected…" Click="EditAxis" />
+                <Button x:Name="DeleteAxisButton" Content="Delete selected" Click="DeleteAxis" />
+              </WrapPanel>
+              <StackPanel Orientation="Horizontal" Margin="0,0,0,2">
+                <ToggleButton x:Name="XAxisTab" Content="X Axes" IsChecked="True" Click="ShowXAxes" Padding="10,2"/>
+                <ToggleButton x:Name="YAxisTab" Content="Y Axes" Click="ShowYAxes" Padding="10,2"/>
+              </StackPanel>
+            </StackPanel>
+            <TextBlock DockPanel.Dock="Bottom" Margin="0,10,0,0" Foreground="#526172" TextWrapping="Wrap"
+              Text="Double-click an axis to edit. Select Offset, enter the count and distance, then choose a side on the drawing. Changes can be undone." />
+            <Grid>
+              <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="145" />
+              </Grid.RowDefinitions>
+              <DataGrid x:Name="GridAxes" SelectionChanged="GridSelectionChanged" MouseDoubleClick="GridDoubleClick">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="72" />
+                  <DataGridTextColumn Header="Spacing" Binding="{Binding Spacing}" Width="112" />
+                  <DataGridTextColumn Header="Running" Binding="{Binding Running}" Width="112" />
+                  <DataGridTextColumn Header="Start" Binding="{Binding Start}" Width="112" />
+                  <DataGridTextColumn Header="End" Binding="{Binding End}" Width="112" />
+                  <DataGridTextColumn Header="Length" Binding="{Binding Length}" Width="112" />
+                  <DataGridTextColumn Header="Side" Binding="{Binding Bubbles}" Width="125" />
+                  <DataGridTextColumn Header="State" Binding="{Binding State}" Width="82" />
+                </DataGrid.Columns>
+              </DataGrid>
+              <DockPanel Grid.Row="1" Margin="0,12,0,6">
+                <Button x:Name="DeleteDimensionButton" DockPanel.Dock="Right" Content="Delete dimension"
+                        Click="DeleteDimension" MinHeight="26" Padding="9,3" />
+                <TextBlock Text="Dimensions" FontWeight="SemiBold" VerticalAlignment="Center" />
+              </DockPanel>
+              <DataGrid Grid.Row="2" x:Name="GridDimensions" SelectionChanged="DimensionSelectionChanged">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Between" Binding="{Binding Between}" Width="95" />
+                  <DataGridTextColumn Header="Measure" Binding="{Binding Measurement}" Width="112" />
+                  <DataGridTextColumn Header="Line at" Binding="{Binding LineCoordinate}" Width="112" />
+                  <DataGridTextColumn Header="Label shift" Binding="{Binding LabelOffset}" Width="112" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </Grid>
+          </DockPanel>
+
+        </Grid>
+      </TabItem>
+      <TabItem Header="Supports" Tag="Supports and placements">
+        <DockPanel Margin="12">
+          <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <TextBlock Text="Plan" VerticalAlignment="Center" Margin="0,0,8,0" />
+            <ComboBox x:Name="PlacementPlanFilter" MinWidth="155" SelectionChanged="PlacementPlanChanged" />
+            <Button Content="Zoom extents" Click="ZoomPlacementExtents" Margin="18,0,6,0" />
+          </WrapPanel>
+          <TextBlock DockPanel.Dock="Bottom" Margin="0,10,0,0" Foreground="#526172" TextWrapping="Wrap"
+            Text="Attachments use stable support IDs and exact positions from 0% to 100%. Moving a support recalculates attached axis-aligned joist reference lengths and the live BOM. Angled placements use explicit slope/skew geometry and exact recorded bearing positions." />
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="2*" MinWidth="270" />
+              <ColumnDefinition Width="14" />
+              <ColumnDefinition Width="2*" MinWidth="310" />
+              <ColumnDefinition Width="14" />
+              <ColumnDefinition Width="2*" MinWidth="300" />
+            </Grid.ColumnDefinitions>
+            <DockPanel>
+              <StackPanel DockPanel.Dock="Top">
+                <TextBlock Text="SUPPORTS" Foreground="#526172" FontSize="11" />
+                <WrapPanel Margin="0,7,0,10">
+                  <Button Content="Add…" Click="AddSupport" />
+                  <Button x:Name="EditSupportButton" Content="Edit…" Click="EditSupport" />
+                  <Button x:Name="DeleteSupportButton" Content="Delete" Click="DeleteSupport" />
+                </WrapPanel>
+              </StackPanel>
+              <DataGrid x:Name="SupportsGrid" SelectionMode="Extended" SelectionUnit="FullRow" SelectionChanged="SupportSelectionChanged" MouseDoubleClick="SupportDoubleClick">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="70" />
+                  <DataGridTextColumn Header="Kind" Binding="{Binding Kind}" Width="95" />
+                  <DataGridTextColumn Header="Geometry" Binding="{Binding Geometry}" Width="*" MinWidth="170" />
+                  <DataGridTextColumn Header="Section" Binding="{Binding Section}" Width="90" />
+                  <DataGridTextColumn Header="Div." Binding="{Binding Division}" Width="45" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+            <DockPanel Grid.Column="2">
+              <StackPanel DockPanel.Dock="Top">
+                <TextBlock Text="JOIST PLACEMENTS" Foreground="#526172" FontSize="11" />
+                <WrapPanel Margin="0,7,0,10">
+                  <Button x:Name="PlaceJoistButton" Content="Place / edit…" Click="PlaceJoist" />
+                  <Button x:Name="ClearPlacementButton" Content="Clear placement" Click="ClearJoistPlacement" />
+                </WrapPanel>
+              </StackPanel>
+              <DataGrid x:Name="PlacementJoists" SelectionMode="Extended" SelectionUnit="FullRow" SelectionChanged="PlacementSelectionChanged" MouseDoubleClick="PlacementDoubleClick">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Mark" Binding="{Binding Mark}" Width="65" />
+                  <DataGridTextColumn Header="Designation" Binding="{Binding Designation}" Width="105" />
+                  <DataGridTextColumn Header="Attachment" Binding="{Binding Attachment}" Width="*" MinWidth="155" />
+                  <DataGridTextColumn Header="Reference" Binding="{Binding Reference}" Width="105" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+            <Border Grid.Column="4" Background="#151B22" CornerRadius="4" Padding="10">
+              <DockPanel>
+                <StackPanel DockPanel.Dock="Top" Margin="4,2,4,8">
+                  <TextBlock Text="PLACEMENT PREVIEW" Foreground="#9EABB9" FontSize="11" />
+                  <TextBlock x:Name="PlacementPreviewCaption" Foreground="White" FontSize="17" FontWeight="SemiBold" Margin="0,4,0,0" />
+                  <TextBlock Text="Support and joist colors follow the current project settings."
+                             Foreground="#9EABB9" FontSize="11" TextWrapping="Wrap" Margin="0,4,0,0" />
+                </StackPanel>
+                <local:PlacementPreview x:Name="PlacementPreview"
+                      SupportSelected="PreviewSupportSelected" JoistSelected="PreviewJoistSelected" />
+              </DockPanel>
+            </Border>
+          </Grid>
+        </DockPanel>
+      </TabItem>
+      <TabItem Header="Joists" Tag="Editable Joist List">
+        <DockPanel Margin="12">
+          <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <Button Content="Add joist" Click="AddJoist" />
+            <Button x:Name="EditButton" Content="Edit selected…" Click="EditJoist" />
+            <Button x:Name="DeleteButton" Content="Delete selected" Click="DeleteJoist" />
+            <TextBlock Text="Plan" VerticalAlignment="Center" Margin="18,0,8,0" />
+            <ComboBox x:Name="PlanFilter" MinWidth="155" SelectionChanged="FilterChanged" />
+          </WrapPanel>
+          <TextBlock DockPanel.Dock="Bottom" Margin="0,10,0,0" Foreground="#526172" TextWrapping="Wrap"
+            Text="Each row is one physical joist. Automatic re-marking is available under Tools; when disabled, changed or conflicting marks require the piecemarker. Blank end dimensions remain unknown." />
+          <DataGrid x:Name="Joists" SelectionMode="Extended" SelectionUnit="FullRow" SelectionChanged="SelectionChanged" MouseDoubleClick="JoistDoubleClick">
+            <DataGrid.Columns>
+              <DataGridTextColumn Header="Mark status" Binding="{Binding MarkStatus}" Width="145" />
+              <DataGridTextColumn Header="Mark" Binding="{Binding Mark}" Width="80" />
+              <DataGridTextColumn Header="Plan" Binding="{Binding Plan}" Width="110" />
+              <DataGridTextColumn Header="Sequence" Binding="{Binding Sequence}" Width="85" />
+              <DataGridTextColumn Header="Designation" Binding="{Binding Designation}" Width="140" />
+              <DataGridTextColumn Header="Reference" Binding="{Binding Reference}" Width="120" />
+              <DataGridTextColumn Header="Left ext." Binding="{Binding Left}" Width="100" />
+              <DataGridTextColumn Header="Right ext." Binding="{Binding Right}" Width="100" />
+              <DataGridTextColumn Header="Horizontal OAL" Binding="{Binding Overall}" Width="130" />
+              <DataGridTextColumn Header="Notes" Binding="{Binding Notes}" Width="*" MinWidth="180" />
+            </DataGrid.Columns>
+          </DataGrid>
+        </DockPanel>
+      </TabItem>
+      <TabItem Header="Notes" Tag="Notes Library" Visibility="Collapsed">
+        <DockPanel Margin="12">
+          <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Revisioned project notes" FontSize="16" FontWeight="SemiBold" />
+            <TextBlock Margin="0,4,0,12" Foreground="#526172" TextWrapping="Wrap"
+              Text="A revision creates a new current definition while existing joists retain the exact note revision they were assigned. Automatic typical-note printing remains pending output-template review." />
+          </StackPanel>
+          <Grid>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="16"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+            <DockPanel>
+              <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+                <Button Content="Add note…" Click="AddProjectNote" />
+                <Button x:Name="ReviseNoteButton" Content="Create revision…" Click="ReviseProjectNote" />
+                <Button x:Name="DeleteNoteButton" Content="Delete revision" Click="DeleteProjectNote" />
+              </WrapPanel>
+              <DataGrid x:Name="NoteLibraryGrid" SelectionChanged="NoteLibrarySelectionChanged" MouseDoubleClick="NoteLibraryDoubleClick">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Code" Binding="{Binding Code}" Width="70" />
+                  <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*" MinWidth="220" />
+                  <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="130" />
+                  <DataGridTextColumn Header="Revision" Binding="{Binding Revision}" Width="75" />
+                  <DataGridTextColumn Header="State" Binding="{Binding State}" Width="75" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+            <DockPanel Grid.Column="2">
+              <StackPanel DockPanel.Dock="Top">
+                <TextBlock Text="JOIST ASSIGNMENTS" Foreground="#526172" FontSize="11" />
+                <ComboBox x:Name="NoteJoistPicker" DisplayMemberPath="Label" SelectionChanged="NoteJoistChanged" Margin="0,7,0,10" />
+                <WrapPanel Margin="0,0,0,10">
+                  <Button x:Name="AssignNoteButton" Content="Assign selected note" Click="AssignProjectNote" />
+                  <Button x:Name="RemoveNoteButton" Content="Remove assignment" Click="RemoveProjectNote" />
+                </WrapPanel>
+              </StackPanel>
+              <DataGrid x:Name="NoteAssignmentsGrid" SelectionChanged="NoteAssignmentSelectionChanged">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Code" Binding="{Binding Code}" Width="65" />
+                  <DataGridTextColumn Header="Revision" Binding="{Binding Revision}" Width="75" />
+                  <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="90" />
+                  <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*" MinWidth="140" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+          </Grid>
+        </DockPanel>
+      </TabItem>
+      <TabItem Header="Ends" Tag="Smart Sections Library">
+        <DockPanel Margin="12">
+          <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Revisioned end-detail library" FontSize="16" FontWeight="SemiBold" />
+            <TextBlock Margin="0,4,0,12" Foreground="#526172" TextWrapping="Wrap"
+              Text="Assign a current template to the left or right end. The template copies exact recorded values and preserves its revision; it does not calculate or automatically select a structural condition." />
+          </StackPanel>
+          <Grid>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="16"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+            <DockPanel>
+              <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,10">
+                <Button Content="Add template…" Click="AddEndDetailTemplate" />
+                <Button x:Name="ReviseEndDetailButton" Content="Create revision…" Click="ReviseEndDetailTemplate" />
+                <Button x:Name="DeleteEndDetailButton" Content="Delete revision" Click="DeleteEndDetailTemplate" />
+              </WrapPanel>
+              <DataGrid x:Name="EndDetailLibraryGrid" SelectionChanged="EndDetailLibrarySelectionChanged" MouseDoubleClick="EndDetailLibraryDoubleClick">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="Name" Binding="{Binding Name}" Width="100" />
+                  <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="*" MinWidth="180" />
+                  <DataGridTextColumn Header="Revision" Binding="{Binding Revision}" Width="75" />
+                  <DataGridTextColumn Header="Top ext." Binding="{Binding TopExtension}" Width="85" />
+                  <DataGridTextColumn Header="Type" Binding="{Binding SeatType}" Width="85" />
+                  <DataGridTextColumn Header="State" Binding="{Binding State}" Width="75" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+            <DockPanel Grid.Column="2">
+              <StackPanel DockPanel.Dock="Top">
+                <TextBlock Text="JOIST END ASSIGNMENTS" Foreground="#526172" FontSize="11" />
+                <ComboBox x:Name="EndDetailJoistPicker" DisplayMemberPath="Label" SelectionChanged="EndDetailJoistChanged" Margin="0,7,0,10" />
+                <WrapPanel Margin="0,0,0,10">
+                  <Button x:Name="AssignLeftEndDetailButton" Content="Assign left" Click="AssignLeftEndDetail" />
+                  <Button x:Name="AssignRightEndDetailButton" Content="Assign right" Click="AssignRightEndDetail" />
+                </WrapPanel>
+                <WrapPanel Margin="0,0,0,10">
+                  <Button x:Name="ClearLeftEndDetailButton" Content="Clear left reference" Click="ClearLeftEndDetail" />
+                  <Button x:Name="ClearRightEndDetailButton" Content="Clear right reference" Click="ClearRightEndDetail" />
+                </WrapPanel>
+              </StackPanel>
+              <DataGrid x:Name="EndDetailAssignmentsGrid">
+                <DataGrid.Columns>
+                  <DataGridTextColumn Header="End" Binding="{Binding Side}" Width="55" />
+                  <DataGridTextColumn Header="Template" Binding="{Binding Template}" Width="100" />
+                  <DataGridTextColumn Header="Revision" Binding="{Binding Revision}" Width="70" />
+                  <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="90" />
+                  <DataGridTextColumn Header="Top ext." Binding="{Binding TopExtension}" Width="*" MinWidth="80" />
+                </DataGrid.Columns>
+              </DataGrid>
+            </DockPanel>
+          </Grid>
+        </DockPanel>
+      </TabItem>
+      <TabItem Header="Bom" Tag="Joist List">
+        <DockPanel Margin="10">
+          <WrapPanel DockPanel.Dock="Top" Margin="0,0,0,8"><Button Content="Lists to Export…" Click="ExportSelectedExcelLists"/><Button Content="Lists to Print…" Click="PrintSelectedJoistLists"/><Button Content="Note Library…" Click="OpenNotesLibrary"/></WrapPanel>
+          <DataGrid x:Name="Bom"><DataGrid.Columns>
+              <DataGridTextColumn Header="QTY" Binding="{Binding Quantity}" Width="55" />
+              <DataGridTextColumn Header="MARK" Binding="{Binding Mark}" Width="70" />
+              <DataGridTextColumn Header="TYPE" Binding="{Binding Designation}" Width="110" />
+              <DataGridTextColumn Header="ELEV. / SLOPE" Binding="{Binding Slope}" Width="100" />
+              <DataGridTextColumn Header="EXTL" Binding="{Binding Left}" Width="100" />
+              <DataGridTextColumn Header="C/C OR CLEAR" Binding="{Binding Reference}" Width="115" />
+              <DataGridTextColumn Header="EXTR" Binding="{Binding Right}" Width="100" />
+              <DataGridTextColumn Header="FL / TYPE" Binding="{Binding LeftType}" Width="80" />
+              <DataGridTextColumn Header="CL" Binding="{Binding LeftClearance}" Width="80" />
+              <DataGridTextColumn Header="FR / TYPE" Binding="{Binding RightType}" Width="80" />
+              <DataGridTextColumn Header="CR" Binding="{Binding RightClearance}" Width="80" />
+              <DataGridTextColumn Header="BDL" Binding="{Binding LeftDepth}" Width="80" />
+              <DataGridTextColumn Header="BDR" Binding="{Binding RightDepth}" Width="80" />
+              <DataGridTextColumn Header="SHL" Binding="{Binding LeftHole}" Width="80" />
+              <DataGridTextColumn Header="SHR" Binding="{Binding RightHole}" Width="80" />
+              <DataGridTextColumn Header="BCXL" Binding="{Binding LeftBottom}" Width="80" />
+              <DataGridTextColumn Header="BCXR" Binding="{Binding RightBottom}" Width="80" />
+              <DataGridTextColumn Header="OAL" Binding="{Binding Overall}" Width="115" />
+              <DataGridTextColumn Header="NOTES" Binding="{Binding Notes}" Width="200" />
+          </DataGrid.Columns></DataGrid>
+        </DockPanel>
+      </TabItem>
+   </TabControl>
+  </Grid>
+ </DockPanel>
+</Window>

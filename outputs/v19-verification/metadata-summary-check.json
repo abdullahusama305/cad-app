@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "samples": 128,
+  "checks": [
+    "Exact Unicode title and ASCII padding preserved",
+    "Empty author preserved",
+    "ACadSharp version metadata present"
+  ]
+}

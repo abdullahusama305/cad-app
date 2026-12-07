@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../JoistDetailer.Core/JoistDetailer.Core.csproj" />
+  </ItemGroup>
+</Project>

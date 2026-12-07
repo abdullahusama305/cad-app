@@ -1,0 +1,177 @@
+{
+  "status": "passed",
+  "method": "Independent LibreDWG native entities rendered with Pillow; approximate text and line patterns, not AutoCAD execution",
+  "previews": [
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "sha256": "1c42057b6d68d3588715efe07c94667058add042cf2348edef67661aba1c8056",
+      "preview": "deck-interactions-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-interactions/validation/deck-interactions-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 28,
+        "MTEXT": 3,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "2485fbee388f8f4eae4a3ccede49584a5b53f42c22c9efa20f8a8c86d3a6eefb",
+      "preview": "deck-zones-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-zones/validation/deck-zones-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 36,
+        "MTEXT": 3
+      },
+      "rendered_text_entities": 3,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "4ab89169188818976f61b7c4ae9628e1e3244892d1e2c8958299fdceb279377d",
+      "preview": "deck-drafting-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-drafting/validation/deck-drafting-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 9,
+        "TEXT": 1,
+        "ARC": 4,
+        "MTEXT": 2,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "sha256": "a28e5817af96d3e25af64cf1442f12a90be6d2664797ab7651c2dfcbb98bb465",
+      "preview": "deck-page-1-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-schedules/validation/deck-page-1-AutoCad2018.json",
+      "model_entities": {
+        "MTEXT": 53,
+        "LINE": 62
+      },
+      "rendered_text_entities": 53,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "sha256": "83aabccdd3b4d8ecfd3f681e886123e30ba880d9049e723fa9a44efd2cf2ef56",
+      "preview": "circular-arcs-AutoCad2018-native-preview.png",
+      "source_reader_json": "circular-arcs/validation/circular-arcs-AutoCad2018.json",
+      "model_entities": {
+        "ARC": 4,
+        "CIRCLE": 4,
+        "TEXT": 5,
+        "LINE": 6
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "curved-supports/curved-support-demo.dwg",
+      "sha256": "031e4bbe34d84c29446350526f915f87f7f50f2752b436584875bfa60a4c20f3",
+      "preview": "curved-support-demo-native-preview.png",
+      "source_reader_json": "curved-supports/validation/curved-support-demo.json",
+      "model_entities": {
+        "ARC": 3,
+        "CIRCLE": 9,
+        "LINE": 24,
+        "TEXT": 7
+      },
+      "rendered_text_entities": 7,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.dwg",
+      "sha256": "84ff0c96c989525e710a800bde678589fdac30baf6cc8cb358d2d06981d50ee0",
+      "preview": "beam-continuation-demo-native-preview.png",
+      "source_reader_json": "beam-continuations/validation/beam-continuation-demo.json",
+      "model_entities": {
+        "LINE": 19,
+        "TEXT": 5
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2018.dwg",
+      "sha256": "159f9d2a3959c7ce01811fb80ddd21c8f6f18541269c627ca02386fdf914c17e",
+      "preview": "split-beam-AutoCad2018-native-preview.png",
+      "source_reader_json": "split-beam/validation/split-beam-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 60,
+        "TEXT": 12,
+        "CIRCLE": 16,
+        "DIMENSION_LINEAR": 1
+      },
+      "rendered_text_entities": 13,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "sha256": "38adcf6eb38b89716a6d7172b8f1f54b8e82a96fce1121aa29858225c2c84fd9",
+      "preview": "dimension-preferences-AutoCad2018-native-preview.png",
+      "source_reader_json": "dimension-preferences/validation/dimension-preferences-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 3,
+        "CIRCLE": 4,
+        "TEXT": 4,
+        "DIMENSION_LINEAR": 5
+      },
+      "rendered_text_entities": 9,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.dwg",
+      "sha256": "06d5b40c5e59bb408b7cbceed0310f89595ccd01fc0c706b36808e2e4ea0f4ae",
+      "preview": "support-elevation-demo-native-preview.png",
+      "source_reader_json": "support-elevations/validation/support-elevation-demo.json",
+      "model_entities": {
+        "LINE": 11,
+        "TEXT": 2
+      },
+      "rendered_text_entities": 2,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "sha256": "25f7789af89cebe1bec7073c23caa9084afbb2a7f67dd47924a62f573c081156",
+      "preview": "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Lower-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 15,
+        "CIRCLE": 4,
+        "TEXT": 6
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "sha256": "fe6cccd7ae1298d538d35b333776b5e032afdb5739dfe8a48807c129622df12c",
+      "preview": "axis-levels-demo-Upper-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Upper-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 2,
+        "CIRCLE": 4,
+        "TEXT": 4
+      },
+      "rendered_text_entities": 4,
+      "visual_inspection": "reviewed"
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.dwg",
+      "sha256": "2fce521afa146c2775f24ad58f8b759c8fc416bf903f6a062dbc728586e0f284",
+      "preview": "drawn-length-demo-native-preview.png",
+      "source_reader_json": "drawn-length/validation/drawn-length-demo.json",
+      "model_entities": {
+        "LINE": 8,
+        "TEXT": 6
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "reviewed"
+    }
+  ],
+  "visual_inspection": "reviewed; see visual-review.json for source/preview hashes and limitations"
+}

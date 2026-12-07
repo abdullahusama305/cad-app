@@ -1,0 +1,69 @@
+{
+  "video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_2.mp4",
+  "info": {
+    "duration": 300.055688,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "size_bytes": 21447801,
+    "has_audio": true
+  },
+  "frames": [
+    {
+      "n": 1,
+      "t": 0.0,
+      "ts": "00h00m00s",
+      "kind": "overview",
+      "file": "overview_00h00m00s.png"
+    },
+    {
+      "n": 2,
+      "t": 42.72,
+      "ts": "00h00m42s",
+      "kind": "overview",
+      "file": "overview_00h00m42s.png"
+    },
+    {
+      "n": 3,
+      "t": 85.44,
+      "ts": "00h01m25s",
+      "kind": "overview",
+      "file": "overview_00h01m25s.png"
+    },
+    {
+      "n": 4,
+      "t": 128.17,
+      "ts": "00h02m08s",
+      "kind": "overview",
+      "file": "overview_00h02m08s.png"
+    },
+    {
+      "n": 5,
+      "t": 170.89,
+      "ts": "00h02m50s",
+      "kind": "overview",
+      "file": "overview_00h02m50s.png"
+    },
+    {
+      "n": 6,
+      "t": 213.61,
+      "ts": "00h03m33s",
+      "kind": "overview",
+      "file": "overview_00h03m33s.png"
+    },
+    {
+      "n": 7,
+      "t": 256.33,
+      "ts": "00h04m16s",
+      "kind": "overview",
+      "file": "overview_00h04m16s.png"
+    },
+    {
+      "n": 8,
+      "t": 299.06,
+      "ts": "00h04m59s",
+      "kind": "overview",
+      "file": "overview_00h04m59s.png"
+    }
+  ]
+}

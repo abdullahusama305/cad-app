@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,000
+So this video is for column destination.
+
+2
+00:00:04,000 --> 00:00:08,000
+Please make sure to install ASI dimensioning tools.
+
+3
+00:00:08,000 --> 00:00:15,000
+I will show you here some ways you are going to download those tools.
+
+4
+00:00:15,000 --> 00:00:18,000
+Install complete library and the software.
+
+5
+00:00:18,000 --> 00:00:27,000
+So as I proceed further, we will proceed with this column.
+
+6
+00:00:27,000 --> 00:00:34,240
+So this column is C3 and in my column schedule you can see that C3 is HSS6 x 1 by 4.
+
+7
+00:00:34,859 --> 00:00:49,340
+So when I will write HSS6 x 1 by 4, this will assign him a whole pipe section which is HSS6.
+
+8
+00:00:49,700 --> 00:00:54,240
+Now if I press F2 which is edit label, I will double click it.
+
+9
+00:00:54,240 --> 00:01:02,800
+okay so i can edit the text here if i want okay so now i will go to display element to display
+
+10
+00:01:02,800 --> 00:01:14,240
+from columns do you want to uh uh show the marks on plan i can show them like this okay but if i
+
+11
+00:01:14,240 --> 00:01:22,400
+want i don't want to show these marks i will go i will turn these off so copy this dialog box okay
+
+12
+00:01:22,400 --> 00:01:32,800
+copy this box okay make sure that everything in this dialog box exists in our also so
+
+13
+00:01:35,040 --> 00:01:49,040
+the next one is c2 okay c2 column will be hss 10 x6 so i will duplicate this hss 6 x2 okay and
+
+14
+00:01:49,040 --> 00:02:03,860
+and HSS 10X6 okay X3 by 8 so see when I am giving it a designation HSS it start predicting
+
+15
+00:02:03,860 --> 00:02:12,700
+that what it could be it could be HSS 10X3 by 16 no from where the software is picking
+
+16
+00:02:12,699 --> 00:02:21,099
+this value from AISC steel dimension tool but I want this value I want HSS 10x
+
+17
+00:02:21,099 --> 00:02:35,259
+HSS 10x6 x 3 by 8 okay so this will be my column definition okay so now you see this
+
+18
+00:02:35,259 --> 00:02:43,179
+is along horizontal and my column is also along x axis but if I want to rotate this column I can
+
+19
+00:02:43,179 --> 00:02:49,359
+rotate it to any degrees from 0 to 360 keep in mind so make sure that we have rotation also
+
+20
+00:02:49,359 --> 00:02:57,280
+optional so this is a very important tool here okay so if I want to rotate it to 90 degree
+
+21
+00:02:57,280 --> 00:03:04,280
+I can rotate it but right now I don't want it as it is.
+
+22
+00:03:04,280 --> 00:03:18,280
+See in our case in our software when I place a column here for example it asks me for the
+
+23
+00:03:18,280 --> 00:03:32,280
+we don't need this name option I just want HSS10X6X358 this option ok so remove this
+
+24
+00:03:32,280 --> 00:03:40,280
+C1 C2 option the software must assign this name automatically by numbering wise for example
+
+25
+00:03:40,280 --> 00:03:46,780
+For example, I am placing first column, it will automatically assign it mark C1.
+
+26
+00:03:46,780 --> 00:03:49,280
+Okay, so add to sort.
+
+27
+00:03:49,280 --> 00:03:52,780
+This column is inserted here in our case.
+
+28
+00:03:52,780 --> 00:03:56,780
+Okay, so see I can't add this.
+
+29
+00:03:56,780 --> 00:03:58,780
+So, I can't click it.
+
+30
+00:03:58,780 --> 00:04:02,780
+If I want another column here, I go to column.
+
+31
+00:04:02,780 --> 00:04:04,780
+This is giving me this.
+
+32
+00:04:04,780 --> 00:04:07,780
+I don't know this, what location is this.
+
+33
+00:04:07,780 --> 00:04:13,280
+so I can't insert another column here
+
+34
+00:04:13,280 --> 00:04:20,779
+so you need to improve this and revise this whole similar to this
+
+35
+00:04:20,779 --> 00:04:27,279
+okay I will go select column and just click where I want it
+
+36
+00:04:27,279 --> 00:04:30,779
+okay mostly add intersections of two grids
+
+37
+00:04:32,779 --> 00:04:36,279
+so we need revision in this option
+
+38
+00:04:37,779 --> 00:04:54,779
+Now I want my next column. The next column will be at will be again the C2 column which is again here at xs 10x6 x 3y here.
+
+39
+00:04:54,779 --> 00:05:01,779
+okay so this is how much column is C2

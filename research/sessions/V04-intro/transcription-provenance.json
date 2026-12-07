@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7be1a028e63f0f4992dd9dfd5b4b0bee92a303c40c1228fd7c057bc95789c19d",
+  "model": "/Users/abdullahusama/Desktop/cad-app/models/whisper-large-v3-turbo",
+  "word_timestamps": false,
+  "status": "machine transcript; human review pending"
+}

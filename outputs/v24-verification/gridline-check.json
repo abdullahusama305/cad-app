@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "video-grid-48-AutoCad2013.dwg",
+      "sha256": "e65810055e1ecfd6e74b369c54f052758ad1c7e02a601e1b5d180a7842f096a9",
+      "status": "passed",
+      "scale": 48.0,
+      "pattern": [
+        0.625,
+        -0.125,
+        0.125,
+        -0.125
+      ],
+      "axes": 10,
+      "solid_jog_segments": 3,
+      "dimension_chain_inches": 796,
+      "coordinates_match_source": true
+    },
+    {
+      "file": "video-grid-48-AutoCad2018.dwg",
+      "sha256": "c033155912d9e5035b3d72c4919ba4de9ccb0a67fbe97ba0c703e2422a43bdc4",
+      "status": "passed",
+      "scale": 48.0,
+      "pattern": [
+        0.625,
+        -0.125,
+        0.125,
+        -0.125
+      ],
+      "axes": 10,
+      "solid_jog_segments": 3,
+      "dimension_chain_inches": 796,
+      "coordinates_match_source": true
+    },
+    {
+      "file": "video-grid-96-AutoCad2013.dwg",
+      "sha256": "cfac7039a380e9710a7c189dbfc8936fe6bd6fd70b9e3bb3912f449602d7b296",
+      "status": "passed",
+      "scale": 96.0,
+      "pattern": [
+        0.625,
+        -0.125,
+        0.125,
+        -0.125
+      ],
+      "axes": 10,
+      "solid_jog_segments": 3,
+      "dimension_chain_inches": 796,
+      "coordinates_match_source": true
+    },
+    {
+      "file": "video-grid-96-AutoCad2018.dwg",
+      "sha256": "c17a6a8f5c21f0983e4b238c6d01ea88ec1211376d3d2134b7121d4472014f47",
+      "status": "passed",
+      "scale": 96.0,
+      "pattern": [
+        0.625,
+        -0.125,
+        0.125,
+        -0.125
+      ],
+      "axes": 10,
+      "solid_jog_segments": 3,
+      "dimension_chain_inches": 796,
+      "coordinates_match_source": true
+    }
+  ],
+  "windows_rendering": "not run",
+  "autocad_acceptance": "not run"
+}

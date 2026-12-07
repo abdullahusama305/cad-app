@@ -1,0 +1,163 @@
+1
+00:00:01,480 --> 00:00:03,740
+Hello and good morning.
+
+2
+00:00:04,560 --> 00:00:13,019
+The purpose of this video is to demonstrate you a software that we are trying to develop for our own company.
+
+3
+00:00:14,019 --> 00:00:15,439
+So, let's start the video.
+
+4
+00:00:17,260 --> 00:00:20,980
+The video is prepared for scoping purpose only.
+
+5
+00:00:20,980 --> 00:00:28,480
+we are planning to develop a new software application that will be similar to the existing
+
+6
+00:00:29,259 --> 00:00:32,460
+software that is being demonstrated here in this video.
+
+7
+00:00:32,740 --> 00:00:38,640
+And the primary purpose and the functionality of this software will remain the same.
+
+8
+00:00:39,299 --> 00:00:49,259
+So the software you are seeing in this video is named as twice modular and this is used
+
+9
+00:00:49,259 --> 00:00:58,060
+by several or some of the big companies in US and Canada so we are trying to
+
+10
+00:00:58,060 --> 00:01:07,540
+develop a similar software which will be used to detail joist and deck okay so we
+
+11
+00:01:07,540 --> 00:01:12,359
+the purpose of the this software basically detail open web street joist
+
+12
+00:01:12,359 --> 00:01:25,299
+and metal neck so so in this video the focus on understanding the video the
+
+13
+00:01:25,299 --> 00:01:31,780
+purpose is the understanding of this existing software its features its tools
+
+14
+00:01:31,780 --> 00:01:41,920
+and overall workflow that how this software operates so first of all if you
+
+15
+00:01:41,920 --> 00:01:51,459
+look at the top we have a main menu menu bar and you can see here at the file option so if you
+
+16
+00:01:51,459 --> 00:02:02,000
+click a file option you can see here a new new tab if you want to open a new file from scratch
+
+17
+00:02:02,799 --> 00:02:10,719
+you can click ctrl plus n or new if you want to open a save file in your pc you can click ctrl
+
+18
+00:02:12,159 --> 00:02:18,400
+or you can click here open browser file from your pc and you can open the save file
+
+19
+00:02:19,379 --> 00:02:27,639
+the next option is uh saving the current file uh the next option is save as uh if you want to save
+
+20
+00:02:27,639 --> 00:02:33,599
+the current file with a different name you can click here save as is left here as a template
+
+21
+00:02:34,159 --> 00:02:40,060
+uh template file if you want to make sure that some of the properties uh remains constant in
+
+22
+00:02:40,060 --> 00:02:45,280
+every project you will do for example if I want that detailing method to be US
+
+23
+00:02:45,280 --> 00:02:52,439
+mark to display to be erection and the loading to be as per the AST loads so if
+
+24
+00:02:52,439 --> 00:02:58,840
+I mark them as ok and save this file as a template I can use the template file
+
+25
+00:02:58,840 --> 00:03:03,699
+to detail a new project every time so the properties basic properties remain
+
+26
+00:03:03,699 --> 00:03:11,180
+the same okay so here is a print option we don't need that right now okay we
+
+27
+00:03:11,180 --> 00:03:17,280
+need that properties option file repair option properties basically tells you
+
+28
+00:03:17,280 --> 00:03:25,000
+where the file is saved in your PC the file name and the location of the file
+
+29
+00:03:25,000 --> 00:03:30,979
+okay so the next is if you want to import some files in the software if you
+
+30
+00:03:30,979 --> 00:03:36,180
+want to export some files in this software here is the list option list is basically build of
+
+31
+00:03:36,180 --> 00:03:43,560
+materials so you can name the list as build of material also so if this is a desktop currently
+
+32
+00:03:43,560 --> 00:03:51,180
+open in this software you can see so if i go to the standard list you will see i can print a deck
+
+33
+00:03:51,180 --> 00:04:03,280
+place and if you see options so this is how I can print it okay but what will be
+
+34
+00:04:03,280 --> 00:04:08,419
+the print format I will let you know later it will be kind of an excel sheet
+
+35
+00:04:08,419 --> 00:04:17,959
+and it will come out of this option so the next is the transfer if you want to
+
+36
+00:04:17,959 --> 00:04:23,639
+transfer this whole plan you are seeing on the screen we will click here to add
+
+37
+00:04:23,639 --> 00:04:29,439
+transfer and then plan so here the number of sheets how many sheets you
+
+38
+00:04:29,439 --> 00:04:36,259
+want to transfer this is the interface the file name the directory of the file
+
+39
+00:04:36,879 --> 00:04:43,259
+what is the stage of the project the project checking date date you sent it
+
+40
+00:04:43,259 --> 00:04:50,720
+for the field used and rest you can see here so this is a cad block we assign on a cover page
+
+41
+00:04:50,720 --> 00:04:59,560
+that's it and the next is uh nothing quit if you want to put the file this is about

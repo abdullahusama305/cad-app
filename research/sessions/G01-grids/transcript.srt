@@ -1,0 +1,159 @@
+1
+00:00:00,000 --> 00:00:19,000
+So hello and welcome back to another session. In this session we will be doing a sample project from scratch for your reference so you come to know that how each and every function of this software operates.
+
+2
+00:00:19,000 --> 00:00:27,000
+So basically how we draw the two detailing from these drawings.
+
+3
+00:00:27,000 --> 00:00:37,000
+These are the drawings that are used for the detailing purpose and these are the structure drawings that are provided by our clients.
+
+4
+00:00:37,000 --> 00:00:48,000
+So on one screen I am having my structure drawings open and on second screen I have my software open on which I am detailing this.
+
+5
+00:00:48,000 --> 00:00:51,439
+so let's start
+
+6
+00:00:52,880 --> 00:00:59,000
+so first of all the grid option okay so these are the default grids that are
+
+7
+00:00:59,000 --> 00:01:07,480
+already here and this is our reference zero zero point this okay from this
+
+8
+00:01:07,480 --> 00:01:15,219
+reference we will start to pairing our drawings so this is our grid one we can
+
+9
+00:01:15,219 --> 00:01:26,599
+by pressing Ctrl Shift we can extend it or trim it similarly for the X axis we can do this and we
+
+10
+00:01:26,599 --> 00:01:33,439
+can name them according to our structure time for example if I double click it and I want to name it
+
+11
+00:01:33,439 --> 00:01:46,439
+So now if I want to have my second grade at a certain offset, I will watch my drawings
+
+12
+00:01:46,439 --> 00:01:49,439
+I will see my drawings and give it an offset.
+
+13
+00:01:49,439 --> 00:01:51,439
+But now I want to give it an offset.
+
+14
+00:01:51,439 --> 00:01:58,439
+Please make sure this dialog box remains the same in our case also.
+
+15
+00:01:58,439 --> 00:02:07,439
+so I gave the distance between items 31 feet 0 and what you want to name it I want to name it as a2
+
+16
+00:02:07,439 --> 00:02:15,439
+ok so if I press ok and press towards which side of this grid left or right I want to go towards right
+
+17
+00:02:15,439 --> 00:02:22,439
+so I will click on right side so this is how now I have another grid here
+
+18
+00:02:22,439 --> 00:02:32,439
+If I want to have an aggregate, I will press offset and click what distance I want to keep it 7.5 inches.
+
+19
+00:02:32,439 --> 00:02:42,439
+And if it's ascending, it will automatically assign A3 this time. I don't need to name it again.
+
+20
+00:02:42,439 --> 00:02:59,439
+So now what's next? Next is 10 feet. And what name I want to give it? A4 for example. Sometimes it is different name. For example X. So that's why can we use Automart.
+
+21
+00:02:59,439 --> 00:03:16,439
+So this time again ascending a 4 what's the next distance 15 feet as 7.5 inches and ascending a 5 and I have 9 feet 7 1.4 inches
+
+22
+00:03:16,439 --> 00:03:21,439
+9 feet 7 1.4 inches
+
+23
+00:03:21,439 --> 00:03:28,439
+what's next offset time again what's 25 feet 7 by 4 inches
+
+24
+00:03:28,439 --> 00:03:33,439
+so I'll offset
+
+25
+00:03:33,439 --> 00:03:40,439
+for example now if I want two items now at same distance
+
+26
+00:03:40,439 --> 00:03:43,439
+so I will click here 2 number of items
+
+27
+00:03:43,439 --> 00:03:47,439
+so the distance between each item will be now see
+
+28
+00:03:47,439 --> 00:03:57,439
+see this grid to this grid 25 feet 7x4 and this grid to this grid 25 feet 7x4 so add
+
+29
+00:03:57,439 --> 00:04:01,439
+2 grids now at the same distance
+
+30
+00:04:01,439 --> 00:04:08,439
+I still have one minute.
+
+31
+00:04:08,439 --> 00:04:11,439
+So, same again offset.
+
+32
+00:04:11,439 --> 00:04:13,439
+It's worse now.
+
+33
+00:04:13,439 --> 00:04:17,439
+13 feet extend is going by 4 inches.
+
+34
+00:04:17,439 --> 00:04:18,439
+Ok.
+
+35
+00:04:18,439 --> 00:04:22,439
+So, I need one item here.
+
+36
+00:04:22,439 --> 00:04:24,439
+So, one grid.
+
+37
+00:04:24,439 --> 00:04:27,439
+It will automatically assign ascending A9 here.
+
+38
+00:04:27,439 --> 00:04:28,439
+And what's next?
+
+39
+00:04:28,439 --> 00:04:49,439
+I will click offset again and this time I need 458.152.
+
+40
+00:04:49,439 --> 00:04:51,439
+I need 458.152

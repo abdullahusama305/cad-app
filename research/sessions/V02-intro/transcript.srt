@@ -1,0 +1,163 @@
+1
+00:00:00,000 --> 00:00:06,000
+So okay, the next option we have in the software is attic.
+
+2
+00:00:06,000 --> 00:00:13,000
+Okay, so just note down everything in this bar.
+
+3
+00:00:13,000 --> 00:00:29,000
+The cancel option, redo, cut, copy, paste, select all, for example if you want to select all, this will select all members, including grids, joists, bridging, beams, and dimensions, everything.
+
+4
+00:00:29,000 --> 00:00:50,000
+So here is the group selection. If you want to select something in category wise. For example if you want to select all choice. So I will click here choice. I will click this ok. So only it will select only the choice and software.
+
+5
+00:00:50,000 --> 00:00:58,159
+okay so this is the interface of the option group uh group selection okay so no doubt you're gonna
+
+6
+00:00:58,159 --> 00:01:09,519
+make the same kind of interface for our software okay so the next is uh editing labels okay if you
+
+7
+00:01:09,519 --> 00:01:16,799
+want to add it if you click that editing label option you can add it these labels okay for
+
+8
+00:01:16,799 --> 00:01:19,959
+For example, if I want, this is currently at the default position.
+
+9
+00:01:21,959 --> 00:01:31,759
+For example, if I turn this off, and I want a dimension from grid 10 to grid 5.
+
+10
+00:01:32,359 --> 00:01:32,640
+Okay.
+
+11
+00:01:33,159 --> 00:01:36,019
+This is showing it at the middle.
+
+12
+00:01:36,920 --> 00:01:37,219
+Okay.
+
+13
+00:01:37,219 --> 00:01:38,359
+So, edit.
+
+14
+00:01:39,099 --> 00:01:42,620
+If I want to edit the labels, I can move it anywhere.
+
+15
+00:01:43,200 --> 00:01:43,259
+Okay.
+
+16
+00:01:43,479 --> 00:01:44,200
+So, now, plus.
+
+17
+00:01:44,319 --> 00:01:46,599
+If I double click it, I can rotate it.
+
+18
+00:01:46,799 --> 00:01:55,019
+okay if I want it to rotate by 90 degree you can see it rotated if I want it back
+
+19
+00:01:55,019 --> 00:02:02,519
+okay so here's a label height if I want to increase the text size I can do that also
+
+20
+00:02:02,519 --> 00:02:11,579
+so let's turn this off so this is basically for the editing text for now the next option
+
+21
+00:02:11,580 --> 00:02:18,580
+is adding axis bubble if you want to add axis bubble here you can add axis bubble
+
+22
+00:02:18,580 --> 00:02:29,580
+ok you can move them here sometimes the grid are very close for example if I have a grid
+
+23
+00:02:29,580 --> 00:02:40,080
+offset at one feet ok if I have a new grid at one feet named as seventy seven now this
+
+24
+00:02:40,080 --> 00:02:47,520
+grid is consigning with this grid 5 okay so if I turn this editing level on press
+
+25
+00:02:47,520 --> 00:02:54,780
+shift move this I can move this bubble anywhere in the time okay now I have
+
+26
+00:02:54,780 --> 00:03:02,600
+moved this so I will turn this editing axis bubble option off see okay so this
+
+27
+00:03:02,600 --> 00:03:08,760
+is the purpose of adding an axis now I've deleted that
+
+28
+00:03:08,759 --> 00:03:14,759
+So, the next option we have is Additable Choice Cunderlist.
+
+29
+00:03:14,759 --> 00:03:18,759
+We don't want this option in our software.
+
+30
+00:03:18,759 --> 00:03:25,759
+We don't want Additable Cunderlist option in this software.
+
+31
+00:03:25,759 --> 00:03:44,479
+ok so yes sorry we the main thing we want in the software is this list ok this is the
+
+32
+00:03:44,479 --> 00:03:54,439
+most important feature of the software you can see this okay every device I
+
+33
+00:03:54,439 --> 00:04:01,280
+have placed on drawings its properties are displayed here in this case for
+
+34
+00:04:01,280 --> 00:04:13,399
+example if this is a device marked as j1 for example this is a device 2j6 okay
+
+35
+00:04:13,400 --> 00:04:20,660
+these are two joys and they are marked as 20 K SP 1 so we when we see in our
+
+36
+00:04:20,660 --> 00:04:30,220
+list you can see here 20 K SP 1 I have assigned this a slope and extensions and
+
+37
+00:04:30,220 --> 00:04:36,560
+everything will let you know later about this but please make sure that this
+
+38
+00:04:36,560 --> 00:04:40,740
+table looks the same okay
+
+39
+00:04:40,939 --> 00:04:46,180
+similarly we have an option
+
+40
+00:04:49,180 --> 00:04:55,439
+for editable girdle list editable brazing list and editable decklist and editable
+
+41
+00:04:55,439 --> 00:05:01,939
+sequences so I will let you know about these when I prepare a sample job

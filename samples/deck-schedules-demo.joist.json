@@ -1,0 +1,393 @@
+{
+  "SchemaVersion": 25,
+  "ProjectName": "Synthetic entered deck schedule",
+  "Joists": [],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DeckSchedule": {
+    "Pages": [
+      {
+        "Id": "fba36ea7-2966-4f2a-8eee-92a9de35d3cf",
+        "Supplier": "Entered supplier",
+        "Product": "P3615 GALV",
+        "Division": "A",
+        "Width": {
+          "Inches": 36
+        },
+        "Bundles": [
+          {
+            "Id": "83ebd348-e48f-4903-bfba-809aa310ff6d",
+            "BundleNumber": "01",
+            "Mark": "D1",
+            "Quantity": 5,
+            "Length": {
+              "Inches": 195.125
+            }
+          },
+          {
+            "Id": "7cbd7ec9-d2c2-4b35-8b64-2076f4a03972",
+            "BundleNumber": "02",
+            "Mark": "D2",
+            "Quantity": 3,
+            "Length": {
+              "Inches": 120
+            }
+          }
+        ],
+        "Accessories": [
+          {
+            "Id": "d4139869-1e0a-4033-84a8-e5f2ae7ee767",
+            "Mark": "PS1",
+            "Type": "Pour stop",
+            "Quantity": 7,
+            "Length": {
+              "Inches": 120.0625
+            },
+            "A": {
+              "Inches": 3
+            },
+            "B": {
+              "Inches": 4.125
+            },
+            "C": null,
+            "AngleDegrees": 90,
+            "Gauge": "16",
+            "RequisitionNumber": "R42"
+          }
+        ],
+        "WeightPsf": 3.267,
+        "Ventilation": 2,
+        "DomesticMaterial": true,
+        "UnderwritersLaboratories": true,
+        "FactoryMutual": true,
+        "Notes": [
+          "Entered general note",
+          "Second note"
+        ],
+        "IsExtra": false,
+        "Revision": "B",
+        "RevisionDate": "2026-11-11",
+        "Prefix": "DK",
+        "AreaSquareFeet": 333.90625,
+        "Squares": 3.3390625,
+        "WeightPounds": 1090.87171875
+      },
+      {
+        "Id": "57a9c814-826d-4f88-b648-7e819406929e",
+        "Supplier": "Entered supplier",
+        "Product": "P3615 GALV",
+        "Division": "A",
+        "Width": {
+          "Inches": 36
+        },
+        "Bundles": [
+          {
+            "Id": "5b5af8cc-e7f4-4670-b833-f38ffe01657b",
+            "BundleNumber": "03",
+            "Mark": "D3",
+            "Quantity": 2,
+            "Length": {
+              "Inches": 99.9375
+            }
+          }
+        ],
+        "Accessories": [],
+        "WeightPsf": null,
+        "Ventilation": 2,
+        "DomesticMaterial": true,
+        "UnderwritersLaboratories": true,
+        "FactoryMutual": true,
+        "Notes": [
+          "Entered general note",
+          "Second note"
+        ],
+        "IsExtra": true,
+        "Revision": "C",
+        "RevisionDate": "2026-11-11",
+        "Prefix": "DK",
+        "AreaSquareFeet": 49.96875,
+        "Squares": 0.4996875,
+        "WeightPounds": null
+      },
+      {
+        "Id": "87799c3d-8eaf-403e-944f-5567a005bb76",
+        "Supplier": "Entered supplier",
+        "Product": "P2432",
+        "Division": "B",
+        "Width": {
+          "Inches": 24
+        },
+        "Bundles": [
+          {
+            "Id": "0b95ca57-39d8-45f8-82e1-8cf3ec9e10d7",
+            "BundleNumber": "01",
+            "Mark": "D1",
+            "Quantity": 4,
+            "Length": {
+              "Inches": 150
+            }
+          }
+        ],
+        "Accessories": [],
+        "WeightPsf": 3.267,
+        "Ventilation": 2,
+        "DomesticMaterial": true,
+        "UnderwritersLaboratories": true,
+        "FactoryMutual": true,
+        "Notes": [],
+        "IsExtra": false,
+        "Revision": "B",
+        "RevisionDate": "2026-11-11",
+        "Prefix": "DK",
+        "AreaSquareFeet": 100,
+        "Squares": 1,
+        "WeightPounds": 326.700
+      }
+    ],
+    "Fasteners": {
+      "Screws10": 120,
+      "Screws12": 75,
+      "Washers": 90,
+      "SumpPans": 2
+    },
+    "LastShopOrder": true
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": []
+}

@@ -1,0 +1,31 @@
+{
+  "review": "V38 bridging drafting orientations",
+  "source_directory": "/Users/abdullahusama/Downloads/Complete Sample Project no.2",
+  "source_files": [
+    "Sample Project No.2_17.mp4",
+    "Sample Project No.2_18.mp4"
+  ],
+  "frames": [
+    {
+      "citation": "[S2V17-sample2@2:38]",
+      "frame": "frames/S2V17-0238.png",
+      "sha256": "e65bee4e605a4f0a2d8c333a870ca7fa0bc3aa5a598a31f9474bbf34ee6fe2e2",
+      "evidence": "observed",
+      "observed": "Category dropdown lists Horizontal, Uplift, X and H.",
+      "implementation_policy": "H geometry is not demonstrated; the implemented H is an explicitly labelled drafting symbol."
+    },
+    {
+      "citation": "[S2V18-sample2@1:16]",
+      "frame": "frames/S2V18-0116-orientation.png",
+      "sha256": "d59585b3478ac2b1a8a248f7cc58ea33d057ed15bd18d1eda7fa1819aa551c68",
+      "evidence": "observed",
+      "observed": "Four V Bridging buttons show a top or bottom rail with each of two diagonal endpoint arrangements. No button action/result is demonstrated.",
+      "implementation_policy": "The four icons are implemented as directed rail-and-diagonal drawings per bay, not as structural connection design."
+    }
+  ],
+  "limitations": [
+    "H selection/result is not demonstrated.",
+    "V buttons are visible but not exercised.",
+    "The icons do not establish chord elevations, fabrication details, capacities or a type-to-connection rule."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "V34",
+  "date": "2026-11-02",
+  "source_files": [
+    {
+      "path": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_11.mp4",
+      "sha256": "dfff420069ff96bbba6e0427921c88bc45be232e97a1901b9694e460d63bf872"
+    },
+    {
+      "path": "/Users/abdullahusama/Downloads/CHARLOTTE, NC BILL OF MATERIAL.pdf",
+      "sha256": "eb347daab3cda898e1815f8267f4775ec17a0c327511320920da747ec331d131"
+    }
+  ],
+  "evidence": [
+    {
+      "file": "charlotte-bom.png",
+      "sha256": "e316870bf85c6e32deb641de101196084040d987dac8e7c3002a99ca42653c94",
+      "review": "visually inspected"
+    },
+    {
+      "file": "charlotte-notes-fixed.png",
+      "sha256": "0f76bc2d9e20040229c1b4242a7b2f9b2c65133f998add6a4bc89a6ac19fdd0b",
+      "review": "visually inspected"
+    },
+    {
+      "file": "charlotte-notes.png",
+      "sha256": "0f76bc2d9e20040229c1b4242a7b2f9b2c65133f998add6a4bc89a6ac19fdd0b",
+      "review": "visually inspected"
+    },
+    {
+      "file": "frames/S2V11-0315.png",
+      "sha256": "54c73b5e04a41e954850ea6a0728557dfb2eb27493601c222e8c4dba17f244ba",
+      "review": "visually inspected"
+    }
+  ],
+  "observations": {
+    "S2V11-sample2@3:15": "Beam property labels and organization; calculation/distribution semantics not established.",
+    "PCLT-BOM p.2": "All 18 printed rows, exact signed lengths and end fields.",
+    "PCLT-BOM p.4": "Fourteen note definitions; SD2 recovered visually; DT not defined."
+  },
+  "limits": "No actual Windows or AutoCAD execution; formulas are explicit rebuild rules."
+}

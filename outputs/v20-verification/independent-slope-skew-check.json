@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "members": 8,
+  "diagrams": 2,
+  "workbook_sheets": 11,
+  "rows": [
+    {
+      "mark": "J1",
+      "plan_inches": "494.772675",
+      "rise_inches": "20",
+      "sloped_inches": "495.176736"
+    },
+    {
+      "mark": "J1",
+      "plan_inches": "494.772675",
+      "rise_inches": "20",
+      "sloped_inches": "495.176736"
+    },
+    {
+      "mark": "J1",
+      "plan_inches": "494.772675",
+      "rise_inches": "20",
+      "sloped_inches": "495.176736"
+    },
+    {
+      "mark": "J1",
+      "plan_inches": "494.772675",
+      "rise_inches": "20",
+      "sloped_inches": "495.176736"
+    },
+    {
+      "mark": "J2",
+      "plan_inches": "502.891638",
+      "rise_inches": "-36",
+      "sloped_inches": "504.178539"
+    },
+    {
+      "mark": "J3",
+      "plan_inches": "505.964426",
+      "rise_inches": "-36",
+      "sloped_inches": "507.243532"
+    },
+    {
+      "mark": "J4",
+      "plan_inches": "509.215082",
+      "rise_inches": "-36",
+      "sloped_inches": "510.486043"
+    },
+    {
+      "mark": "J5",
+      "plan_inches": "512.640225",
+      "rise_inches": "-36",
+      "sloped_inches": "513.902715"
+    }
+  ],
+  "project_sha256": "df250bf047438659af4ba98c7877644b954bf425ed1dff19d28c32169b1e77b9",
+  "workbook_sha256": "7db93a460f7d0898ee532c0311d5049ff2b3505747981813108f7f8f34fbc453",
+  "dwg_sha256": "f0483d4d1a291297ef78c1c66803ca2ec35cf9a1e58255d1210e9361a252ecd1",
+  "checks": [
+    "60-digit decimal plan/sloped lengths",
+    "signed rise, extensions and tip elevations",
+    "seat run fall and bearing skew offsets",
+    "native plan endpoints and labels",
+    "native sloped diagram endpoints and projected dimensions"
+  ]
+}

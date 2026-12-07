@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "scope": "Scoped visual regression inspection of independent-reader model-space previews; not AutoCAD plotting or WPF execution.",
+  "preview_count": 13,
+  "contacts": [
+    {
+      "file": "v42-final-native-contact-01.png",
+      "sha256": "32582cf47c03bd7746c7119ef7fc785ac18266040791d28b0cde033f67ad1ae4",
+      "previews": [
+        "deck-interactions-AutoCad2018-native-preview.png",
+        "deck-zones-AutoCad2018-native-preview.png",
+        "deck-drafting-AutoCad2018-native-preview.png",
+        "deck-page-1-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v42-final-native-contact-02.png",
+      "sha256": "1f653094b5083aa8a1d099d0fac267ea4b0bbe8b43e8594a88d726a9bf8d9178",
+      "previews": [
+        "circular-arcs-AutoCad2018-native-preview.png",
+        "curved-support-demo-native-preview.png",
+        "beam-continuation-demo-native-preview.png",
+        "split-beam-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v42-final-native-contact-03.png",
+      "sha256": "b691a34be93bf2d18cb9028e98b932d00197b2aff1fbb66fb20d68b4a7adf4de",
+      "previews": [
+        "dimension-preferences-AutoCad2018-native-preview.png",
+        "support-elevation-demo-native-preview.png",
+        "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+        "axis-levels-demo-Upper-AutoCad2018-native-preview.png"
+      ]
+    },
+    {
+      "file": "v42-final-native-contact-04.png",
+      "sha256": "0039f107e8cc25e6b55e83281914076d145e14655300b10e881dd78d27026696",
+      "previews": [
+        "drawn-length-demo-native-preview.png"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "kind": "native",
+      "source_file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "source_sha256": "672a73fd1fa035af1acada2a74aaded3b2575f643054adb83103fe5e927746af",
+      "preview": "deck-interactions-AutoCad2018-native-preview.png",
+      "preview_sha256": "e7e2ad16b350ab2a302160b9e7d33dab53ed7fe50903757d7c995a8c859f9c3c",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "source_sha256": "9efc64abef50526547156edbddcaafd6af54067b065a6e65c62f9cc7e16ff21d",
+      "preview": "deck-zones-AutoCad2018-native-preview.png",
+      "preview_sha256": "7cc778260a3d0f92243f8f9d454fe886059e48cde20f57e2e4094ba45b435cf0",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "source_sha256": "46576da0d7322718cb21e9fbc3bf6d866c987e7a44ca3e673f39486f970ce72a",
+      "preview": "deck-drafting-AutoCad2018-native-preview.png",
+      "preview_sha256": "41e728ba6c4140bab33dd2a1f27d1b9426381c6107f241537feb7cd644ab2daf",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "source_sha256": "b7c266b72c06aa5a5abc4ce15603cc51e8f98ee7d097b83a75bb7a11906d14cf",
+      "preview": "deck-page-1-AutoCad2018-native-preview.png",
+      "preview_sha256": "09fc756626fff1fb990b18530b7afaa8a000c27af9059eaf4b0078a750b71177",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "source_sha256": "8d481689eb1322732e8b1378fe62831d1724a2606b1c370315ae09adc89053b9",
+      "preview": "circular-arcs-AutoCad2018-native-preview.png",
+      "preview_sha256": "44b6bf936cf7e5c329a9a378cbf3c158e985d42c2c75a48932c202bfe6caf06e",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "curved-supports/curved-support-demo.dwg",
+      "source_sha256": "423037cc259d929023ac951df0ddc361365f132b0b42bbe0eef0971474483b92",
+      "preview": "curved-support-demo-native-preview.png",
+      "preview_sha256": "f4f024b3e1593740c63ebd754e53dd124121a03d2fff2eabf6d6c93a65e71745",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "beam-continuations/beam-continuation-demo.dwg",
+      "source_sha256": "d5dad255ff5571410d115b0e8f428fd32d8643e0bc042149e43e072e8cb570b0",
+      "preview": "beam-continuation-demo-native-preview.png",
+      "preview_sha256": "adc4b9be564921bf5ad964eea4cc302feca4f0e46bcf473dfd18f68c51ff79a6",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "split-beam/split-beam-AutoCad2018.dwg",
+      "source_sha256": "6330c98ba200bbc5ba51a155e858465e311023d6356abf6d6d51f52ae04eeda7",
+      "preview": "split-beam-AutoCad2018-native-preview.png",
+      "preview_sha256": "c3e13b52cb9e582ea94fcec0e6e4314e9c1221aebbcfbfa37c8d978f44d15984",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "source_sha256": "ca20ec777abd7d6b846b19e758928d684263d7661833992f78b22994a7de248b",
+      "preview": "dimension-preferences-AutoCad2018-native-preview.png",
+      "preview_sha256": "1a4ca77bfa4d5faff6bbd554ef76e8c2e458189c913c0d54d376c5763dde5618",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "support-elevations/support-elevation-demo.dwg",
+      "source_sha256": "3bbf9533c1ef98cbf9a39a1bc2767300af9aa4c8a2025a65c109908f55b5a129",
+      "preview": "support-elevation-demo-native-preview.png",
+      "preview_sha256": "72f77e7674e8f360c59a126d54562d0eb21dd9aa5866b5c294d62322bb7d8fa8",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "source_sha256": "e1cda1fb6e8274f5558ca331eafc722766f917f3e74c39ad4c0ebcf3a50c0cf5",
+      "preview": "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+      "preview_sha256": "da8ce7473b19992a059aa18f04a12f8ebe2e5d8f217d02e389bcfd9b81b22b2d",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "source_sha256": "3793ebd8d44e1627b5cb33a401fc5c6599cc0e4e1ece1c3e4cd8b281f1764c54",
+      "preview": "axis-levels-demo-Upper-AutoCad2018-native-preview.png",
+      "preview_sha256": "d8d558d4d892d7ad7bd06a47cc8a2dd56610e6738ee96458e54b451de88865b1",
+      "sheet": null,
+      "range": null
+    },
+    {
+      "kind": "native",
+      "source_file": "drawn-length/drawn-length-demo.dwg",
+      "source_sha256": "58701dee3f725fa85f9a7b602e8fe1093fa5be98333a71d28e1a9698d2506965",
+      "preview": "drawn-length-demo-native-preview.png",
+      "preview_sha256": "249386af2aa579011a2ba12b8a068af25ef170e18d9ec9197af46e1e1ab5ed56",
+      "sheet": null,
+      "range": null
+    }
+  ],
+  "findings": [
+    "Reviewed all four native contact sheets and full-size split-beam preview. Deck boundaries/takeoff, arcs, curved framing, continuations, split beams, grid-level display, dimensions, elevations and shortened drawn lengths remain represented.",
+    "Preview-only MTEXT formatter initially left closing formatting braces visible. The preview parser was corrected to remove grouping syntax while preserving escaped literal braces; regenerated previews inspected. Native strings already contained valid grouped markup, independently checked.",
+    "Deliberately unverified synthetic support labels are crowded in the split-beam fixture. This is existing entered label placement, not proof of automatic collision-free text layout.",
+    "Native text-font and bold-range preservation were checked independently in pdf-label-emphasis-check.json; Pillow previews approximate fonts, rotation and line patterns."
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

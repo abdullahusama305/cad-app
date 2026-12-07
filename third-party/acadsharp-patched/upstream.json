@@ -1,0 +1,9 @@
+{
+  "acadsharp_commit": "3a1c66b9932f9e2dbfbbf3f03660c97d52e49b02",
+  "csutilities_commit": "b1f53ee2c68143173100d031adcdb275f524aea9",
+  "source_archive_sha256": {
+    "jd-acadsharp-3.8.0.tar.gz": "667ad21e0466a42f2ad7ca681e0d5a4014fe6f9a97485d9b33d67cb5f6d1db18",
+    "jd-csutilities.tar.gz": "b55f1d4f376f397af7bb82aebae3c8698e99142bc05d1795e9b377a0509f980d"
+  },
+  "imported_cs_files": 829
+}

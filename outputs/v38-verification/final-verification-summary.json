@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "regression": {
+    "passed": 951,
+    "failed": 0
+  },
+  "build": {
+    "warnings": 0,
+    "errors": 0
+  },
+  "independent_native_dwgs": 48,
+  "independent_workbooks": 15,
+  "focused_checks": {
+    "page": "passed",
+    "transfer": "passed",
+    "text-bar": "passed",
+    "bridging": "passed",
+    "smart-section": "passed",
+    "condition-attachment": "passed",
+    "edge-girder": "passed",
+    "phase1": "passed",
+    "beam-workflow": "passed",
+    "connected-workflow": "passed",
+    "bridging-reference": "passed",
+    "bridging-orientation": "passed",
+    "beam-symbol": "passed",
+    "extended-reference": "passed",
+    "customer-replay": "passed"
+  },
+  "render_checks": "5 scripts passed; new previews visually inspected",
+  "windows_execution": "not available; not run",
+  "autocad_execution": "not available; not run"
+}

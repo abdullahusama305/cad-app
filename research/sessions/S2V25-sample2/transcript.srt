@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:19,120
+So I'll scale this section, to the whole, it is 8x1 by 4 inches, but from our structure lines, we will again, verify whether it is 8x1 by 4 inches or not, ok, so, just drawing and drawing and drawing it over,
+
+2
+00:00:19,120 --> 00:00:26,120
+This is 11 inches
+
+3
+00:00:26,120 --> 00:00:29,120
+I am sorry
+
+4
+00:00:29,120 --> 00:00:32,120
+7.4 inches
+
+5
+00:00:32,120 --> 00:00:33,120
+Ok
+
+6
+00:00:33,120 --> 00:00:36,120
+There is a discrepancy
+
+7
+00:00:36,120 --> 00:00:39,120
+What we gonna do
+
+8
+00:00:39,120 --> 00:00:42,120
+Let's assign this 7.4 inches
+
+9
+00:00:42,120 --> 00:00:43,120
+Ok
+
+10
+00:00:43,120 --> 00:00:47,120
+So the reason for assigning 7.4 inches is that
+
+11
+00:00:47,119 --> 00:00:55,119
+basically if the device ends here it will still have the angle on its saw to cover the space
+
+12
+00:00:55,119 --> 00:01:01,119
+and we will still verify from all GC
+
+13
+00:01:01,119 --> 00:01:05,120
+so i will go to the smart section library
+
+14
+00:01:05,120 --> 00:01:09,120
+first i will check the center to center lamp whether i am in boldly section or not
+
+15
+00:01:09,120 --> 00:01:11,120
+so it is only 25 feet
+
+16
+00:01:11,120 --> 00:01:13,120
+i will go to smart section library
+
+17
+00:01:13,120 --> 00:01:15,120
+select another device section
+
+18
+00:01:15,120 --> 00:01:22,120
+and i will assign this to section number 4 and i need some number 4 inches of extension
+
+19
+00:01:22,120 --> 00:01:27,120
+i will select the F type extension or i can make it to S side there
+
+20
+00:01:27,120 --> 00:01:30,120
+lets keep it at close and
+
+21
+00:01:34,120 --> 00:01:40,120
+with device credit i will assign the section number 4 to this
+
+22
+00:01:40,120 --> 00:01:47,120
+So you can see that the device has been extended to 714 inches
+
+23
+00:01:47,120 --> 00:01:49,120
+Let's make it extension
+
+24
+00:01:49,120 --> 00:01:54,120
+You can see the device has been extended to 714 inches
+
+25
+00:01:54,120 --> 00:01:57,120
+So I can delete this now
+
+26
+00:01:57,120 --> 00:02:02,120
+Now similarly at this end this is higher and lower end 5 as 6.1
+
+27
+00:02:02,120 --> 00:02:06,120
+And you go to 5 as 6.1
+
+28
+00:02:06,120 --> 00:02:21,120
+This is my lower side, this is my higher side.
+
+29
+00:02:21,120 --> 00:02:26,120
+So the choice section must be the one with the higher side.
+
+30
+00:02:26,120 --> 00:02:29,120
+You can see this choice is just on top.
+
+31
+00:02:29,120 --> 00:02:32,120
+Let's take that extension.
+
+32
+00:02:32,120 --> 00:02:38,120
+What SAM1 will do.
+
+33
+00:02:38,120 --> 00:02:44,120
+Let's see if it's some different extensions.
+
+34
+00:02:44,120 --> 00:02:47,120
+Let's take that.
+
+35
+00:02:47,120 --> 00:02:49,120
+Okay.
+
+36
+00:02:49,120 --> 00:02:52,120
+This section 1 will work.
+
+37
+00:02:52,120 --> 00:03:03,120
+So I have done with the section part. I have assigned all the section to all the joys.
+
+38
+00:03:03,120 --> 00:03:13,120
+So if I go to my build of material now, Additable joys is you can see this my build of material is now complete.
+
+39
+00:03:13,120 --> 00:03:36,120
+Did you understand? No. So the one, there is a big mistake that we have made here. So libraries, smart section library, what was smart section number 2?
+
+40
+00:03:36,120 --> 00:03:59,120
+So I was supposed 1, 2, 3, 4. So I need another section here now. And let me tell you why. What's the mistake here. I need a section without a shoe hole.
+
+41
+00:03:59,120 --> 00:04:10,120
+Ok, 1, add, I will make this 5 and let's make it 2 inches and let's make it F type.
+
+42
+00:04:10,120 --> 00:04:17,120
+So I don't need this, I will make it 5 inches, gain Twitter, for all these vibes.
+
+43
+00:04:17,120 --> 00:04:20,120
+On left and right.
+
+44
+00:04:20,120 --> 00:04:23,120
+And for all these vibes.
+
+45
+00:04:23,120 --> 00:04:46,120
+yes for all these guys my section will be section number 5 asking why because I don't need shoehole here and neither at that location on the right side ok so I don't need shoehole at all location
+
+46
+00:04:46,120 --> 00:04:51,120
+so this is LH so this can say as it is
+
+47
+00:04:51,120 --> 00:04:58,120
+similarly here section must be sectionable 5 addition

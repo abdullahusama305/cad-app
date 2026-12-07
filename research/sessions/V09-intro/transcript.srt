@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:27,000
+So okay note down this now. This is the basic steps you use twice modeling. Okay. So from scratch. How we will be creating a project. And this is all about this. Make sure your units are imperial. And the section types are American. As per the ISE. And the scales are, a scale is set to 1 by 8 inches to 1 feet.
+
+2
+00:00:27,000 --> 00:00:34,000
+In this window you can enter the unit of measure, section of type and scale of your
+
+3
+00:00:34,000 --> 00:00:35,000
+times.
+
+4
+00:00:35,000 --> 00:00:42,000
+You can see this is a general information box.
+
+5
+00:00:42,000 --> 00:00:50,000
+Add some all sets of US Air in this fabrication plant.
+
+6
+00:00:50,000 --> 00:01:05,000
+After filling the general information we go for creation of axis
+
+7
+00:01:05,000 --> 00:01:14,000
+You can create by giving offset or you can create from this reference axis system also
+
+8
+00:01:14,000 --> 00:01:35,099
+Level desarrollo
+
+9
+00:01:35,099 --> 00:01:37,099
+Okay?
+
+10
+00:02:05,099 --> 00:02:12,099
+This is all about generating access.
+
+11
+00:02:35,099 --> 00:02:51,099
+So as I told, I will tell you in the video that if you want some axis at the same distance,
+
+12
+00:02:51,099 --> 00:02:54,099
+we can increase the number of axis here.
+
+13
+00:02:54,099 --> 00:02:58,099
+So this is the first step where you can add multiple axis.
+
+14
+00:02:58,099 --> 00:03:01,099
+Read these all out.
+
+15
+00:03:01,099 --> 00:03:11,099
+After the axis has been created we go towards creating the dimension between grids.
+
+16
+00:03:11,099 --> 00:03:16,099
+Okay.
+
+17
+00:03:16,099 --> 00:03:26,099
+So once we have created our axis and added the dimensions.
+
+18
+00:03:26,099 --> 00:03:31,099
+See.
+
+19
+00:03:31,099 --> 00:03:46,099
+So now the next option is adding columns and this is our column tool
+
+20
+00:03:46,099 --> 00:03:53,099
+This is the dialog box for the columns.
+
+21
+00:03:53,099 --> 00:04:00,099
+Make sure you have all sections from AIG3Dimension tool.
+
+22
+00:04:00,099 --> 00:04:06,099
+This is the three sections.
+
+23
+00:04:06,099 --> 00:04:14,099
+You have two pictures from AIG3Dimension tools.
+
+24
+00:04:14,099 --> 00:04:21,100
+you can install all library in it
+
+25
+00:04:26,459 --> 00:04:29,459
+this is about adjusting the columns position
+
+26
+00:04:29,459 --> 00:04:34,459
+sometimes we have to rotate them, sometimes we have to move them
+
+27
+00:04:34,459 --> 00:04:41,459
+this is all about that
+
+28
+00:04:44,340 --> 00:04:45,980
+Until later
+
+29
+00:04:50,160 --> 00:04:51,840
+Cut
+
+30
+00:04:58,600 --> 00:05:05,300
+zar

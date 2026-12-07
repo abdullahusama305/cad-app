@@ -1,0 +1,261 @@
+{
+  "status": "passed",
+  "formulas": [
+    {
+      "file": "beam-workflows/beam-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "bridging-orientations/bridging-orientations.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "bridging-reference/bridging-reference.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "connected-workflows/connected-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "customer-replay/Package/Joist-BOM.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E10",
+      "source_range": "E6:E9",
+      "expected": 12,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "customer-replay/charlotte-car-wash-bom.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E10",
+      "source_range": "E6:E9",
+      "expected": 12,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E26",
+      "expected": 91,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E10",
+      "expected": 4,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "file-workflows/selected-metric.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "phase1/charlotte-sample-bom.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E24",
+      "source_range": "E6:E23",
+      "expected": 91,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "phase1/phase1-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "split-beam/split-beam.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 4,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "preview": "v42-charlotte-bom-preview.png"
+    },
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "preview": "v42-reference-bom-preview.png"
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "range": "A1:W29",
+      "preview": "v42-selected-bom-preview.png"
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "range": "A1:W29",
+      "preview": "v42-overflow-bom-preview.png"
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Notes",
+      "range": "A1:A18",
+      "preview": "v42-notes-page-preview.png"
+    },
+    {
+      "file": "file-workflows/selected-metric.xlsx",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W9",
+      "preview": "selected-metric-preview.png"
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:P7",
+      "preview": "deck-interaction-sheets-preview.png"
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Drafting",
+      "range": "A2:M5",
+      "preview": "deck-interaction-eod-preview.png"
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Takeoff Links",
+      "range": "A2:I4",
+      "preview": "deck-interaction-bundles-preview.png"
+    },
+    {
+      "file": "deck-schedules/deck-bundle-lists.xlsx",
+      "sheet": "Deck 1",
+      "range": "A1:J17",
+      "preview": "deck-bundle-list-preview.png"
+    },
+    {
+      "file": "deck-schedules/deck-bundle-lists.xlsx",
+      "sheet": "Deck 2 Extra",
+      "range": "A1:J11",
+      "preview": "deck-extra-list-preview.png"
+    },
+    {
+      "file": "deck-zones/deck-zones.xlsx",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:K10",
+      "preview": "deck-zone-sheets-preview.png"
+    },
+    {
+      "file": "deck-zones/deck-zone-bundles.xlsx",
+      "sheet": "Deck 1",
+      "range": "A1:J12",
+      "preview": "deck-zone-bundles-preview.png"
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.xlsx",
+      "sheet": "Beam Continuations",
+      "range": "A2:J4",
+      "preview": "beam-continuations-preview.png"
+    },
+    {
+      "file": "curved-supports/curved-support-demo.xlsx",
+      "sheet": "Curved Supports",
+      "range": "A2:J3",
+      "preview": "curved-supports-preview.png"
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.xlsx",
+      "sheet": "Wall Elevations",
+      "range": "A2:N3",
+      "preview": "wall-elevations-preview.png"
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.xlsx",
+      "sheet": "Column Elevations",
+      "range": "A2:H3",
+      "preview": "column-elevations-preview.png"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo.xlsx",
+      "sheet": "Axis Level Display",
+      "range": "A2:H3",
+      "preview": "axis-levels-preview.png"
+    }
+  ],
+  "originals_unchanged": true,
+  "visual_inspection": "pending"
+}

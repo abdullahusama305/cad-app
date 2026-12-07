@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "bridging-orientations-AutoCad2013.dwg",
+      "sha256": "e88ad9f6dc4408b5ce65615b3a3e892a4828c2993a9dbc106be804b6b799f47f",
+      "status": "passed",
+      "bridging_lines": 21,
+      "labels": 5,
+      "checks": "exact H/V coordinates, continuous lines and persisted pattern metadata"
+    },
+    {
+      "file": "bridging-orientations-AutoCad2018.dwg",
+      "sha256": "4683d9c032e274a8fdd11c7bb8f3264062a5db0bd05a6b1208806049eec469d5",
+      "status": "passed",
+      "bridging_lines": 21,
+      "labels": 5,
+      "checks": "exact H/V coordinates, continuous lines and persisted pattern metadata"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "bridging-orientations.xlsx",
+      "sha256": "04f38f4b6f5c01b29ff85e023a4b7d2d9c0c555632cb8548d1e517e5b4f7492d",
+      "status": "passed",
+      "checks": "native XML: five orientation rows, exact member stations, entered quantities/material and pattern fields"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

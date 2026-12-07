@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "reviewed_utc": "2026-11-11T03:34:37.378399+00:00",
+  "reviewer": "Codex sample_acceptance visual inspection",
+  "workbooks": 4,
+  "previews": [
+    {
+      "source_file": "feedback-bom/reference-joist-list.xlsx",
+      "source_sha256": "9b829ee583391bb0419aa8523621b8ead1b4ad6355fe3152343253e47f13340e",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "preview": "v41-reference-bom-preview.png",
+      "preview_sha256": "d9bca7185136db26cfafde5200d7405e599149e13289844d2bf02092ef942297",
+      "visual_review": "passed"
+    },
+    {
+      "source_file": "feedback-bom/selected-division.xlsx",
+      "source_sha256": "2642a62368a01f2046e5b5a8729d6800fac0f3cb61a43efddc000c61a7a62c62",
+      "sheet": "Division B",
+      "range": "A1:W29",
+      "preview": "v41-selected-bom-preview.png",
+      "preview_sha256": "e1019365c9397e2e8f690f3ef9ca0b86e3456cffb4d3bd5bb01bb21b175c3a4f",
+      "visual_review": "passed"
+    },
+    {
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "sheet": "Division A",
+      "range": "A1:W29",
+      "preview": "v41-overflow-bom-preview.png",
+      "preview_sha256": "9e86900a527c9c5b76cf2031e033498696d37fa3c657bfb0142928ddd42d13a7",
+      "visual_review": "passed"
+    },
+    {
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "sheet": "Notes",
+      "range": "A1:A18",
+      "preview": "v41-notes-page-preview.png",
+      "preview_sha256": "2140527bd459371f78168461be2ca95cc2741efb37c149fdf344efa238fdd213",
+      "visual_review": "passed"
+    },
+    {
+      "source_file": "feedback-bom/charlotte-reference-list.xlsx",
+      "source_sha256": "c0c36d65bc52a2283f7e1dcd977127c3a66305582106717a566f3327d6d6aa93",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "preview": "v41-charlotte-bom-preview.png",
+      "preview_sha256": "65e1f1f6a2bc92bd3ac7e801fea508fdf2ed5ecff145185cb480833d817a3930",
+      "visual_review": "passed"
+    }
+  ],
+  "formula_change_recalculate_restore_checks": [
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E10",
+      "expected": 4,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E26",
+      "expected": 91,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "findings": [
+    "All five rendered ranges opened and visually inspected against the printed reference arrangement.",
+    "Twenty-three printed columns, ruled boundaries, readable headings/end values/note text and source-shaped total row; no clipping seen in reviewed ranges.",
+    "Selected division quantity2, complete synthetic quantity4, overflow quantity1 and Charlotte18rows/91pieces independently reconciled.",
+    "Plain separate Notes page shows all17 descriptions without internal revision fields.",
+    "Single-division body sequence slots are blank placeholders; multi-division actual quantities remain visible."
+  ],
+  "limitations": [
+    "Artifact Tool renders the Charlotte sequence inline string01 as1. Raw OpenXML preserves01, and the independent checker verifies it. This is preview import coercion, not workbook data loss.",
+    "The Charlotte fixture prints the14 stored assigned note descriptions; it does not invent the source PDF\u2019s unmodeled project-specific deflection-note policy.",
+    "This is Artifact Tool sheet rendering, not native Excel pagination, WPF/Windows printing or source-app pixel identity."
+  ],
+  "independent_check_report": "engineer-feedback-check.json"
+}

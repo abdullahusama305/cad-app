@@ -1,0 +1,4 @@
+mlx-whisper      # local transcription, Apple-Silicon accelerated
+ocrmac           # macOS Vision OCR - far better than tesseract on UI text
+numpy
+pyyaml

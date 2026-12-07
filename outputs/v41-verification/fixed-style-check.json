@@ -1,0 +1,777 @@
+{
+  "status": "passed",
+  "reader": "GNU LibreDWG 0.14",
+  "dwgs": 95,
+  "physical_mm_by_dwg_index": {
+    "3": 0.13,
+    "5": 0.18,
+    "7": 0.25,
+    "8": 0.3,
+    "9": 0.35,
+    "10": 0.4,
+    "11": 0.5
+  },
+  "checks": [
+    {
+      "file": "AutoCad2013/Plan-Grouped.dwg",
+      "sha256": "c32c549937019e6a47ccb7808c1a4bbbf5f18921ddc3ebe6ba1a68fbb47b7cca",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2013/Plan-Above.dwg",
+      "sha256": "5bf86c3b7c08e5b7d76aede5eb778e47ee626701bc62c45680d8775ce27f9dea",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2013/TB1.dwg",
+      "sha256": "2824be5b74f567ffc108d4f46f9cf4ea1d3daa34948e90e7447aff24717dbf0f",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2013/TB2.dwg",
+      "sha256": "662007c4b76018b255795603a5b25218914094b5dbc8d9422603d19d0fb7255a",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2013/Plan-WithReference.dwg",
+      "sha256": "48655c0292f46086057f0ed0a93fca36c2a9ca56b7eee9c783ec248c0a56c035",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2013-ReferencesOnly/Only-References.dwg",
+      "sha256": "754879b76eebcee27c8e279e52e8e54725b25183c32ccda498e22c7874e9d1a9",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018/Plan-Grouped.dwg",
+      "sha256": "e2c2f2fb7f2c5bfd1e0222fe5b5498835847b8560bc44010ef74e3d6d00f98a5",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018/Plan-Above.dwg",
+      "sha256": "9fb086f69eedaf562284e0c508fe9b656c32784fce35b35356c2779874367e95",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018/TB1.dwg",
+      "sha256": "275c89b68dca675169f526a23993e0f86bf31e0a14d99045b3c27cf43c73c164",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018/TB2.dwg",
+      "sha256": "4e9a7bbdd51102c49c7f43f0f0866657d85c0be3a4ff585b9abbcbccb950aff1",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018/Plan-WithReference.dwg",
+      "sha256": "889bb9cfde41bc4f42481f7c9b83e2ee24e2346d57bd524c017b895365448399",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "AutoCad2018-ReferencesOnly/Only-References.dwg",
+      "sha256": "05c2fee699d89fb77694c6c808bcbfc29c3a33c1e280126877cc32b9ff37ba20",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "angular-offset/angular-offset-AutoCad2013.dwg",
+      "sha256": "0647227421df8c4128e1ca6d836a3ff5e96b56a7782cd77eb0bce6c6eef53da1",
+      "fixed_layers": 26,
+      "tagged_text_checked": 4,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "angular-offset/angular-offset-AutoCad2018.dwg",
+      "sha256": "613c8c50dff89e714ddc8386138f70678ee9efdf7662e27d2bc4313a83f1ac13",
+      "fixed_layers": 26,
+      "tagged_text_checked": 4,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "arbitrary-assembly/arbitrary-assembly-AutoCad2013.dwg",
+      "sha256": "c62be8ec020d7179191f81dd737b4888590496cad74b98e325548e3e609644f4",
+      "fixed_layers": 26,
+      "tagged_text_checked": 18,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "arbitrary-assembly/arbitrary-assembly-AutoCad2018.dwg",
+      "sha256": "fc179c891565e1635e17856dc489fee474bc6e52bd5ef5ee94e0b65c2c0fa1a8",
+      "fixed_layers": 26,
+      "tagged_text_checked": 18,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2013.dwg",
+      "sha256": "781cf9f1727139b16b465bd5f4439af0d9cff941651c21c3691b9ff4d0a4c87e",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "sha256": "6af1070ffb018a623d67eb2b493127ad2ab1584571f8c1ad95296128f4395b90",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2013.dwg",
+      "sha256": "8f21a67ceaa32eb0062720e43295191048759df8e98569850adb2cf35710406e",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "sha256": "649dd8210712f21cdf1489fb94b017d7129d43d521ddaff688400f0f2fe96510",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-before-AutoCad2013.dwg",
+      "sha256": "424ad940f886e84893ed9d9b01a9c74a085f54a599032c1c770b85ee287aa337",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-before-AutoCad2018.dwg",
+      "sha256": "18b205b671b60a7d4ad7af3d83a85e7f4ce67714a31b3b596897fe819938da0c",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-aligned-AutoCad2013.dwg",
+      "sha256": "4d0714020a676f487691df5a0d4b85080e67b540e8056bc0330ffdc5db65c815",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-aligned-AutoCad2018.dwg",
+      "sha256": "94e089081b3a03c50d0344ee81f71324748859cfa2a38eb0d298be2d0ba3b6ce",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/StudyTitle-AutoCad2013.dwg",
+      "sha256": "1b4a8d78280b12c7f685967a1c10c5a7b5c4213c6de1724c7eff283997fa5c03",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/AlternateTitle-AutoCad2013.dwg",
+      "sha256": "cc26228e0f998bef4209e4a397da70ab443159a2834014345741cdae54a32cab",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/StudyTitle-AutoCad2018.dwg",
+      "sha256": "79f3f22ea19f53faf01eefd32bd8b92700fa474c39d9eeca6eca541c5bf4b1c6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/AlternateTitle-AutoCad2018.dwg",
+      "sha256": "698e8d4e885ace37f69f41d1955fb7120075c9fbe99350440564818603c074d9",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/MetricTitle-AutoCad2013.dwg",
+      "sha256": "a431887ae52c7e1b084283aa2783caffe1e2e88537d3692df7bec2197f55def6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "baseline-v27/MetricTitle-AutoCad2018.dwg",
+      "sha256": "fe1972ea88df9fbb7d23a96af5e0b2f154e995f5977032f633f1f835c08570d6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 56,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.dwg",
+      "sha256": "be5bad0b138f50b5eaa8590dd78d7e2506e513adbe0b8aea933e663f52c33f88",
+      "fixed_layers": 26,
+      "tagged_text_checked": 5,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "beam-symbols/beam-symbols-AutoCad2013.dwg",
+      "sha256": "6b8b033111a228422c6670e679a4dede6673f5ad2b69aea07d55d564fb1d0485",
+      "fixed_layers": 26,
+      "tagged_text_checked": 6,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "beam-symbols/beam-symbols-AutoCad2018.dwg",
+      "sha256": "c88fa15ebaeb1d6ca86e2cc30c8d61fdf2b1a6dbf3f5d9ed6f2766b3bbc115cc",
+      "fixed_layers": 26,
+      "tagged_text_checked": 6,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "beam-workflows/beam-workflows-AutoCad2013.dwg",
+      "sha256": "ded556166cecb46efa61800b2f06a4f13c245fdfd638418fede8b4d738b49cd7",
+      "fixed_layers": 26,
+      "tagged_text_checked": 5,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "beam-workflows/beam-workflows-AutoCad2018.dwg",
+      "sha256": "6a601ceb8d99c93e4fe1ffecf2244d8b657c4a6c7f6a5f2f86caa53148ed3e91",
+      "fixed_layers": 26,
+      "tagged_text_checked": 5,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging/bridging-AutoCad2013.dwg",
+      "sha256": "24ed51fea19bc709c6fadcb0e81746133ec526aefdfecf05890504adc1386989",
+      "fixed_layers": 26,
+      "tagged_text_checked": 16,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging/bridging-AutoCad2018.dwg",
+      "sha256": "d8065c1a30cb49b2811fbfd64261c84882baa266561ab5910e10d3f5b98d70e6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 16,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging-materials/bridging-material-library-demo.dwg",
+      "sha256": "06036a9a31e0b7a87b29b7b94647b9af399325ec2ade952f9b5001889ba5e546",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging-orientations/bridging-orientations-AutoCad2013.dwg",
+      "sha256": "9497f5c9a5f0e2f5ac52b39b4ca221fb3aa9a2c8eb4942c8d9ec2256d045d837",
+      "fixed_layers": 26,
+      "tagged_text_checked": 10,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging-orientations/bridging-orientations-AutoCad2018.dwg",
+      "sha256": "2eb96e68b81857733600393fa8744ea234e01c9f45a5106e9f853da1640e1223",
+      "fixed_layers": 26,
+      "tagged_text_checked": 10,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging-reference/bridging-reference-AutoCad2013.dwg",
+      "sha256": "f5c9f1bbd108bebce42f1ec3186f18e6485f6a79bad34ebf9ba7f46d81dabbc2",
+      "fixed_layers": 26,
+      "tagged_text_checked": 9,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "bridging-reference/bridging-reference-AutoCad2018.dwg",
+      "sha256": "4db9cc593385bfc2290a24b304ee4433bc55b739b98bfe786264dbbd0ae30b96",
+      "fixed_layers": 26,
+      "tagged_text_checked": 9,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2013.dwg",
+      "sha256": "9364ae6e61a479a7a11758fa38c206ea03aa4995970264b6e83d8da01b830cc9",
+      "fixed_layers": 26,
+      "tagged_text_checked": 1,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "sha256": "dd4af51c0b3ea597514930d33c3e2088c05e1d9606b033f43e8a5edae5e20f51",
+      "fixed_layers": 26,
+      "tagged_text_checked": 1,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "conditions/conditions-AutoCad2013.dwg",
+      "sha256": "0123397473cdee7d5c2aaa5e0172b8c818f2daa293a1b4f66abfd8c893370824",
+      "fixed_layers": 26,
+      "tagged_text_checked": 17,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "conditions/conditions-AutoCad2018.dwg",
+      "sha256": "f51ee527375f82938c43d284deb863655276649bb0f34141a21d37fce8b4f986",
+      "fixed_layers": 26,
+      "tagged_text_checked": 17,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "connected-workflows/connected-workflows-AutoCad2013.dwg",
+      "sha256": "f3f338e380ab9c38461039ed8f24fecfd82b3d5ff21d8c29d8957b690ded31c5",
+      "fixed_layers": 26,
+      "tagged_text_checked": 10,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "connected-workflows/connected-workflows-AutoCad2018.dwg",
+      "sha256": "cc973f1dfd79b17a99f1b01b71b9a346ed6fb8efbc141d636472882409f5aac3",
+      "fixed_layers": 26,
+      "tagged_text_checked": 10,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "continuous-leader/continuous-leader-demo.dwg",
+      "sha256": "15062a4982aa2f9f03a0aaa38ec9831a5ad4ba5035e488bf1d84b87ad4dcb02c",
+      "fixed_layers": 26,
+      "tagged_text_checked": 1,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "curved-supports/curved-support-demo.dwg",
+      "sha256": "0f610700ce6c169316f5a7e07d4d014b8609a108c7fedb53ec2562fcd1276173",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "customer-replay/Package/001-Charlotte car wash.dwg",
+      "sha256": "064004f14a68293a27fea2142103154d431fcdf2c4ca6cc6dd356c1a7a305a82",
+      "fixed_layers": 26,
+      "tagged_text_checked": 20,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "customer-replay/charlotte-car-wash-AutoCad2013.dwg",
+      "sha256": "9849e74c61cf60192f62488dc2393ccc7590dbe9b3bc554c889cb53656e07048",
+      "fixed_layers": 26,
+      "tagged_text_checked": 20,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "customer-replay/charlotte-car-wash-AutoCad2018.dwg",
+      "sha256": "547868262d517b2353c41a337b291c34002ac8087813cc8e2a7e4347465f4f3a",
+      "fixed_layers": 26,
+      "tagged_text_checked": 20,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2013.dwg",
+      "sha256": "589b0e911b841ee075ef88876fb34f4361714bbc5461bba5228eadad381680fd",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "694e814d6e9bb2f6d837ecdec50eda807764c3221ee1a1ededc6f359784c19f6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2013.dwg",
+      "sha256": "305f2cbfc9a4947eab08c3caebe17dce35ea0a8922f25fd7f083b5c14cf8e253",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "sha256": "806db7d2f071f36d9d9c6d9c05e57a690637b46ca2b722d0f87ff8eed6ddd3ee",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2013.dwg",
+      "sha256": "a8e34740aa1f42c3d37f85f808e6b314794114b8d3c1035ded90549a8d5a105b",
+      "fixed_layers": 26,
+      "tagged_text_checked": 53,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-2-AutoCad2013.dwg",
+      "sha256": "6ef6aeb3de1a5a3aafbb743df408b1464a20845f37ed2cab005be610c9a94988",
+      "fixed_layers": 26,
+      "tagged_text_checked": 26,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-3-AutoCad2013.dwg",
+      "sha256": "97bd0ceea4417f45e8ae7422d90d7592d8f905f0f813844aa09a3db86d603d6f",
+      "fixed_layers": 26,
+      "tagged_text_checked": 24,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "sha256": "fd2c3f515a6f1bfdb430d3a73e7eb624d1f5eaa0c3da8102e350cadc54036e43",
+      "fixed_layers": 26,
+      "tagged_text_checked": 53,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-2-AutoCad2018.dwg",
+      "sha256": "08cfa028e23e0c55e2ffb2231dddbb67772a8b215d604751b25877acb6b60c32",
+      "fixed_layers": 26,
+      "tagged_text_checked": 26,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-schedules/deck-page-3-AutoCad2018.dwg",
+      "sha256": "a33fe864f5f3a2f37a357cd55c03a533fe1f65de1eb4249572b94ac7c2c30ec7",
+      "fixed_layers": 26,
+      "tagged_text_checked": 24,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2013.dwg",
+      "sha256": "c5ef532e6de5cffe90b840ae3fb8fba2d80914e4b784aa7190fd1b80ca0ed145",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "25a74e4bf14f9267e4ae40b6f0943ed18694d26018935ed47043aaa5e4e12b38",
+      "fixed_layers": 26,
+      "tagged_text_checked": 3,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2013.dwg",
+      "sha256": "ece8778473abe9ecf27325367051667e2e16e04405737b68d28689459f994a18",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "sha256": "c4e3eca81f409b81efce7015068639cf6c976cee2b1b244f14aefb004b5da3d6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "draft-shapes/draft-shapes-AutoCad2013.dwg",
+      "sha256": "165d948d5cb134d6273fbbab30a098eb60bc98ad0866cc355890b268970ac855",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "draft-shapes/draft-shapes-AutoCad2018.dwg",
+      "sha256": "371db8c401aa1257026fe0198457b90bbc11a1235f29feeed50edcba44da5ab8",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "drafting-extensions/drafting-extensions-AutoCad2013.dwg",
+      "sha256": "44ab2f610138974350a128705edcc5ce7c15cce43d41d658ce8b2cf57a7cb403",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "drafting-extensions/drafting-extensions-AutoCad2018.dwg",
+      "sha256": "f5770370c0d2618657da6f70b7b63f8f651ac1591407d2957fb172d9d925aea9",
+      "fixed_layers": 26,
+      "tagged_text_checked": 0,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.dwg",
+      "sha256": "703aac6b311ec4a11f2d839978f5006f2c04b881087ee2c1ef0487cbd42d265a",
+      "fixed_layers": 26,
+      "tagged_text_checked": 6,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "edge-girder/edge-girder-sections-AutoCad2013.dwg",
+      "sha256": "082d6b35c56f42227d1660ecc3057c67b788480fd53fc91a648dbd447acb6b66",
+      "fixed_layers": 26,
+      "tagged_text_checked": 45,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "edge-girder/edge-girder-sections-AutoCad2018.dwg",
+      "sha256": "8cc026e37b42d3347006d33654272d70ac4ca91c65441d8e2692bdc9df916547",
+      "fixed_layers": 26,
+      "tagged_text_checked": 45,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "extended-reference/extended-reference-demo.dwg",
+      "sha256": "966c7c1a333d87c5591e1fdc1e5554327b5c14ed0de6232e54b1443001c4bcc3",
+      "fixed_layers": 26,
+      "tagged_text_checked": 15,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "file-workflows/native-import-result.dwg",
+      "sha256": "75754b664dab526e5fa7b60cc7ea53c6a8fb1855f1f3da66b23c1de595edd6bf",
+      "fixed_layers": 26,
+      "tagged_text_checked": 1,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "linked-dimensions/linked-dimensions-AutoCad2013.dwg",
+      "sha256": "5b4c9e41eb6adb3eec97c1e26cae482b8d0c5771d8ac568aeac52e55b4a6f917",
+      "fixed_layers": 26,
+      "tagged_text_checked": 9,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "linked-dimensions/linked-dimensions-AutoCad2018.dwg",
+      "sha256": "36251ed76ed0f79a1d56a599e749a71cdd1f4cf241774f7a1d958ae28b7b67bc",
+      "fixed_layers": 26,
+      "tagged_text_checked": 9,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "manual-deck-labels/manual-deck-labels-AutoCad2013.dwg",
+      "sha256": "c776537e3be571f28e3175da47319346c3274ac44560bff9bb1710a77ffed522",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "manual-deck-labels/manual-deck-labels-AutoCad2018.dwg",
+      "sha256": "c1e46ef628c33736a201a44d9b4d17ada7a9fd5f94a13b9d73ac8e50d64cb2a8",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "personalized-offset/personalized-dimension-demo.dwg",
+      "sha256": "eabc16282a158f170ce2f36d7b71e0cf4b11e58735b77a9ae69503737a93ea60",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "phase1/phase1-workflows-AutoCad2013.dwg",
+      "sha256": "ef1ce75284c2ff1d43eb8ed25dba528e0bdedef8bff2feec1d4372d65ac6a3b6",
+      "fixed_layers": 26,
+      "tagged_text_checked": 45,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "phase1/phase1-workflows-AutoCad2018.dwg",
+      "sha256": "552db27006cb1894321a6e04df87e895d84eac06032e2bc092da2466b6ece316",
+      "fixed_layers": 26,
+      "tagged_text_checked": 45,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "smart-sections/smart-sections-AutoCad2013.dwg",
+      "sha256": "80af3e787ad04e6fd0d63e92e3a12a4312c4915b203b7154d65c9f2e4dc0f012",
+      "fixed_layers": 26,
+      "tagged_text_checked": 14,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "smart-sections/smart-sections-AutoCad2018.dwg",
+      "sha256": "dbeea3a8f83478ca163bf39bf1e53c47139057f950a80188ad079113b4249bae",
+      "fixed_layers": 26,
+      "tagged_text_checked": 14,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2013.dwg",
+      "sha256": "9990f277b93399dad3e74c17b1bbfcefa20389d3adfc414adc3db76eeca22b7c",
+      "fixed_layers": 26,
+      "tagged_text_checked": 12,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2018.dwg",
+      "sha256": "a970eb46825a1818846dfbfe88a243cf178663a32c66db8c4c6e9fddb6487755",
+      "fixed_layers": 26,
+      "tagged_text_checked": 12,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.dwg",
+      "sha256": "23ccf25a2786592e0bd2eee71c43964c635ed9390c544dad5f9e66a303d7cf3c",
+      "fixed_layers": 26,
+      "tagged_text_checked": 2,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "text-bars/text-bars-AutoCad2013.dwg",
+      "sha256": "f13739f584dc303e3b961533c9ba0bad3dcde77fdfb5e042b2c2a6dc2d73b7cf",
+      "fixed_layers": 26,
+      "tagged_text_checked": 12,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "text-bars/text-bars-AutoCad2018.dwg",
+      "sha256": "3fd8e50c7f4572eee506b08828b5d433e0156381c3af6676e1f31638fb067a17",
+      "fixed_layers": 26,
+      "tagged_text_checked": 12,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "tie-joists/tie-joists-demo-Roof-AutoCad2013.dwg",
+      "sha256": "14f2c477b5b95f08a5cebf064b5cf3bfd8bb0c9edec6acc5162c5180a47b968d",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "tie-joists/tie-joists-demo-Roof-AutoCad2018.dwg",
+      "sha256": "1553bf6836b8e971cda91d581f60abf36effadcf11cab3988e7783ebfa26c333",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "video-detailing/video-detailing-demo.dwg",
+      "sha256": "b12784d3d590befeec851d8e02e4b0b9576619fc3a3dc22281898344f003f14a",
+      "fixed_layers": 26,
+      "tagged_text_checked": 7,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "video-drafting/video-drafting-AutoCad2013.dwg",
+      "sha256": "099efa45ab13c7f44955e087394e92dabda85c31aea438066916796172a1a716",
+      "fixed_layers": 26,
+      "tagged_text_checked": 13,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    },
+    {
+      "file": "video-drafting/video-drafting-AutoCad2018.dwg",
+      "sha256": "0346246ce2eccea9ab6bcd75eca5b1c7f4885ec24e55e77321430b53b01ead3a",
+      "fixed_layers": 26,
+      "tagged_text_checked": 13,
+      "native_font": "Arial",
+      "plot_lineweights": true
+    }
+  ],
+  "windows_autocad_execution": "not run"
+}

@@ -1,0 +1,130 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# extraction.yaml — one per video. Fill from notes.md. NEVER free prose.
+#
+# Why a schema: your buddy will send 20+ videos over weeks. Prose notes give
+# you 20 unrelated essays that quietly contradict each other. Schema-filled
+# rows merge into a spec that converges, and `src` citations make every claim
+# checkable months later without re-watching anything.
+#
+# RULES
+#   1. every item carries src: "TAG@m:ss"
+#   2. observed  = you SAW it happen.  stated = narrator SAID it.  inferred = your guess.
+#      never silently promote inferred -> observed. This distinction is the whole
+#      value of the archive.
+#   3. if the video does not answer it, it goes in open_questions. Do not guess.
+# ─────────────────────────────────────────────────────────────────────────────
+
+meta:
+  tag:            # V01-...
+  area:           # e.g. bar-scheduling / drawing-setup / export
+  recorded_by:
+  reviewed_by:
+  reviewed_on:
+  one_line: >     # what this video is about, in one sentence
+
+# ── FEATURES ────────────────────────────────────────────────── docs/02
+# The backlog. One row = one thing the software does that ours must too.
+features:
+  - id:           # F-### stable forever; referenced by workflows & tickets
+    name:
+    does: >       # what it does, from the USER's point of view
+    trigger:      # how it is invoked (ribbon button / right-click / auto)
+    evidence: observed        # observed | stated | inferred
+    src:
+    priority:     # must | should | could | wont   (be honest; most are 'could')
+    complexity:   # S | M | L | XL
+    depends_on: []            # other F-###
+    notes: >
+
+# ── DOMAIN MODEL ────────────────────────────────────────────── docs/01
+# The real product. Get this right and the UI is a detail; get it wrong and
+# you rewrite everything. Watch what the software lets the user *edit* —
+# that reveals the schema far better than any menu does.
+entities:
+  - name:         # e.g. BarMark
+    is_a: >       # one-line definition in domain language
+    identified_by:            # what makes it unique to a user
+    attributes:
+      - name:
+        type:     # string | int | decimal(p,s) | enum | ref:Entity | bool | date
+        unit:     # mm | m | kg | deg | ratio | -      <- ALWAYS record units
+        required:
+        default:
+        constraint: >         # e.g. must be a value from AS/NZS 4671 bar sizes
+        src:
+    relations:
+      - to:
+        kind:     # one-to-many | many-to-many | one-to-one
+        via: >
+        src:
+    lifecycle: >  # created how, edited when, deleted/archived how, versioned?
+    src:
+
+# ── UI SURFACES ─────────────────────────────────────────────── docs/04
+# From OCR + frames. grep ui-strings.tsv rather than re-watching.
+ui:
+  - surface:      # screen / panel / dialog / ribbon-tab / context-menu
+    kind:
+    reached_from: >
+    purpose: >
+    fields:
+      - label:
+        control:  # text | number | dropdown | checkbox | radio | table | picker
+        options: []           # for dropdowns — capture the FULL list if visible
+        maps_to:  # Entity.attribute
+        src:
+    actions: []   # buttons and what they do
+    src:
+
+# ── WORKFLOWS ───────────────────────────────────────────────── docs/03
+# The jobs users actually get paid to finish. These are your acceptance tests
+# and your demo script. A feature not reachable from a workflow is a feature
+# you probably do not need in v1.
+workflows:
+  - id:           # W-###
+    name:
+    actor:        # detailer / engineer / checker
+    goal: >
+    precondition: >           # what must already exist
+    steps:
+      - do: >
+        in:       # which ui.surface
+        uses: []  # F-###
+        src:
+    result: >     # the artifact the user walks away with
+    failure_modes: >          # what the video showed going wrong, if anything
+    frequency:    # per-drawing | per-project | rare
+
+# ── RULES, FORMULAS, DEFAULTS ───────────────────────────────── docs/05
+# THE MOAT. This is the domain knowledge that is not in any UI screenshot and
+# is the single most expensive thing to rediscover later. Capture every number
+# you see, even if you do not yet know why it is that number.
+rules:
+  - id:           # R-###
+    applies_to: >
+    statement: >  # plain language
+    formula: >    # exact expression if shown/stated
+    inputs: []
+    rounding: >   # up/down/nearest, to what increment — detailing lives or dies here
+    authority: >  # AS 3600 cl 8.1.10.1 / company standard / unknown
+    evidence: stated
+    src:
+    confidence:   # high | medium | low
+    verify_by: >  # how we will confirm this (sample output file, code clause, ask)
+
+# ── GOTCHAS ─────────────────────────────────────────────────────────────────
+# Non-obvious behaviour. Cheap to write now, priceless in month three.
+gotchas:
+  - what: >
+    why_it_matters: >
+    src:
+
+# ── OPEN QUESTIONS ──────────────────────────────────────────── docs/06
+# Batched and sent to your buddy as ONE list per video. This loop is what
+# makes the whole thing converge instead of drifting.
+open_questions:
+  - q: >
+    blocks:       # F-### / W-### / decision it is holding up
+    src:
+    asked_on:
+    answer: >

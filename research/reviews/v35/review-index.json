@@ -1,0 +1,26 @@
+{
+  "version": "V35",
+  "date": "2026-11-02",
+  "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_11.mp4",
+  "source_sha256": "dfff420069ff96bbba6e0427921c88bc45be232e97a1901b9694e460d63bf872",
+  "frames": [
+    {
+      "file": "frames/S2V11-0315.png",
+      "sha256": "54c73b5e04a41e954850ea6a0728557dfb2eb27493601c222e8c4dba17f244ba",
+      "review": "visually inspected full frame",
+      "evidence": "observed control groups and W14x22 gauge 2 3/4 inches / flange width 5 inches; no calculation workflow demonstrated"
+    },
+    {
+      "file": "frames/S2V11-0349.png",
+      "sha256": "0c7dcaac5e955c41437ff6b1cdafc114e6ba3baf6ebaddb1d43ed19ce755546a",
+      "review": "visually inspected full frame",
+      "evidence": "observed control groups and W14x22 gauge 2 3/4 inches / flange width 5 inches; no calculation workflow demonstrated"
+    }
+  ],
+  "rebuild_assumptions": [
+    "Fixed plan spacing with user-entered end clearances; no capacity calculation",
+    "Centered drawn-length percentage; full reference geometry retained",
+    "Level selectors bind by DrawingPlan ID plus explicit offset",
+    "Channel top/bottom and HSS inversion choose published depth/height for display width; near/far side rendering remains open"
+  ]
+}

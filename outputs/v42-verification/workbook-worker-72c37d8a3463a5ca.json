@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "file": "feedback-bom/separate-notes.xlsx",
+  "formulas": [
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "range": "A1:W29",
+      "preview": "v42-overflow-bom-preview.png"
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Notes",
+      "range": "A1:A18",
+      "preview": "v42-notes-page-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

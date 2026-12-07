@@ -1,0 +1,455 @@
+Please make sure all standard structural drafting practices are being followed throughout the software.
+
+I have already provided the PDF sample projects. Please review those PDFs carefully and use them as references for:
+
+* Lineweights
+* Line hierarchy
+* Line types
+* Text appearance
+* Dimension appearance
+* Grid presentation
+* Joist graphics
+* Beam/column graphics
+* Bridging graphics
+* Notes
+* General drawing presentation
+* Overall drafting standards
+
+Please don’t rely only on the videos. Use the sample project PDFs as a drafting-standard reference as well.
+
+Also, I want the software to be very smooth, fast, and easy to use. Please use some common sense when improving the interface. The detailer should be able to work quickly without unnecessary clicks or complicated steps.
+
+TOOLBAR / TOOLS
+
+There are currently too many options shown in the toolbar.
+
+Please don’t keep everything visible at once.
+
+Either:
+
+* Hide unnecessary tools, or
+* Organize/divide the tools into logical toolbars/modules.
+
+The toolbar should look clean and professional rather than crowded.
+
+JOIST MODULAR
+
+Please use the Joist Modular as the reference for the toolbar/interface organization.
+
+I specifically want the Copy Joist Module to be copied/recreated exactly like the Joist modular shown in the reference, including its:
+
+* Layout
+* Organization
+* Options
+* Buttons
+* Workflow
+* General appearance
+* User interaction
+
+Please do not redesign the Copy Joist Module unnecessarily.
+
+The goal is for the software to be quick, smooth, clean, and practical for a professional detailer, while maintaining the drafting standards shown in the sample PDFs and videos.
+
+Please review everything again and use your own common sense where necessary, but do not add unnecessary features or options.
+ADDITIONAL SOFTWARE IMPROVEMENT POINTS
+
+Please consider the following additional improvements. These are separate from the previously discussed items.
+
+1. MAKE THE SOFTWARE FAST
+
+The software should respond quickly to every normal operation.
+
+For example:
+
+* Selecting a joist
+* Moving a joist
+* Copying a joist
+* Changing a designation
+* Adding bridging
+* Adding dimensions
+* Opening libraries
+* Switching tools
+* Zooming/panning
+
+There should be no unnecessary lag or freezing.
+
+⸻
+
+2. SMOOTH PAN AND ZOOM
+
+Pan and zoom should be smooth and continuous.
+
+Avoid:
+
+* Jumping
+* Stuttering
+* Sudden zoom jumps
+* Delayed graphics
+* Temporary disappearance of members
+
+The drawing should feel smooth even when the project contains a large number of joists.
+
+⸻
+
+3. LARGE PROJECT PERFORMANCE
+
+Please test the software with a realistic large project.
+
+For example, a project containing:
+
+* 300–500+ joists
+* Multiple girders
+* Multiple beams
+* Columns
+* Bridging
+* Grids
+* Dimensions
+* Deck
+
+The software should still remain usable and responsive.
+
+⸻
+
+4. SELECTING A JOIST SHOULD BE EASY
+
+Clicking anywhere appropriate on a joist should select the joist.
+
+The user should not have to click on one very specific pixel/line.
+
+If multiple objects are close together, provide a sensible selection method rather than making selection difficult.
+
+⸻
+
+5. PROPERTIES SHOULD UPDATE IMMEDIATELY
+
+When selecting a member, its properties should immediately show the correct information.
+
+For example:
+
+Joist Mark
+Designation
+Span
+Spacing
+Bearing
+etc.
+
+If something is changed, the drawing should update immediately.
+
+⸻
+
+6. COPY SHOULD BE INTELLIGENT
+
+When copying a joist, the copied joist should behave like a new actual joist object.
+
+It should automatically receive the appropriate new mark rather than accidentally creating duplicate marks.
+
+The user should be able to quickly copy multiple joists.
+
+⸻
+
+7. MULTIPLE SELECTION
+
+Allow the user to select multiple joists/members and perform an operation on all of them.
+
+For example:
+
+* Move
+* Copy
+* Delete
+* Change designation
+* Change spacing
+* Add/remove bridging
+
+This can save a huge amount of detailing time.
+
+⸻
+
+8. DRAG / MOVE SHOULD NOT BREAK ASSOCIATIONS
+
+If a joist is moved, its:
+
+* Mark
+* Designation
+* Label
+* Bearing relationship
+* Bridging relationship
+
+should remain associated with it where appropriate.
+
+Do not treat every modification as deleting the old object and creating an unrelated new object.
+
+⸻
+
+9. EASY MEMBER EDITING
+
+Double-clicking a joist/member should open its properties/edit window directly.
+
+The user should not have to search through multiple menus to modify a joist.
+
+⸻
+
+10. ESCAPE / CANCEL SHOULD ALWAYS WORK
+
+At any point during an operation:
+
+ESC should cancel the current command cleanly.
+
+The user should never get stuck inside a command.
+
+⸻
+
+11. RIGHT-CLICK CONTEXT MENU
+
+A simple right-click menu would be useful for frequently used operations.
+
+For example:
+
+* Edit
+* Copy
+* Move
+* Delete
+* Properties
+* Hide
+* Show
+* Add Label
+
+Keep it simple.
+
+Do not fill it with unnecessary options.
+
+⸻
+
+12. KEYBOARD SHORTCUTS
+
+Frequently used commands should have shortcuts.
+
+Especially:
+
+* Undo
+* Redo
+* Copy
+* Move
+* Delete
+* Trim
+* Extend
+* Dimension
+* Pan
+* Zoom
+* Properties
+* Save
+
+The exact shortcuts can follow common CAD conventions where appropriate.
+
+⸻
+
+13. AUTO-SAVE
+
+Include automatic saving/recovery so that a crash or unexpected shutdown does not cause the user to lose hours of detailing.
+
+The auto-save system should work quietly in the background.
+
+⸻
+
+14. SAVE / OPEN SHOULD BE FAST
+
+Large projects should open and save quickly.
+
+Do not make the user wait unnecessarily after every small modification.
+
+⸻
+
+15. DO NOT REQUIRE RESTART AFTER NORMAL CHANGES
+
+If the user changes a normal drawing setting or property, it should update immediately.
+
+Avoid requiring:
+
+Close software → reopen software → see changes.
+
+⸻
+
+16. ERROR MESSAGES SHOULD BE SIMPLE
+
+If something is wrong, explain exactly what needs attention.
+
+Instead of:
+
+Error 1047
+
+Use something like:
+
+Invalid Joist Designation
+Please select a valid designation from the available library.
+
+The user should immediately understand what went wrong.
+
+⸻
+
+17. PREVENT ACCIDENTAL DATA LOSS
+
+Before deleting a large group of members or an entire drawing section, provide an appropriate confirmation.
+
+For example:
+
+Delete 42 selected joists?
+
+This should prevent accidental deletion.
+
+Do not show confirmation for every tiny normal operation.
+
+⸻
+
+18. COMMANDS SHOULD FOLLOW THE SAME LOGIC
+
+Similar operations should behave similarly.
+
+For example:
+
+If Copy Joist works one way, another copy-related tool should not behave completely differently.
+
+The software should feel consistent.
+
+⸻
+
+19. KEEP THE INTERFACE CLEAN
+
+Avoid unnecessary popups.
+
+Avoid unnecessary confirmation windows.
+
+Avoid unnecessary warnings.
+
+The detailer should be able to work continuously without constantly dismissing messages.
+
+Only interrupt the user when something genuinely requires attention.
+
+⸻
+
+20. DRAWING SHOULD UPDATE IN REAL TIME
+
+When the user changes something, the graphical result should update immediately.
+
+For example:
+
+Change:
+
+24K4 → 24K5
+
+The designation should immediately update everywhere it is displayed.
+
+Do not require a separate refresh button.
+
+⸻
+
+21. NO DUPLICATE OBJECTS
+
+The software should prevent accidental duplicate:
+
+* Joists
+* Beams
+* Columns
+* Grids
+* Marks
+
+where appropriate.
+
+If duplicate geometry is created accidentally, provide a way to detect/clean it.
+
+⸻
+
+22. COMMAND SEARCH
+
+If there are many tools internally, consider a simple command/search function rather than putting every command into the toolbar.
+
+The user could type:
+
+Copy Joist
+
+and immediately access the command.
+
+This allows the interface to stay clean without removing functionality.
+
+⸻
+
+23. KEEP COMMON TOOLS CLOSE
+
+The tools used constantly during joist detailing should be easiest to access.
+
+For example:
+
+Joist → Copy → Move → Edit → Delete → Bridging → Dimension
+
+should be much easier to access than rarely used tools.
+
+The software should be designed around the actual workflow of a detailer, not around showing every available feature.
+
+⸻
+
+24. NO UNNECESSARY ANIMATIONS
+
+Keep the software professional and fast.
+
+Avoid decorative animations or effects that slow down drawing operations.
+
+Functionality and speed are more important.
+
+⸻
+
+25. TEST WITH AN ACTUAL DETAILING WORKFLOW
+
+Most importantly, don’t only test individual buttons.
+
+Take one complete sample project and actually perform the workflow:
+
+Open project → grids → beams → columns → joists → copy → modify → bridging → dimensions → labels → BOM → sheets → save → reopen.
+
+Then identify where the detailer has to:
+
+* click too many times
+* open unnecessary windows
+* repeat information
+* wait for the software
+* manually correct something
+
+Those steps should be simplified wherever possible.
+
+⸻
+
+26. ONE IMPORTANT PRINCIPLE
+
+Please always ask:
+
+“Would this make a professional joist detailer’s work faster or slower?”
+
+If it makes the workflow slower, remove it, hide it, or simplify it.
+
+The objective is not to have the most buttons or the most features.
+
+The objective is to make the detailer able to produce a complete professional drawing quickly, accurately, and with minimum unnecessary interaction.
+
+
+Also use cross arrow same as in videos a smarter one
+
+DELETE OPTION — SIMPLIFY IT (IMPORTANT BUG)
+
+Why is the delete operation so complicated in the current software?
+
+If I want to delete a column, beam, joist, or any other element, the process should be straightforward.
+
+Required behavior:
+
+1. Select the object.
+2. Press the DELETE key.
+3. The selected object should immediately be deleted.
+
+That’s it.
+
+Currently, the software opens another dialogue box asking for a preview and then requires the user to click another Delete button.
+
+Please remove this unnecessary process.
+
+I do not want an additional preview window or confirmation dialogue every time I delete an object.
+
+Use standard CAD behavior. Select → Delete → Done.
+
+Only show a confirmation when the user is deleting a large group of objects or performing an operation that could cause significant accidental data loss.

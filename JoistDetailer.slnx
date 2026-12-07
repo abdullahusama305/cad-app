@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JoistDetailer.Core/JoistDetailer.Core.csproj" />
+    <Project Path="src/JoistDetailer.Export/JoistDetailer.Export.csproj" />
+    <Project Path="src/JoistDetailer.Workspace/JoistDetailer.Workspace.csproj" />
+    <Project Path="src/JoistDetailer.Desktop/JoistDetailer.Desktop.csproj" />
+  </Folder>
+  <Folder Name="/third-party/">
+    <Project Path="third-party/acadsharp-patched/ACadSharp.Patched.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JoistDetailer.Specs/JoistDetailer.Specs.csproj" />
+  </Folder>
+</Solution>

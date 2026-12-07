@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "text-bars-AutoCad2013.dwg",
+      "sha256": "152ef8b2929b17aa78bdb4cb7f131647e7f1cecefe41bd0a0a4264a640d6d8f9",
+      "status": "passed",
+      "native_mtext": 7,
+      "filled_arrows": 8,
+      "text_styles_rotation_attachment": "passed",
+      "literal_multiline_escaping": "passed",
+      "viewport_fitting": "passed"
+    },
+    {
+      "file": "text-bars-AutoCad2018.dwg",
+      "sha256": "abf4272ef016d93484cdacf94d47cac222aec6301a42ea1382c826234d4bfd73",
+      "status": "passed",
+      "native_mtext": 7,
+      "filled_arrows": 8,
+      "text_styles_rotation_attachment": "passed",
+      "literal_multiline_escaping": "passed",
+      "viewport_fitting": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "connected-workflows-AutoCad2013.dwg",
+      "sha256": "71f40fd5ad0551f0e9846f4a7ec7ecbcfb2aff46d36ee011c77b1b2c76ef6552",
+      "status": "passed",
+      "checks": "native depth bar text, assigned design labels, original plan geometry, interpolated elevation/rise, bridge attachment counts and fingerprints"
+    },
+    {
+      "file": "connected-workflows-AutoCad2018.dwg",
+      "sha256": "7fe47453c0009ab3170dd35919cc894c32fe2cf4a7172ce045617bb833216974",
+      "status": "passed",
+      "checks": "native depth bar text, assigned design labels, original plan geometry, interpolated elevation/rise, bridge attachment counts and fingerprints"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "connected-workflows.xlsx",
+      "sha256": "07357160006b775000478f731aedc10f00ff733ded1f3ce3364a6580353fdf11",
+      "status": "passed",
+      "checks": "three linked bearing rows, three design marks, four linked attachments, signed rises and print total"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

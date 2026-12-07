@@ -1,0 +1,34 @@
+[
+  {
+    "file": "completion-workflow-demo.xlsx",
+    "sha256": "1ed3cebfe5d88f5a76d2a0a3cc5e52ab6ee3dae43b0a181e1a38da30b2eacb93",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 9,
+    "members": 18,
+    "bom_groups": 9,
+    "support_rows": 2,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  },
+  {
+    "file": "detailing-workflow-demo.xlsx",
+    "sha256": "5464cb43a6d746a5cf0fc2a370748beacbfc6c12ec9251f0aa4baf19e9b05703",
+    "reader": "openpyxl 3.1.5",
+    "status": "passed",
+    "sheets": 9,
+    "members": 18,
+    "bom_groups": 10,
+    "support_rows": 4,
+    "checks": [
+      "exact BOM quantities and lengths",
+      "support coordinates and column references",
+      "follow-current metadata",
+      "annotation and archived-piece counts"
+    ]
+  }
+]

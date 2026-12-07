@@ -1,0 +1,70 @@
+meta:
+  tag: V02-intro
+  area: joist-list
+  reviewed_by: Codex
+  reviewed_on: '2026-09-21'
+  one_line: 'Selected review: group selection, label rotation and joist list.'
+  review_scope: Eight overview frames and selected readable frames reviewed; machine
+    narration read but not fully audio-verified. No complete list-edit transaction
+    reviewed.
+features:
+- id: F-001
+  area: joist-list
+  name: Joist editable-list screen
+  does: 'Displays an Editable List dialog with rows under Qty, Mark, Designation,
+    Slope, EXTL, C/C, and EXTR columns, plus General Notes and Revision areas. This
+    observation establishes visible controls, not their edit behavior.
+
+    '
+  trigger: Edit menu; Editable Joist List is visible in overview at 3:13.
+  evidence: observed
+  src: '[V02-intro@3:47]'
+  priority: null
+  complexity: null
+  depends_on: []
+  status: screen observed; behavior unverified
+  notes: 'Add Extra Joist and Refresh buttons are visible. Do not infer that list
+    edits propagate to geometry, marks, or other outputs yet.
+
+    '
+- id: F-003
+  area: selection
+  name: Group selection criteria
+  does: Shows category, reference system, level and division filters, plus joist/girder,
+    bridging and deck criteria.
+  trigger: Edit > Group Selection
+  evidence: observed
+  src: '[V02-intro@0:33]'
+  status: dialog observed; full filter behavior unverified
+- id: F-004
+  area: annotations
+  name: Independent dimension-label rotation
+  does: A dimension label is shown vertical while its dimension line remains horizontal.
+  trigger: Label editing; exact interaction still partly narration-dependent.
+  evidence: observed
+  src: '[V02-intro@1:49]'
+  status: presentation state observed; full edit transaction pending
+entities: []
+ui:
+- surface: Editable List
+  kind: dialog
+  reached_from: Edit menu > Editable Joist List
+  purpose: Joist row display; editing semantics remain unverified.
+  fields: []
+  actions:
+  - Add Extra Joist
+  - Refresh
+  - Close
+  src: '[V02-intro@3:47]'
+workflows: []
+rules: []
+gotchas: []
+open_questions:
+- q: 'Which list fields can be changed, and do changes update the plan and BOM? How
+    are grouped quantities and marks split after a member edit?
+
+    '
+  blocks: Q2 / F-001 / shared model and edit commands
+  src: '[V02-intro@3:47]'
+  asked_on: null
+  answer: null

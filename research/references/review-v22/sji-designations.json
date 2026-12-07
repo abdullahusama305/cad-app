@@ -1,0 +1,2429 @@
+{
+  "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+  "Sha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+  "Edition": "45th Edition / SJI 100-2020",
+  "Records": [
+    {
+      "Designation": "10K1",
+      "Category": "K",
+      "NominalDepthInches": 10,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "12K1",
+      "Category": "K",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "12K3",
+      "Category": "K",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "12K5",
+      "Category": "K",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "14K1",
+      "Category": "K",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "14K3",
+      "Category": "K",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "14K4",
+      "Category": "K",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "14K6",
+      "Category": "K",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K2",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K3",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K4",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K5",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K6",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K7",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "16K9",
+      "Category": "K",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 77; exact printed table designation",
+      "PdfPage": 77
+    },
+    {
+      "Designation": "18K3",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K4",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K5",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K6",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K7",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K9",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "18K10",
+      "Category": "K",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K3",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K4",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K5",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K6",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K7",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K9",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "20K10",
+      "Category": "K",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K4",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K5",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K6",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K7",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K9",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K10",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "22K11",
+      "Category": "K",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 78; exact printed table designation",
+      "PdfPage": 78
+    },
+    {
+      "Designation": "24K4",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K5",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K6",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K7",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K8",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K9",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K10",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "24K12",
+      "Category": "K",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K5",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K6",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K7",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K8",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K9",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K10",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "26K12",
+      "Category": "K",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+      "PdfPage": 79
+    },
+    {
+      "Designation": "28K6",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "28K7",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "28K8",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "28K9",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "28K10",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "28K12",
+      "Category": "K",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K7",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K8",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K9",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K10",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K11",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "30K12",
+      "Category": "K",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 80; exact printed table designation",
+      "PdfPage": 80
+    },
+    {
+      "Designation": "10KCS1",
+      "Category": "KCS",
+      "NominalDepthInches": 10,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "10KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 10,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "10KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 10,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "12KCS1",
+      "Category": "KCS",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "12KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "12KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 12,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "14KCS1",
+      "Category": "KCS",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "14KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "14KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 14,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "16KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "16KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "16KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "16KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 16,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "18KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "18KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "18KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "18KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "20KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "20KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "20KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "20KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "22KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "22KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "22KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "22KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 22,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "24KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "24KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "24KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "24KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "26KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "26KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "26KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "26KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 26,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "28KCS2",
+      "Category": "KCS",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "28KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "28KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "28KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "30KCS3",
+      "Category": "KCS",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "30KCS4",
+      "Category": "KCS",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "30KCS5",
+      "Category": "KCS",
+      "NominalDepthInches": 30,
+      "SourceRecord": "SJI 45th Edition PDF page 89; exact printed table designation",
+      "PdfPage": 89
+    },
+    {
+      "Designation": "18LH02",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH03",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH04",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH05",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH06",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH07",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH08",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH09",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH10",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH11",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH12",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH13",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH14",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH15",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH16",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH17",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH18",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH19",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "18LH20",
+      "Category": "LH",
+      "NominalDepthInches": 18,
+      "SourceRecord": "SJI 45th Edition PDF page 141; exact printed table designation",
+      "PdfPage": 141
+    },
+    {
+      "Designation": "20LH02",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH03",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH04",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH05",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH06",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH07",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH08",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH09",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH10",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH11",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH12",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH13",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH14",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH15",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH16",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH17",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH18",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH19",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "20LH20",
+      "Category": "LH",
+      "NominalDepthInches": 20,
+      "SourceRecord": "SJI 45th Edition PDF page 142; exact printed table designation",
+      "PdfPage": 142
+    },
+    {
+      "Designation": "24LH03",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH04",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH05",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH06",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH07",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH08",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH09",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH10",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH11",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH12",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH13",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH14",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH15",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH16",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH17",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH18",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH19",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH20",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "24LH21",
+      "Category": "LH",
+      "NominalDepthInches": 24,
+      "SourceRecord": "SJI 45th Edition PDF page 143; exact printed table designation",
+      "PdfPage": 143
+    },
+    {
+      "Designation": "28LH05",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH06",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH07",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH08",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH09",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH10",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH11",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH12",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH13",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH14",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH15",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH16",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH17",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH18",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH19",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH20",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH21",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH22",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "28LH23",
+      "Category": "LH",
+      "NominalDepthInches": 28,
+      "SourceRecord": "SJI 45th Edition PDF page 144; exact printed table designation",
+      "PdfPage": 144
+    },
+    {
+      "Designation": "32LH06",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH07",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH08",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH09",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH10",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH11",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH12",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH13",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH14",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH15",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH16",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH17",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH18",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH19",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH20",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH21",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH22",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH23",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "32LH24",
+      "Category": "LH",
+      "NominalDepthInches": 32,
+      "SourceRecord": "SJI 45th Edition PDF page 145; exact printed table designation",
+      "PdfPage": 145
+    },
+    {
+      "Designation": "36LH07",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH08",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH09",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH10",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH11",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH12",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH13",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH14",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH15",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH16",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH17",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH18",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH19",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH20",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH21",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH22",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH23",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH24",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "36LH25",
+      "Category": "LH",
+      "NominalDepthInches": 36,
+      "SourceRecord": "SJI 45th Edition PDF page 146; exact printed table designation",
+      "PdfPage": 146
+    },
+    {
+      "Designation": "40LH08",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH09",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH10",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH11",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH12",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH13",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH14",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH15",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH16",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH17",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH18",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH19",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH20",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH21",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH22",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH23",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH24",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "40LH25",
+      "Category": "LH",
+      "NominalDepthInches": 40,
+      "SourceRecord": "SJI 45th Edition PDF page 147; exact printed table designation",
+      "PdfPage": 147
+    },
+    {
+      "Designation": "44LH09",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH10",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH11",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH12",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH13",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH14",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH15",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH16",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH17",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH18",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH19",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH20",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH21",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH22",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH23",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH24",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "44LH25",
+      "Category": "LH",
+      "NominalDepthInches": 44,
+      "SourceRecord": "SJI 45th Edition PDF page 148; exact printed table designation",
+      "PdfPage": 148
+    },
+    {
+      "Designation": "48LH10",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH11",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH12",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH13",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH14",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH15",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH16",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH17",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH18",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH19",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH20",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH21",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH22",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH23",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH24",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "48LH25",
+      "Category": "LH",
+      "NominalDepthInches": 48,
+      "SourceRecord": "SJI 45th Edition PDF page 149; exact printed table designation",
+      "PdfPage": 149
+    },
+    {
+      "Designation": "52DLH10",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH11",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH12",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH13",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "52DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 52,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH11",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH12",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH13",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "56DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 56,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH12",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH13",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "60DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 60,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH12",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH13",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "64DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 64,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH13",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "68DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 68,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH14",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "72DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 72,
+      "SourceRecord": "SJI 45th Edition PDF page 167; exact printed table designation",
+      "PdfPage": 167
+    },
+    {
+      "Designation": "80DLH15",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "80DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "80DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "80DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "80DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "80DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 80,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH16",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "88DLH21",
+      "Category": "DLH",
+      "NominalDepthInches": 88,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH17",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH21",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "96DLH22",
+      "Category": "DLH",
+      "NominalDepthInches": 96,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH18",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH21",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH22",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "104DLH23",
+      "Category": "DLH",
+      "NominalDepthInches": 104,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH19",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH21",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH22",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH23",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "112DLH24",
+      "Category": "DLH",
+      "NominalDepthInches": 112,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH20",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH21",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH22",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH23",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH24",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    },
+    {
+      "Designation": "120DLH25",
+      "Category": "DLH",
+      "NominalDepthInches": 120,
+      "SourceRecord": "SJI 45th Edition PDF page 168; exact printed table designation",
+      "PdfPage": 168
+    }
+  ]
+}

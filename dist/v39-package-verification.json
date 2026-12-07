@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "zip": "dist/JoistDetailer-Windows-CAD-v39.zip",
+  "bytes": 69220065,
+  "sha256": "98adc6c7fb3d3d83ba010f79fd372fb5539693f28ad65b4108e2c16e52f1f95f",
+  "exe_sha256": "bef3a477f322bc50a1dfd6b5f679bb2a7842d14003a0a5b50f5b18d3483e5875",
+  "files": 740,
+  "version": "0.39.0",
+  "regression_tests": 986,
+  "independent_dwgs": 48,
+  "independent_workbooks": 15,
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

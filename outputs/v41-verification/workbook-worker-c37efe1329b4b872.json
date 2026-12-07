@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "file": "feedback-bom/selected-division.xlsx",
+  "formulas": [
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "range": "A1:W29",
+      "preview": "v41-selected-bom-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

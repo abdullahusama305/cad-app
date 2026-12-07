@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "bridging-AutoCad2013.dwg",
+      "sha256": "5cc1c83f94b818673819d09f12ee67b1c0ab6790869f52234b9c0d0a2b414401",
+      "status": "passed",
+      "native_lines": 10,
+      "native_labels": 4,
+      "patterns": "passed",
+      "linked_and_free_coordinates": "passed",
+      "rotated_labels": "passed",
+      "colors": "passed",
+      "style_contract": "fixed-v41"
+    },
+    {
+      "file": "bridging-AutoCad2018.dwg",
+      "sha256": "abbc42807e800915936a901bef7070189e42af5820426a04f5ca3eec5762a52d",
+      "status": "passed",
+      "native_lines": 10,
+      "native_labels": 4,
+      "patterns": "passed",
+      "linked_and_free_coordinates": "passed",
+      "rotated_labels": "passed",
+      "colors": "passed",
+      "style_contract": "fixed-v41"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "bridging-drawing.xlsx",
+      "sha256": "b62b76e2ef1f48ddcaafd2016f4f0d6727e49e7a951d6ea9d7edce0ff46a6d98",
+      "status": "passed",
+      "rows": 7,
+      "type_material_plane_station_metadata": "passed"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "completion-workflow-demo.dwg",
+    "sha256": "0b22ea17a24c32cb28e406527e41516dec717e3b133010b8a2aa20def631055e",
+    "reader": "LibreDWG 0.14",
+    "reader_status": "SUCCESS 0x0",
+    "model_entities": 76,
+    "placed_joists": 18,
+    "dimensions": 2,
+    "header_crc_and_counts": "passed",
+    "inch_units_layers_media_locked_scale": "passed",
+    "warnings": [
+      "Warning: TODO TABLESTYLE r2010+ missing fields",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/0",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/2C",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/0",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/2E",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/36",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/37",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/38",
+      "Warning: summaryinfo_address mismatch: 1760 != 2048"
+    ],
+    "autocad_open_edit_save_reopen": "pending"
+  }
+]

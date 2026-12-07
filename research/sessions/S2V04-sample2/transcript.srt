@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:29,980
+So, as I told you, this is how we align, okay, delete this, okay, so, now I'm deleting those dimensions, the second option for grid to grid dimension is this, dimension between grids, okay, okay, dimension between axes, so, if I click this,
+
+2
+00:00:30,000 --> 00:00:46,000
+I will start from 1 and keep dragging it to grid 5 and you will see it will dimension all the grid to grid spaces
+
+3
+00:00:46,000 --> 00:00:53,880
+So if I press F2 now, which was a shortcut key for editing labels, okay?
+
+4
+00:00:54,159 --> 00:00:56,000
+Editing label means editing text.
+
+5
+00:00:56,380 --> 00:01:00,840
+So if I press F2, I can drag reserve, drag this down.
+
+6
+00:01:01,439 --> 00:01:07,159
+Sometimes you have text that is overlapping, so I can drag them down.
+
+7
+00:01:07,719 --> 00:01:14,400
+And this is how the editing labels work, okay?
+
+8
+00:01:14,400 --> 00:01:24,400
+So now I will move towards y axis and I will align this
+
+9
+00:01:24,400 --> 00:01:42,400
+So see if I want to align grid I will press ctrl shift and select the reference grid
+
+10
+00:01:42,400 --> 00:01:47,400
+the reference grid will be the last grid selected from all grids
+
+11
+00:01:47,400 --> 00:01:51,400
+so I can align it to my left side
+
+12
+00:01:51,400 --> 00:01:54,400
+this is my left, the upper and the right
+
+13
+00:01:54,400 --> 00:01:58,400
+so I want my left axis alignment
+
+14
+00:01:58,400 --> 00:02:00,400
+I will press yes
+
+15
+00:02:00,400 --> 00:02:02,400
+it is the alignment
+
+16
+00:02:08,400 --> 00:02:11,400
+now grid G, now we want grid F
+
+17
+00:02:11,400 --> 00:02:15,400
+grid F will be at 3D
+
+18
+00:02:23,400 --> 00:02:27,400
+this is how I'll get that for
+
+19
+00:02:27,400 --> 00:02:31,400
+I'm giving an offset
+
+20
+00:02:31,400 --> 00:02:35,400
+to grid E.9 add for metric returns
+
+21
+00:02:35,400 --> 00:02:42,400
+So, simply simply now, 50.9.
+
+22
+00:02:42,400 --> 00:02:52,400
+So, see my fields are overlapping, I press F4, select this grid, move it up, and simply
+
+23
+00:02:52,400 --> 00:02:55,400
+and then that's the 4.
+
+24
+00:02:55,400 --> 00:03:02,400
+Now I want my next grid, C, which is at 5 people.
+
+25
+00:03:02,400 --> 00:03:12,140
+All right.
+
+26
+00:03:32,400 --> 00:03:39,400
+kind of ампутинка
+
+27
+00:04:02,400 --> 00:04:12,400
+How about your ideas?
+
+28
+00:04:13,400 --> 00:04:19,399
+How about your ideas?
+
+29
+00:04:20,399 --> 00:04:25,399
+How about your ideas?
+
+30
+00:04:26,399 --> 00:04:30,399
+How about your ideas?
+
+31
+00:04:30,399 --> 00:04:55,399
+Now from grid D we are going to get C at 7.3 and 5.4.

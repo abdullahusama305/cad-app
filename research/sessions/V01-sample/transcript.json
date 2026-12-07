@@ -1,0 +1,5396 @@
+{
+  "text": " Hello and good morning. The purpose of this video is to demonstrate you a software that we are trying to develop for our own company. So, let's start the video. The video is prepared for scoping purpose only. we are planning to develop a new software application that will be similar to the existing software that is being demonstrated here in this video. And the primary purpose and the functionality of this software will remain the same. So the software you are seeing in this video is named as twice modular and this is used by several or some of the big companies in US and Canada so we are trying to develop a similar software which will be used to detail joist and deck okay so we the purpose of the this software basically detail open web street joist and metal neck so so in this video the focus on understanding the video the purpose is the understanding of this existing software its features its tools and overall workflow that how this software operates so first of all if you look at the top we have a main menu menu bar and you can see here at the file option so if you click a file option you can see here a new new tab if you want to open a new file from scratch you can click ctrl plus n or new if you want to open a save file in your pc you can click ctrl or you can click here open browser file from your pc and you can open the save file the next option is uh saving the current file uh the next option is save as uh if you want to save the current file with a different name you can click here save as is left here as a template uh template file if you want to make sure that some of the properties uh remains constant in every project you will do for example if I want that detailing method to be US mark to display to be erection and the loading to be as per the AST loads so if I mark them as ok and save this file as a template I can use the template file to detail a new project every time so the properties basic properties remain the same okay so here is a print option we don't need that right now okay we need that properties option file repair option properties basically tells you where the file is saved in your PC the file name and the location of the file okay so the next is if you want to import some files in the software if you want to export some files in this software here is the list option list is basically build of materials so you can name the list as build of material also so if this is a desktop currently open in this software you can see so if i go to the standard list you will see i can print a deck place and if you see options so this is how I can print it okay but what will be the print format I will let you know later it will be kind of an excel sheet and it will come out of this option so the next is the transfer if you want to transfer this whole plan you are seeing on the screen we will click here to add transfer and then plan so here the number of sheets how many sheets you want to transfer this is the interface the file name the directory of the file what is the stage of the project the project checking date date you sent it for the field used and rest you can see here so this is a cad block we assign on a cover page that's it and the next is uh nothing quit if you want to put the file this is about",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 1.4800000000000004,
+      "end": 3.74,
+      "text": " Hello and good morning.",
+      "tokens": [
+        50365,
+        2425,
+        293,
+        665,
+        2446,
+        13,
+        50558
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3194922707297585,
+      "compression_ratio": 1.4545454545454546,
+      "no_speech_prob": 0.005100996699184179,
+      "words": [
+        {
+          "word": " Hello",
+          "start": 1.4800000000000004,
+          "end": 2.16,
+          "probability": 0.43603515625
+        },
+        {
+          "word": " and",
+          "start": 2.16,
+          "end": 2.84,
+          "probability": 0.78564453125
+        },
+        {
+          "word": " good",
+          "start": 2.84,
+          "end": 3.3,
+          "probability": 0.55615234375
+        },
+        {
+          "word": " morning.",
+          "start": 3.3,
+          "end": 3.74,
+          "probability": 0.9443359375
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 4.5600000000000005,
+      "end": 13.02,
+      "text": " The purpose of this video is to demonstrate you a software that we are trying to develop for our own company.",
+      "tokens": [
+        50616,
+        440,
+        4334,
+        295,
+        341,
+        960,
+        307,
+        281,
+        11698,
+        291,
+        257,
+        4722,
+        300,
+        321,
+        366,
+        1382,
+        281,
+        1499,
+        337,
+        527,
+        1065,
+        2237,
+        13,
+        51022
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3194922707297585,
+      "compression_ratio": 1.4545454545454546,
+      "no_speech_prob": 0.005100996699184179,
+      "words": [
+        {
+          "word": " The",
+          "start": 4.5600000000000005,
+          "end": 5.24,
+          "probability": 0.88037109375
+        },
+        {
+          "word": " purpose",
+          "start": 5.24,
+          "end": 5.58,
+          "probability": 0.97998046875
+        },
+        {
+          "word": " of",
+          "start": 5.58,
+          "end": 5.8,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " this",
+          "start": 5.8,
+          "end": 6.64,
+          "probability": 0.9697265625
+        },
+        {
+          "word": " video",
+          "start": 6.64,
+          "end": 6.98,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " is",
+          "start": 6.98,
+          "end": 7.3,
+          "probability": 0.9912109375
+        },
+        {
+          "word": " to",
+          "start": 7.3,
+          "end": 7.74,
+          "probability": 0.9716796875
+        },
+        {
+          "word": " demonstrate",
+          "start": 7.74,
+          "end": 8.16,
+          "probability": 0.955078125
+        },
+        {
+          "word": " you",
+          "start": 8.16,
+          "end": 8.66,
+          "probability": 0.51513671875
+        },
+        {
+          "word": " a",
+          "start": 8.66,
+          "end": 8.8,
+          "probability": 0.82470703125
+        },
+        {
+          "word": " software",
+          "start": 8.8,
+          "end": 9.24,
+          "probability": 0.9736328125
+        },
+        {
+          "word": " that",
+          "start": 9.24,
+          "end": 10.28,
+          "probability": 0.7421875
+        },
+        {
+          "word": " we",
+          "start": 10.28,
+          "end": 10.76,
+          "probability": 0.9560546875
+        },
+        {
+          "word": " are",
+          "start": 10.76,
+          "end": 10.92,
+          "probability": 0.9443359375
+        },
+        {
+          "word": " trying",
+          "start": 10.92,
+          "end": 11.26,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " to",
+          "start": 11.26,
+          "end": 11.48,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " develop",
+          "start": 11.48,
+          "end": 11.8,
+          "probability": 0.94091796875
+        },
+        {
+          "word": " for",
+          "start": 11.8,
+          "end": 12.1,
+          "probability": 0.92138671875
+        },
+        {
+          "word": " our",
+          "start": 12.1,
+          "end": 12.38,
+          "probability": 0.97412109375
+        },
+        {
+          "word": " own",
+          "start": 12.38,
+          "end": 12.6,
+          "probability": 0.900390625
+        },
+        {
+          "word": " company.",
+          "start": 12.6,
+          "end": 13.02,
+          "probability": 0.99072265625
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14.02,
+      "end": 15.44,
+      "text": " So, let's start the video.",
+      "tokens": [
+        51066,
+        407,
+        11,
+        718,
+        311,
+        722,
+        264,
+        960,
+        13,
+        51146
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3194922707297585,
+      "compression_ratio": 1.4545454545454546,
+      "no_speech_prob": 0.005100996699184179,
+      "words": [
+        {
+          "word": " So,",
+          "start": 13.8,
+          "end": 14.14,
+          "probability": 0.8291015625
+        },
+        {
+          "word": " let's",
+          "start": 14.28,
+          "end": 14.8,
+          "probability": 0.873046875
+        },
+        {
+          "word": " start",
+          "start": 14.8,
+          "end": 15.0,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " the",
+          "start": 15.0,
+          "end": 15.18,
+          "probability": 0.9892578125
+        },
+        {
+          "word": " video.",
+          "start": 15.18,
+          "end": 15.44,
+          "probability": 0.99609375
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 17.26,
+      "end": 20.98,
+      "text": " The video is prepared for scoping purpose only.",
+      "tokens": [
+        51228,
+        440,
+        960,
+        307,
+        4927,
+        337,
+        795,
+        26125,
+        4334,
+        787,
+        13,
+        51424
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3194922707297585,
+      "compression_ratio": 1.4545454545454546,
+      "no_speech_prob": 0.005100996699184179,
+      "words": [
+        {
+          "word": " The",
+          "start": 17.080000000000002,
+          "end": 17.42,
+          "probability": 0.7138671875
+        },
+        {
+          "word": " video",
+          "start": 17.42,
+          "end": 18.1,
+          "probability": 0.9873046875
+        },
+        {
+          "word": " is",
+          "start": 18.1,
+          "end": 18.32,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " prepared",
+          "start": 18.32,
+          "end": 18.64,
+          "probability": 0.97216796875
+        },
+        {
+          "word": " for",
+          "start": 18.64,
+          "end": 19.1,
+          "probability": 0.98095703125
+        },
+        {
+          "word": " scoping",
+          "start": 19.1,
+          "end": 20.26,
+          "probability": 0.689453125
+        },
+        {
+          "word": " purpose",
+          "start": 20.26,
+          "end": 20.54,
+          "probability": 0.78466796875
+        },
+        {
+          "word": " only.",
+          "start": 20.54,
+          "end": 20.98,
+          "probability": 0.98828125
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 2098,
+      "start": 20.98,
+      "end": 28.48,
+      "text": " we are planning to develop a new software application that will be similar to the existing",
+      "tokens": [
+        50365,
+        321,
+        366,
+        5038,
+        281,
+        1499,
+        257,
+        777,
+        4722,
+        3861,
+        300,
+        486,
+        312,
+        2531,
+        281,
+        264,
+        6741,
+        50779
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3023403001868207,
+      "compression_ratio": 1.7058823529411764,
+      "no_speech_prob": 0.009837707504630089,
+      "words": [
+        {
+          "word": " we",
+          "start": 20.98,
+          "end": 21.74,
+          "probability": 0.367919921875
+        },
+        {
+          "word": " are",
+          "start": 21.74,
+          "end": 21.92,
+          "probability": 0.73974609375
+        },
+        {
+          "word": " planning",
+          "start": 21.92,
+          "end": 22.16,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " to",
+          "start": 22.16,
+          "end": 22.36,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " develop",
+          "start": 22.36,
+          "end": 22.66,
+          "probability": 0.982421875
+        },
+        {
+          "word": " a",
+          "start": 22.66,
+          "end": 22.86,
+          "probability": 0.94677734375
+        },
+        {
+          "word": " new",
+          "start": 22.86,
+          "end": 23.02,
+          "probability": 0.98193359375
+        },
+        {
+          "word": " software",
+          "start": 23.02,
+          "end": 23.56,
+          "probability": 0.97216796875
+        },
+        {
+          "word": " application",
+          "start": 23.56,
+          "end": 25.2,
+          "probability": 0.3740234375
+        },
+        {
+          "word": " that",
+          "start": 25.2,
+          "end": 26.9,
+          "probability": 0.7431640625
+        },
+        {
+          "word": " will",
+          "start": 26.9,
+          "end": 27.26,
+          "probability": 0.96435546875
+        },
+        {
+          "word": " be",
+          "start": 27.26,
+          "end": 27.38,
+          "probability": 0.97119140625
+        },
+        {
+          "word": " similar",
+          "start": 27.38,
+          "end": 27.72,
+          "probability": 0.9775390625
+        },
+        {
+          "word": " to",
+          "start": 27.72,
+          "end": 27.98,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " the",
+          "start": 27.98,
+          "end": 28.12,
+          "probability": 0.95849609375
+        },
+        {
+          "word": " existing",
+          "start": 28.12,
+          "end": 28.48,
+          "probability": 0.99462890625
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 2098,
+      "start": 29.259999999999998,
+      "end": 32.46,
+      "text": " software that is being demonstrated here in this video.",
+      "tokens": [
+        50779,
+        4722,
+        300,
+        307,
+        885,
+        18772,
+        510,
+        294,
+        341,
+        960,
+        13,
+        50990
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3023403001868207,
+      "compression_ratio": 1.7058823529411764,
+      "no_speech_prob": 0.009837707504630089,
+      "words": [
+        {
+          "word": " software",
+          "start": 29.22,
+          "end": 29.56,
+          "probability": 0.95849609375
+        },
+        {
+          "word": " that",
+          "start": 29.56,
+          "end": 29.88,
+          "probability": 0.94091796875
+        },
+        {
+          "word": " is",
+          "start": 29.88,
+          "end": 30.08,
+          "probability": 0.8779296875
+        },
+        {
+          "word": " being",
+          "start": 30.08,
+          "end": 30.3,
+          "probability": 0.89013671875
+        },
+        {
+          "word": " demonstrated",
+          "start": 30.3,
+          "end": 31.28,
+          "probability": 0.994140625
+        },
+        {
+          "word": " here",
+          "start": 31.28,
+          "end": 31.74,
+          "probability": 0.876953125
+        },
+        {
+          "word": " in",
+          "start": 31.74,
+          "end": 32.0,
+          "probability": 0.97412109375
+        },
+        {
+          "word": " this",
+          "start": 32.0,
+          "end": 32.16,
+          "probability": 0.96728515625
+        },
+        {
+          "word": " video.",
+          "start": 32.16,
+          "end": 32.46,
+          "probability": 0.98828125
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 2098,
+      "start": 32.74,
+      "end": 38.64,
+      "text": " And the primary purpose and the functionality of this software will remain the same.",
+      "tokens": [
+        50990,
+        400,
+        264,
+        6194,
+        4334,
+        293,
+        264,
+        14980,
+        295,
+        341,
+        4722,
+        486,
+        6222,
+        264,
+        912,
+        13,
+        51321
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3023403001868207,
+      "compression_ratio": 1.7058823529411764,
+      "no_speech_prob": 0.009837707504630089,
+      "words": [
+        {
+          "word": " And",
+          "start": 32.74,
+          "end": 33.4,
+          "probability": 0.36572265625
+        },
+        {
+          "word": " the",
+          "start": 33.4,
+          "end": 33.54,
+          "probability": 0.92919921875
+        },
+        {
+          "word": " primary",
+          "start": 33.54,
+          "end": 34.0,
+          "probability": 0.91552734375
+        },
+        {
+          "word": " purpose",
+          "start": 34.0,
+          "end": 34.56,
+          "probability": 0.99072265625
+        },
+        {
+          "word": " and",
+          "start": 34.56,
+          "end": 35.46,
+          "probability": 0.9697265625
+        },
+        {
+          "word": " the",
+          "start": 35.46,
+          "end": 36.04,
+          "probability": 0.6708984375
+        },
+        {
+          "word": " functionality",
+          "start": 36.04,
+          "end": 36.38,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " of",
+          "start": 36.38,
+          "end": 37.14,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " this",
+          "start": 37.14,
+          "end": 37.3,
+          "probability": 0.229736328125
+        },
+        {
+          "word": " software",
+          "start": 37.3,
+          "end": 37.66,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " will",
+          "start": 37.66,
+          "end": 37.86,
+          "probability": 0.9814453125
+        },
+        {
+          "word": " remain",
+          "start": 37.86,
+          "end": 38.16,
+          "probability": 0.96875
+        },
+        {
+          "word": " the",
+          "start": 38.16,
+          "end": 38.38,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " same.",
+          "start": 38.38,
+          "end": 38.64,
+          "probability": 0.99853515625
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 2098,
+      "start": 39.3,
+      "end": 49.26,
+      "text": " So the software you are seeing in this video is named as twice modular and this is used",
+      "tokens": [
+        51321,
+        407,
+        264,
+        4722,
+        291,
+        366,
+        2577,
+        294,
+        341,
+        960,
+        307,
+        4926,
+        382,
+        6091,
+        31111,
+        293,
+        341,
+        307,
+        1143,
+        51784
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3023403001868207,
+      "compression_ratio": 1.7058823529411764,
+      "no_speech_prob": 0.009837707504630089,
+      "words": [
+        {
+          "word": " So",
+          "start": 39.3,
+          "end": 39.98,
+          "probability": 0.4423828125
+        },
+        {
+          "word": " the",
+          "start": 39.98,
+          "end": 40.46,
+          "probability": 0.5791015625
+        },
+        {
+          "word": " software",
+          "start": 40.46,
+          "end": 41.3,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " you",
+          "start": 41.3,
+          "end": 42.24,
+          "probability": 0.7578125
+        },
+        {
+          "word": " are",
+          "start": 42.24,
+          "end": 42.66,
+          "probability": 0.72705078125
+        },
+        {
+          "word": " seeing",
+          "start": 42.66,
+          "end": 43.7,
+          "probability": 0.97705078125
+        },
+        {
+          "word": " in",
+          "start": 43.7,
+          "end": 43.92,
+          "probability": 0.95947265625
+        },
+        {
+          "word": " this",
+          "start": 43.92,
+          "end": 44.06,
+          "probability": 0.98193359375
+        },
+        {
+          "word": " video",
+          "start": 44.06,
+          "end": 44.46,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " is",
+          "start": 44.46,
+          "end": 44.78,
+          "probability": 0.98291015625
+        },
+        {
+          "word": " named",
+          "start": 44.78,
+          "end": 45.72,
+          "probability": 0.984375
+        },
+        {
+          "word": " as",
+          "start": 45.72,
+          "end": 46.08,
+          "probability": 0.97900390625
+        },
+        {
+          "word": " twice",
+          "start": 46.08,
+          "end": 46.46,
+          "probability": 0.1307373046875
+        },
+        {
+          "word": " modular",
+          "start": 46.46,
+          "end": 46.98,
+          "probability": 0.80419921875
+        },
+        {
+          "word": " and",
+          "start": 46.98,
+          "end": 48.2,
+          "probability": 0.52978515625
+        },
+        {
+          "word": " this",
+          "start": 48.2,
+          "end": 48.82,
+          "probability": 0.986328125
+        },
+        {
+          "word": " is",
+          "start": 48.82,
+          "end": 48.96,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " used",
+          "start": 48.96,
+          "end": 49.26,
+          "probability": 0.98486328125
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 4926,
+      "start": 49.26,
+      "end": 58.06,
+      "text": " by several or some of the big companies in US and Canada so we are trying to",
+      "tokens": [
+        50365,
+        538,
+        2940,
+        420,
+        512,
+        295,
+        264,
+        955,
+        3431,
+        294,
+        2546,
+        293,
+        6309,
+        370,
+        321,
+        366,
+        1382,
+        281,
+        50806
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23742027282714845,
+      "compression_ratio": 1.5436241610738255,
+      "no_speech_prob": 0.05727127939462662,
+      "words": [
+        {
+          "word": " by",
+          "start": 49.26,
+          "end": 49.58,
+          "probability": 0.5673828125
+        },
+        {
+          "word": " several",
+          "start": 49.58,
+          "end": 50.6,
+          "probability": 0.97119140625
+        },
+        {
+          "word": " or",
+          "start": 50.6,
+          "end": 51.92,
+          "probability": 0.87353515625
+        },
+        {
+          "word": " some",
+          "start": 51.92,
+          "end": 52.38,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " of",
+          "start": 52.38,
+          "end": 52.58,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " the",
+          "start": 52.58,
+          "end": 52.82,
+          "probability": 0.99609375
+        },
+        {
+          "word": " big",
+          "start": 52.82,
+          "end": 53.12,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " companies",
+          "start": 53.12,
+          "end": 54.02,
+          "probability": 0.99609375
+        },
+        {
+          "word": " in",
+          "start": 54.02,
+          "end": 55.18,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " US",
+          "start": 55.18,
+          "end": 55.54,
+          "probability": 0.59814453125
+        },
+        {
+          "word": " and",
+          "start": 55.54,
+          "end": 56.04,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " Canada",
+          "start": 56.04,
+          "end": 56.5,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " so",
+          "start": 56.5,
+          "end": 57.24,
+          "probability": 0.84619140625
+        },
+        {
+          "word": " we",
+          "start": 57.24,
+          "end": 57.44,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " are",
+          "start": 57.44,
+          "end": 57.6,
+          "probability": 0.99609375
+        },
+        {
+          "word": " trying",
+          "start": 57.6,
+          "end": 57.88,
+          "probability": 0.96142578125
+        },
+        {
+          "word": " to",
+          "start": 57.88,
+          "end": 58.06,
+          "probability": 0.978515625
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 4926,
+      "start": 58.06,
+      "end": 67.54,
+      "text": " develop a similar software which will be used to detail joist and deck okay so we",
+      "tokens": [
+        50806,
+        1499,
+        257,
+        2531,
+        4722,
+        597,
+        486,
+        312,
+        1143,
+        281,
+        2607,
+        1488,
+        468,
+        293,
+        9341,
+        1392,
+        370,
+        321,
+        51281
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23742027282714845,
+      "compression_ratio": 1.5436241610738255,
+      "no_speech_prob": 0.05727127939462662,
+      "words": [
+        {
+          "word": " develop",
+          "start": 58.06,
+          "end": 58.38,
+          "probability": 0.88232421875
+        },
+        {
+          "word": " a",
+          "start": 58.38,
+          "end": 58.86,
+          "probability": 0.58740234375
+        },
+        {
+          "word": " similar",
+          "start": 58.86,
+          "end": 59.46,
+          "probability": 0.89990234375
+        },
+        {
+          "word": " software",
+          "start": 59.46,
+          "end": 59.9,
+          "probability": 0.9638671875
+        },
+        {
+          "word": " which",
+          "start": 59.9,
+          "end": 61.68,
+          "probability": 0.9609375
+        },
+        {
+          "word": " will",
+          "start": 61.68,
+          "end": 61.86,
+          "probability": 0.9921875
+        },
+        {
+          "word": " be",
+          "start": 61.86,
+          "end": 62.08,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " used",
+          "start": 62.08,
+          "end": 62.8,
+          "probability": 0.92041015625
+        },
+        {
+          "word": " to",
+          "start": 62.8,
+          "end": 63.54,
+          "probability": 0.974609375
+        },
+        {
+          "word": " detail",
+          "start": 63.54,
+          "end": 64.44,
+          "probability": 0.4326171875
+        },
+        {
+          "word": " joist",
+          "start": 64.44,
+          "end": 64.98,
+          "probability": 0.65625
+        },
+        {
+          "word": " and",
+          "start": 64.98,
+          "end": 65.7,
+          "probability": 0.98486328125
+        },
+        {
+          "word": " deck",
+          "start": 65.7,
+          "end": 66.02,
+          "probability": 0.87646484375
+        },
+        {
+          "word": " okay",
+          "start": 66.02,
+          "end": 66.74,
+          "probability": 0.52783203125
+        },
+        {
+          "word": " so",
+          "start": 66.74,
+          "end": 67.38,
+          "probability": 0.943359375
+        },
+        {
+          "word": " we",
+          "start": 67.38,
+          "end": 67.54,
+          "probability": 0.771484375
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 4926,
+      "start": 67.54,
+      "end": 72.36,
+      "text": " the purpose of the this software basically detail open web street joist",
+      "tokens": [
+        51281,
+        264,
+        4334,
+        295,
+        264,
+        341,
+        4722,
+        1936,
+        2607,
+        1269,
+        3670,
+        4838,
+        1488,
+        468,
+        51520
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23742027282714845,
+      "compression_ratio": 1.5436241610738255,
+      "no_speech_prob": 0.05727127939462662,
+      "words": [
+        {
+          "word": " the",
+          "start": 67.54,
+          "end": 67.76,
+          "probability": 0.8681640625
+        },
+        {
+          "word": " purpose",
+          "start": 67.76,
+          "end": 68.08,
+          "probability": 0.9873046875
+        },
+        {
+          "word": " of",
+          "start": 68.08,
+          "end": 68.36,
+          "probability": 0.99609375
+        },
+        {
+          "word": " the",
+          "start": 68.36,
+          "end": 68.9,
+          "probability": 0.8837890625
+        },
+        {
+          "word": " this",
+          "start": 68.9,
+          "end": 69.4,
+          "probability": 0.79443359375
+        },
+        {
+          "word": " software",
+          "start": 69.4,
+          "end": 69.7,
+          "probability": 0.6162109375
+        },
+        {
+          "word": " basically",
+          "start": 69.7,
+          "end": 69.98,
+          "probability": 0.62646484375
+        },
+        {
+          "word": " detail",
+          "start": 69.98,
+          "end": 70.56,
+          "probability": 0.697265625
+        },
+        {
+          "word": " open",
+          "start": 70.56,
+          "end": 71.12,
+          "probability": 0.89794921875
+        },
+        {
+          "word": " web",
+          "start": 71.12,
+          "end": 71.48,
+          "probability": 0.8076171875
+        },
+        {
+          "word": " street",
+          "start": 71.48,
+          "end": 71.88,
+          "probability": 0.287353515625
+        },
+        {
+          "word": " joist",
+          "start": 71.88,
+          "end": 72.36,
+          "probability": 0.7978515625
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 7236,
+      "start": 72.36,
+      "end": 85.3,
+      "text": " and metal neck so so in this video the focus on understanding the video the",
+      "tokens": [
+        50365,
+        293,
+        5760,
+        6189,
+        370,
+        370,
+        294,
+        341,
+        960,
+        264,
+        1879,
+        322,
+        3701,
+        264,
+        960,
+        264,
+        51016
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21274185180664062,
+      "compression_ratio": 1.6715328467153285,
+      "no_speech_prob": 0.09155784547328949,
+      "words": [
+        {
+          "word": " and",
+          "start": 72.36,
+          "end": 73.1,
+          "probability": 0.5205078125
+        },
+        {
+          "word": " metal",
+          "start": 73.1,
+          "end": 74.58,
+          "probability": 0.4638671875
+        },
+        {
+          "word": " neck",
+          "start": 74.58,
+          "end": 74.84,
+          "probability": 0.7080078125
+        },
+        {
+          "word": " so",
+          "start": 74.84,
+          "end": 76.0,
+          "probability": 0.5263671875
+        },
+        {
+          "word": " so",
+          "start": 76.0,
+          "end": 77.48,
+          "probability": 0.26953125
+        },
+        {
+          "word": " in",
+          "start": 77.48,
+          "end": 80.1,
+          "probability": 0.97265625
+        },
+        {
+          "word": " this",
+          "start": 80.1,
+          "end": 80.24,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " video",
+          "start": 80.24,
+          "end": 80.52,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " the",
+          "start": 80.52,
+          "end": 81.1,
+          "probability": 0.96533203125
+        },
+        {
+          "word": " focus",
+          "start": 81.1,
+          "end": 81.72,
+          "probability": 0.98388671875
+        },
+        {
+          "word": " on",
+          "start": 81.72,
+          "end": 82.0,
+          "probability": 0.98388671875
+        },
+        {
+          "word": " understanding",
+          "start": 82.0,
+          "end": 82.62,
+          "probability": 0.9921875
+        },
+        {
+          "word": " the",
+          "start": 82.62,
+          "end": 82.92,
+          "probability": 0.78125
+        },
+        {
+          "word": " video",
+          "start": 82.92,
+          "end": 84.9,
+          "probability": 0.74560546875
+        },
+        {
+          "word": " the",
+          "start": 84.9,
+          "end": 85.3,
+          "probability": 0.96826171875
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 7236,
+      "start": 85.3,
+      "end": 91.78,
+      "text": " purpose is the understanding of this existing software its features its tools",
+      "tokens": [
+        51016,
+        4334,
+        307,
+        264,
+        3701,
+        295,
+        341,
+        6741,
+        4722,
+        1080,
+        4122,
+        1080,
+        3873,
+        51334
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21274185180664062,
+      "compression_ratio": 1.6715328467153285,
+      "no_speech_prob": 0.09155784547328949,
+      "words": [
+        {
+          "word": " purpose",
+          "start": 85.3,
+          "end": 85.58,
+          "probability": 0.84033203125
+        },
+        {
+          "word": " is",
+          "start": 85.58,
+          "end": 85.84,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " the",
+          "start": 85.84,
+          "end": 86.34,
+          "probability": 0.97705078125
+        },
+        {
+          "word": " understanding",
+          "start": 86.34,
+          "end": 87.3,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " of",
+          "start": 87.3,
+          "end": 87.92,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " this",
+          "start": 87.92,
+          "end": 88.46,
+          "probability": 0.8779296875
+        },
+        {
+          "word": " existing",
+          "start": 88.46,
+          "end": 88.88,
+          "probability": 0.64306640625
+        },
+        {
+          "word": " software",
+          "start": 88.88,
+          "end": 89.44,
+          "probability": 0.77001953125
+        },
+        {
+          "word": " its",
+          "start": 89.44,
+          "end": 90.04,
+          "probability": 0.404052734375
+        },
+        {
+          "word": " features",
+          "start": 90.04,
+          "end": 90.96,
+          "probability": 0.9892578125
+        },
+        {
+          "word": " its",
+          "start": 90.96,
+          "end": 91.32,
+          "probability": 0.8076171875
+        },
+        {
+          "word": " tools",
+          "start": 91.32,
+          "end": 91.78,
+          "probability": 0.99267578125
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 7236,
+      "start": 91.78,
+      "end": 101.92,
+      "text": " and overall workflow that how this software operates so first of all if you",
+      "tokens": [
+        51334,
+        293,
+        4787,
+        20993,
+        300,
+        577,
+        341,
+        4722,
+        22577,
+        370,
+        700,
+        295,
+        439,
+        498,
+        291,
+        51847
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21274185180664062,
+      "compression_ratio": 1.6715328467153285,
+      "no_speech_prob": 0.09155784547328949,
+      "words": [
+        {
+          "word": " and",
+          "start": 91.78,
+          "end": 92.4,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " overall",
+          "start": 92.4,
+          "end": 92.92,
+          "probability": 0.37939453125
+        },
+        {
+          "word": " workflow",
+          "start": 92.92,
+          "end": 93.46,
+          "probability": 0.7392578125
+        },
+        {
+          "word": " that",
+          "start": 93.46,
+          "end": 94.22,
+          "probability": 0.79296875
+        },
+        {
+          "word": " how",
+          "start": 94.22,
+          "end": 94.48,
+          "probability": 0.8701171875
+        },
+        {
+          "word": " this",
+          "start": 94.48,
+          "end": 94.84,
+          "probability": 0.982421875
+        },
+        {
+          "word": " software",
+          "start": 94.84,
+          "end": 96.34,
+          "probability": 0.951171875
+        },
+        {
+          "word": " operates",
+          "start": 96.34,
+          "end": 97.66,
+          "probability": 0.9716796875
+        },
+        {
+          "word": " so",
+          "start": 97.66,
+          "end": 98.98,
+          "probability": 0.9208984375
+        },
+        {
+          "word": " first",
+          "start": 98.98,
+          "end": 100.1,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " of",
+          "start": 100.1,
+          "end": 100.46,
+          "probability": 0.97021484375
+        },
+        {
+          "word": " all",
+          "start": 100.46,
+          "end": 100.78,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " if",
+          "start": 100.78,
+          "end": 101.68,
+          "probability": 0.98876953125
+        },
+        {
+          "word": " you",
+          "start": 101.68,
+          "end": 101.92,
+          "probability": 0.9990234375
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 10192,
+      "start": 101.92,
+      "end": 111.46,
+      "text": " look at the top we have a main menu menu bar and you can see here at the file option so if you",
+      "tokens": [
+        50365,
+        574,
+        412,
+        264,
+        1192,
+        321,
+        362,
+        257,
+        2135,
+        6510,
+        6510,
+        2159,
+        293,
+        291,
+        393,
+        536,
+        510,
+        412,
+        264,
+        3991,
+        3614,
+        370,
+        498,
+        291,
+        50845
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.12019701493092072,
+      "compression_ratio": 2.0579710144927534,
+      "no_speech_prob": 0.0629344955086708,
+      "words": [
+        {
+          "word": " look",
+          "start": 101.92,
+          "end": 102.04,
+          "probability": 0.04095458984375
+        },
+        {
+          "word": " at",
+          "start": 102.04,
+          "end": 102.4,
+          "probability": 0.98681640625
+        },
+        {
+          "word": " the",
+          "start": 102.4,
+          "end": 102.64,
+          "probability": 0.9365234375
+        },
+        {
+          "word": " top",
+          "start": 102.64,
+          "end": 102.98,
+          "probability": 0.9921875
+        },
+        {
+          "word": " we",
+          "start": 102.98,
+          "end": 104.2,
+          "probability": 0.47705078125
+        },
+        {
+          "word": " have",
+          "start": 104.2,
+          "end": 104.42,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " a",
+          "start": 104.42,
+          "end": 104.6,
+          "probability": 0.88330078125
+        },
+        {
+          "word": " main",
+          "start": 104.6,
+          "end": 104.96,
+          "probability": 0.9326171875
+        },
+        {
+          "word": " menu",
+          "start": 104.96,
+          "end": 105.42,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " menu",
+          "start": 105.42,
+          "end": 105.86,
+          "probability": 0.87158203125
+        },
+        {
+          "word": " bar",
+          "start": 105.86,
+          "end": 106.22,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " and",
+          "start": 106.22,
+          "end": 106.94,
+          "probability": 0.994140625
+        },
+        {
+          "word": " you",
+          "start": 106.94,
+          "end": 107.48,
+          "probability": 0.79833984375
+        },
+        {
+          "word": " can",
+          "start": 107.48,
+          "end": 107.66,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " see",
+          "start": 107.66,
+          "end": 107.92,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " here",
+          "start": 107.92,
+          "end": 108.2,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " at",
+          "start": 108.2,
+          "end": 108.7,
+          "probability": 0.84521484375
+        },
+        {
+          "word": " the",
+          "start": 108.7,
+          "end": 108.82,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " file",
+          "start": 108.82,
+          "end": 109.22,
+          "probability": 0.96484375
+        },
+        {
+          "word": " option",
+          "start": 109.22,
+          "end": 109.78,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " so",
+          "start": 109.78,
+          "end": 111.04,
+          "probability": 0.92138671875
+        },
+        {
+          "word": " if",
+          "start": 111.04,
+          "end": 111.34,
+          "probability": 0.998046875
+        },
+        {
+          "word": " you",
+          "start": 111.34,
+          "end": 111.46,
+          "probability": 0.9775390625
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 10192,
+      "start": 111.46,
+      "end": 122.0,
+      "text": " click a file option you can see here a new new tab if you want to open a new file from scratch",
+      "tokens": [
+        50845,
+        2052,
+        257,
+        3991,
+        3614,
+        291,
+        393,
+        536,
+        510,
+        257,
+        777,
+        777,
+        4421,
+        498,
+        291,
+        528,
+        281,
+        1269,
+        257,
+        777,
+        3991,
+        490,
+        8459,
+        51377
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.12019701493092072,
+      "compression_ratio": 2.0579710144927534,
+      "no_speech_prob": 0.0629344955086708,
+      "words": [
+        {
+          "word": " click",
+          "start": 111.46,
+          "end": 111.78,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " a",
+          "start": 111.78,
+          "end": 111.98,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " file",
+          "start": 111.98,
+          "end": 112.26,
+          "probability": 0.998046875
+        },
+        {
+          "word": " option",
+          "start": 112.26,
+          "end": 112.6,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " you",
+          "start": 112.6,
+          "end": 112.86,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " can",
+          "start": 112.86,
+          "end": 112.98,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " see",
+          "start": 112.98,
+          "end": 113.24,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " here",
+          "start": 113.24,
+          "end": 113.48,
+          "probability": 0.9833984375
+        },
+        {
+          "word": " a",
+          "start": 113.48,
+          "end": 113.74,
+          "probability": 0.9921875
+        },
+        {
+          "word": " new",
+          "start": 113.74,
+          "end": 114.02,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " new",
+          "start": 114.02,
+          "end": 115.2,
+          "probability": 0.458251953125
+        },
+        {
+          "word": " tab",
+          "start": 115.2,
+          "end": 115.54,
+          "probability": 0.978515625
+        },
+        {
+          "word": " if",
+          "start": 115.54,
+          "end": 116.92,
+          "probability": 0.923828125
+        },
+        {
+          "word": " you",
+          "start": 116.92,
+          "end": 117.26,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " want",
+          "start": 117.26,
+          "end": 117.6,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 117.6,
+          "end": 117.88,
+          "probability": 1.0
+        },
+        {
+          "word": " open",
+          "start": 117.88,
+          "end": 118.54,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " a",
+          "start": 118.54,
+          "end": 119.18,
+          "probability": 0.994140625
+        },
+        {
+          "word": " new",
+          "start": 119.18,
+          "end": 119.74,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " file",
+          "start": 119.74,
+          "end": 121.2,
+          "probability": 0.947265625
+        },
+        {
+          "word": " from",
+          "start": 121.2,
+          "end": 121.66,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " scratch",
+          "start": 121.66,
+          "end": 122.0,
+          "probability": 0.99755859375
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 10192,
+      "start": 122.8,
+      "end": 130.72,
+      "text": " you can click ctrl plus n or new if you want to open a save file in your pc you can click ctrl",
+      "tokens": [
+        51409,
+        291,
+        393,
+        2052,
+        269,
+        28269,
+        1804,
+        297,
+        420,
+        777,
+        498,
+        291,
+        528,
+        281,
+        1269,
+        257,
+        3155,
+        3991,
+        294,
+        428,
+        43451,
+        291,
+        393,
+        2052,
+        269,
+        28269,
+        51813
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.12019701493092072,
+      "compression_ratio": 2.0579710144927534,
+      "no_speech_prob": 0.0629344955086708,
+      "words": [
+        {
+          "word": " you",
+          "start": 122.57000000000001,
+          "end": 122.9,
+          "probability": 0.98681640625
+        },
+        {
+          "word": " can",
+          "start": 122.9,
+          "end": 123.12,
+          "probability": 1.0
+        },
+        {
+          "word": " click",
+          "start": 123.12,
+          "end": 123.6,
+          "probability": 0.998046875
+        },
+        {
+          "word": " ctrl",
+          "start": 123.6,
+          "end": 124.06,
+          "probability": 0.8740234375
+        },
+        {
+          "word": " plus",
+          "start": 124.06,
+          "end": 124.36,
+          "probability": 0.55322265625
+        },
+        {
+          "word": " n",
+          "start": 124.36,
+          "end": 124.6,
+          "probability": 0.77099609375
+        },
+        {
+          "word": " or",
+          "start": 124.6,
+          "end": 124.96,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " new",
+          "start": 124.96,
+          "end": 125.24,
+          "probability": 0.9716796875
+        },
+        {
+          "word": " if",
+          "start": 125.24,
+          "end": 126.56,
+          "probability": 0.8447265625
+        },
+        {
+          "word": " you",
+          "start": 126.56,
+          "end": 126.86,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " want",
+          "start": 126.86,
+          "end": 127.12,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 127.12,
+          "end": 127.38,
+          "probability": 1.0
+        },
+        {
+          "word": " open",
+          "start": 127.38,
+          "end": 127.84,
+          "probability": 1.0
+        },
+        {
+          "word": " a",
+          "start": 127.84,
+          "end": 128.06,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " save",
+          "start": 128.06,
+          "end": 128.4,
+          "probability": 0.72216796875
+        },
+        {
+          "word": " file",
+          "start": 128.4,
+          "end": 128.7,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " in",
+          "start": 128.7,
+          "end": 129.04,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " your",
+          "start": 129.04,
+          "end": 129.22,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " pc",
+          "start": 129.22,
+          "end": 129.52,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " you",
+          "start": 129.52,
+          "end": 129.84,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " can",
+          "start": 129.84,
+          "end": 130.04,
+          "probability": 1.0
+        },
+        {
+          "word": " click",
+          "start": 130.04,
+          "end": 130.26,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " ctrl",
+          "start": 130.26,
+          "end": 130.72,
+          "probability": 0.923828125
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 13072,
+      "start": 132.16,
+      "end": 138.4,
+      "text": " or you can click here open browser file from your pc and you can open the save file",
+      "tokens": [
+        50365,
+        420,
+        291,
+        393,
+        2052,
+        510,
+        1269,
+        11185,
+        3991,
+        490,
+        428,
+        43451,
+        293,
+        291,
+        393,
+        1269,
+        264,
+        3155,
+        3991,
+        50757
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21692398772842583,
+      "compression_ratio": 2.067415730337079,
+      "no_speech_prob": 0.06786013394594193,
+      "words": [
+        {
+          "word": " or",
+          "start": 132.16,
+          "end": 132.72,
+          "probability": 0.07525634765625
+        },
+        {
+          "word": " you",
+          "start": 132.72,
+          "end": 133.28,
+          "probability": 0.744140625
+        },
+        {
+          "word": " can",
+          "start": 133.28,
+          "end": 133.52,
+          "probability": 0.98046875
+        },
+        {
+          "word": " click",
+          "start": 133.52,
+          "end": 133.76,
+          "probability": 0.9150390625
+        },
+        {
+          "word": " here",
+          "start": 133.76,
+          "end": 133.98,
+          "probability": 0.83447265625
+        },
+        {
+          "word": " open",
+          "start": 133.98,
+          "end": 134.4,
+          "probability": 0.65185546875
+        },
+        {
+          "word": " browser",
+          "start": 134.4,
+          "end": 135.24,
+          "probability": 0.3369140625
+        },
+        {
+          "word": " file",
+          "start": 135.24,
+          "end": 135.5,
+          "probability": 0.8623046875
+        },
+        {
+          "word": " from",
+          "start": 135.5,
+          "end": 135.92,
+          "probability": 0.9267578125
+        },
+        {
+          "word": " your",
+          "start": 135.92,
+          "end": 136.12,
+          "probability": 0.94482421875
+        },
+        {
+          "word": " pc",
+          "start": 136.12,
+          "end": 136.44,
+          "probability": 0.67822265625
+        },
+        {
+          "word": " and",
+          "start": 136.44,
+          "end": 136.96,
+          "probability": 0.9033203125
+        },
+        {
+          "word": " you",
+          "start": 136.96,
+          "end": 137.14,
+          "probability": 0.94287109375
+        },
+        {
+          "word": " can",
+          "start": 137.14,
+          "end": 137.3,
+          "probability": 0.99072265625
+        },
+        {
+          "word": " open",
+          "start": 137.3,
+          "end": 137.62,
+          "probability": 0.97509765625
+        },
+        {
+          "word": " the",
+          "start": 137.62,
+          "end": 137.9,
+          "probability": 0.939453125
+        },
+        {
+          "word": " save",
+          "start": 137.9,
+          "end": 138.12,
+          "probability": 0.9296875
+        },
+        {
+          "word": " file",
+          "start": 138.12,
+          "end": 138.4,
+          "probability": 0.974609375
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 13072,
+      "start": 139.38,
+      "end": 147.64,
+      "text": " the next option is uh saving the current file uh the next option is save as uh if you want to save",
+      "tokens": [
+        50817,
+        264,
+        958,
+        3614,
+        307,
+        2232,
+        6816,
+        264,
+        2190,
+        3991,
+        2232,
+        264,
+        958,
+        3614,
+        307,
+        3155,
+        382,
+        2232,
+        498,
+        291,
+        528,
+        281,
+        3155,
+        51217
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21692398772842583,
+      "compression_ratio": 2.067415730337079,
+      "no_speech_prob": 0.06786013394594193,
+      "words": [
+        {
+          "word": " the",
+          "start": 139.38,
+          "end": 139.94,
+          "probability": 0.64599609375
+        },
+        {
+          "word": " next",
+          "start": 139.94,
+          "end": 140.18,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " option",
+          "start": 140.18,
+          "end": 140.42,
+          "probability": 0.98486328125
+        },
+        {
+          "word": " is",
+          "start": 140.42,
+          "end": 140.68,
+          "probability": 0.9912109375
+        },
+        {
+          "word": " uh",
+          "start": 140.68,
+          "end": 141.12,
+          "probability": 0.2529296875
+        },
+        {
+          "word": " saving",
+          "start": 141.12,
+          "end": 141.66,
+          "probability": 0.5859375
+        },
+        {
+          "word": " the",
+          "start": 141.66,
+          "end": 142.02,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " current",
+          "start": 142.02,
+          "end": 142.18,
+          "probability": 0.5029296875
+        },
+        {
+          "word": " file",
+          "start": 142.18,
+          "end": 142.6,
+          "probability": 0.998046875
+        },
+        {
+          "word": " uh",
+          "start": 142.6,
+          "end": 143.32,
+          "probability": 0.81103515625
+        },
+        {
+          "word": " the",
+          "start": 143.32,
+          "end": 143.98,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " next",
+          "start": 143.98,
+          "end": 144.54,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " option",
+          "start": 144.54,
+          "end": 144.82,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " is",
+          "start": 144.82,
+          "end": 145.06,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " save",
+          "start": 145.06,
+          "end": 145.46,
+          "probability": 0.63623046875
+        },
+        {
+          "word": " as",
+          "start": 145.46,
+          "end": 145.88,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " uh",
+          "start": 145.88,
+          "end": 146.58,
+          "probability": 0.467529296875
+        },
+        {
+          "word": " if",
+          "start": 146.58,
+          "end": 146.9,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " you",
+          "start": 146.9,
+          "end": 147.06,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " want",
+          "start": 147.06,
+          "end": 147.24,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " to",
+          "start": 147.24,
+          "end": 147.38,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " save",
+          "start": 147.38,
+          "end": 147.64,
+          "probability": 0.9892578125
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 13072,
+      "start": 147.64,
+      "end": 153.6,
+      "text": " the current file with a different name you can click here save as is left here as a template",
+      "tokens": [
+        51217,
+        264,
+        2190,
+        3991,
+        365,
+        257,
+        819,
+        1315,
+        291,
+        393,
+        2052,
+        510,
+        3155,
+        382,
+        307,
+        1411,
+        510,
+        382,
+        257,
+        12379,
+        51537
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21692398772842583,
+      "compression_ratio": 2.067415730337079,
+      "no_speech_prob": 0.06786013394594193,
+      "words": [
+        {
+          "word": " the",
+          "start": 147.64,
+          "end": 147.94,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " current",
+          "start": 147.94,
+          "end": 148.12,
+          "probability": 0.595703125
+        },
+        {
+          "word": " file",
+          "start": 148.12,
+          "end": 148.42,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " with",
+          "start": 148.42,
+          "end": 148.64,
+          "probability": 0.998046875
+        },
+        {
+          "word": " a",
+          "start": 148.64,
+          "end": 148.78,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " different",
+          "start": 148.78,
+          "end": 149.06,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " name",
+          "start": 149.06,
+          "end": 149.42,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " you",
+          "start": 149.42,
+          "end": 149.7,
+          "probability": 0.99609375
+        },
+        {
+          "word": " can",
+          "start": 149.7,
+          "end": 149.88,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " click",
+          "start": 149.88,
+          "end": 150.16,
+          "probability": 0.99609375
+        },
+        {
+          "word": " here",
+          "start": 150.16,
+          "end": 150.5,
+          "probability": 0.984375
+        },
+        {
+          "word": " save",
+          "start": 150.5,
+          "end": 151.02,
+          "probability": 0.50537109375
+        },
+        {
+          "word": " as",
+          "start": 151.02,
+          "end": 151.58,
+          "probability": 0.99609375
+        },
+        {
+          "word": " is",
+          "start": 151.58,
+          "end": 152.3,
+          "probability": 0.213134765625
+        },
+        {
+          "word": " left",
+          "start": 152.3,
+          "end": 152.6,
+          "probability": 0.814453125
+        },
+        {
+          "word": " here",
+          "start": 152.6,
+          "end": 152.82,
+          "probability": 0.58349609375
+        },
+        {
+          "word": " as",
+          "start": 152.82,
+          "end": 153.14,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " a",
+          "start": 153.14,
+          "end": 153.3,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " template",
+          "start": 153.3,
+          "end": 153.6,
+          "probability": 0.99462890625
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seek": 13072,
+      "start": 154.16,
+      "end": 160.06,
+      "text": " uh template file if you want to make sure that some of the properties uh remains constant in",
+      "tokens": [
+        51537,
+        2232,
+        12379,
+        3991,
+        498,
+        291,
+        528,
+        281,
+        652,
+        988,
+        300,
+        512,
+        295,
+        264,
+        7221,
+        2232,
+        7023,
+        5754,
+        294,
+        51841
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21692398772842583,
+      "compression_ratio": 2.067415730337079,
+      "no_speech_prob": 0.06786013394594193,
+      "words": [
+        {
+          "word": " uh",
+          "start": 154.04,
+          "end": 154.32,
+          "probability": 0.54443359375
+        },
+        {
+          "word": " template",
+          "start": 154.32,
+          "end": 154.86,
+          "probability": 0.865234375
+        },
+        {
+          "word": " file",
+          "start": 154.86,
+          "end": 155.12,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " if",
+          "start": 155.12,
+          "end": 155.4,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " you",
+          "start": 155.4,
+          "end": 155.5,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " want",
+          "start": 155.5,
+          "end": 155.68,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " to",
+          "start": 155.68,
+          "end": 155.86,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " make",
+          "start": 155.86,
+          "end": 156.04,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " sure",
+          "start": 156.04,
+          "end": 156.22,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " that",
+          "start": 156.22,
+          "end": 156.44,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " some",
+          "start": 156.44,
+          "end": 156.7,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " of",
+          "start": 156.7,
+          "end": 156.88,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " the",
+          "start": 156.88,
+          "end": 157.04,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " properties",
+          "start": 157.04,
+          "end": 157.62,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " uh",
+          "start": 157.62,
+          "end": 158.26,
+          "probability": 0.7861328125
+        },
+        {
+          "word": " remains",
+          "start": 158.26,
+          "end": 158.92,
+          "probability": 0.935546875
+        },
+        {
+          "word": " constant",
+          "start": 158.92,
+          "end": 159.5,
+          "probability": 0.9892578125
+        },
+        {
+          "word": " in",
+          "start": 159.5,
+          "end": 160.06,
+          "probability": 0.99951171875
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "seek": 16006,
+      "start": 160.06,
+      "end": 165.28,
+      "text": " every project you will do for example if I want that detailing method to be US",
+      "tokens": [
+        50365,
+        633,
+        1716,
+        291,
+        486,
+        360,
+        337,
+        1365,
+        498,
+        286,
+        528,
+        300,
+        42459,
+        3170,
+        281,
+        312,
+        2546,
+        50634
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19266124824424843,
+      "compression_ratio": 1.6972972972972973,
+      "no_speech_prob": 0.042321838438510895,
+      "words": [
+        {
+          "word": " every",
+          "start": 160.06,
+          "end": 160.46,
+          "probability": 0.31591796875
+        },
+        {
+          "word": " project",
+          "start": 160.46,
+          "end": 161.3,
+          "probability": 0.94384765625
+        },
+        {
+          "word": " you",
+          "start": 161.3,
+          "end": 161.84,
+          "probability": 0.8720703125
+        },
+        {
+          "word": " will",
+          "start": 161.84,
+          "end": 162.04,
+          "probability": 0.98583984375
+        },
+        {
+          "word": " do",
+          "start": 162.04,
+          "end": 162.28,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " for",
+          "start": 162.28,
+          "end": 162.8,
+          "probability": 0.77734375
+        },
+        {
+          "word": " example",
+          "start": 162.8,
+          "end": 163.04,
+          "probability": 0.4580078125
+        },
+        {
+          "word": " if",
+          "start": 163.04,
+          "end": 163.3,
+          "probability": 0.9541015625
+        },
+        {
+          "word": " I",
+          "start": 163.3,
+          "end": 163.44,
+          "probability": 0.884765625
+        },
+        {
+          "word": " want",
+          "start": 163.44,
+          "end": 163.74,
+          "probability": 0.8994140625
+        },
+        {
+          "word": " that",
+          "start": 163.74,
+          "end": 163.94,
+          "probability": 0.81689453125
+        },
+        {
+          "word": " detailing",
+          "start": 163.94,
+          "end": 164.28,
+          "probability": 0.705078125
+        },
+        {
+          "word": " method",
+          "start": 164.28,
+          "end": 164.6,
+          "probability": 0.4912109375
+        },
+        {
+          "word": " to",
+          "start": 164.6,
+          "end": 164.84,
+          "probability": 0.98681640625
+        },
+        {
+          "word": " be",
+          "start": 164.84,
+          "end": 164.96,
+          "probability": 0.89111328125
+        },
+        {
+          "word": " US",
+          "start": 164.96,
+          "end": 165.28,
+          "probability": 0.330078125
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "seek": 16006,
+      "start": 165.28,
+      "end": 172.44,
+      "text": " mark to display to be erection and the loading to be as per the AST loads so if",
+      "tokens": [
+        50634,
+        1491,
+        281,
+        4674,
+        281,
+        312,
+        25022,
+        882,
+        293,
+        264,
+        15114,
+        281,
+        312,
+        382,
+        680,
+        264,
+        316,
+        6840,
+        12668,
+        370,
+        498,
+        50984
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19266124824424843,
+      "compression_ratio": 1.6972972972972973,
+      "no_speech_prob": 0.042321838438510895,
+      "words": [
+        {
+          "word": " mark",
+          "start": 165.28,
+          "end": 165.84,
+          "probability": 0.50048828125
+        },
+        {
+          "word": " to",
+          "start": 165.84,
+          "end": 166.08,
+          "probability": 0.86376953125
+        },
+        {
+          "word": " display",
+          "start": 166.08,
+          "end": 166.4,
+          "probability": 0.9306640625
+        },
+        {
+          "word": " to",
+          "start": 166.4,
+          "end": 166.58,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " be",
+          "start": 166.58,
+          "end": 166.72,
+          "probability": 0.94970703125
+        },
+        {
+          "word": " erection",
+          "start": 166.72,
+          "end": 167.16,
+          "probability": 0.8603515625
+        },
+        {
+          "word": " and",
+          "start": 167.16,
+          "end": 167.94,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " the",
+          "start": 167.94,
+          "end": 168.32,
+          "probability": 0.96875
+        },
+        {
+          "word": " loading",
+          "start": 168.32,
+          "end": 168.62,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " to",
+          "start": 168.62,
+          "end": 168.78,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " be",
+          "start": 168.78,
+          "end": 168.9,
+          "probability": 0.98388671875
+        },
+        {
+          "word": " as",
+          "start": 168.9,
+          "end": 169.78,
+          "probability": 0.953125
+        },
+        {
+          "word": " per",
+          "start": 169.78,
+          "end": 170.02,
+          "probability": 0.67041015625
+        },
+        {
+          "word": " the",
+          "start": 170.02,
+          "end": 170.24,
+          "probability": 0.99072265625
+        },
+        {
+          "word": " AST",
+          "start": 170.24,
+          "end": 170.62,
+          "probability": 0.77294921875
+        },
+        {
+          "word": " loads",
+          "start": 170.62,
+          "end": 170.88,
+          "probability": 0.509765625
+        },
+        {
+          "word": " so",
+          "start": 170.88,
+          "end": 171.72,
+          "probability": 0.939453125
+        },
+        {
+          "word": " if",
+          "start": 171.72,
+          "end": 172.44,
+          "probability": 0.98876953125
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "seek": 16006,
+      "start": 172.44,
+      "end": 178.84,
+      "text": " I mark them as ok and save this file as a template I can use the template file",
+      "tokens": [
+        50984,
+        286,
+        1491,
+        552,
+        382,
+        3133,
+        293,
+        3155,
+        341,
+        3991,
+        382,
+        257,
+        12379,
+        286,
+        393,
+        764,
+        264,
+        12379,
+        3991,
+        51310
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19266124824424843,
+      "compression_ratio": 1.6972972972972973,
+      "no_speech_prob": 0.042321838438510895,
+      "words": [
+        {
+          "word": " I",
+          "start": 172.44,
+          "end": 172.56,
+          "probability": 0.90234375
+        },
+        {
+          "word": " mark",
+          "start": 172.56,
+          "end": 172.74,
+          "probability": 0.8056640625
+        },
+        {
+          "word": " them",
+          "start": 172.74,
+          "end": 173.18,
+          "probability": 0.6015625
+        },
+        {
+          "word": " as",
+          "start": 173.18,
+          "end": 173.82,
+          "probability": 0.97607421875
+        },
+        {
+          "word": " ok",
+          "start": 173.82,
+          "end": 174.18,
+          "probability": 0.45068359375
+        },
+        {
+          "word": " and",
+          "start": 174.18,
+          "end": 174.86,
+          "probability": 0.984375
+        },
+        {
+          "word": " save",
+          "start": 174.86,
+          "end": 176.1,
+          "probability": 0.9638671875
+        },
+        {
+          "word": " this",
+          "start": 176.1,
+          "end": 176.38,
+          "probability": 0.986328125
+        },
+        {
+          "word": " file",
+          "start": 176.38,
+          "end": 176.6,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " as",
+          "start": 176.6,
+          "end": 176.78,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " a",
+          "start": 176.78,
+          "end": 176.84,
+          "probability": 0.98291015625
+        },
+        {
+          "word": " template",
+          "start": 176.84,
+          "end": 177.14,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " I",
+          "start": 177.14,
+          "end": 177.54,
+          "probability": 0.95947265625
+        },
+        {
+          "word": " can",
+          "start": 177.54,
+          "end": 177.7,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " use",
+          "start": 177.7,
+          "end": 177.92,
+          "probability": 0.9833984375
+        },
+        {
+          "word": " the",
+          "start": 177.92,
+          "end": 178.24,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " template",
+          "start": 178.24,
+          "end": 178.54,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " file",
+          "start": 178.54,
+          "end": 178.84,
+          "probability": 0.99072265625
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "seek": 16006,
+      "start": 178.84,
+      "end": 183.7,
+      "text": " to detail a new project every time so the properties basic properties remain",
+      "tokens": [
+        51310,
+        281,
+        2607,
+        257,
+        777,
+        1716,
+        633,
+        565,
+        370,
+        264,
+        7221,
+        3875,
+        7221,
+        6222,
+        51556
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19266124824424843,
+      "compression_ratio": 1.6972972972972973,
+      "no_speech_prob": 0.042321838438510895,
+      "words": [
+        {
+          "word": " to",
+          "start": 178.84,
+          "end": 179.18,
+          "probability": 0.998046875
+        },
+        {
+          "word": " detail",
+          "start": 179.18,
+          "end": 179.42,
+          "probability": 0.9814453125
+        },
+        {
+          "word": " a",
+          "start": 179.42,
+          "end": 179.68,
+          "probability": 0.9765625
+        },
+        {
+          "word": " new",
+          "start": 179.68,
+          "end": 179.92,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " project",
+          "start": 179.92,
+          "end": 180.22,
+          "probability": 0.994140625
+        },
+        {
+          "word": " every",
+          "start": 180.22,
+          "end": 180.72,
+          "probability": 0.9765625
+        },
+        {
+          "word": " time",
+          "start": 180.72,
+          "end": 180.96,
+          "probability": 0.98681640625
+        },
+        {
+          "word": " so",
+          "start": 180.96,
+          "end": 181.48,
+          "probability": 0.97216796875
+        },
+        {
+          "word": " the",
+          "start": 181.48,
+          "end": 181.66,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " properties",
+          "start": 181.66,
+          "end": 182.02,
+          "probability": 0.8310546875
+        },
+        {
+          "word": " basic",
+          "start": 182.02,
+          "end": 182.74,
+          "probability": 0.96240234375
+        },
+        {
+          "word": " properties",
+          "start": 182.74,
+          "end": 183.36,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " remain",
+          "start": 183.36,
+          "end": 183.7,
+          "probability": 0.947265625
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 18370,
+      "start": 183.7,
+      "end": 191.18,
+      "text": " the same okay so here is a print option we don't need that right now okay we",
+      "tokens": [
+        50365,
+        264,
+        912,
+        1392,
+        370,
+        510,
+        307,
+        257,
+        4482,
+        3614,
+        321,
+        500,
+        380,
+        643,
+        300,
+        558,
+        586,
+        1392,
+        321,
+        50746
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1465204317275792,
+      "compression_ratio": 1.7906976744186047,
+      "no_speech_prob": 0.06633578985929489,
+      "words": [
+        {
+          "word": " the",
+          "start": 183.7,
+          "end": 183.96,
+          "probability": 0.040435791015625
+        },
+        {
+          "word": " same",
+          "start": 183.96,
+          "end": 184.2,
+          "probability": 0.87744140625
+        },
+        {
+          "word": " okay",
+          "start": 184.2,
+          "end": 184.9,
+          "probability": 0.427001953125
+        },
+        {
+          "word": " so",
+          "start": 184.9,
+          "end": 185.8,
+          "probability": 0.95068359375
+        },
+        {
+          "word": " here",
+          "start": 185.8,
+          "end": 186.12,
+          "probability": 0.9111328125
+        },
+        {
+          "word": " is",
+          "start": 186.12,
+          "end": 186.28,
+          "probability": 0.67236328125
+        },
+        {
+          "word": " a",
+          "start": 186.28,
+          "end": 186.36,
+          "probability": 0.78466796875
+        },
+        {
+          "word": " print",
+          "start": 186.36,
+          "end": 186.54,
+          "probability": 0.97509765625
+        },
+        {
+          "word": " option",
+          "start": 186.54,
+          "end": 186.98,
+          "probability": 0.9921875
+        },
+        {
+          "word": " we",
+          "start": 186.98,
+          "end": 188.02,
+          "probability": 0.80712890625
+        },
+        {
+          "word": " don't",
+          "start": 188.02,
+          "end": 188.34,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " need",
+          "start": 188.34,
+          "end": 188.48,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " that",
+          "start": 188.48,
+          "end": 188.74,
+          "probability": 0.91748046875
+        },
+        {
+          "word": " right",
+          "start": 188.74,
+          "end": 188.94,
+          "probability": 0.9599609375
+        },
+        {
+          "word": " now",
+          "start": 188.94,
+          "end": 189.22,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " okay",
+          "start": 189.22,
+          "end": 190.66,
+          "probability": 0.9013671875
+        },
+        {
+          "word": " we",
+          "start": 190.66,
+          "end": 191.18,
+          "probability": 0.63720703125
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "seek": 18370,
+      "start": 191.18,
+      "end": 197.28,
+      "text": " need that properties option file repair option properties basically tells you",
+      "tokens": [
+        50746,
+        643,
+        300,
+        7221,
+        3614,
+        3991,
+        10535,
+        3614,
+        7221,
+        1936,
+        5112,
+        291,
+        51046
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1465204317275792,
+      "compression_ratio": 1.7906976744186047,
+      "no_speech_prob": 0.06633578985929489,
+      "words": [
+        {
+          "word": " need",
+          "start": 191.18,
+          "end": 191.42,
+          "probability": 0.9736328125
+        },
+        {
+          "word": " that",
+          "start": 191.42,
+          "end": 191.64,
+          "probability": 0.93896484375
+        },
+        {
+          "word": " properties",
+          "start": 191.64,
+          "end": 192.82,
+          "probability": 0.78125
+        },
+        {
+          "word": " option",
+          "start": 192.82,
+          "end": 193.18,
+          "probability": 0.97216796875
+        },
+        {
+          "word": " file",
+          "start": 193.18,
+          "end": 194.2,
+          "probability": 0.8447265625
+        },
+        {
+          "word": " repair",
+          "start": 194.2,
+          "end": 194.54,
+          "probability": 0.91845703125
+        },
+        {
+          "word": " option",
+          "start": 194.54,
+          "end": 194.88,
+          "probability": 0.9130859375
+        },
+        {
+          "word": " properties",
+          "start": 194.88,
+          "end": 195.46,
+          "probability": 0.982421875
+        },
+        {
+          "word": " basically",
+          "start": 195.46,
+          "end": 196.26,
+          "probability": 0.9833984375
+        },
+        {
+          "word": " tells",
+          "start": 196.26,
+          "end": 197.0,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " you",
+          "start": 197.0,
+          "end": 197.28,
+          "probability": 0.9990234375
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "seek": 18370,
+      "start": 197.28,
+      "end": 205.0,
+      "text": " where the file is saved in your PC the file name and the location of the file",
+      "tokens": [
+        51046,
+        689,
+        264,
+        3991,
+        307,
+        6624,
+        294,
+        428,
+        6465,
+        264,
+        3991,
+        1315,
+        293,
+        264,
+        4914,
+        295,
+        264,
+        3991,
+        51439
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1465204317275792,
+      "compression_ratio": 1.7906976744186047,
+      "no_speech_prob": 0.06633578985929489,
+      "words": [
+        {
+          "word": " where",
+          "start": 197.28,
+          "end": 197.6,
+          "probability": 0.91943359375
+        },
+        {
+          "word": " the",
+          "start": 197.6,
+          "end": 197.84,
+          "probability": 0.99169921875
+        },
+        {
+          "word": " file",
+          "start": 197.84,
+          "end": 198.16,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " is",
+          "start": 198.16,
+          "end": 198.34,
+          "probability": 0.998046875
+        },
+        {
+          "word": " saved",
+          "start": 198.34,
+          "end": 198.7,
+          "probability": 0.9814453125
+        },
+        {
+          "word": " in",
+          "start": 198.7,
+          "end": 198.94,
+          "probability": 0.994140625
+        },
+        {
+          "word": " your",
+          "start": 198.94,
+          "end": 199.12,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " PC",
+          "start": 199.12,
+          "end": 199.5,
+          "probability": 0.650390625
+        },
+        {
+          "word": " the",
+          "start": 199.5,
+          "end": 200.64,
+          "probability": 0.64453125
+        },
+        {
+          "word": " file",
+          "start": 200.64,
+          "end": 200.86,
+          "probability": 0.80517578125
+        },
+        {
+          "word": " name",
+          "start": 200.86,
+          "end": 201.08,
+          "probability": 0.9912109375
+        },
+        {
+          "word": " and",
+          "start": 201.08,
+          "end": 201.58,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " the",
+          "start": 201.58,
+          "end": 201.78,
+          "probability": 0.984375
+        },
+        {
+          "word": " location",
+          "start": 201.78,
+          "end": 202.06,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " of",
+          "start": 202.06,
+          "end": 202.38,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " the",
+          "start": 202.38,
+          "end": 203.32,
+          "probability": 0.994140625
+        },
+        {
+          "word": " file",
+          "start": 203.32,
+          "end": 205.0,
+          "probability": 0.82421875
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "seek": 18370,
+      "start": 205.0,
+      "end": 210.98,
+      "text": " okay so the next is if you want to import some files in the software if you",
+      "tokens": [
+        51439,
+        1392,
+        370,
+        264,
+        958,
+        307,
+        498,
+        291,
+        528,
+        281,
+        974,
+        512,
+        7098,
+        294,
+        264,
+        4722,
+        498,
+        291,
+        51733
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1465204317275792,
+      "compression_ratio": 1.7906976744186047,
+      "no_speech_prob": 0.06633578985929489,
+      "words": [
+        {
+          "word": " okay",
+          "start": 205.0,
+          "end": 205.98,
+          "probability": 0.91162109375
+        },
+        {
+          "word": " so",
+          "start": 205.98,
+          "end": 206.42,
+          "probability": 0.994140625
+        },
+        {
+          "word": " the",
+          "start": 206.42,
+          "end": 207.56,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " next",
+          "start": 207.56,
+          "end": 207.8,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " is",
+          "start": 207.8,
+          "end": 207.94,
+          "probability": 0.97705078125
+        },
+        {
+          "word": " if",
+          "start": 207.94,
+          "end": 208.26,
+          "probability": 0.80322265625
+        },
+        {
+          "word": " you",
+          "start": 208.26,
+          "end": 208.48,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " want",
+          "start": 208.48,
+          "end": 208.66,
+          "probability": 0.88525390625
+        },
+        {
+          "word": " to",
+          "start": 208.66,
+          "end": 208.76,
+          "probability": 0.8369140625
+        },
+        {
+          "word": " import",
+          "start": 208.76,
+          "end": 208.96,
+          "probability": 0.66845703125
+        },
+        {
+          "word": " some",
+          "start": 208.96,
+          "end": 209.3,
+          "probability": 0.9736328125
+        },
+        {
+          "word": " files",
+          "start": 209.3,
+          "end": 209.66,
+          "probability": 0.962890625
+        },
+        {
+          "word": " in",
+          "start": 209.66,
+          "end": 209.88,
+          "probability": 0.58984375
+        },
+        {
+          "word": " the",
+          "start": 209.88,
+          "end": 210.0,
+          "probability": 0.7314453125
+        },
+        {
+          "word": " software",
+          "start": 210.0,
+          "end": 210.36,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " if",
+          "start": 210.36,
+          "end": 210.86,
+          "probability": 0.89013671875
+        },
+        {
+          "word": " you",
+          "start": 210.86,
+          "end": 210.98,
+          "probability": 0.98388671875
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "seek": 21098,
+      "start": 210.98,
+      "end": 216.18,
+      "text": " want to export some files in this software here is the list option list is basically build of",
+      "tokens": [
+        50365,
+        528,
+        281,
+        10725,
+        512,
+        7098,
+        294,
+        341,
+        4722,
+        510,
+        307,
+        264,
+        1329,
+        3614,
+        1329,
+        307,
+        1936,
+        1322,
+        295,
+        50625
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1376187240376192,
+      "compression_ratio": 1.7875,
+      "no_speech_prob": 0.03208288922905922,
+      "words": [
+        {
+          "word": " want",
+          "start": 210.98,
+          "end": 211.16,
+          "probability": 0.388671875
+        },
+        {
+          "word": " to",
+          "start": 211.16,
+          "end": 211.26,
+          "probability": 0.62939453125
+        },
+        {
+          "word": " export",
+          "start": 211.26,
+          "end": 211.6,
+          "probability": 0.96484375
+        },
+        {
+          "word": " some",
+          "start": 211.6,
+          "end": 211.86,
+          "probability": 0.96044921875
+        },
+        {
+          "word": " files",
+          "start": 211.86,
+          "end": 212.2,
+          "probability": 0.98486328125
+        },
+        {
+          "word": " in",
+          "start": 212.2,
+          "end": 212.42,
+          "probability": 0.8173828125
+        },
+        {
+          "word": " this",
+          "start": 212.42,
+          "end": 212.56,
+          "probability": 0.52978515625
+        },
+        {
+          "word": " software",
+          "start": 212.56,
+          "end": 212.92,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " here",
+          "start": 212.92,
+          "end": 213.72,
+          "probability": 0.83935546875
+        },
+        {
+          "word": " is",
+          "start": 213.72,
+          "end": 213.86,
+          "probability": 0.81005859375
+        },
+        {
+          "word": " the",
+          "start": 213.86,
+          "end": 213.96,
+          "probability": 0.84423828125
+        },
+        {
+          "word": " list",
+          "start": 213.96,
+          "end": 214.18,
+          "probability": 0.9775390625
+        },
+        {
+          "word": " option",
+          "start": 214.18,
+          "end": 214.5,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " list",
+          "start": 214.5,
+          "end": 214.86,
+          "probability": 0.54931640625
+        },
+        {
+          "word": " is",
+          "start": 214.86,
+          "end": 215.24,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " basically",
+          "start": 215.24,
+          "end": 215.68,
+          "probability": 0.9951171875
+        },
+        {
+          "word": " build",
+          "start": 215.68,
+          "end": 216.0,
+          "probability": 0.60107421875
+        },
+        {
+          "word": " of",
+          "start": 216.0,
+          "end": 216.18,
+          "probability": 0.9638671875
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "seek": 21098,
+      "start": 216.18,
+      "end": 223.56,
+      "text": " materials so you can name the list as build of material also so if this is a desktop currently",
+      "tokens": [
+        50625,
+        5319,
+        370,
+        291,
+        393,
+        1315,
+        264,
+        1329,
+        382,
+        1322,
+        295,
+        2527,
+        611,
+        370,
+        498,
+        341,
+        307,
+        257,
+        14502,
+        4362,
+        51005
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1376187240376192,
+      "compression_ratio": 1.7875,
+      "no_speech_prob": 0.03208288922905922,
+      "words": [
+        {
+          "word": " materials",
+          "start": 216.18,
+          "end": 216.54,
+          "probability": 0.95849609375
+        },
+        {
+          "word": " so",
+          "start": 216.54,
+          "end": 217.54,
+          "probability": 0.71630859375
+        },
+        {
+          "word": " you",
+          "start": 217.54,
+          "end": 217.94,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " can",
+          "start": 217.94,
+          "end": 218.1,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " name",
+          "start": 218.1,
+          "end": 218.34,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " the",
+          "start": 218.34,
+          "end": 218.84,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " list",
+          "start": 218.84,
+          "end": 219.06,
+          "probability": 0.998046875
+        },
+        {
+          "word": " as",
+          "start": 219.06,
+          "end": 219.36,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " build",
+          "start": 219.36,
+          "end": 219.7,
+          "probability": 0.81298828125
+        },
+        {
+          "word": " of",
+          "start": 219.7,
+          "end": 219.84,
+          "probability": 0.94970703125
+        },
+        {
+          "word": " material",
+          "start": 219.84,
+          "end": 220.08,
+          "probability": 0.97265625
+        },
+        {
+          "word": " also",
+          "start": 220.08,
+          "end": 220.5,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " so",
+          "start": 220.5,
+          "end": 221.3,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " if",
+          "start": 221.3,
+          "end": 221.6,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " this",
+          "start": 221.6,
+          "end": 222.12,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " is",
+          "start": 222.12,
+          "end": 222.28,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " a",
+          "start": 222.28,
+          "end": 222.44,
+          "probability": 0.90283203125
+        },
+        {
+          "word": " desktop",
+          "start": 222.44,
+          "end": 222.72,
+          "probability": 0.62744140625
+        },
+        {
+          "word": " currently",
+          "start": 222.72,
+          "end": 223.56,
+          "probability": 0.9931640625
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 21098,
+      "start": 223.56,
+      "end": 231.18,
+      "text": " open in this software you can see so if i go to the standard list you will see i can print a deck",
+      "tokens": [
+        51005,
+        1269,
+        294,
+        341,
+        4722,
+        291,
+        393,
+        536,
+        370,
+        498,
+        741,
+        352,
+        281,
+        264,
+        3832,
+        1329,
+        291,
+        486,
+        536,
+        741,
+        393,
+        4482,
+        257,
+        9341,
+        51381
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1376187240376192,
+      "compression_ratio": 1.7875,
+      "no_speech_prob": 0.03208288922905922,
+      "words": [
+        {
+          "word": " open",
+          "start": 223.56,
+          "end": 224.02,
+          "probability": 0.9091796875
+        },
+        {
+          "word": " in",
+          "start": 224.02,
+          "end": 224.48,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " this",
+          "start": 224.48,
+          "end": 224.9,
+          "probability": 0.83203125
+        },
+        {
+          "word": " software",
+          "start": 224.9,
+          "end": 225.3,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " you",
+          "start": 225.3,
+          "end": 225.52,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " can",
+          "start": 225.52,
+          "end": 225.68,
+          "probability": 1.0
+        },
+        {
+          "word": " see",
+          "start": 225.68,
+          "end": 225.92,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " so",
+          "start": 225.92,
+          "end": 226.7,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " if",
+          "start": 226.7,
+          "end": 227.12,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " i",
+          "start": 227.12,
+          "end": 227.26,
+          "probability": 0.93701171875
+        },
+        {
+          "word": " go",
+          "start": 227.26,
+          "end": 227.44,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 227.44,
+          "end": 227.62,
+          "probability": 1.0
+        },
+        {
+          "word": " the",
+          "start": 227.62,
+          "end": 227.78,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " standard",
+          "start": 227.78,
+          "end": 228.12,
+          "probability": 0.994140625
+        },
+        {
+          "word": " list",
+          "start": 228.12,
+          "end": 228.42,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " you",
+          "start": 228.42,
+          "end": 229.2,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " will",
+          "start": 229.2,
+          "end": 229.34,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " see",
+          "start": 229.34,
+          "end": 229.56,
+          "probability": 1.0
+        },
+        {
+          "word": " i",
+          "start": 229.56,
+          "end": 230.14,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " can",
+          "start": 230.14,
+          "end": 230.44,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " print",
+          "start": 230.44,
+          "end": 230.8,
+          "probability": 0.998046875
+        },
+        {
+          "word": " a",
+          "start": 230.8,
+          "end": 230.98,
+          "probability": 0.81201171875
+        },
+        {
+          "word": " deck",
+          "start": 230.98,
+          "end": 231.18,
+          "probability": 0.254638671875
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 23118,
+      "start": 231.18,
+      "end": 243.28,
+      "text": " place and if you see options so this is how I can print it okay but what will be",
+      "tokens": [
+        50365,
+        1081,
+        293,
+        498,
+        291,
+        536,
+        3956,
+        370,
+        341,
+        307,
+        577,
+        286,
+        393,
+        4482,
+        309,
+        1392,
+        457,
+        437,
+        486,
+        312,
+        50974
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2520786408455141,
+      "compression_ratio": 1.6164383561643836,
+      "no_speech_prob": 0.027403362095355988,
+      "words": [
+        {
+          "word": " place",
+          "start": 231.18,
+          "end": 231.64,
+          "probability": 0.034332275390625
+        },
+        {
+          "word": " and",
+          "start": 231.64,
+          "end": 232.2,
+          "probability": 0.6630859375
+        },
+        {
+          "word": " if",
+          "start": 232.2,
+          "end": 232.48,
+          "probability": 0.5146484375
+        },
+        {
+          "word": " you",
+          "start": 232.48,
+          "end": 232.62,
+          "probability": 0.77099609375
+        },
+        {
+          "word": " see",
+          "start": 232.62,
+          "end": 232.78,
+          "probability": 0.99365234375
+        },
+        {
+          "word": " options",
+          "start": 232.78,
+          "end": 233.38,
+          "probability": 0.94091796875
+        },
+        {
+          "word": " so",
+          "start": 233.38,
+          "end": 235.9,
+          "probability": 0.35107421875
+        },
+        {
+          "word": " this",
+          "start": 235.9,
+          "end": 238.02,
+          "probability": 0.98876953125
+        },
+        {
+          "word": " is",
+          "start": 238.02,
+          "end": 238.16,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " how",
+          "start": 238.16,
+          "end": 238.32,
+          "probability": 0.9814453125
+        },
+        {
+          "word": " I",
+          "start": 238.32,
+          "end": 239.32,
+          "probability": 0.59375
+        },
+        {
+          "word": " can",
+          "start": 239.32,
+          "end": 239.5,
+          "probability": 0.78173828125
+        },
+        {
+          "word": " print",
+          "start": 239.5,
+          "end": 239.78,
+          "probability": 0.9423828125
+        },
+        {
+          "word": " it",
+          "start": 239.78,
+          "end": 240.0,
+          "probability": 0.93798828125
+        },
+        {
+          "word": " okay",
+          "start": 240.0,
+          "end": 240.64,
+          "probability": 0.4912109375
+        },
+        {
+          "word": " but",
+          "start": 240.64,
+          "end": 241.54,
+          "probability": 0.7021484375
+        },
+        {
+          "word": " what",
+          "start": 241.54,
+          "end": 242.98,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " will",
+          "start": 242.98,
+          "end": 243.14,
+          "probability": 0.998046875
+        },
+        {
+          "word": " be",
+          "start": 243.14,
+          "end": 243.28,
+          "probability": 0.9990234375
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 23118,
+      "start": 243.28,
+      "end": 248.42,
+      "text": " the print format I will let you know later it will be kind of an excel sheet",
+      "tokens": [
+        50974,
+        264,
+        4482,
+        7877,
+        286,
+        486,
+        718,
+        291,
+        458,
+        1780,
+        309,
+        486,
+        312,
+        733,
+        295,
+        364,
+        24015,
+        8193,
+        51232
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2520786408455141,
+      "compression_ratio": 1.6164383561643836,
+      "no_speech_prob": 0.027403362095355988,
+      "words": [
+        {
+          "word": " the",
+          "start": 243.28,
+          "end": 243.46,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " print",
+          "start": 243.46,
+          "end": 243.74,
+          "probability": 0.99609375
+        },
+        {
+          "word": " format",
+          "start": 243.74,
+          "end": 244.14,
+          "probability": 0.9716796875
+        },
+        {
+          "word": " I",
+          "start": 244.14,
+          "end": 244.64,
+          "probability": 0.90283203125
+        },
+        {
+          "word": " will",
+          "start": 244.64,
+          "end": 244.78,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " let",
+          "start": 244.78,
+          "end": 245.04,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " you",
+          "start": 245.04,
+          "end": 245.16,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " know",
+          "start": 245.16,
+          "end": 245.32,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " later",
+          "start": 245.32,
+          "end": 245.54,
+          "probability": 0.9658203125
+        },
+        {
+          "word": " it",
+          "start": 245.54,
+          "end": 246.1,
+          "probability": 0.9453125
+        },
+        {
+          "word": " will",
+          "start": 246.1,
+          "end": 246.28,
+          "probability": 0.99609375
+        },
+        {
+          "word": " be",
+          "start": 246.28,
+          "end": 246.52,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " kind",
+          "start": 246.52,
+          "end": 246.84,
+          "probability": 0.966796875
+        },
+        {
+          "word": " of",
+          "start": 246.84,
+          "end": 247.04,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " an",
+          "start": 247.04,
+          "end": 247.2,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " excel",
+          "start": 247.2,
+          "end": 247.7,
+          "probability": 0.76953125
+        },
+        {
+          "word": " sheet",
+          "start": 247.7,
+          "end": 248.42,
+          "probability": 0.9931640625
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 23118,
+      "start": 248.42,
+      "end": 257.96,
+      "text": " and it will come out of this option so the next is the transfer if you want to",
+      "tokens": [
+        51232,
+        293,
+        309,
+        486,
+        808,
+        484,
+        295,
+        341,
+        3614,
+        370,
+        264,
+        958,
+        307,
+        264,
+        5003,
+        498,
+        291,
+        528,
+        281,
+        51703
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2520786408455141,
+      "compression_ratio": 1.6164383561643836,
+      "no_speech_prob": 0.027403362095355988,
+      "words": [
+        {
+          "word": " and",
+          "start": 248.42,
+          "end": 249.28,
+          "probability": 0.8056640625
+        },
+        {
+          "word": " it",
+          "start": 249.28,
+          "end": 249.86,
+          "probability": 0.470458984375
+        },
+        {
+          "word": " will",
+          "start": 249.86,
+          "end": 250.06,
+          "probability": 0.998046875
+        },
+        {
+          "word": " come",
+          "start": 250.06,
+          "end": 250.26,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " out",
+          "start": 250.26,
+          "end": 250.44,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " of",
+          "start": 250.44,
+          "end": 250.68,
+          "probability": 0.9833984375
+        },
+        {
+          "word": " this",
+          "start": 250.68,
+          "end": 251.76,
+          "probability": 0.98046875
+        },
+        {
+          "word": " option",
+          "start": 251.76,
+          "end": 252.94,
+          "probability": 0.923828125
+        },
+        {
+          "word": " so",
+          "start": 252.94,
+          "end": 254.54,
+          "probability": 0.96630859375
+        },
+        {
+          "word": " the",
+          "start": 254.54,
+          "end": 255.1,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " next",
+          "start": 255.1,
+          "end": 255.34,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " is",
+          "start": 255.34,
+          "end": 255.54,
+          "probability": 0.984375
+        },
+        {
+          "word": " the",
+          "start": 255.54,
+          "end": 256.04,
+          "probability": 0.0933837890625
+        },
+        {
+          "word": " transfer",
+          "start": 256.04,
+          "end": 256.3,
+          "probability": 0.46240234375
+        },
+        {
+          "word": " if",
+          "start": 256.3,
+          "end": 257.3,
+          "probability": 0.95849609375
+        },
+        {
+          "word": " you",
+          "start": 257.3,
+          "end": 257.52,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " want",
+          "start": 257.52,
+          "end": 257.76,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " to",
+          "start": 257.76,
+          "end": 257.96,
+          "probability": 0.96923828125
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "seek": 25796,
+      "start": 257.96,
+      "end": 263.64,
+      "text": " transfer this whole plan you are seeing on the screen we will click here to add",
+      "tokens": [
+        50365,
+        5003,
+        341,
+        1379,
+        1393,
+        291,
+        366,
+        2577,
+        322,
+        264,
+        2568,
+        321,
+        486,
+        2052,
+        510,
+        281,
+        909,
+        50650
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22273915154593332,
+      "compression_ratio": 1.8323353293413174,
+      "no_speech_prob": 0.037035904824733734,
+      "words": [
+        {
+          "word": " transfer",
+          "start": 257.96,
+          "end": 258.38,
+          "probability": 0.8115234375
+        },
+        {
+          "word": " this",
+          "start": 258.38,
+          "end": 258.6,
+          "probability": 0.9609375
+        },
+        {
+          "word": " whole",
+          "start": 258.6,
+          "end": 258.96,
+          "probability": 0.78076171875
+        },
+        {
+          "word": " plan",
+          "start": 258.96,
+          "end": 259.32,
+          "probability": 0.947265625
+        },
+        {
+          "word": " you",
+          "start": 259.32,
+          "end": 259.64,
+          "probability": 0.87841796875
+        },
+        {
+          "word": " are",
+          "start": 259.64,
+          "end": 259.8,
+          "probability": 0.97802734375
+        },
+        {
+          "word": " seeing",
+          "start": 259.8,
+          "end": 260.1,
+          "probability": 0.98779296875
+        },
+        {
+          "word": " on",
+          "start": 260.1,
+          "end": 260.3,
+          "probability": 0.99267578125
+        },
+        {
+          "word": " the",
+          "start": 260.3,
+          "end": 260.44,
+          "probability": 0.9833984375
+        },
+        {
+          "word": " screen",
+          "start": 260.44,
+          "end": 260.82,
+          "probability": 0.98388671875
+        },
+        {
+          "word": " we",
+          "start": 260.82,
+          "end": 262.32,
+          "probability": 0.6044921875
+        },
+        {
+          "word": " will",
+          "start": 262.32,
+          "end": 262.56,
+          "probability": 0.91015625
+        },
+        {
+          "word": " click",
+          "start": 262.56,
+          "end": 262.8,
+          "probability": 0.775390625
+        },
+        {
+          "word": " here",
+          "start": 262.8,
+          "end": 263.28,
+          "probability": 0.658203125
+        },
+        {
+          "word": " to",
+          "start": 263.28,
+          "end": 263.46,
+          "probability": 0.1256103515625
+        },
+        {
+          "word": " add",
+          "start": 263.46,
+          "end": 263.64,
+          "probability": 0.33056640625
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "seek": 25796,
+      "start": 263.64,
+      "end": 269.44,
+      "text": " transfer and then plan so here the number of sheets how many sheets you",
+      "tokens": [
+        50650,
+        5003,
+        293,
+        550,
+        1393,
+        370,
+        510,
+        264,
+        1230,
+        295,
+        15421,
+        577,
+        867,
+        15421,
+        291,
+        50941
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22273915154593332,
+      "compression_ratio": 1.8323353293413174,
+      "no_speech_prob": 0.037035904824733734,
+      "words": [
+        {
+          "word": " transfer",
+          "start": 263.64,
+          "end": 264.06,
+          "probability": 0.85546875
+        },
+        {
+          "word": " and",
+          "start": 264.06,
+          "end": 264.6,
+          "probability": 0.9775390625
+        },
+        {
+          "word": " then",
+          "start": 264.6,
+          "end": 264.82,
+          "probability": 0.98974609375
+        },
+        {
+          "word": " plan",
+          "start": 264.82,
+          "end": 265.12,
+          "probability": 0.927734375
+        },
+        {
+          "word": " so",
+          "start": 265.12,
+          "end": 265.94,
+          "probability": 0.92578125
+        },
+        {
+          "word": " here",
+          "start": 265.94,
+          "end": 267.18,
+          "probability": 0.98876953125
+        },
+        {
+          "word": " the",
+          "start": 267.18,
+          "end": 267.38,
+          "probability": 0.52783203125
+        },
+        {
+          "word": " number",
+          "start": 267.38,
+          "end": 267.68,
+          "probability": 0.99609375
+        },
+        {
+          "word": " of",
+          "start": 267.68,
+          "end": 267.84,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " sheets",
+          "start": 267.84,
+          "end": 268.06,
+          "probability": 0.7646484375
+        },
+        {
+          "word": " how",
+          "start": 268.06,
+          "end": 268.66,
+          "probability": 0.97119140625
+        },
+        {
+          "word": " many",
+          "start": 268.66,
+          "end": 268.9,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " sheets",
+          "start": 268.9,
+          "end": 269.16,
+          "probability": 0.91455078125
+        },
+        {
+          "word": " you",
+          "start": 269.16,
+          "end": 269.44,
+          "probability": 0.94873046875
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "seek": 25796,
+      "start": 269.44,
+      "end": 276.26,
+      "text": " want to transfer this is the interface the file name the directory of the file",
+      "tokens": [
+        50941,
+        528,
+        281,
+        5003,
+        341,
+        307,
+        264,
+        9226,
+        264,
+        3991,
+        1315,
+        264,
+        21120,
+        295,
+        264,
+        3991,
+        51296
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22273915154593332,
+      "compression_ratio": 1.8323353293413174,
+      "no_speech_prob": 0.037035904824733734,
+      "words": [
+        {
+          "word": " want",
+          "start": 269.44,
+          "end": 269.64,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " to",
+          "start": 269.64,
+          "end": 269.78,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " transfer",
+          "start": 269.78,
+          "end": 270.2,
+          "probability": 0.99560546875
+        },
+        {
+          "word": " this",
+          "start": 270.2,
+          "end": 271.76,
+          "probability": 0.89697265625
+        },
+        {
+          "word": " is",
+          "start": 271.76,
+          "end": 272.1,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " the",
+          "start": 272.1,
+          "end": 272.22,
+          "probability": 0.93359375
+        },
+        {
+          "word": " interface",
+          "start": 272.22,
+          "end": 272.6,
+          "probability": 0.982421875
+        },
+        {
+          "word": " the",
+          "start": 272.6,
+          "end": 273.64,
+          "probability": 0.364013671875
+        },
+        {
+          "word": " file",
+          "start": 273.64,
+          "end": 274.24,
+          "probability": 0.9736328125
+        },
+        {
+          "word": " name",
+          "start": 274.24,
+          "end": 274.6,
+          "probability": 0.9912109375
+        },
+        {
+          "word": " the",
+          "start": 274.6,
+          "end": 275.12,
+          "probability": 0.8603515625
+        },
+        {
+          "word": " directory",
+          "start": 275.12,
+          "end": 275.56,
+          "probability": 0.91796875
+        },
+        {
+          "word": " of",
+          "start": 275.56,
+          "end": 275.8,
+          "probability": 0.994140625
+        },
+        {
+          "word": " the",
+          "start": 275.8,
+          "end": 275.9,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " file",
+          "start": 275.9,
+          "end": 276.26,
+          "probability": 0.990234375
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "seek": 25796,
+      "start": 276.88,
+      "end": 283.26,
+      "text": " what is the stage of the project the project checking date date you sent it",
+      "tokens": [
+        51296,
+        437,
+        307,
+        264,
+        3233,
+        295,
+        264,
+        1716,
+        264,
+        1716,
+        8568,
+        4002,
+        4002,
+        291,
+        2279,
+        309,
+        51633
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22273915154593332,
+      "compression_ratio": 1.8323353293413174,
+      "no_speech_prob": 0.037035904824733734,
+      "words": [
+        {
+          "word": " what",
+          "start": 276.88,
+          "end": 277.48,
+          "probability": 0.77734375
+        },
+        {
+          "word": " is",
+          "start": 277.48,
+          "end": 277.74,
+          "probability": 0.99755859375
+        },
+        {
+          "word": " the",
+          "start": 277.74,
+          "end": 277.9,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " stage",
+          "start": 277.9,
+          "end": 278.18,
+          "probability": 0.9775390625
+        },
+        {
+          "word": " of",
+          "start": 278.18,
+          "end": 278.4,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " the",
+          "start": 278.4,
+          "end": 278.6,
+          "probability": 0.998046875
+        },
+        {
+          "word": " project",
+          "start": 278.6,
+          "end": 279.24,
+          "probability": 0.9970703125
+        },
+        {
+          "word": " the",
+          "start": 279.24,
+          "end": 280.0,
+          "probability": 0.9619140625
+        },
+        {
+          "word": " project",
+          "start": 280.0,
+          "end": 280.4,
+          "probability": 0.9755859375
+        },
+        {
+          "word": " checking",
+          "start": 280.4,
+          "end": 281.64,
+          "probability": 0.9794921875
+        },
+        {
+          "word": " date",
+          "start": 281.64,
+          "end": 281.96,
+          "probability": 0.9853515625
+        },
+        {
+          "word": " date",
+          "start": 281.96,
+          "end": 282.58,
+          "probability": 0.84814453125
+        },
+        {
+          "word": " you",
+          "start": 282.58,
+          "end": 282.82,
+          "probability": 0.974609375
+        },
+        {
+          "word": " sent",
+          "start": 282.82,
+          "end": 283.02,
+          "probability": 0.86328125
+        },
+        {
+          "word": " it",
+          "start": 283.02,
+          "end": 283.26,
+          "probability": 0.984375
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "seek": 28326,
+      "start": 283.26,
+      "end": 290.72,
+      "text": " for the field used and rest you can see here so this is a cad block we assign on a cover page",
+      "tokens": [
+        50365,
+        337,
+        264,
+        2519,
+        1143,
+        293,
+        1472,
+        291,
+        393,
+        536,
+        510,
+        370,
+        341,
+        307,
+        257,
+        12209,
+        3461,
+        321,
+        6269,
+        322,
+        257,
+        2060,
+        3028,
+        50757
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21870473090638506,
+      "compression_ratio": 1.4508196721311475,
+      "no_speech_prob": 0.1271885484457016,
+      "words": [
+        {
+          "word": " for",
+          "start": 283.26,
+          "end": 283.5,
+          "probability": 0.7158203125
+        },
+        {
+          "word": " the",
+          "start": 283.5,
+          "end": 283.64,
+          "probability": 0.9794921875
+        },
+        {
+          "word": " field",
+          "start": 283.64,
+          "end": 283.92,
+          "probability": 0.576171875
+        },
+        {
+          "word": " used",
+          "start": 283.92,
+          "end": 284.3,
+          "probability": 0.57177734375
+        },
+        {
+          "word": " and",
+          "start": 284.3,
+          "end": 284.94,
+          "probability": 0.92578125
+        },
+        {
+          "word": " rest",
+          "start": 284.94,
+          "end": 285.18,
+          "probability": 0.619140625
+        },
+        {
+          "word": " you",
+          "start": 285.18,
+          "end": 285.34,
+          "probability": 0.947265625
+        },
+        {
+          "word": " can",
+          "start": 285.34,
+          "end": 285.48,
+          "probability": 0.998046875
+        },
+        {
+          "word": " see",
+          "start": 285.48,
+          "end": 285.72,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " here",
+          "start": 285.72,
+          "end": 285.98,
+          "probability": 0.984375
+        },
+        {
+          "word": " so",
+          "start": 285.98,
+          "end": 286.68,
+          "probability": 0.87255859375
+        },
+        {
+          "word": " this",
+          "start": 286.68,
+          "end": 287.22,
+          "probability": 0.9921875
+        },
+        {
+          "word": " is",
+          "start": 287.22,
+          "end": 287.36,
+          "probability": 0.99853515625
+        },
+        {
+          "word": " a",
+          "start": 287.36,
+          "end": 287.48,
+          "probability": 0.61962890625
+        },
+        {
+          "word": " cad",
+          "start": 287.48,
+          "end": 287.68,
+          "probability": 0.7900390625
+        },
+        {
+          "word": " block",
+          "start": 287.68,
+          "end": 288.02,
+          "probability": 0.84130859375
+        },
+        {
+          "word": " we",
+          "start": 288.02,
+          "end": 288.64,
+          "probability": 0.68115234375
+        },
+        {
+          "word": " assign",
+          "start": 288.64,
+          "end": 289.12,
+          "probability": 0.60302734375
+        },
+        {
+          "word": " on",
+          "start": 289.12,
+          "end": 289.98,
+          "probability": 0.998046875
+        },
+        {
+          "word": " a",
+          "start": 289.98,
+          "end": 290.18,
+          "probability": 0.99658203125
+        },
+        {
+          "word": " cover",
+          "start": 290.18,
+          "end": 290.4,
+          "probability": 0.97265625
+        },
+        {
+          "word": " page",
+          "start": 290.4,
+          "end": 290.72,
+          "probability": 0.80810546875
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "seek": 28326,
+      "start": 290.72,
+      "end": 299.56,
+      "text": " that's it and the next is uh nothing quit if you want to put the file this is about",
+      "tokens": [
+        50757,
+        300,
+        311,
+        309,
+        293,
+        264,
+        958,
+        307,
+        2232,
+        1825,
+        10366,
+        498,
+        291,
+        528,
+        281,
+        829,
+        264,
+        3991,
+        341,
+        307,
+        466,
+        51185
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.21870473090638506,
+      "compression_ratio": 1.4508196721311475,
+      "no_speech_prob": 0.1271885484457016,
+      "words": [
+        {
+          "word": " that's",
+          "start": 290.72,
+          "end": 291.46,
+          "probability": 0.986328125
+        },
+        {
+          "word": " it",
+          "start": 291.46,
+          "end": 291.52,
+          "probability": 0.9990234375
+        },
+        {
+          "word": " and",
+          "start": 291.52,
+          "end": 292.64,
+          "probability": 0.98193359375
+        },
+        {
+          "word": " the",
+          "start": 292.64,
+          "end": 292.98,
+          "probability": 0.64990234375
+        },
+        {
+          "word": " next",
+          "start": 292.98,
+          "end": 293.6,
+          "probability": 0.693359375
+        },
+        {
+          "word": " is",
+          "start": 293.6,
+          "end": 293.9,
+          "probability": 0.98583984375
+        },
+        {
+          "word": " uh",
+          "start": 293.9,
+          "end": 294.4,
+          "probability": 0.62451171875
+        },
+        {
+          "word": " nothing",
+          "start": 294.4,
+          "end": 295.8,
+          "probability": 0.998046875
+        },
+        {
+          "word": " quit",
+          "start": 295.8,
+          "end": 296.2,
+          "probability": 0.9208984375
+        },
+        {
+          "word": " if",
+          "start": 296.2,
+          "end": 296.68,
+          "probability": 0.7421875
+        },
+        {
+          "word": " you",
+          "start": 296.68,
+          "end": 296.8,
+          "probability": 0.99462890625
+        },
+        {
+          "word": " want",
+          "start": 296.8,
+          "end": 296.96,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 296.96,
+          "end": 297.14,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " put",
+          "start": 297.14,
+          "end": 297.28,
+          "probability": 0.662109375
+        },
+        {
+          "word": " the",
+          "start": 297.28,
+          "end": 297.64,
+          "probability": 0.9931640625
+        },
+        {
+          "word": " file",
+          "start": 297.64,
+          "end": 298.36,
+          "probability": 0.7978515625
+        },
+        {
+          "word": " this",
+          "start": 298.36,
+          "end": 299.18,
+          "probability": 0.99609375
+        },
+        {
+          "word": " is",
+          "start": 299.18,
+          "end": 299.32,
+          "probability": 0.99951171875
+        },
+        {
+          "word": " about",
+          "start": 299.32,
+          "end": 299.56,
+          "probability": 0.9990234375
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

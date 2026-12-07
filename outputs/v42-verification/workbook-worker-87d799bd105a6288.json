@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "file": "deck-schedules/deck-bundle-lists.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "deck-schedules/deck-bundle-lists.xlsx",
+      "sheet": "Deck 1",
+      "range": "A1:J17",
+      "preview": "deck-bundle-list-preview.png"
+    },
+    {
+      "file": "deck-schedules/deck-bundle-lists.xlsx",
+      "sheet": "Deck 2 Extra",
+      "range": "A1:J11",
+      "preview": "deck-extra-list-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

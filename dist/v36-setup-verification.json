@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "version": "0.36.0",
+  "file": "dist/JoistDetailer-Setup-v36.exe",
+  "bytes": 105942390,
+  "sha256": "1f33643be5a06aedfea1ec9b7944ecad9bbea3d3789ea6304887e2b0ccd9d698",
+  "architecture": "Windows x64 GUI",
+  "self_contained_single_file": true,
+  "signed": false,
+  "portable_zip_sha256": "5cee9dcc914c62cd8f9e54ae90661f66f1b4ca284ad75bdeea6f9401fa22d6c2",
+  "payload_checks": [
+    "embedded archive matches verified portable package",
+    "real payload staged extraction and all manifest hashes",
+    "repeat install preserves user-created files",
+    "modified application rejected without overwrite"
+  ],
+  "regression_tests_passed": 798,
+  "independent_dwgs": 38,
+  "independent_workbooks": 9,
+  "windows_launch_shortcuts_uninstall": "not run",
+  "autocad_acceptance": "not run",
+  "phase1_status": "incomplete; see docs/41-phase-1-acceptance.md"
+}

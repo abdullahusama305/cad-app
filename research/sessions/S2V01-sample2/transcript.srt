@@ -1,0 +1,111 @@
+1
+00:00:00,000 --> 00:00:28,039
+So hello and good morning, welcome back to another video and this video is another sample project and some improvements that we want in our software. This is what I have currently that we have made. This is the software we are trying to copy and similar software to this and this is my sample project number two that I'm going to detail right now.
+
+2
+00:00:28,039 --> 00:00:54,539
+ok so as you can see as I told you earlier in my video that when I press ctrl shift you can see I can drag my grid up and down ok so in our case when I select this ctrl shift I can't do that ok same here along x axis I am unable to do this function to make sure I have this one of the major
+
+3
+00:00:58,039 --> 00:01:07,000
+major improvement i want and this is that see this is the software when i am zooming in you can see
+
+4
+00:01:07,000 --> 00:01:16,280
+the grid bubble get enlarged and when i'm zooming out it becomes small and in our case it is in
+
+5
+00:01:16,280 --> 00:01:24,840
+reverse when i'm zooming this in it is becoming small and when i'm zooming this out it's becoming
+
+6
+00:01:24,840 --> 00:01:35,560
+larger so try to fix this fix the size of the text and fix the size of the bubble even i zoom in
+
+7
+00:01:35,560 --> 00:01:43,879
+or zoom out it must remain same like this okay so zooming in me mean i am zooming to this bubble
+
+8
+00:01:45,400 --> 00:01:51,240
+neither it's becoming large neither it's becoming short the size remains the same okay so see
+
+9
+00:01:51,239 --> 00:01:59,879
+see this is what I want so this is improvement number one now for example I want to change
+
+10
+00:01:59,879 --> 00:02:09,419
+the grid name I will double click this and I can change my grid name to anything A D C
+
+11
+00:02:09,419 --> 00:02:21,219
+so right now i want one entire game ok so i will press 1 so the next option is please
+
+12
+00:02:21,219 --> 00:02:29,419
+make sure when i double click any grid it opens this dialog box only for the grids i
+
+13
+00:02:29,419 --> 00:02:37,659
+don't want columns in there for example if i double click this you can see some other
+
+14
+00:02:37,659 --> 00:02:46,680
+things that I don't want okay I want same dialog box for example spacing running start
+
+15
+00:02:46,680 --> 00:02:56,879
+value end value length sides and state this spacing mean what is its distance from 0 axis
+
+16
+00:02:56,879 --> 00:03:07,139
+so from 0 it's always a grid on 0 so it's it will be 0 okay it the start mean basically
+
+17
+00:03:07,139 --> 00:03:17,000
+that the start value of this grid I will let you know once I give some offset okay so this
+
+18
+00:03:17,000 --> 00:03:22,479
+is the second thing I want the third thing in the grid we want to improve is when I right
+
+19
+00:03:22,479 --> 00:03:29,939
+click this on this grid I can substitute it to a construction line okay but it's a first
+
+20
+00:03:29,939 --> 00:03:36,939
+I can't do that for example second thing is I give it an offset
+
+21
+00:03:44,939 --> 00:03:54,939
+okay so I can also give offset like this in our case I have to click this and then O to give this offset
+
+22
+00:03:54,939 --> 00:04:01,419
+offset that's also a good option but add a shortcut of offset like this also okay
+
+23
+00:04:04,539 --> 00:04:11,740
+okay so now i can also substitute this into a construction line okay not the first grid but
+
+24
+00:04:11,740 --> 00:04:20,779
+any other grid i can substitute it when i press control g no okay so now i want an other grid
+
+25
+00:04:20,779 --> 00:04:35,979
+which is 1.9 at 9 feet 4 inches okay so when and see when i'm zooming i can see this so if i click here
+
+26
+00:04:35,980 --> 00:04:50,980
+I have to do control O and this is making it 1.9 to 4 and 2 and see I want to have 1.9
+
+27
+00:04:50,980 --> 00:04:58,980
+ok so I press ok and this is how it is working this is very good but when I am zooming it
+
+28
+00:04:58,980 --> 00:05:00,980
+this is creating something

@@ -1,0 +1,428 @@
+{
+  "status": "passed_selected_rendered_ranges",
+  "review_date": "2026-11-11",
+  "reviewer": "engineering_scope",
+  "method": "Visual inspection of five contact sheets and all eighteen individual workbook previews, with unscaled crops of five especially wide audit tables.",
+  "candidate_manifest": {
+    "path": "outputs/v42-verification/visual-review-candidates.json",
+    "sha256": "c4318663a94e07f5f6b62aa0030650ca8c4d9258299376ce61381e449ecf742c"
+  },
+  "source_root": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v42",
+  "preview_root": "/Users/abdullahusama/Desktop/cad-app/outputs/v42-verification",
+  "counts": {
+    "contact_sheets": 5,
+    "selected_ranges": 18,
+    "distinct_workbook_files": 13,
+    "original_resolution_crop_sets": 5
+  },
+  "hash_checks": "All eighteen candidate source workbook hashes and preview hashes match the final files on disk.",
+  "findings": [
+    {
+      "severity": "info",
+      "status": "passed",
+      "detail": "No visibly clipped column heading, overlapping cell text, broken border, or truncated wrapped note was observed in the selected rendered ranges."
+    },
+    {
+      "severity": "info",
+      "status": "passed",
+      "detail": "The Charlotte reference BOM retains readable multi-line notes, sequence columns, end-detail columns, note codes and total quantity 91. The smaller selected and notes-overflow BOMs preserve blank form rows and totals."
+    },
+    {
+      "severity": "info",
+      "status": "passed",
+      "detail": "The separate Notes sheet displays all seventeen fixture notes. The metric BOM selected row remains readable; review was of rendered layout, not a new engineering or unit-conversion certification."
+    },
+    {
+      "severity": "info",
+      "status": "passed",
+      "detail": "Deck bundle and extra-bundle sheets retain readable blue section headers, totals, accessory fields and explicit Unknown weights. The extra-bundle fixture intentionally uses red body text."
+    },
+    {
+      "severity": "info",
+      "status": "passed",
+      "detail": "Deck zone sheet/bundle overrides, edge-of-deck links, beam continuations, curved-support geometry and wall/column/axis elevation audit headings and values remain readable. Long identifiers wrap inside their cells."
+    }
+  ],
+  "limitations": [
+    "This is a visual review of eighteen selected sheet ranges from 13 distinct workbook files, not a visual review of every sheet or cell in all forty-nine generated workbooks.",
+    "The images are rendered workbook previews, not screenshots from Windows Excel. Windows launch, Excel pagination/printing, display scaling and native application interaction were not exercised.",
+    "No structural design approval, formula certification, or AutoCAD acceptance is asserted by this visual review.",
+    "The five contact sheets are overview images; their reduced thumbnails are supplemented by individual preview inspection and unscaled audit-table crops."
+  ],
+  "workbook_changes_required": false,
+  "contact_sheets": [
+    {
+      "path": "outputs/v42-verification/v42-final-workbook-contact-01.png",
+      "sha256": "1886aa5b274f17672327c83dfe5bed08956c4a791b0b33d17797eceeb7ff55b1",
+      "status": "visually_inspected"
+    },
+    {
+      "path": "outputs/v42-verification/v42-final-workbook-contact-02.png",
+      "sha256": "3705258df1aabbf9fdfc66a8d7ab73ede773271304db17aad3889d24a394a399",
+      "status": "visually_inspected"
+    },
+    {
+      "path": "outputs/v42-verification/v42-final-workbook-contact-03.png",
+      "sha256": "1dd9a059641802c5035d386961e6ecc02929ca37c4b03eb1fefddc4062d7859f",
+      "status": "visually_inspected"
+    },
+    {
+      "path": "outputs/v42-verification/v42-final-workbook-contact-04.png",
+      "sha256": "ef85007a2a2c6bcd190fa210a5654bad6acadff28ae283abef810538a8a313a2",
+      "status": "visually_inspected"
+    },
+    {
+      "path": "outputs/v42-verification/v42-final-workbook-contact-05.png",
+      "sha256": "d0d7be7082c989bb2b26195023a7ea2f42890cc50d96306e4c086ebcaf9fc8e0",
+      "status": "visually_inspected"
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/charlotte-reference-list.xlsx",
+      "source_sha256": "3089c9d7975a16f4b44608d81766388f336d386f1bc82739941b2b4d1fe31edd",
+      "preview": "v42-charlotte-bom-preview.png",
+      "preview_sha256": "65e1f1f6a2bc92bd3ac7e801fea508fdf2ed5ecff145185cb480833d817a3930",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/reference-joist-list.xlsx",
+      "source_sha256": "e82e33af3ef48f9b0a388807c4eb7a45864607bb13e366423e4d27ea3fa35f0e",
+      "preview": "v42-reference-bom-preview.png",
+      "preview_sha256": "d9bca7185136db26cfafde5200d7405e599149e13289844d2bf02092ef942297",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/selected-division.xlsx",
+      "source_sha256": "37df129235417e105957c9d3b95352ac4b01ee29a4dc212fa2c7ef2bdf3de3ba",
+      "preview": "v42-selected-bom-preview.png",
+      "preview_sha256": "e1019365c9397e2e8f690f3ef9ca0b86e3456cffb4d3bd5bb01bb21b175c3a4f",
+      "sheet": "Division B",
+      "range": "A1:W29",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "e6ca7af0c21eedef41b2e5153d50dce38bdc65911451f752a1852340e4da40dd",
+      "preview": "v42-overflow-bom-preview.png",
+      "preview_sha256": "9e86900a527c9c5b76cf2031e033498696d37fa3c657bfb0142928ddd42d13a7",
+      "sheet": "Division A",
+      "range": "A1:W29",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "e6ca7af0c21eedef41b2e5153d50dce38bdc65911451f752a1852340e4da40dd",
+      "preview": "v42-notes-page-preview.png",
+      "preview_sha256": "2140527bd459371f78168461be2ca95cc2741efb37c149fdf344efa238fdd213",
+      "sheet": "Notes",
+      "range": "A1:A18",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "file-workflows/selected-metric.xlsx",
+      "source_sha256": "89486a56274b7d245ceaa6432d83e01b221748d13f1033ebf69b89c21b846787",
+      "preview": "selected-metric-preview.png",
+      "preview_sha256": "96028d9c72f64f70f2d4950a49de1e874ba8593b6b9cb5a5d97f7fb926a9e94e",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W9",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "1520bc5e95d84cb826342d347e3c309223807cb198006451251ce9617f7e2dff",
+      "preview": "deck-interaction-sheets-preview.png",
+      "preview_sha256": "e6bd3188c408c38ecc00e25f830215bc69c96f28d89a1a522b3159ce48c85268",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:P7",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "1520bc5e95d84cb826342d347e3c309223807cb198006451251ce9617f7e2dff",
+      "preview": "deck-interaction-eod-preview.png",
+      "preview_sha256": "1843661991ee446c775dade95d74b195bc783a7357d2e79e7acfe1e49268ec81",
+      "sheet": "Deck Drafting",
+      "range": "A2:M5",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "1520bc5e95d84cb826342d347e3c309223807cb198006451251ce9617f7e2dff",
+      "preview": "deck-interaction-bundles-preview.png",
+      "preview_sha256": "e76a355bd1d23ff35a14094aee24a666632288b3cc2c3e4144cca1084921834d",
+      "sheet": "Deck Takeoff Links",
+      "range": "A2:I4",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "c54ef103f23222054fdc1af4f825eb468c340b47fa571c01087862f2a0835938",
+      "preview": "deck-bundle-list-preview.png",
+      "preview_sha256": "b385634e671b64b3518c0fdc5c4e967cdaf4d787c5e5c3d5ef8ec079834b1572",
+      "sheet": "Deck 1",
+      "range": "A1:J17",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "c54ef103f23222054fdc1af4f825eb468c340b47fa571c01087862f2a0835938",
+      "preview": "deck-extra-list-preview.png",
+      "preview_sha256": "b7e24e1086237a280a961e78c774c3d9f407dbc89ee65824039fe2af587e4e09",
+      "sheet": "Deck 2 Extra",
+      "range": "A1:J11",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zones.xlsx",
+      "source_sha256": "b41c658ca65d33c5f3bb55f6727e430d414a346e2dfe25a3c60f1bd335f282f2",
+      "preview": "deck-zone-sheets-preview.png",
+      "preview_sha256": "6db8f8935ff726d2c98f577e9cff5f01d7aba8b56e5828af6fc59696590790b6",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:K10",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zone-bundles.xlsx",
+      "source_sha256": "8deedd1c3c3676553e71a89562e1c59a016cf09e83ce3cfe59832d19f9c70b2f",
+      "preview": "deck-zone-bundles-preview.png",
+      "preview_sha256": "eeb17e7f7f87ab4116f2825c2674ca27b7b6c1d27c258772fac912d16023405c",
+      "sheet": "Deck 1",
+      "range": "A1:J12",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "beam-continuations/beam-continuation-demo.xlsx",
+      "source_sha256": "ca50c8824f438738f9ce0807c6875729b672fe17c70393e003e5463d9989541e",
+      "preview": "beam-continuations-preview.png",
+      "preview_sha256": "d3ec2210c04637e26734b3ae7f9aee4d280df9234fdc170ab8a3d75db5dbbad9",
+      "sheet": "Beam Continuations",
+      "range": "A2:J4",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "curved-supports/curved-support-demo.xlsx",
+      "source_sha256": "7c69ebc8cb0e6b159841e7f3654607f011e835bf1e20b164ecd4ff5019fa6b43",
+      "preview": "curved-supports-preview.png",
+      "preview_sha256": "d4ae38d942047989beacedf8c4d1fcdfe04fa04bf074cee774ae3d5e0e17022b",
+      "sheet": "Curved Supports",
+      "range": "A2:J3",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "c9686b41523dffe5ca4bb3283000dc903005f4cd1178049e0f3ed2b9463f0a86",
+      "preview": "wall-elevations-preview.png",
+      "preview_sha256": "dd0a5f5563b17d5b9d9c94e57e4cbced7dea4cc92f14cb597580b0c616091657",
+      "sheet": "Wall Elevations",
+      "range": "A2:N3",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "c9686b41523dffe5ca4bb3283000dc903005f4cd1178049e0f3ed2b9463f0a86",
+      "preview": "column-elevations-preview.png",
+      "preview_sha256": "4d262c9a428f685de8717b7d24666113af6253f85d0db2b7147aec15c6afba05",
+      "sheet": "Column Elevations",
+      "range": "A2:H3",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    },
+    {
+      "kind": "workbook",
+      "source_file": "axis-levels/axis-levels-demo.xlsx",
+      "source_sha256": "97e7bc99a6405ad4c6e44721eb38216f52b09bbbba23b7d4dc4de40eeeee616f",
+      "preview": "axis-levels-preview.png",
+      "preview_sha256": "ce69c619dafb29154988ecf4281d08cd9493b2fd66f12b2ae94ea10058cb6575",
+      "sheet": "Axis Level Display",
+      "range": "A2:H3",
+      "visual_status": "passed_selected_range",
+      "inspection": "Contact-sheet overview followed by individual preview inspection."
+    }
+  ],
+  "detail_crops": [
+    {
+      "preview": "deck-interaction-sheets-preview.png",
+      "crops": [
+        {
+          "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-1.png",
+          "box": [
+            0,
+            0,
+            1700,
+            240
+          ],
+          "sha256": "4770eaf276e137e37e50d81887a94af4f73a74dde964090f2385398415f2815d",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-2.png",
+          "box": [
+            1700,
+            0,
+            3400,
+            240
+          ],
+          "sha256": "97e126c196f98920c88f936e9e13336cef7ac82a45322a5825ed1a380672f204",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/deck-interaction-sheets-preview-part-3.png",
+          "box": [
+            3400,
+            0,
+            3734,
+            240
+          ],
+          "sha256": "7a9d95a71c36f79aa28a4cd6d82d4404178060813544c2b8e0b73eef312acf66",
+          "status": "visually_inspected_at_original_resolution"
+        }
+      ]
+    },
+    {
+      "preview": "deck-interaction-eod-preview.png",
+      "crops": [
+        {
+          "path": "workbook-visual-crops/deck-interaction-eod-preview-part-1.png",
+          "box": [
+            0,
+            0,
+            1700,
+            163
+          ],
+          "sha256": "03f691f00c2a36c053127d7f6d1797f84bc604875ebd67a1492c58df22c97015",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/deck-interaction-eod-preview-part-2.png",
+          "box": [
+            1700,
+            0,
+            3043,
+            163
+          ],
+          "sha256": "46a2ed03c6c809f5080e3b3891ddfb407412696880118fd0ef2f32834930d818",
+          "status": "visually_inspected_at_original_resolution"
+        }
+      ]
+    },
+    {
+      "preview": "wall-elevations-preview.png",
+      "crops": [
+        {
+          "path": "workbook-visual-crops/wall-elevations-preview-part-1.png",
+          "box": [
+            0,
+            0,
+            1700,
+            72
+          ],
+          "sha256": "e5497018fa133ca31de0e61c1106a25104c40fa00c689b994f61b9ca164b5bc8",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/wall-elevations-preview-part-2.png",
+          "box": [
+            1700,
+            0,
+            3274,
+            72
+          ],
+          "sha256": "8b66f13cacc81c1d324f9445c819c2a72eccc095099fe410077805af055a4cc6",
+          "status": "visually_inspected_at_original_resolution"
+        }
+      ]
+    },
+    {
+      "preview": "beam-continuations-preview.png",
+      "crops": [
+        {
+          "path": "workbook-visual-crops/beam-continuations-preview-part-1.png",
+          "box": [
+            0,
+            0,
+            1700,
+            96
+          ],
+          "sha256": "c1380e23c69f834f05c96172e2a61a77ef96cb75894f32726f1cc49759ba7e2f",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/beam-continuations-preview-part-2.png",
+          "box": [
+            1700,
+            0,
+            2352,
+            96
+          ],
+          "sha256": "64f22f49975898d0ec23fd144d65b8e23f0d2069fdc492713889f9c9a8ed7110",
+          "status": "visually_inspected_at_original_resolution"
+        }
+      ]
+    },
+    {
+      "preview": "curved-supports-preview.png",
+      "crops": [
+        {
+          "path": "workbook-visual-crops/curved-supports-preview-part-1.png",
+          "box": [
+            0,
+            0,
+            1700,
+            72
+          ],
+          "sha256": "335e5f2c64287db4ae86f51ae6ae0a7fd059490a53a47c5c4a06509a9a15f2a6",
+          "status": "visually_inspected_at_original_resolution"
+        },
+        {
+          "path": "workbook-visual-crops/curved-supports-preview-part-2.png",
+          "box": [
+            1700,
+            0,
+            2352,
+            72
+          ],
+          "sha256": "aae30299fae07428c4afba5d27c1053a0e5e69ef76ffe9df4181fc59a97c179b",
+          "status": "visually_inspected_at_original_resolution"
+        }
+      ]
+    }
+  ]
+}

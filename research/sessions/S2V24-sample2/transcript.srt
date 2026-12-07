@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:29,980
+So my Joist was dressing on W18-46, so this was my text form, so it will not affect the property though, okay, so, this is just to show and drafting, for the drafting purpose, basically, Joist has some this pin, okay, the higher beam, 14 feet, 3, 3, 3, 5, this is higher beam, now, I am done with this part, I will move to this part,
+
+2
+00:00:30,000 --> 00:00:37,000
+Now, what is the section here 3S 5.1 I will go to 5.1 section number 3 you can see that
+
+3
+00:00:37,000 --> 00:00:46,000
+my joist is just at the at the topo beam one important thing that I missed here was
+
+4
+00:00:46,000 --> 00:00:53,000
+that all high roof case joists to be F5 and joicy typically so this is high roof basically
+
+5
+00:00:53,000 --> 00:01:00,000
+and this is only the lower roof so for 3 joists I will go to the library smart section library
+
+6
+00:01:00,000 --> 00:01:05,000
+and for these guys I will change the depth of the K series to 5 inches
+
+7
+00:01:05,000 --> 00:01:06,000
+ok
+
+8
+00:01:06,000 --> 00:01:09,000
+so I have changed it to 5 inches
+
+9
+00:01:09,000 --> 00:01:12,000
+so my build on material will be also changed
+
+10
+00:01:12,000 --> 00:01:15,000
+similar for the column section was for the
+
+11
+00:01:15,000 --> 00:01:17,000
+also
+
+12
+00:01:19,000 --> 00:01:21,000
+so I have applied 5 inches
+
+13
+00:01:21,000 --> 00:01:23,000
+6s 6.2
+
+14
+00:01:23,000 --> 00:01:25,000
+I will go very fairly
+
+15
+00:01:25,000 --> 00:01:28,000
+6s 6.2
+
+16
+00:01:30,000 --> 00:01:38,000
+So I am done with my high roof part.
+
+17
+00:01:38,000 --> 00:01:45,000
+So my bill of materials looks like this now. Ignore the notes I will delete them.
+
+18
+00:01:45,000 --> 00:01:49,000
+So this is how my bill of materials look now.
+
+19
+00:01:49,000 --> 00:01:52,000
+Now I will move to these joints.
+
+20
+00:01:52,000 --> 00:01:55,000
+These joints are at the lower end.
+
+21
+00:01:55,000 --> 00:02:10,000
+at the lower side ok so I will go to the section 3s 3.1 s 5.1 ok when I go to the section
+
+22
+00:02:10,000 --> 00:02:16,000
+3s 5.1 this is my lower beam on the joystick session the lower beam is w14x22 so what I
+
+23
+00:02:16,000 --> 00:02:34,000
+So what I will do this that I will try and copy this dimension I will assign it as high in text form.
+
+24
+00:02:34,000 --> 00:02:52,000
+so my this dimension will be now W14X22 ok so when I click OK and I will change the text into the low
+
+25
+00:02:52,000 --> 00:02:59,000
+I will move the lower side here
+
+26
+00:02:59,000 --> 00:03:06,000
+and show that the noise is resting at the lower side
+
+27
+00:03:06,000 --> 00:03:11,000
+ok so for these noise this is our section
+
+28
+00:03:11,000 --> 00:03:14,000
+ok so same I will again assign section 1
+
+29
+00:03:14,000 --> 00:03:16,000
+no I don't assign section 1 here
+
+30
+00:03:16,000 --> 00:03:18,000
+because if I assign section 1 here
+
+31
+00:03:18,000 --> 00:03:23,000
+it will assign the 5 inch seat depth to these joists
+
+32
+00:03:23,000 --> 00:03:28,000
+I don't want 5 inch seat depth for this area because this is our lower joist
+
+33
+00:03:28,000 --> 00:03:31,000
+I will select another joist
+
+34
+00:03:31,000 --> 00:03:33,000
+I will assign this to section 3
+
+35
+00:03:33,000 --> 00:03:35,000
+let's make it 2 inches
+
+36
+00:03:35,000 --> 00:03:38,000
+and F type again so apply
+
+37
+00:03:38,000 --> 00:03:40,000
+I want to 1 by 2 inches here
+
+38
+00:03:40,000 --> 00:03:43,000
+so I will select these joists
+
+39
+00:03:43,000 --> 00:03:47,000
+and press 2 1 section 3
+
+40
+00:03:47,000 --> 00:03:56,759
+this case ok so for the right end I will again go to section S5S5.0 or 1S5.0 so if the section
+
+41
+00:03:56,759 --> 00:04:04,280
+remains the same section number 3 will be assigned to the right side also ok so section
+
+42
+00:04:04,280 --> 00:04:09,879
+number 3 is being assigned so this was the low this is the low side low side this is
+
+43
+00:04:09,879 --> 00:04:23,000
+the lower side so now moving towards this end okay this end now you can see that as
+
+44
+00:04:24,920 --> 00:04:32,600
+this is also in a high roof area the seat depth here will be again what the 5 inches okay okay
+
+45
+00:04:32,600 --> 00:04:34,600
+As I move 4S5.2
+
+46
+00:04:38,600 --> 00:04:43,600
+You can see that the joist is extended to the face of this column
+
+47
+00:04:44,600 --> 00:04:47,600
+So let's see what is this section
+
+48
+00:04:48,600 --> 00:04:51,600
+I will scale this section down
+
+49
+00:04:56,600 --> 00:04:58,600
+I will scale this section

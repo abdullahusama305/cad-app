@@ -1,0 +1,589 @@
+JOIST DETAILING SOFTWARE — DETAILED REVISION INSTRUCTIONS
+
+Please revise the software again carefully. The videos and  allSample Project are the primary reference. Watch again and Make it as smooth as in videos n instructions 
+
+Do not redesign the software based on your own assumptions. The objective is for the final software to look and behave as close as possible to the software/drawings shown in the provided videos and Sample Project 3.
+
+⸻
+
+1. LINE WEIGHTS — FIX ALL OF THEM
+
+Please completely revise the current lineweight system.
+
+Lineweights must be fixed according to the element type and must not be randomly assigned.
+
+Use the following standard hierarchy:
+
+Element	Lineweight
+Main Joists	0.50 mm
+Joist Girders	0.50 mm
+Main Beams	0.50 mm
+Girders	0.50 mm
+Columns	0.50 mm
+Structural Bearing Lines	0.40 mm
+Joist Seat / Bearing Graphics	0.40 mm
+Joist Web / Main Joist Graphics	0.50 mm
+Bridging	0.25 mm
+Deck Boundary / Deck Perimeter	0.30 mm
+Deck Ribs / Secondary Deck Lines	0.18 mm
+Grid Lines	0.18 mm
+Grid Bubbles	0.25 mm
+Dimensions	0.18 mm
+Dimension Extension Lines	0.18 mm
+Dimension Text	0.18 mm
+Leaders	0.18 mm
+General Text	0.18 mm
+Joist Designation Text	0.18 mm
+Beam Designation Text	0.18 mm
+Column Designation Text	0.18 mm
+Notes	0.18 mm
+Section Mark	0.35 mm
+Detail Boundary	0.35 mm
+Section Cutting Line	0.50 mm
+Hidden Lines	0.18–0.25 mm
+Center Lines	0.18 mm
+Reference / Construction Lines	0.13 mm
+Revision Cloud	0.25 mm
+Sheet Border	0.50 mm
+Inner Sheet Border	0.25 mm
+
+Important:
+
+Do not make every element the same lineweight.
+
+The visual hierarchy must be:
+
+Primary structural members → Heavy
+
+Secondary members → Medium
+
+Annotations / dimensions / text → Light
+
+Reference/construction information → Very light
+
+The lineweight must remain correct when the drawing is printed/exported.
+
+⸻
+
+1. LINE COLORS — FIXED COLORS
+
+Please fix the standard screen colors.
+
+These colors must NOT be user-editable.
+
+Use the following fixed color system:
+
+Element	Fixed Color
+Joists	Dark Pink / Magenta
+Joist Girders	Dark Pink / Magenta
+Beams	Dark Blue
+Girders	Dark Blue
+Columns	White
+Bridging	Green
+Grid Lines	Light/Neutral Gray
+Grid Bubbles	White
+Grid Text	White
+Dimensions	White
+Dimension Text	White
+General Text	White
+Notes	White
+Deck	Gray / Light Gray
+Hidden Lines	Gray
+Center Lines	Gray
+Reference Lines	Dark Gray
+Section Marks	White
+Detail Marks	White
+Sheet/Border Graphics	White
+
+Important
+
+The colors above are for the software working environment.
+
+Do not provide a color picker or allow users to change these standard element colors.
+
+The purpose is to maintain the same appearance throughout the software.
+
+⸻
+
+1. COLOR + LINEWEIGHT MUST WORK TOGETHER
+
+Please do not fix only the colors or only the lineweights.
+
+Every element must have its own:
+
+Element → Color → Lineweight
+
+For example:
+
+Joist
+
+Color: Dark Pink/Magenta
+Lineweight: 0.50 mm
+
+Beam
+
+Color: Dark Blue
+Lineweight: 0.50 mm
+
+Column
+
+Color: White
+Lineweight: 0.50 mm
+
+Bridging
+
+Color: Green
+Lineweight: 0.25 mm
+
+Grid
+
+Color: Light/Neutral Gray
+Lineweight: 0.18 mm
+
+Dimensions
+
+Color: White
+Lineweight: 0.18 mm
+
+Please apply this consistently throughout the entire software.
+
+⸻
+
+1. ZOOM IN / ZOOM OUT — CURRENT ISSUE MUST BE FIXED
+
+Please fix the zoom behavior completely.
+
+Currently, when zooming in/out, the grid bubbles and other annotations change size incorrectly.
+
+This should not happen.
+
+When zooming IN:
+
+The model geometry should become larger on screen, but:
+
+* Grid bubbles should remain appropriately sized
+* Grid text should remain appropriately sized
+* Dimension text should remain appropriately sized
+* Joist labels should remain appropriately sized
+* Beam labels should remain appropriately sized
+* Column labels should remain appropriately sized
+* Notes should remain appropriately sized
+
+When zooming OUT:
+
+The same annotations should not become extremely tiny or disappear.
+
+The annotation size should behave like the reference software shown in the videos.
+
+Most important:
+
+Model geometry can scale with zoom.
+
+Annotation should maintain a consistent readable/paper-style size.
+
+Please compare this behavior carefully against the videos.
+
+⸻
+
+1. GRID BUBBLES — FIX
+
+Grid bubbles must remain consistent during zooming.
+
+They should have:
+
+* Fixed appearance
+* Fixed relative size
+* Fixed text size
+* Consistent circle/bubble size
+* Consistent lineweight
+* Consistent positioning
+
+When zooming in or out, the bubble must not become disproportionately large or small.
+
+⸻
+
+1. DESIGNATION INPUT — FIX CASE SENSITIVITY
+
+Please fix the designation input system.
+
+The software must accept:
+
+HSS6x6
+
+and:
+
+HSS6X6
+
+as the same valid designation.
+
+The following should also be accepted where applicable:
+
+hss6x6
+
+Hss6x6
+
+HSS6X6
+
+The software should not reject a valid designation simply because the user typed a lowercase or uppercase x.
+
+Example:
+
+User enters:
+
+HSS6x6
+
+Software should recognize:
+
+HSS6X6
+
+as the same designation.
+
+User enters:
+
+HSS6X6
+
+Software should also recognize it correctly. Same for other elements beams channels angles etc
+
+
+Do not make designation validation unnecessarily case-sensitive.
+
+⸻
+
+1. DESIGNATION DISPLAY
+
+When the designation is displayed on the drawing, use the standard format consistently.
+
+For example:
+
+HSS6X6
+
+or the exact format established by the reference videos/library.
+
+The important point is that input validation and displayed designation must be handled separately.
+
+The user should be allowed to enter either uppercase/lowercase x, while the software can normalize the displayed format to the standard.
+
+⸻
+
+1. DIALOGUE BOXES — WATCH ALL VIDEOS AGAIN
+
+Please watch all provided videos again from the very beginning.
+
+Do not rely on memory or the current implementation.
+
+Pause the videos whenever necessary.
+
+Review every dialogue box carefully.
+
+The dialogue boxes should be reproduced as closely as possible to what is actually shown in the videos.
+
+Copy:
+
+* Dialog box names
+* Field names
+* Button names
+* Field order
+* Available options
+* Checkboxes
+* Dropdowns
+* Layout
+* Wording
+* Spacing
+* General appearance
+
+Do not redesign them unnecessarily.
+
+Do not add extra buttons or options that are not shown in the reference.
+
+Do not remove important fields that are shown in the reference.
+
+⸻
+
+1. SAMPLE PROJECT 3 — WATCH AGAIN CAREFULLY
+
+Please watch Sample Project 3 again from beginning to end.
+
+This is extremely important.
+
+Use Sample Project 3 to compare:
+
+* Overall interface
+* Drawing appearance
+* Joist graphics
+* Beam graphics
+* Column graphics
+* Grid appearance
+* Grid bubbles
+* Text
+* Dimensions
+* Section graphics
+* Bearing condition graphics
+* Notes
+* BOM
+* Dialogue boxes
+* Overall layout
+
+Please identify everything that currently looks different from Sample Project 3 and revise it.
+
+⸻
+
+1. REMOVE / HIDE EXTRA FEATURES
+
+Please review the entire software.
+
+There are extra features/options/tools that are not required.
+
+Remove them or keep them hidden.
+
+Do not add new features simply because they seem useful.
+
+The software should remain simple and clean, matching the reference videos.
+
+If a button, menu, option, field, or tool is not required and is not shown in the reference:
+
+Hide it or remove it.
+
+Do not make the interface unnecessarily complicated.
+
+⸻
+
+1. SECTION LIBRARY IMAGES — COMPLETELY REVISE
+
+Please revise all Section Library images.
+
+The current bearing-condition images are not good enough.
+
+They need to be redrawn/replaced.
+
+Please use two references:
+
+Reference 1
+
+The provided videos.
+
+Pause the videos and carefully inspect exactly how each bearing condition looks.
+
+Reference 2
+
+The SJI Catalogue.
+
+Use the SJI Catalogue to understand the correct joist/bearing condition geometry and presentation.
+
+The final images should clearly show the actual condition.
+
+They should not look like generic placeholder graphics.
+
+⸻
+
+1. SECTION LIBRARY IMAGE QUALITY
+
+Each image should clearly communicate the bearing condition.
+
+The image must be:
+
+* Clean
+* Simple
+* Professional
+* Easy to understand
+* Correctly proportioned
+* Consistent with the other library images
+* Visually similar to the reference videos
+
+Do not use poor-quality generic images.
+
+Do not use unrelated graphics.
+
+All section library images should have a consistent visual style.
+
+⸻
+
+1. BILL OF MATERIAL — COPY EXACTLY FROM VIDEOS
+
+For the Bill of Material, please do not redesign the table.
+
+Please watch the videos again and reproduce the table exactly as shown.
+
+The reference video is the primary source.
+
+I want the same:
+
+* Table structure
+* Column arrangement
+* Column headings
+* Row structure
+* Information
+* Ordering
+* Text placement
+* General spacing
+* Layout
+* Appearance
+
+Do not add extra columns.
+
+Do not remove columns.
+
+Do not add additional information.
+
+Do not change the table structure.
+
+Do not redesign it based on your own interpretation.
+
+The goal is to reproduce the BOM shown in the video as closely as possible.
+
+⸻
+
+1. BILL OF MATERIAL — NO EXTRA INFORMATION
+
+If the reference BOM does not contain something, do not add it.
+
+If the reference BOM contains something, do not remove it.
+
+Please compare the current BOM directly against the video.
+
+The final result should visually match the reference.
+
+⸻
+
+1. NOTES LIBRARY
+
+The Notes Library should be:
+
+* Simple
+* Clean
+* Professional
+* Decent
+* Easy to understand
+
+Please make it look like the Notes Library shown in the videos.
+
+Do not make it unnecessarily complicated.
+
+Do not add excessive categories.
+
+Do not add unnecessary options.
+
+Use the reference videos as the main guide.
+
+⸻
+
+1. TEXT FONT
+
+Please review the font used throughout the reference videos.
+
+The font should be consistent throughout the software.
+
+Arial should be used if that matches the reference.
+
+If the reference is using another standard font, use that font instead.
+
+Please do not mix multiple unrelated fonts.
+
+The same professional text style should be maintained throughout:
+
+* Dialog boxes
+* Grid labels
+* Joist labels
+* Beam labels
+* Column labels
+* Dimensions
+* Notes
+* BOM
+* Section library
+* General interface text
+
+⸻
+
+1. TEXT APPEARANCE
+
+Please make sure text is:
+
+* Clean
+* Professional
+* Properly aligned
+* Consistent
+* Readable
+* Not distorted
+* Not unnecessarily bold
+* Not unnecessarily large
+
+Text should visually match the reference videos.
+
+⸻
+
+1. OVERALL VISUAL MATCH
+
+Please do a complete final comparison between:
+
+Current Software
+
+vs.
+
+Reference Videos + Sample Project 3
+
+Check every major visual component again.
+
+The final software should look as close as possible to the reference in:
+
+* Colors
+* Lineweights
+* Fonts
+* Grid appearance
+* Grid bubbles
+* Joist graphics
+* Beam graphics
+* Column graphics
+* Bridging
+* Dimensions
+* Labels
+* Dialogue boxes
+* Section library
+* BOM
+* Notes Library
+* Overall interface
+
+⸻
+
+1. DO NOT ADD YOUR OWN DESIGN
+
+This is important.
+
+Please do not make independent design decisions where the reference already shows how something should look.
+
+If the video shows a particular:
+
+* table
+* dialog
+* button
+* image
+* label
+* layout
+* font
+* color
+* lineweight
+* note
+
+then follow the reference.
+
+Do not replace it with a different design simply because it seems better.
+
+⸻
+
+1. FINAL REQUIREMENT
+
+Please go through all videos again from the beginning.
+
+Do not skip sections.
+
+Pause the videos wherever necessary.
+
+Also review Sample Project 3 carefully again.
+
+Then revise the software completely.
+
+The target is not to make a different/new version.
+
+The target is to make the existing software look and behave as close as possible to what is actually demonstrated in the videos and Sample Project 3.
+
+Please remove/hide anything extra, fix everything that is currently incorrect, and reproduce the reference elements accurately.
+
+The reference videos and all Sample Projects should be treated as the primary visual and functional reference.

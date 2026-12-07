@@ -1,0 +1,288 @@
+[
+  {
+    "frame": "S2V02-0045",
+    "axis": "vertical",
+    "constant": 346,
+    "from_pixel": 730,
+    "to_pixel": 930,
+    "pixels_per_model_inch": 2.0892857142857144,
+    "runs": [
+      {
+        "ink": true,
+        "from": 730,
+        "to": 856,
+        "pixels": 127
+      },
+      {
+        "ink": false,
+        "from": 857,
+        "to": 880,
+        "pixels": 24
+      },
+      {
+        "ink": true,
+        "from": 881,
+        "to": 906,
+        "pixels": 26
+      },
+      {
+        "ink": false,
+        "from": 907,
+        "to": 930,
+        "pixels": 24
+      }
+    ],
+    "chosen_model_lengths": [
+      60,
+      12,
+      12,
+      12
+    ],
+    "interpretation": "Visual calibration only; end runs may be partial and intersections can join strokes."
+  },
+  {
+    "frame": "S2V05-0130",
+    "axis": "horizontal",
+    "constant": 386,
+    "from_pixel": 1330,
+    "to_pixel": 1849,
+    "pixels_per_model_inch": 0.5892857142857143,
+    "runs": [
+      {
+        "ink": false,
+        "from": 1330,
+        "to": 1332,
+        "pixels": 3
+      },
+      {
+        "ink": true,
+        "from": 1333,
+        "to": 1369,
+        "pixels": 37
+      },
+      {
+        "ink": false,
+        "from": 1370,
+        "to": 1375,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1376,
+        "to": 1383,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1384,
+        "to": 1389,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1390,
+        "to": 1425,
+        "pixels": 36
+      },
+      {
+        "ink": false,
+        "from": 1426,
+        "to": 1431,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1432,
+        "to": 1440,
+        "pixels": 9
+      },
+      {
+        "ink": false,
+        "from": 1441,
+        "to": 1446,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1447,
+        "to": 1482,
+        "pixels": 36
+      },
+      {
+        "ink": false,
+        "from": 1483,
+        "to": 1488,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1489,
+        "to": 1496,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1497,
+        "to": 1502,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1503,
+        "to": 1539,
+        "pixels": 37
+      },
+      {
+        "ink": false,
+        "from": 1540,
+        "to": 1545,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1546,
+        "to": 1553,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1554,
+        "to": 1559,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1560,
+        "to": 1595,
+        "pixels": 36
+      },
+      {
+        "ink": false,
+        "from": 1596,
+        "to": 1601,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1602,
+        "to": 1609,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1610,
+        "to": 1616,
+        "pixels": 7
+      },
+      {
+        "ink": true,
+        "from": 1617,
+        "to": 1652,
+        "pixels": 36
+      },
+      {
+        "ink": false,
+        "from": 1653,
+        "to": 1658,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1659,
+        "to": 1666,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1667,
+        "to": 1672,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1673,
+        "to": 1709,
+        "pixels": 37
+      },
+      {
+        "ink": false,
+        "from": 1710,
+        "to": 1715,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1716,
+        "to": 1723,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1724,
+        "to": 1729,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1730,
+        "to": 1765,
+        "pixels": 36
+      },
+      {
+        "ink": false,
+        "from": 1766,
+        "to": 1771,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1772,
+        "to": 1779,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1780,
+        "to": 1785,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1786,
+        "to": 1822,
+        "pixels": 37
+      },
+      {
+        "ink": false,
+        "from": 1823,
+        "to": 1828,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1829,
+        "to": 1836,
+        "pixels": 8
+      },
+      {
+        "ink": false,
+        "from": 1837,
+        "to": 1842,
+        "pixels": 6
+      },
+      {
+        "ink": true,
+        "from": 1843,
+        "to": 1849,
+        "pixels": 7
+      }
+    ],
+    "chosen_model_lengths": [
+      60,
+      12,
+      12,
+      12
+    ],
+    "interpretation": "Visual calibration only; end runs may be partial and intersections can join strokes."
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "beam-symbols-AutoCad2013.dwg",
+      "sha256": "25edd2a943c433b3f89becc3f6b122cf7c2b1547d519c3e937b7f44bad63ca57",
+      "status": "passed",
+      "beam_lines": 51,
+      "stud_circles": 9,
+      "checks": "all glyph coordinates/radii, four U cues, six beam details and eighteen stations"
+    },
+    {
+      "file": "beam-symbols-AutoCad2018.dwg",
+      "sha256": "e591f39c45b384e1814830bbdee02acbfa454e39a39a232f3a561bab9b922e8b",
+      "status": "passed",
+      "beam_lines": 51,
+      "stud_circles": 9,
+      "checks": "all glyph coordinates/radii, four U cues, six beam details and eighteen stations"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "beam-symbols.xlsx",
+      "sha256": "1177306cd921a6d5830670a3e64c8355548f0e889de519a74805c00f7b2f1985",
+      "status": "passed",
+      "checks": "native XML: six glyph/radius/orientation records, tags and eighteen calculated stations including hidden None"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

@@ -1,0 +1,328 @@
+{
+  "status": "passed",
+  "reviewer": "video_bridging",
+  "reviewed_utc": "2026-11-11T03:36:22.667890+00:00",
+  "renderer": "Artifact Tool spreadsheet range previews",
+  "scope": "All five final workbook contact sheets containing 18 ranges; 13 non-BOM ranges also opened individually. The five revised BOM/notes ranges received overview review here and detailed review by the separate BOM agent.",
+  "source_hashes_reverified": true,
+  "items": [
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/charlotte-reference-list.xlsx",
+      "source_sha256": "c0c36d65bc52a2283f7e1dcd977127c3a66305582106717a566f3327d6d6aa93",
+      "preview": "v41-charlotte-bom-preview.png",
+      "preview_sha256": "65e1f1f6a2bc92bd3ac7e801fea508fdf2ed5ecff145185cb480833d817a3930",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "status": "passed",
+      "review_method": "contact_sheet",
+      "observations": [
+        "Contact review: note blocks, multirow headers, 18 populated rows and quantity total remain arranged within the reference table; separate BOM agent owns detailed source comparison."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/reference-joist-list.xlsx",
+      "source_sha256": "9b829ee583391bb0419aa8523621b8ead1b4ad6355fe3152343253e47f13340e",
+      "preview": "v41-reference-bom-preview.png",
+      "preview_sha256": "d9bca7185136db26cfafde5200d7405e599149e13289844d2bf02092ef942297",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W29",
+      "status": "passed",
+      "review_method": "contact_sheet",
+      "observations": [
+        "Contact review: two populated member rows, blank filler rows, notes block and total are visually aligned."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/selected-division.xlsx",
+      "source_sha256": "2642a62368a01f2046e5b5a8729d6800fac0f3cb61a43efddc000c61a7a62c62",
+      "preview": "v41-selected-bom-preview.png",
+      "preview_sha256": "e1019365c9397e2e8f690f3ef9ca0b86e3456cffb4d3bd5bb01bb21b175c3a4f",
+      "sheet": "Division B",
+      "range": "A1:W29",
+      "status": "passed",
+      "review_method": "contact_sheet",
+      "observations": [
+        "Contact review: one selected-division member row and total are visible within the same table structure."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "preview": "v41-overflow-bom-preview.png",
+      "preview_sha256": "9e86900a527c9c5b76cf2031e033498696d37fa3c657bfb0142928ddd42d13a7",
+      "sheet": "Division A",
+      "range": "A1:W29",
+      "status": "passed",
+      "review_method": "contact_sheet",
+      "observations": [
+        "Contact review: the separate-notes instruction is visible above the table; the one populated row and total remain aligned."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "feedback-bom/separate-notes.xlsx",
+      "source_sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "preview": "v41-notes-page-preview.png",
+      "preview_sha256": "2140527bd459371f78168461be2ca95cc2741efb37c149fdf344efa238fdd213",
+      "sheet": "Notes",
+      "range": "A1:A18",
+      "status": "passed",
+      "review_method": "contact_sheet",
+      "observations": [
+        "Contact review: all 17 sequential typical note rows are visible, one per bordered row, without visible clipping."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "file-workflows/selected-metric.xlsx",
+      "source_sha256": "44aceda9ea6c3dd1cb449fb20d994ec136587860814d53aaed8b87dad1b3f2fe",
+      "preview": "selected-metric-preview.png",
+      "preview_sha256": "96028d9c72f64f70f2d4950a49de1e874ba8593b6b9cb5a5d97f7fb926a9e94e",
+      "sheet": "Joist BOM Print",
+      "range": "A1:W9",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: metric values including -26.9875, 7621.5875 and 7645.4 are readable in their own columns; merged headers and sequence columns remain aligned."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-sheets-preview.png",
+      "preview_sha256": "585824ac5cb8131238adce12781ec407891d9aa3d78ba70ab1cc561c0327f9ec",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:P7",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: all five sheet rows, wrapped zone IDs, strip coordinates and selected bundle supplier/type/gauge fields are visible; no clipped headers or values observed."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-eod-preview.png",
+      "preview_sha256": "844e0efd25fd5c756400c22eee43633b6c170705d2ef3efa238cdfd41e296add",
+      "sheet": "Deck Drafting",
+      "range": "A2:M5",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: three EOD/EOS rows show live 12/0/6 lengths, captured 4/0/6 lengths, owner IDs and edge indices distinctly."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-interactions/deck-interactions.xlsx",
+      "source_sha256": "7b9e52ef00887b27fc77d2f1708b1c16489d81acefbf3c488dfb86265885260e",
+      "preview": "deck-interaction-bundles-preview.png",
+      "preview_sha256": "7336f868456bef8a7aefa51423d6b5fcce83c7359356e6b4b1e5930bf533c087",
+      "sheet": "Deck Takeoff Links",
+      "range": "A2:I4",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: two ownership rows retain wrapped zone/bundle IDs, quantities 3/2 and separate resolved supplier/type/division columns."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "6148c0c72e612005347be1e3c256ec51952ecff8f34b93fdaf6192f0bb333eb7",
+      "preview": "deck-bundle-list-preview.png",
+      "preview_sha256": "b385634e671b64b3518c0fdc5c4e967cdaf4d787c5e5c3d5ef8ec079834b1572",
+      "sheet": "Deck 1",
+      "range": "A1:J17",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: supplier/title block, two bundle rows, exact area/weight totals, accessory row and general notes are readable and remain within their cells."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-schedules/deck-bundle-lists.xlsx",
+      "source_sha256": "6148c0c72e612005347be1e3c256ec51952ecff8f34b93fdaf6192f0bb333eb7",
+      "preview": "deck-extra-list-preview.png",
+      "preview_sha256": "b7e24e1086237a280a961e78c774c3d9f407dbc89ee65824039fe2af587e4e09",
+      "sheet": "Deck 2 Extra",
+      "range": "A1:J11",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: red extra-bundle content is distinct; entered length, quantity, area total and explicit Unknown weight remain visible."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zones.xlsx",
+      "source_sha256": "0aaee11fcda66b6dfe9ea2e8d5f491da8886b0f169a958444f79ed9177bd0d22",
+      "preview": "deck-zone-sheets-preview.png",
+      "preview_sha256": "38187f914b3d4d50c162ccc304c70038b50fc398b84057f5f7396accbb689163",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:K10",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: eight sheet rows and exact strip/segment coordinates remain readable; long zone IDs wrap within row height."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "deck-zones/deck-zone-bundles.xlsx",
+      "source_sha256": "33c3ddc7de9849116d60c4776526ce6fb281e2f8c5be190274839b9c715a4f5f",
+      "preview": "deck-zone-bundles-preview.png",
+      "preview_sha256": "eeb17e7f7f87ab4116f2825c2674ca27b7b6c1d27c258772fac912d16023405c",
+      "sheet": "Deck 1",
+      "range": "A1:J12",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: three generated bundle rows, quantity total 8, area total 242 and Unknown weights are visible without cell overflow."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "beam-continuations/beam-continuation-demo.xlsx",
+      "source_sha256": "d52463ce43f737804103b554dacca28b79de653f4ab9380ea8c42aa43d362ec4",
+      "preview": "beam-continuations-preview.png",
+      "preview_sha256": "d3ec2210c04637e26734b3ae7f9aee4d280df9234fdc170ab8a3d75db5dbbad9",
+      "sheet": "Beam Continuations",
+      "range": "A2:J4",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: two continuation rows show controller/following ends, 3-foot/5-foot cantilevers and distinct datum/actual coordinates."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "curved-supports/curved-support-demo.xlsx",
+      "source_sha256": "e9e8a0217241d98f509c7a7a2c05257fe1edb1020452d3ce9917394ffde3a439",
+      "preview": "curved-supports-preview.png",
+      "preview_sha256": "d4ae38d942047989beacedf8c4d1fcdfe04fa04bf074cee774ae3d5e0e17022b",
+      "sheet": "Curved Supports",
+      "range": "A2:J3",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: center/radius, degree values, decimal-inch arc length and architectural chord length fit their labeled columns."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "5016c397a100c4002250e72059c4145b6bd324a257830107d17fb00ea2f6e699",
+      "preview": "wall-elevations-preview.png",
+      "preview_sha256": "dd0a5f5563b17d5b9d9c94e57e4cbced7dea4cc92f14cb597580b0c616091657",
+      "sheet": "Wall Elevations",
+      "range": "A2:N3",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: independent right top elevation and offset are separate from the left/overall elevation fields; the full requested column range is visible."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "support-elevations/support-elevation-demo.xlsx",
+      "source_sha256": "5016c397a100c4002250e72059c4145b6bd324a257830107d17fb00ea2f6e699",
+      "preview": "column-elevations-preview.png",
+      "preview_sha256": "4d262c9a428f685de8717b7d24666113af6253f85d0db2b7147aec15c6afba05",
+      "sheet": "Column Elevations",
+      "range": "A2:H3",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: top/bottom levels and signed offsets remain readable in the single column-elevation row."
+      ]
+    },
+    {
+      "kind": "workbook",
+      "source_file": "axis-levels/axis-levels-demo.xlsx",
+      "source_sha256": "ed0acc68137090799790c191c4dff5a86849642968526a3ec908a4954a026973",
+      "preview": "axis-levels-preview.png",
+      "preview_sha256": "d99cd810480234916205c5d7195432d1ca9561fd062dea25b211d86c7b2d114b",
+      "sheet": "Axis Level Display",
+      "range": "A2:H3",
+      "status": "passed",
+      "review_method": "contact_sheet_and_individual_preview",
+      "observations": [
+        "Full preview: wrapped axis ID and level-specific extents/bubble offsets are fully contained in the visible row."
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "file": "v41-final-workbook-contact-01.png",
+      "sha256": "16ac3d8f882e886f3d2f9b3fef2d195cdac8903786e19f1c36bc23cf2daae24a",
+      "previews": [
+        "v41-charlotte-bom-preview.png",
+        "v41-reference-bom-preview.png",
+        "v41-selected-bom-preview.png",
+        "v41-overflow-bom-preview.png"
+      ],
+      "status": "visually_reviewed"
+    },
+    {
+      "file": "v41-final-workbook-contact-02.png",
+      "sha256": "334860a50f1d8ad64aa890f92cf7a55d266d259a2a7722062097d7cda9ce8d98",
+      "previews": [
+        "v41-notes-page-preview.png",
+        "selected-metric-preview.png",
+        "deck-interaction-sheets-preview.png",
+        "deck-interaction-eod-preview.png"
+      ],
+      "status": "visually_reviewed"
+    },
+    {
+      "file": "v41-final-workbook-contact-03.png",
+      "sha256": "e9eeae391740807d2fba11ed63cfa2c4df17816c9b797e4fb0c7a2b27499e121",
+      "previews": [
+        "deck-interaction-bundles-preview.png",
+        "deck-bundle-list-preview.png",
+        "deck-extra-list-preview.png",
+        "deck-zone-sheets-preview.png"
+      ],
+      "status": "visually_reviewed"
+    },
+    {
+      "file": "v41-final-workbook-contact-04.png",
+      "sha256": "be726e5eb33fa6b30353ff099cbda872c03816421f51511dd090cfa5951b6d4f",
+      "previews": [
+        "deck-zone-bundles-preview.png",
+        "beam-continuations-preview.png",
+        "curved-supports-preview.png",
+        "wall-elevations-preview.png"
+      ],
+      "status": "visually_reviewed"
+    },
+    {
+      "file": "v41-final-workbook-contact-05.png",
+      "sha256": "041bb12a23f0bf312077529617adec1b7a61e6d7de3335163f05f911555604d2",
+      "previews": [
+        "column-elevations-preview.png",
+        "axis-levels-preview.png"
+      ],
+      "status": "visually_reviewed"
+    }
+  ],
+  "findings": [],
+  "observations": [
+    "No visible clipping, missing glyph blocks, overlapping headers, or blank rendered data regions were found within the reviewed ranges.",
+    "Audit tables are wide; contact-sheet thumbnails are insufficient for detailed reading, so all 13 non-BOM ranges were separately opened.",
+    "Long identifiers wrap over two lines within the audit rows; values and headers remain distinct."
+  ],
+  "limits": [
+    "This is visual inspection of the listed rendered spreadsheet ranges only, not all workbook sheets or pages.",
+    "No Windows WPF, Excel desktop, printer-driver, installer, or AutoCAD acceptance was executed.",
+    "Content arithmetic and exact geometry are covered by separate independent checks; visual appearance alone does not establish engineering correctness."
+  ]
+}

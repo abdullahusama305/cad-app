@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "file": "file-workflows/selected-divisions.xlsx",
+  "formulas": [
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division B",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 2,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division A",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 1,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [],
+  "original_unchanged": true
+}

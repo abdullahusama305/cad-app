@@ -1,0 +1,3100 @@
+{
+  "captured": "2026-10-26",
+  "approvedSource": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+  "pages": [
+    {
+      "url": "https://steeldetail.aisc.org/W44.aspx",
+      "names": [
+        "W44x335",
+        "W44x290",
+        "W44x262",
+        "W44x230"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M12.aspx",
+      "names": [
+        "M12.5x12.4",
+        "M12.5x11.6",
+        "M12x11.8",
+        "M12x10.8",
+        "M12x10"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S24.aspx",
+      "names": [
+        "S24x121",
+        "S24x106",
+        "S24x100",
+        "S24x90",
+        "S24x80"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP18.aspx",
+      "names": [
+        "HP18x204",
+        "HP18x181",
+        "HP18x157",
+        "HP18x135"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C15.aspx",
+      "names": [
+        "C15x50",
+        "C15x40",
+        "C15x33.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC18.aspx",
+      "names": [
+        "MC18x58",
+        "MC18x51.9",
+        "MC18x45.8",
+        "MC18x42.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L8.aspx",
+      "names": [
+        "L8x8x1-1/8",
+        "L8x8x1",
+        "L8x8x7/8",
+        "L8x8x3/4",
+        "L8x8x5/8",
+        "L8x8x9/16",
+        "L8x8x1/2",
+        "L8x6x1",
+        "L8x6x7/8",
+        "L8x6x3/4",
+        "L8x6x5/8",
+        "L8x6x9/16",
+        "L8x6x1/2",
+        "L8x6x7/16",
+        "L8x4x1",
+        "L8x4x7/8",
+        "L8x4x3/4",
+        "L8x4x5/8",
+        "L8x4x9/16",
+        "L8x4x1/2",
+        "L8x4x7/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT22.aspx",
+      "names": [
+        "WT22x167.5",
+        "WT22x145",
+        "WT22x131",
+        "WT22x115"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT6-25.aspx",
+      "names": [
+        "MT6.25x6.2",
+        "MT6.25x5.8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST12.aspx",
+      "names": [
+        "ST12x60.5",
+        "ST12x53",
+        "ST12x50",
+        "ST12x45",
+        "ST12x40"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/PipeSTD.aspx",
+      "names": [
+        "Pipe26STD",
+        "Pipe24STD",
+        "Pipe20STD",
+        "Pipe18STD",
+        "Pipe16STD",
+        "Pipe14STD",
+        "Pipe12STD",
+        "Pipe10STD",
+        "Pipe8STD",
+        "Pipe6STD",
+        "Pipe5STD",
+        "Pipe4STD",
+        "Pipe3-1/2STD",
+        "Pipe3STD",
+        "Pipe2-1/2STD",
+        "Pipe2STD",
+        "Pipe1-1/2STD",
+        "Pipe1-1/4STD",
+        "Pipe1STD",
+        "Pipe3/4STD",
+        "Pipe1/2STD"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect20.aspx",
+      "names": [
+        "HSS20x12x3/4",
+        "HSS20x12x5/8",
+        "HSS20x12x1/2",
+        "HSS20x12x3/8",
+        "HSS20x12x5/16",
+        "HSS20x8x5/8",
+        "HSS20x8x1/2",
+        "HSS20x8x3/8",
+        "HSS20x8x5/16",
+        "HSS20x4x1/2",
+        "HSS20x4x3/8",
+        "HSS20x4x5/16",
+        "HSS20x4x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq16.aspx",
+      "names": [
+        "HSS16x16x7/8",
+        "HSS16x16x3/4",
+        "HSS16x16x5/8",
+        "HSS16x16x1/2",
+        "HSS16x16x3/8",
+        "HSS16x16x5/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd20.aspx",
+      "names": [
+        "HSS20x0.5",
+        "HSS20x0.375"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect24.aspx",
+      "names": [
+        "HSS24x12x3/4",
+        "HSS24x12x5/8",
+        "HSS24x12x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq22.aspx",
+      "names": [
+        "HSS22x22x7/8",
+        "HSS22x22x3/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd20.aspx",
+      "names": [
+        "HSS20x0.5",
+        "HSS20x0.375"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W40.aspx",
+      "names": [
+        "W40x655",
+        "W40x593",
+        "W40x503",
+        "W40x431",
+        "W40x397",
+        "W40x392",
+        "W40x372",
+        "W40x362",
+        "W40x331",
+        "W40x327",
+        "W40x324",
+        "W40x297",
+        "W40x294",
+        "W40x278",
+        "W40x277",
+        "W40x264",
+        "W40x249",
+        "W40x235",
+        "W40x215",
+        "W40x211",
+        "W40x199",
+        "W40x183",
+        "W40x167",
+        "W40x149"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W36.aspx",
+      "names": [
+        "W36x925",
+        "W36x853",
+        "W36x802",
+        "W36x723",
+        "W36x652",
+        "W36x529",
+        "W36x487",
+        "W36x441",
+        "W36x395",
+        "W36x361",
+        "W36x330",
+        "W36x302",
+        "W36x282",
+        "W36x262",
+        "W36x256",
+        "W36x247",
+        "W36x232",
+        "W36x231",
+        "W36x210",
+        "W36x194",
+        "W36x182",
+        "W36x170",
+        "W36x160",
+        "W36x150",
+        "W36x135"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W33.aspx",
+      "names": [
+        "W33x387",
+        "W33x354",
+        "W33x318",
+        "W33x291",
+        "W33x263",
+        "W33x241",
+        "W33x221",
+        "W33x201",
+        "W33x169",
+        "W33x152",
+        "W33x141",
+        "W33x130",
+        "W33x118"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W30.aspx",
+      "names": [
+        "W30x391",
+        "W30x357",
+        "W30x326",
+        "W30x292",
+        "W30x261",
+        "W30x235",
+        "W30x211",
+        "W30x191",
+        "W30x173",
+        "W30x148",
+        "W30x132",
+        "W30x124",
+        "W30x116",
+        "W30x108",
+        "W30x99",
+        "W30x90"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W27.aspx",
+      "names": [
+        "W27x539",
+        "W27x368",
+        "W27x336",
+        "W27x307",
+        "W27x281",
+        "W27x258",
+        "W27x235",
+        "W27x217",
+        "W27x194",
+        "W27x178",
+        "W27x161",
+        "W27x146",
+        "W27x129",
+        "W27x114",
+        "W27x102",
+        "W27x94",
+        "W27x84"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W24.aspx",
+      "names": [
+        "W24x370",
+        "W24x335",
+        "W24x306",
+        "W24x279",
+        "W24x250",
+        "W24x229",
+        "W24x207",
+        "W24x192",
+        "W24x176",
+        "W24x162",
+        "W24x146",
+        "W24x131",
+        "W24x117",
+        "W24x104",
+        "W24x103",
+        "W24x94",
+        "W24x84",
+        "W24x76",
+        "W24x68",
+        "W24x62",
+        "W24x55"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W21.aspx",
+      "names": [
+        "W21x275",
+        "W21x248",
+        "W21x223",
+        "W21x201",
+        "W21x182",
+        "W21x166",
+        "W21x147",
+        "W21x132",
+        "W21x122",
+        "W21x111",
+        "W21x101",
+        "W21x93",
+        "W21x83",
+        "W21x73",
+        "W21x68",
+        "W21x62",
+        "W21x57",
+        "W21x55",
+        "W21x50",
+        "W21x48",
+        "W21x44"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W18.aspx",
+      "names": [
+        "W18x311",
+        "W18x283",
+        "W18x258",
+        "W18x234",
+        "W18x211",
+        "W18x192",
+        "W18x175",
+        "W18x158",
+        "W18x143",
+        "W18x130",
+        "W18x119",
+        "W18x106",
+        "W18x97",
+        "W18x86",
+        "W18x76",
+        "W18x71",
+        "W18x65",
+        "W18x60",
+        "W18x55",
+        "W18x50",
+        "W18x46",
+        "W18x40",
+        "W18x35"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W16.aspx",
+      "names": [
+        "W16x100",
+        "W16x89",
+        "W16x77",
+        "W16x67",
+        "W16x57",
+        "W16x50",
+        "W16x45",
+        "W16x40",
+        "W16x36",
+        "W16x31",
+        "W16x26"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W14.aspx",
+      "names": [
+        "W14x873",
+        "W14x808",
+        "W14x730",
+        "W14x665",
+        "W14x605",
+        "W14x550",
+        "W14x500",
+        "W14x455",
+        "W14x426",
+        "W14x398",
+        "W14x370",
+        "W14x342",
+        "W14x311",
+        "W14x283",
+        "W14x257",
+        "W14x233",
+        "W14x211",
+        "W14x193",
+        "W14x176",
+        "W14x159",
+        "W14x145",
+        "W14x132",
+        "W14x120",
+        "W14x109",
+        "W14x99",
+        "W14x90",
+        "W14x82",
+        "W14x74",
+        "W14x68",
+        "W14x61",
+        "W14x53",
+        "W14x48",
+        "W14x43",
+        "W14x38",
+        "W14x34",
+        "W14x30",
+        "W14x26",
+        "W14x22"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W12.aspx",
+      "names": [
+        "W12x336",
+        "W12x305",
+        "W12x279",
+        "W12x252",
+        "W12x230",
+        "W12x210",
+        "W12x190",
+        "W12x170",
+        "W12x152",
+        "W12x136",
+        "W12x120",
+        "W12x106",
+        "W12x96",
+        "W12x87",
+        "W12x79",
+        "W12x72",
+        "W12x65",
+        "W12x58",
+        "W12x53",
+        "W12x50",
+        "W12x45",
+        "W12x40",
+        "W12x35",
+        "W12x30",
+        "W12x26",
+        "W12x22",
+        "W12x19",
+        "W12x16",
+        "W12x14"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W10.aspx",
+      "names": [
+        "W10x112",
+        "W10x100",
+        "W10x88",
+        "W10x77",
+        "W10x68",
+        "W10x60",
+        "W10x54",
+        "W10x49",
+        "W10x45",
+        "W10x39",
+        "W10x33",
+        "W10x30",
+        "W10x26",
+        "W10x22",
+        "W10x19",
+        "W10x17",
+        "W10x15",
+        "W10x12"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W8.aspx",
+      "names": [
+        "W8x67",
+        "W8x58",
+        "W8x48",
+        "W8x40",
+        "W8x35",
+        "W8x31",
+        "W8x28",
+        "W8x24",
+        "W8x21",
+        "W8x18",
+        "W8x15",
+        "W8x13",
+        "W8x10"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W6.aspx",
+      "names": [
+        "W6x25",
+        "W6x20",
+        "W6x16",
+        "W6x15",
+        "W6x12",
+        "W6x9",
+        "W6x8.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W5.aspx",
+      "names": [
+        "W5x19",
+        "W5x16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/W4.aspx",
+      "names": [
+        "W4x13"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M10.aspx",
+      "names": [
+        "M10x9",
+        "M10x8",
+        "M10x7.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M8.aspx",
+      "names": [
+        "M8x6.5",
+        "M8x6.2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M6.aspx",
+      "names": [
+        "M6x4.4",
+        "M6x3.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M5.aspx",
+      "names": [
+        "M5x18.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M4.aspx",
+      "names": [
+        "M4x6",
+        "M4x4.08",
+        "M4x3.45",
+        "M4x3.2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/M3.aspx",
+      "names": [
+        "M3x2.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S20.aspx",
+      "names": [
+        "S20x96",
+        "S20x86",
+        "S20x75",
+        "S20x66"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S18.aspx",
+      "names": [
+        "S18x70",
+        "S18x54.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S15.aspx",
+      "names": [
+        "S15x50",
+        "S15x42.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S12.aspx",
+      "names": [
+        "S12x50",
+        "S12x40.8",
+        "S12x35",
+        "S12x31.8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S10.aspx",
+      "names": [
+        "S10x35",
+        "S10x25.4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S8.aspx",
+      "names": [
+        "S8x23",
+        "S8x18.4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S6.aspx",
+      "names": [
+        "S6x17.25",
+        "S6x12.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S5.aspx",
+      "names": [
+        "S5x10"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S4.aspx",
+      "names": [
+        "S4x9.5",
+        "S4x7.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/S3.aspx",
+      "names": [
+        "S3x7.5",
+        "S3x5.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP16.aspx",
+      "names": [
+        "HP16x183",
+        "HP16x162",
+        "HP16x141",
+        "HP16x121",
+        "HP16x101",
+        "HP16x88"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP14.aspx",
+      "names": [
+        "HP14x117",
+        "HP14x102",
+        "HP14x89",
+        "HP14x73"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP12.aspx",
+      "names": [
+        "HP12x89",
+        "HP12x84",
+        "HP12x74",
+        "HP12x63",
+        "HP12x53"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP10.aspx",
+      "names": [
+        "HP10x57",
+        "HP10x42"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HP8.aspx",
+      "names": [
+        "HP8x36"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC13.aspx",
+      "names": [
+        "MC13x50",
+        "MC13x40",
+        "MC13x35",
+        "MC13x31.8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC12.aspx",
+      "names": [
+        "MC12x50",
+        "MC12x45",
+        "MC12x40",
+        "MC12x35",
+        "MC12x31",
+        "MC12x14.3",
+        "MC12x10.6"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC10.aspx",
+      "names": [
+        "MC10x41.1",
+        "MC10x33.6",
+        "MC10x28.5",
+        "MC10x25",
+        "MC10x22",
+        "MC10x8.4",
+        "MC10x6.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC9.aspx",
+      "names": [
+        "MC9x25.4",
+        "MC9x23.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC8.aspx",
+      "names": [
+        "MC8x22.8",
+        "MC8x21.4",
+        "MC8x20",
+        "MC8x18.7",
+        "MC8x8.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC7.aspx",
+      "names": [
+        "MC7x22.7",
+        "MC7x19.1"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC6.aspx",
+      "names": [
+        "MC6x18",
+        "MC6x16.3",
+        "MC6x15.3",
+        "MC6x15.1",
+        "MC6x12",
+        "MC6x7",
+        "MC6x6.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC4.aspx",
+      "names": [
+        "MC4x13.8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MC3.aspx",
+      "names": [
+        "MC3x7.1"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L12.aspx",
+      "names": [
+        "L12x12x1-3/8",
+        "L12x12x1-1/4",
+        "L12x12x1-1/8",
+        "L12x12x1"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L10.aspx",
+      "names": [
+        "L10x10x1 3/8",
+        "L10x10x1 1/4",
+        "L10x10x1 1/8",
+        "L10x10x1",
+        "L10x10x7/8",
+        "L10x10x3/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L7.aspx",
+      "names": [
+        "L7x4x3/4",
+        "L7x4x5/8",
+        "L7x4x1/2",
+        "L7x4x7/16",
+        "L7x4x3/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L6.aspx",
+      "names": [
+        "L6x6x1",
+        "L6x6x7/8",
+        "L6x6x3/4",
+        "L6x6x5/8",
+        "L6x6x9/16",
+        "L6x6x1/2",
+        "L6x6x7/16",
+        "L6x6x3/8",
+        "L6x6x5/16",
+        "L6x4x7/8",
+        "L6x4x3/4",
+        "L6x4x5/8",
+        "L6x4x9/16",
+        "L6x4x1/2",
+        "L6x4x7/16",
+        "L6x4x3/8",
+        "L6x4x5/16",
+        "L6x3-1/2x1/2",
+        "L6x3-1/2x3/8",
+        "L6x3-1/2x5/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L5.aspx",
+      "names": [
+        "L5x5x7/8",
+        "L5x5x3/4",
+        "L5x5x5/8",
+        "L5x5x1/2",
+        "L5x5x7/16",
+        "L5x5x3/8",
+        "L5x5x5/16",
+        "L5x3-1/2x3/4",
+        "L5x3-1/2x5/8",
+        "L5x3-1/2x1/2",
+        "L5x3-1/2x3/8",
+        "L5x3-1/2x5/16",
+        "L5x3-1/2x1/4",
+        "L5x3x1/2",
+        "L5x3x7/16",
+        "L5x3x3/8",
+        "L5x3x5/16",
+        "L5x3x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L4.aspx",
+      "names": [
+        "L4x4x3/4",
+        "L4x4x5/8",
+        "L4x4x1/2",
+        "L4x4x7/16",
+        "L4x4x3/8",
+        "L4x4x5/16",
+        "L4x4x1/4",
+        "L4x3-1/2x1/2",
+        "L4x3-1/2x3/8",
+        "L4x3-1/2x5/16",
+        "L4x3-1/2x1/4",
+        "L4x3x5/8",
+        "L4x3x1/2",
+        "L4x3x3/8",
+        "L4x3x5/16",
+        "L4x3x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L3-5.aspx",
+      "names": [
+        "L3-1/2x3-1/2x1/2",
+        "L3-1/2x3-1/2x7/16",
+        "L3-1/2x3-1/2x3/8",
+        "L3-1/2x3-1/2x5/16",
+        "L3-1/2x3-1/2x1/4",
+        "L3-1/2x3x1/2",
+        "L3-1/2x3x7/16",
+        "L3-1/2x3x3/8",
+        "L3-1/2x3x5/16",
+        "L3-1/2x3x1/4",
+        "L3-1/2x2-1/2x1/2",
+        "L3-1/2x2-1/2x3/8",
+        "L3-1/2x2-1/2x5/16",
+        "L3-1/2x2-1/2x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L3.aspx",
+      "names": [
+        "L3x3x1/2",
+        "L3x3x7/16",
+        "L3x3x3/8",
+        "L3x3x5/16",
+        "L3x3x1/4",
+        "L3x3x3/16",
+        "L3x2-1/2x1/2",
+        "L3x2-1/2x7/16",
+        "L3x2-1/2x3/8",
+        "L3x2-1/2x5/16",
+        "L3x2-1/2x1/4",
+        "L3x2-1/2x3/16",
+        "L3x2x1/2",
+        "L3x2x3/8",
+        "L3x2x5/16",
+        "L3x2x1/4",
+        "L3x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L2-5.aspx",
+      "names": [
+        "L2-1/2x2-1/2x1/2",
+        "L2-1/2x2-1/2x3/8",
+        "L2-1/2x2-1/2x5/16",
+        "L2-1/2x2-1/2x1/4",
+        "L2-1/2x2-1/2x3/16",
+        "L2-1/2x2x3/8",
+        "L2-1/2x2x5/16",
+        "L2-1/2x2x1/4",
+        "L2-1/2x2x3/16",
+        "L2-1/2x1-1/2x1/4",
+        "L2-1/2x1-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/L2.aspx",
+      "names": [
+        "L2x2x3/8",
+        "L2x2x5/16",
+        "L2x2x1/4",
+        "L2x2x3/16",
+        "L2x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT20.aspx",
+      "names": [
+        "WT20x327.5",
+        "WT20x296.5",
+        "WT20x251.5",
+        "WT20x215.5",
+        "WT20x198.5",
+        "WT20x186",
+        "WT20x181",
+        "WT20x162",
+        "WT20x148.5",
+        "WT20x138.5",
+        "WT20x124.5",
+        "WT20x107.5",
+        "WT20x99.5",
+        "WT20x196",
+        "WT20x165.5",
+        "WT20x163.5",
+        "WT20x147",
+        "WT20x139",
+        "WT20x132",
+        "WT20x117.5",
+        "WT20x105.5",
+        "WT20x91.5",
+        "WT20x83.5",
+        "WT20x74.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT18.aspx",
+      "names": [
+        "WT18x462.5",
+        "WT18x426.5",
+        "WT18x401",
+        "WT18x361.5",
+        "WT18x326",
+        "WT18x264.5",
+        "WT18x243.5",
+        "WT18x220.5",
+        "WT18x197.5",
+        "WT18x180.5",
+        "WT18x165",
+        "WT18x151",
+        "WT18x141",
+        "WT18x131",
+        "WT18x123.5",
+        "WT18x115.5",
+        "WT18x128",
+        "WT18x116",
+        "WT18x105",
+        "WT18x97",
+        "WT18x91",
+        "WT18x85",
+        "WT18x80",
+        "WT18x75",
+        "WT18x67.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT16-5.aspx",
+      "names": [
+        "WT16.5x193.5",
+        "WT16.5x177",
+        "WT16.5x159",
+        "WT16.5x145.5",
+        "WT16.5x131.5",
+        "WT16.5x120.5",
+        "WT16.5x110.5",
+        "WT16.5x100.5",
+        "WT16.5x84.5",
+        "WT16.5x76",
+        "WT16.5x70.5",
+        "WT16.5x65",
+        "WT16.5x59"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT15.aspx",
+      "names": [
+        "WT15x195.5",
+        "WT15x178.5",
+        "WT15x163",
+        "WT15x146",
+        "WT15x130.5",
+        "WT15x117.5",
+        "WT15x105.5",
+        "WT15x95.5",
+        "WT15x86.5",
+        "WT15x74",
+        "WT15x66",
+        "WT15x62",
+        "WT15x58",
+        "WT15x54",
+        "WT15x49.5",
+        "WT15x45"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT13-5.aspx",
+      "names": [
+        "WT13.5x269.5",
+        "WT13.5x184",
+        "WT13.5x168",
+        "WT13.5x153.5",
+        "WT13.5x140.5",
+        "WT13.5x129",
+        "WT13.5x117.5",
+        "WT13.5x108.5",
+        "WT13.5x97",
+        "WT13.5x89",
+        "WT13.5x80.5",
+        "WT13.5x73",
+        "WT13.5x64.5",
+        "WT13.5x57",
+        "WT13.5x51",
+        "WT13.5x47",
+        "WT13.5x42"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT12.aspx",
+      "names": [
+        "WT12x185",
+        "WT12x167.5",
+        "WT12x153",
+        "WT12x139.5",
+        "WT12x125",
+        "WT12x114.5",
+        "WT12x103.5",
+        "WT12x96",
+        "WT12x88",
+        "WT12x81",
+        "WT12x73",
+        "WT12x65.5",
+        "WT12x58.5",
+        "WT12x52",
+        "WT12x51.5",
+        "WT12x47",
+        "WT12x42",
+        "WT12x38",
+        "WT12x34",
+        "WT12x31",
+        "WT12x27.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT10-5.aspx",
+      "names": [
+        "WT10.5x137.5",
+        "WT10.5x124",
+        "WT10.5x111.5",
+        "WT10.5x100.5",
+        "WT10.5x91",
+        "WT10.5x83",
+        "WT10.5x73.5",
+        "WT10.5x66",
+        "WT10.5x61",
+        "WT10.5x55.5",
+        "WT10.5x50.5",
+        "WT10.5x46.5",
+        "WT10.5x41.5",
+        "WT10.5x36.5",
+        "WT10.5x34",
+        "WT10.5x31",
+        "WT10.5x27.5",
+        "WT10.5x24",
+        "WT10.5x28.5",
+        "WT10.5x25",
+        "WT10.5x22"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT9.aspx",
+      "names": [
+        "WT9x155.5",
+        "WT9x141.5",
+        "WT9x129",
+        "WT9x117",
+        "WT9x105.5",
+        "WT9x96",
+        "WT9x87.5",
+        "WT9x79",
+        "WT9x71.5",
+        "WT9x65",
+        "WT9x59.5",
+        "WT9x53",
+        "WT9x48.5",
+        "WT9x43",
+        "WT9x38",
+        "WT9x35.5",
+        "WT9x32.5",
+        "WT9x30",
+        "WT9x27.5",
+        "WT9x25",
+        "WT9x23",
+        "WT9x20",
+        "WT9x17.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT8.aspx",
+      "names": [
+        "WT8x50",
+        "WT8x44.5",
+        "WT8x38.5",
+        "WT8x33.5",
+        "WT8x28.5",
+        "WT8x25",
+        "WT8x22.5",
+        "WT8x20",
+        "WT8x18",
+        "WT8x15.5",
+        "WT8x13"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT7.aspx",
+      "names": [
+        "WT7x436.5",
+        "WT7x404",
+        "WT7x365",
+        "WT7x332.5",
+        "WT7x302.5",
+        "WT7x275",
+        "WT7x250",
+        "WT7x227.5",
+        "WT7x213",
+        "WT7x199",
+        "WT7x185",
+        "WT7x171",
+        "WT7x155.5",
+        "WT7x141.5",
+        "WT7x128.5",
+        "WT7x116.5",
+        "WT7x105.5",
+        "WT7x96.5",
+        "WT7x88",
+        "WT7x79.5",
+        "WT7x72.5",
+        "WT7x66",
+        "WT7x60",
+        "WT7x54.5",
+        "WT7x49.5",
+        "WT7x45",
+        "WT7x41",
+        "WT7x37",
+        "WT7x34",
+        "WT7x30.5",
+        "WT7x26.5",
+        "WT7x24",
+        "WT7x21.5",
+        "WT7x19",
+        "WT7x17",
+        "WT7x15",
+        "WT7x13",
+        "WT7x11"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT6.aspx",
+      "names": [
+        "WT6x168",
+        "WT6x152.5",
+        "WT6x139.5",
+        "WT6x126",
+        "WT6x115",
+        "WT6x105",
+        "WT6x95",
+        "WT6x85",
+        "WT6x76",
+        "WT6x68",
+        "WT6x60",
+        "WT6x53",
+        "WT6x48",
+        "WT6x43.5",
+        "WT6x39.5",
+        "WT6x36",
+        "WT6x32.5",
+        "WT6x29",
+        "WT6x26.5",
+        "WT6x25",
+        "WT6x22.5",
+        "WT6x20",
+        "WT6x17.5",
+        "WT6x15",
+        "WT6x13",
+        "WT6x11",
+        "WT6x9.5",
+        "WT6x8",
+        "WT6x7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT5.aspx",
+      "names": [
+        "WT5x56",
+        "WT5x50",
+        "WT5x44",
+        "WT5x38.5",
+        "WT5x34",
+        "WT5x30",
+        "WT5x27",
+        "WT5x24.5",
+        "WT5x22.5",
+        "WT5x19.5",
+        "WT5x16.5",
+        "WT5x15",
+        "WT5x13",
+        "WT5x11",
+        "WT5x9.5",
+        "WT5x8.5",
+        "WT5x7.5",
+        "WT5x6"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT4.aspx",
+      "names": [
+        "WT4x33.5",
+        "WT4x29",
+        "WT4x24",
+        "WT4x20",
+        "WT4x17.5",
+        "WT4x15.5",
+        "WT4x14",
+        "WT4x12",
+        "WT4x10.5",
+        "WT4x9",
+        "WT4x7.5",
+        "WT4x6.5",
+        "WT4x5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT3.aspx",
+      "names": [
+        "WT3x12.5",
+        "WT3x10",
+        "WT3x8",
+        "WT3x7.5",
+        "WT3x6",
+        "WT3x4.5",
+        "WT3x4.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT2-5.aspx",
+      "names": [
+        "WT2.5x9.5",
+        "WT2.5x8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/WT2.aspx",
+      "names": [
+        "WT2x6.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT6.aspx",
+      "names": [
+        "MT6x5.9",
+        "MT6x5.4",
+        "MT6x5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT5.aspx",
+      "names": [
+        "MT5x4.5",
+        "MT5x4",
+        "MT5x3.75"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT4.aspx",
+      "names": [
+        "MT4x3.25",
+        "MT4x3.1"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT3.aspx",
+      "names": [
+        "MT3x2.2",
+        "MT3x1.85"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/MT2.aspx",
+      "names": [
+        "MT2.5x9.45",
+        "MT2x3"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST10.aspx",
+      "names": [
+        "ST10x48",
+        "ST10x43",
+        "ST10x37.5",
+        "ST10x33"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST9.aspx",
+      "names": [
+        "ST9x35",
+        "ST9x27.35"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST7-5.aspx",
+      "names": [
+        "ST7.5x25",
+        "ST7.5x21.45"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST6.aspx",
+      "names": [
+        "ST6x25",
+        "ST6x20.4",
+        "ST6x17.5",
+        "ST6x15.9"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST5.aspx",
+      "names": [
+        "ST5x17.5",
+        "ST5x12.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST4.aspx",
+      "names": [
+        "ST4x11.5",
+        "ST4x9.2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST3.aspx",
+      "names": [
+        "ST3x8.6",
+        "ST3x6.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST2-5.aspx",
+      "names": [
+        "ST2.5x5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST2.aspx",
+      "names": [
+        "ST2x4.75",
+        "ST2x3.85"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/ST1-5.aspx",
+      "names": [
+        "ST1.5x3.75",
+        "ST1.5x2.85"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/PipeS.aspx",
+      "names": [
+        "Pipe26XS",
+        "Pipe24XS",
+        "Pipe20XS",
+        "Pipe18XS",
+        "Pipe16XS",
+        "Pipe14XS",
+        "Pipe12XS",
+        "Pipe10XS",
+        "Pipe8XS",
+        "Pipe6XS",
+        "Pipe5XS",
+        "Pipe4XS",
+        "Pipe3-1/2XS",
+        "Pipe3XS",
+        "Pipe2-1/2XS",
+        "Pipe2XS",
+        "Pipe1-1/2XS",
+        "Pipe1-1/4XS",
+        "Pipe1XS",
+        "Pipe3/4XS",
+        "Pipe1/2XS"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/PipeXXS.aspx",
+      "names": [
+        "Pipe12XXS",
+        "Pipe10XXS",
+        "Pipe8XXS",
+        "Pipe6XXS",
+        "Pipe5XXS",
+        "Pipe4XXS",
+        "Pipe3XXS",
+        "Pipe2-1/2XXS",
+        "Pipe2XXS"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect24.aspx",
+      "names": [
+        "HSS24x12x3/4",
+        "HSS24x12x5/8",
+        "HSS24x12x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect18.aspx",
+      "names": [
+        "HSS18x6x5/8",
+        "HSS18x6x1/2",
+        "HSS18x6x3/8",
+        "HSS18x6x5/16",
+        "HSS18x6x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect16.aspx",
+      "names": [
+        "HSS16x12x3/4",
+        "HSS16x12x5/8",
+        "HSS16x12x1/2",
+        "HSS16x12x3/8",
+        "HSS16x12x5/16",
+        "HSS16x8x5/8",
+        "HSS16x8x1/2",
+        "HSS16x8x3/8",
+        "HSS16x8x5/16",
+        "HSS16x8x1/4",
+        "HSS16x4x5/8",
+        "HSS16x4x1/2",
+        "HSS16x4x3/8",
+        "HSS16x4x5/16",
+        "HSS16x4x1/4",
+        "HSS16x4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect14.aspx",
+      "names": [
+        "HSS14x10x5/8",
+        "HSS14x10x1/2",
+        "HSS14x10x3/8",
+        "HSS14x10x5/16",
+        "HSS14x10x1/4",
+        "HSS14x6x5/8",
+        "HSS14x6x1/2",
+        "HSS14x6x3/8",
+        "HSS14x6x5/16",
+        "HSS14x6x1/4",
+        "HSS14x6x3/16",
+        "HSS14x4x5/8",
+        "HSS14x4x1/2",
+        "HSS14x4x3/8",
+        "HSS14x4x5/16",
+        "HSS14x4x1/4",
+        "HSS14x4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect12.aspx",
+      "names": [
+        "HSS12x10x1/2",
+        "HSS12x10x3/8",
+        "HSS12x10x5/16",
+        "HSS12x10x1/4",
+        "HSS12x8x5/8",
+        "HSS12x8x1/2",
+        "HSS12x8x3/8",
+        "HSS12x8x5/16",
+        "HSS12x8x1/4",
+        "HSS12x8x3/16",
+        "HSS12x6x5/8",
+        "HSS12x6x1/2",
+        "HSS12x6x3/8",
+        "HSS12x6x5/16",
+        "HSS12x6x1/4",
+        "HSS12x6x3/16",
+        "HSS12x4x5/8",
+        "HSS12x4x1/2",
+        "HSS12x4x3/8",
+        "HSS12x4x5/16",
+        "HSS12x4x1/4",
+        "HSS12x4x3/16",
+        "HSS12x3-1/2x3/8",
+        "HSS12x3-1/2x5/16",
+        "HSS12x3x5/16",
+        "HSS12x3x1/4",
+        "HSS12x3x3/16",
+        "HSS12x2x5/16",
+        "HSS12x2x1/4",
+        "HSS12x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect10.aspx",
+      "names": [
+        "HSS10x8x5/8",
+        "HSS10x8x1/2",
+        "HSS10x8x3/8",
+        "HSS10x8x5/16",
+        "HSS10x8x1/4",
+        "HSS10x8x3/16",
+        "HSS10x6x5/8",
+        "HSS10x6x1/2",
+        "HSS10x6x3/8",
+        "HSS10x6x5/16",
+        "HSS10x6x1/4",
+        "HSS10x6x3/16",
+        "HSS10x5x3/8",
+        "HSS10x5x5/16",
+        "HSS10x5x1/4",
+        "HSS10x5x3/16",
+        "HSS10x4x5/8",
+        "HSS10x4x1/2",
+        "HSS10x4x3/8",
+        "HSS10x4x5/16",
+        "HSS10x4x1/4",
+        "HSS10x4x3/16",
+        "HSS10x4x1/8",
+        "HSS10x3-1/2x1/2",
+        "HSS10x3-1/2x3/8",
+        "HSS10x3-1/2x5/16",
+        "HSS10x3-1/2x1/4",
+        "HSS10x3-1/2x3/16",
+        "HSS10x3-1/2x1/8",
+        "HSS10x3x3/8",
+        "HSS10x3x5/16",
+        "HSS10x3x1/4",
+        "HSS10x3x3/16",
+        "HSS10x3x1/8",
+        "HSS10x2x3/8",
+        "HSS10x2x5/16",
+        "HSS10x2x1/4",
+        "HSS10x2x3/16",
+        "HSS10x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect9.aspx",
+      "names": [
+        "HSS9x7x5/8",
+        "HSS9x7x1/2",
+        "HSS9x7x3/8",
+        "HSS9x7x5/16",
+        "HSS9x7x1/4",
+        "HSS9x7x3/16",
+        "HSS9x5x5/8",
+        "HSS9x5x1/2",
+        "HSS9x5x3/8",
+        "HSS9x5x5/16",
+        "HSS9x5x1/4",
+        "HSS9x5x3/16",
+        "HSS9x3x1/2",
+        "HSS9x3x3/8",
+        "HSS9x3x5/16",
+        "HSS9x3x1/4",
+        "HSS9x3x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect8.aspx",
+      "names": [
+        "HSS8x6x5/8",
+        "HSS8x6x1/2",
+        "HSS8x6x3/8",
+        "HSS8x6x5/16",
+        "HSS8x6x1/4",
+        "HSS8x6x3/16",
+        "HSS8x4x5/8",
+        "HSS8x4x1/2",
+        "HSS8x4x3/8",
+        "HSS8x4x5/16",
+        "HSS8x4x1/4",
+        "HSS8x4x3/16",
+        "HSS8x4x1/8",
+        "HSS8x3x1/2",
+        "HSS8x3x3/8",
+        "HSS8x3x5/16",
+        "HSS8x3x1/4",
+        "HSS8x3x3/16",
+        "HSS8x3x1/8",
+        "HSS8x2x3/8",
+        "HSS8x2x5/16",
+        "HSS8x2x1/4",
+        "HSS8x2x3/16",
+        "HSS8x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect7.aspx",
+      "names": [
+        "HSS7x5x1/2",
+        "HSS7x5x3/8",
+        "HSS7x5x5/16",
+        "HSS7x5x1/4",
+        "HSS7x5x3/16",
+        "HSS7x5x1/8",
+        "HSS7x4x1/2",
+        "HSS7x4x3/8",
+        "HSS7x4x5/16",
+        "HSS7x4x1/4",
+        "HSS7x4x3/16",
+        "HSS7x4x1/8",
+        "HSS7x3x1/2",
+        "HSS7x3x3/8",
+        "HSS7x3x5/16",
+        "HSS7x3x1/4",
+        "HSS7x3x3/16",
+        "HSS7x3x1/8",
+        "HSS7x2x1/4",
+        "HSS7x2x3/16",
+        "HSS7x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect6.aspx",
+      "names": [
+        "HSS6x5x1/2",
+        "HSS6x5x3/8",
+        "HSS6x5x5/16",
+        "HSS6x5x1/4",
+        "HSS6x5x3/16",
+        "HSS6x5x1/8",
+        "HSS6x4x1/2",
+        "HSS6x4x3/8",
+        "HSS6x4x5/16",
+        "HSS6x4x1/4",
+        "HSS6x4x3/16",
+        "HSS6x4x1/8",
+        "HSS6x3x1/2",
+        "HSS6x3x3/8",
+        "HSS6x3x5/16",
+        "HSS6x3x1/4",
+        "HSS6x3x3/16",
+        "HSS6x3x1/8",
+        "HSS6x2x3/8",
+        "HSS6x2x5/16",
+        "HSS6x2x1/4",
+        "HSS6x2x3/16",
+        "HSS6x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect5.aspx",
+      "names": [
+        "HSS5x4x1/2",
+        "HSS5x4x3/8",
+        "HSS5x4x5/16",
+        "HSS5x4x1/4",
+        "HSS5x4x3/16",
+        "HSS5x4x1/8",
+        "HSS5x3x1/2",
+        "HSS5x3x3/8",
+        "HSS5x3x5/16",
+        "HSS5x3x1/4",
+        "HSS5x3x3/16",
+        "HSS5x3x1/8",
+        "HSS5x2-1/2x1/4",
+        "HSS5x2-1/2x3/16",
+        "HSS5x2-1/2x1/8",
+        "HSS5x2x3/8",
+        "HSS5x2x5/16",
+        "HSS5x2x1/4",
+        "HSS5x2x3/16",
+        "HSS5x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect4.aspx",
+      "names": [
+        "HSS4x3x3/8",
+        "HSS4x3x5/16",
+        "HSS4x3x1/4",
+        "HSS4x3x3/16",
+        "HSS4x3x1/8",
+        "HSS4x2-1/2x3/8",
+        "HSS4x2-1/2x5/16",
+        "HSS4x2-1/2x1/4",
+        "HSS4x2-1/2x3/16",
+        "HSS4x2-1/2x1/8",
+        "HSS4x2x3/8",
+        "HSS4x2x5/16",
+        "HSS4x2x1/4",
+        "HSS4x2x3/16",
+        "HSS4x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect3-5.aspx",
+      "names": [
+        "HSS3-1/2x2-1/2x3/8",
+        "HSS3-1/2x2-1/2x5/16",
+        "HSS3-1/2x2-1/2x1/4",
+        "HSS3-1/2x2-1/2x3/16",
+        "HSS3-1/2x2-1/2x1/8",
+        "HSS3-1/2x2x1/4",
+        "HSS3-1/2x2x3/16",
+        "HSS3-1/2x2x1/8",
+        "HSS3-1/2x1-1/2x1/4",
+        "HSS3-1/2x1-1/2x3/16",
+        "HSS3-1/2x1-1/2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect3.aspx",
+      "names": [
+        "HSS3x2-1/2x5/16",
+        "HSS3x2-1/2x1/4",
+        "HSS3x2-1/2x3/16",
+        "HSS3x2-1/2x1/8",
+        "HSS3x2x5/16",
+        "HSS3x2x1/4",
+        "HSS3x2x3/16",
+        "HSS3x2x1/8",
+        "HSS3x1-1/2x1/4",
+        "HSS3x1-1/2x3/16",
+        "HSS3x1-1/2x1/8",
+        "HSS3x1x3/16",
+        "HSS3x1x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect2-5.aspx",
+      "names": [
+        "HSS2-1/2x2x1/4",
+        "HSS2-1/2x2x3/16",
+        "HSS2-1/2x2x1/8",
+        "HSS2-1/2x1-1/2x1/4",
+        "HSS2-1/2x1-1/2x3/16",
+        "HSS2-1/2x1-1/2x1/8",
+        "HSS2-1/2x1x3/16",
+        "HSS2-1/2x1x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect2-25.aspx",
+      "names": [
+        "HSS2-1/4x2x3/16",
+        "HSS2-1/4x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rect2.aspx",
+      "names": [
+        "HSS2x1-1/2x3/16",
+        "HSS2x1-1/2x1/8",
+        "HSS2x1x3/16",
+        "HSS2x1x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq22.aspx",
+      "names": [
+        "HSS22x22x7/8",
+        "HSS22x22x3/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq20.aspx",
+      "names": [
+        "HSS20x20x7/8",
+        "HSS20x20x3/4",
+        "HSS20x20x5/8",
+        "HSS20x20x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq18.aspx",
+      "names": [
+        "HSS18x18x7/8",
+        "HSS18x18x3/4",
+        "HSS18x18x5/8",
+        "HSS18x18x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq14.aspx",
+      "names": [
+        "HSS14x14x7/8",
+        "HSS14x14x3/4",
+        "HSS14x14x5/8",
+        "HSS14x14x1/2",
+        "HSS14x14x3/8",
+        "HSS14x14x5/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq12.aspx",
+      "names": [
+        "HSS12x12x3/4",
+        "HSS12x12x5/8",
+        "HSS12x12x1/2",
+        "HSS12x12x3/8",
+        "HSS12x12x5/16",
+        "HSS12x12x1/4",
+        "HSS12x12x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq10.aspx",
+      "names": [
+        "HSS10x10x3/4",
+        "HSS10x10x5/8",
+        "HSS10x10x1/2",
+        "HSS10x10x3/8",
+        "HSS10x10x5/16",
+        "HSS10x10x1/4",
+        "HSS10x10x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq9.aspx",
+      "names": [
+        "HSS9x9x5/8",
+        "HSS9x9x1/2",
+        "HSS9x9x3/8",
+        "HSS9x9x5/16",
+        "HSS9x9x1/4",
+        "HSS9x9x3/16",
+        "HSS9x9x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq8.aspx",
+      "names": [
+        "HSS8x8x5/8",
+        "HSS8x8x1/2",
+        "HSS8x8x3/8",
+        "HSS8x8x5/16",
+        "HSS8x8x1/4",
+        "HSS8x8x3/16",
+        "HSS8x8x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq7.aspx",
+      "names": [
+        "HSS7x7x5/8",
+        "HSS7x7x1/2",
+        "HSS7x7x3/8",
+        "HSS7x7x5/16",
+        "HSS7x7x1/4",
+        "HSS7x7x3/16",
+        "HSS7x7x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq6.aspx",
+      "names": [
+        "HSS6x6x5/8",
+        "HSS6x6x1/2",
+        "HSS6x6x3/8",
+        "HSS6x6x5/16",
+        "HSS6x6x1/4",
+        "HSS6x6x3/16",
+        "HSS6x6x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq5-5.aspx",
+      "names": [
+        "HSS5-1/2x5-1/2x3/8",
+        "HSS5-1/2x5-1/2x5/16",
+        "HSS5-1/2x5-1/2x1/4",
+        "HSS5-1/2x5-1/2x3/16",
+        "HSS5-1/2x5-1/2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq5.aspx",
+      "names": [
+        "HSS5x5x1/2",
+        "HSS5x5x3/8",
+        "HSS5x5x5/16",
+        "HSS5x5x1/4",
+        "HSS5x5x3/16",
+        "HSS5x5x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq4-5.aspx",
+      "names": [
+        "HSS4-1/2x4-1/2x1/2",
+        "HSS4-1/2x4-1/2x3/8",
+        "HSS4-1/2x4-1/2x5/16",
+        "HSS4-1/2x4-1/2x1/4",
+        "HSS4-1/2x4-1/2x3/16",
+        "HSS4-1/2x4-1/2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq4.aspx",
+      "names": [
+        "HSS4x4x1/2",
+        "HSS4x4x3/8",
+        "HSS4x4x5/16",
+        "HSS4x4x1/4",
+        "HSS4x4x3/16",
+        "HSS4x4x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq3-5.aspx",
+      "names": [
+        "HSS3-1/2x3-1/2x3/8",
+        "HSS3-1/2x3-1/2x5/16",
+        "HSS3-1/2x3-1/2x1/4",
+        "HSS3-1/2x3-1/2x3/16",
+        "HSS3-1/2x3-1/2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq3.aspx",
+      "names": [
+        "HSS3x3x3/8",
+        "HSS3x3x5/16",
+        "HSS3x3x1/4",
+        "HSS3x3x3/16",
+        "HSS3x3x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq2-5.aspx",
+      "names": [
+        "HSS2-1/2x2-1/2x5/16",
+        "HSS2-1/2x2-1/2x1/4",
+        "HSS2-1/2x2-1/2x3/16",
+        "HSS2-1/2x2-1/2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq2-25.aspx",
+      "names": [
+        "HSS2-1/4x2-1/4x1/4",
+        "HSS2-1/4x2-1/4x3/16",
+        "HSS2-1/4x2-1/4x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500sq2.aspx",
+      "names": [
+        "HSS2x2x1/4",
+        "HSS2x2x3/16",
+        "HSS2x2x1/8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd18.aspx",
+      "names": [
+        "HSS18x0.5",
+        "HSS18x0.375"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd16.aspx",
+      "names": [
+        "HSS16x0.625",
+        "HSS16x0.5",
+        "HSS16x0.438",
+        "HSS16x0.375",
+        "HSS16x0.312",
+        "HSS16x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd14.aspx",
+      "names": [
+        "HSS14x0.625",
+        "HSS14x0.5",
+        "HSS14x0.375",
+        "HSS14x0.312",
+        "HSS14x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd12-750.aspx",
+      "names": [
+        "HSS12.75x0.5",
+        "HSS12.75x0.375",
+        "HSS12.75x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd10-750.aspx",
+      "names": [
+        "HSS10.75x0.5",
+        "HSS10.75x0.375",
+        "HSS10.75x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd10.aspx",
+      "names": [
+        "HSS10x0.625",
+        "HSS10x0.5",
+        "HSS10x0.375",
+        "HSS10x0.312",
+        "HSS10x0.25",
+        "HSS10x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd9-625.aspx",
+      "names": [
+        "HSS9.625x0.5",
+        "HSS9.625x0.375",
+        "HSS9.625x0.312",
+        "HSS9.625x0.25",
+        "HSS9.625x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd8-625.aspx",
+      "names": [
+        "HSS8.625x0.625",
+        "HSS8.625x0.5",
+        "HSS8.625x0.375",
+        "HSS8.625x0.322",
+        "HSS8.625x0.25",
+        "HSS8.625x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd7-625.aspx",
+      "names": [
+        "HSS7.625x0.375",
+        "HSS7.625x0.328"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd7-500.aspx",
+      "names": [
+        "HSS7.5x0.5",
+        "HSS7.5x0.375",
+        "HSS7.5x0.312",
+        "HSS7.5x0.25",
+        "HSS7.5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd7.aspx",
+      "names": [
+        "HSS7x0.5",
+        "HSS7x0.375",
+        "HSS7x0.312",
+        "HSS7x0.25",
+        "HSS7x0.188",
+        "HSS7x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd6-875.aspx",
+      "names": [
+        "HSS6.875x0.5",
+        "HSS6.875x0.375",
+        "HSS6.875x0.312",
+        "HSS6.875x0.25",
+        "HSS6.875x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd6-625.aspx",
+      "names": [
+        "HSS6.625x0.5",
+        "HSS6.625x0.432",
+        "HSS6.625x0.375",
+        "HSS6.625x0.312",
+        "HSS6.625x0.28",
+        "HSS6.625x0.250",
+        "HSS6.625x0.188",
+        "HSS6.625x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd6.aspx",
+      "names": [
+        "HSS6x0.5",
+        "HSS6x0.375",
+        "HSS6x0.312",
+        "HSS6x0.28",
+        "HSS6x0.25",
+        "HSS6x0.188",
+        "HSS6x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd5-563.aspx",
+      "names": [
+        "HSS5.563x0.5",
+        "HSS5.563x0.375",
+        "HSS5.563x0.258",
+        "HSS5.563x0.188",
+        "HSS5.563x0.134"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd5-500.aspx",
+      "names": [
+        "HSS5.5x0.5",
+        "HSS5.5x0.375",
+        "HSS5.5x0.258"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd5.aspx",
+      "names": [
+        "HSS5x0.5",
+        "HSS5x0.375",
+        "HSS5x0.312",
+        "HSS5x0.258",
+        "HSS5x0.25",
+        "HSS5x0.188",
+        "HSS5x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd4-500.aspx",
+      "names": [
+        "HSS4.5x0.375",
+        "HSS4.5x0.337",
+        "HSS4.5x0.237",
+        "HSS4.5x0.188",
+        "HSS4.5x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd4.aspx",
+      "names": [
+        "HSS4x0.313",
+        "HSS4x0.25",
+        "HSS4x0.237",
+        "HSS4x0.226",
+        "HSS4x0.22",
+        "HSS4x0.188",
+        "HSS4x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd3-500.aspx",
+      "names": [
+        "HSS3.5x0.313",
+        "HSS3.5x0.3",
+        "HSS3.5x0.250",
+        "HSS3.5x0.216",
+        "HSS3.5x0.203",
+        "HSS3.5x0.188",
+        "HSS3.5x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd3.aspx",
+      "names": [
+        "HSS3x0.25",
+        "HSS3x0.216",
+        "HSS3x0.203",
+        "HSS3x0.188",
+        "HSS3x0.152",
+        "HSS3x0.134",
+        "HSS3x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd2-875.aspx",
+      "names": [
+        "HSS2.875x0.25",
+        "HSS2.875x0.203",
+        "HSS2.875x0.188",
+        "HSS2.875x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd2-500.aspx",
+      "names": [
+        "HSS2.5x0.25",
+        "HSS2.5x0.188",
+        "HSS2.5x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd2-375.aspx",
+      "names": [
+        "HSS2.375x0.25",
+        "HSS2.375x0.218",
+        "HSS2.375x0.188",
+        "HSS2.375x0.154",
+        "HSS2.375x0.125"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd1-900.aspx",
+      "names": [
+        "HSS1.9x0.188",
+        "HSS1.9x0.145",
+        "HSS1.9x0.12"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS500rnd1-660.aspx",
+      "names": [
+        "HSS1.66x0.14"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect20.aspx",
+      "names": [
+        "HSS20x12x3/4",
+        "HSS20x12x5/8",
+        "HSS20x12x1/2",
+        "HSS20x12x3/8",
+        "HSS20x12x5/16",
+        "HSS20x8x5/8",
+        "HSS20x8x1/2",
+        "HSS20x8x3/8",
+        "HSS20x8x5/16",
+        "HSS20x4x1/2",
+        "HSS20x4x3/8",
+        "HSS20x4x5/16",
+        "HSS20x4x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect18.aspx",
+      "names": [
+        "HSS18x6x5/8",
+        "HSS18x6x1/2",
+        "HSS18x6x3/8",
+        "HSS18x6x5/16",
+        "HSS18x6x1/4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect16.aspx",
+      "names": [
+        "HSS16x12x3/4",
+        "HSS16x12x5/8",
+        "HSS16x12x1/2",
+        "HSS16x12x3/8",
+        "HSS16x12x5/16",
+        "HSS16x8x5/8",
+        "HSS16x8x1/2",
+        "HSS16x8x3/8",
+        "HSS16x8x5/16",
+        "HSS16x8x1/4",
+        "HSS16x4x5/8",
+        "HSS16x4x1/2",
+        "HSS16x4x3/8",
+        "HSS16x4x5/16",
+        "HSS16x4x1/4",
+        "HSS16x4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect14.aspx",
+      "names": [
+        "HSS14x10x5/8",
+        "HSS14x10x1/2",
+        "HSS14x10x3/8",
+        "HSS14x10x5/16",
+        "HSS14x10x1/4",
+        "HSS14x6x5/8",
+        "HSS14x6x1/2",
+        "HSS14x6x3/8",
+        "HSS14x6x5/16",
+        "HSS14x6x1/4",
+        "HSS14x6x3/16",
+        "HSS14x4x5/8",
+        "HSS14x4x1/2",
+        "HSS14x4x3/8",
+        "HSS14x4x5/16",
+        "HSS14x4x1/4",
+        "HSS14x4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect12.aspx",
+      "names": [
+        "HSS12x10x1/2",
+        "HSS12x10x3/8",
+        "HSS12x10x5/16",
+        "HSS12x10x1/4",
+        "HSS12x8x5/8",
+        "HSS12x8x1/2",
+        "HSS12x8x3/8",
+        "HSS12x8x5/16",
+        "HSS12x8x1/4",
+        "HSS12x8x3/16",
+        "HSS12x6x5/8",
+        "HSS12x6x1/2",
+        "HSS12x6x3/8",
+        "HSS12x6x5/16",
+        "HSS12x6x1/4",
+        "HSS12x6x3/16",
+        "HSS12x4x5/8",
+        "HSS12x4x1/2",
+        "HSS12x4x3/8",
+        "HSS12x4x5/16",
+        "HSS12x4x1/4",
+        "HSS12x4x3/16",
+        "HSS12x3-1/2x3/8",
+        "HSS12x3-1/2x5/16",
+        "HSS12x3x5/16",
+        "HSS12x3x1/4",
+        "HSS12x3x3/16",
+        "HSS12x2x5/16",
+        "HSS12x2x1/4",
+        "HSS12x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect10.aspx",
+      "names": [
+        "HSS10x8x5/8",
+        "HSS10x8x1/2",
+        "HSS10x8x3/8",
+        "HSS10x8x5/16",
+        "HSS10x8x1/4",
+        "HSS10x8x3/16",
+        "HSS10x6x5/8",
+        "HSS10x6x1/2",
+        "HSS10x6x3/8",
+        "HSS10x6x5/16",
+        "HSS10x6x1/4",
+        "HSS10x6x3/16",
+        "HSS10x5x3/8",
+        "HSS10x5x5/16",
+        "HSS10x5x1/4",
+        "HSS10x5x3/16",
+        "HSS10x4x5/8",
+        "HSS10x4x1/2",
+        "HSS10x4x3/8",
+        "HSS10x4x5/16",
+        "HSS10x4x1/4",
+        "HSS10x4x3/16",
+        "HSS10x3-1/2x1/2",
+        "HSS10x3-1/2x3/8",
+        "HSS10x3-1/2x5/16",
+        "HSS10x3-1/2x1/4",
+        "HSS10x3-1/2x3/16",
+        "HSS10x3x3/8",
+        "HSS10x3x5/16",
+        "HSS10x3x1/4",
+        "HSS10x3x3/16",
+        "HSS10x2x3/8",
+        "HSS10x2x5/16",
+        "HSS10x2x1/4",
+        "HSS10x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect9.aspx",
+      "names": [
+        "HSS9x7x5/8",
+        "HSS9x7x1/2",
+        "HSS9x7x3/8",
+        "HSS9x7x5/16",
+        "HSS9x7x1/4",
+        "HSS9x7x3/16",
+        "HSS9x5x5/8",
+        "HSS9x5x1/2",
+        "HSS9x5x3/8",
+        "HSS9x5x5/16",
+        "HSS9x5x1/4",
+        "HSS9x5x3/16",
+        "HSS9x3x1/2",
+        "HSS9x3x3/8",
+        "HSS9x3x5/16",
+        "HSS9x3x1/4",
+        "HSS9x3x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect8.aspx",
+      "names": [
+        "HSS8x6x5/8",
+        "HSS8x6x1/2",
+        "HSS8x6x3/8",
+        "HSS8x6x5/16",
+        "HSS8x6x1/4",
+        "HSS8x6x3/16",
+        "HSS8x4x5/8",
+        "HSS8x4x1/2",
+        "HSS8x4x3/8",
+        "HSS8x4x5/16",
+        "HSS8x4x1/4",
+        "HSS8x4x3/16",
+        "HSS8x3x1/2",
+        "HSS8x3x3/8",
+        "HSS8x3x5/16",
+        "HSS8x3x1/4",
+        "HSS8x3x3/16",
+        "HSS8x2x3/8",
+        "HSS8x2x5/16",
+        "HSS8x2x1/4",
+        "HSS8x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect7.aspx",
+      "names": [
+        "HSS7x5x1/2",
+        "HSS7x5x3/8",
+        "HSS7x5x5/16",
+        "HSS7x5x1/4",
+        "HSS7x5x3/16",
+        "HSS7x4x1/2",
+        "HSS7x4x3/8",
+        "HSS7x4x5/16",
+        "HSS7x4x1/4",
+        "HSS7x4x3/16",
+        "HSS7x3x1/2",
+        "HSS7x3x3/8",
+        "HSS7x3x5/16",
+        "HSS7x3x1/4",
+        "HSS7x3x3/16",
+        "HSS7x2x1/4",
+        "HSS7x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect6.aspx",
+      "names": [
+        "HSS6x5x1/2",
+        "HSS6x5x3/8",
+        "HSS6x5x5/16",
+        "HSS6x5x1/4",
+        "HSS6x5x3/16",
+        "HSS6x4x1/2",
+        "HSS6x4x3/8",
+        "HSS6x4x5/16",
+        "HSS6x4x1/4",
+        "HSS6x4x3/16",
+        "HSS6x3x1/2",
+        "HSS6x3x3/8",
+        "HSS6x3x5/16",
+        "HSS6x3x1/4",
+        "HSS6x3x3/16",
+        "HSS6x2x3/8",
+        "HSS6x2x5/16",
+        "HSS6x2x1/4",
+        "HSS6x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect5.aspx",
+      "names": [
+        "HSS5x4x1/2",
+        "HSS5x4x3/8",
+        "HSS5x4x5/16",
+        "HSS5x4x1/4",
+        "HSS5x4x3/16",
+        "HSS5x3x1/2",
+        "HSS5x3x3/8",
+        "HSS5x3x5/16",
+        "HSS5x3x1/4",
+        "HSS5x3x3/16",
+        "HSS5x2-1/2x1/4",
+        "HSS5x2-1/2x3/16",
+        "HSS5x2x3/8",
+        "HSS5x2x5/16",
+        "HSS5x2x1/4",
+        "HSS5x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect4.aspx",
+      "names": [
+        "HSS4x3x3/8",
+        "HSS4x3x5/16",
+        "HSS4x3x1/4",
+        "HSS4x3x3/16",
+        "HSS4x2-1/2x3/8",
+        "HSS4x2-1/2x5/16",
+        "HSS4x2-1/2x1/4",
+        "HSS4x2-1/2x3/16",
+        "HSS4x2x3/8",
+        "HSS4x2x5/16",
+        "HSS4x2x1/4",
+        "HSS4x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect3-5.aspx",
+      "names": [
+        "HSS3-1/2x2-1/2x3/8",
+        "HSS3-1/2x2-1/2x5/16",
+        "HSS3-1/2x2-1/2x1/4",
+        "HSS3-1/2x2-1/2x3/16",
+        "HSS3-1/2x2x1/4",
+        "HSS3-1/2x2x3/16",
+        "HSS3-1/2x1-1/2x1/4",
+        "HSS3-1/2x1-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect3.aspx",
+      "names": [
+        "HSS3x2-1/2x5/16",
+        "HSS3x2-1/2x1/4",
+        "HSS3x2-1/2x3/16",
+        "HSS3x2x5/16",
+        "HSS3x2x1/4",
+        "HSS3x2x3/16",
+        "HSS3x1-1/2x1/4",
+        "HSS3x1-1/2x3/16",
+        "HSS3x1x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect2-5.aspx",
+      "names": [
+        "HSS2-1/2x2x1/4",
+        "HSS2-1/2x2x3/16",
+        "HSS2-1/2x1-1/2x1/4",
+        "HSS2-1/2x1-1/2x3/16",
+        "HSS2-1/2x1x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect2-25.aspx",
+      "names": [
+        "HSS2-1/4x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rect2.aspx",
+      "names": [
+        "HSS2x1-1/2x3/16",
+        "HSS2x1x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq20.aspx",
+      "names": [
+        "HSS20x20x7/8",
+        "HSS20x20x3/4",
+        "HSS20x20x5/8",
+        "HSS20x20x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq18.aspx",
+      "names": [
+        "HSS18x18x7/8",
+        "HSS18x18x3/4",
+        "HSS18x18x5/8",
+        "HSS18x18x1/2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq16.aspx",
+      "names": [
+        "HSS16x16x7/8",
+        "HSS16x16x3/4",
+        "HSS16x16x5/8",
+        "HSS16x16x1/2",
+        "HSS16x16x3/8",
+        "HSS16x16x5/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq14.aspx",
+      "names": [
+        "HSS14x14x7/8",
+        "HSS14x14x3/4",
+        "HSS14x14x5/8",
+        "HSS14x14x1/2",
+        "HSS14x14x3/8",
+        "HSS14x14x5/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq12.aspx",
+      "names": [
+        "HSS12x12x3/4",
+        "HSS12x12x5/8",
+        "HSS12x12x1/2",
+        "HSS12x12x3/8",
+        "HSS12x12x5/16",
+        "HSS12x12x1/4",
+        "HSS12x12x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq10.aspx",
+      "names": [
+        "HSS10x10x3/4",
+        "HSS10x10x5/8",
+        "HSS10x10x1/2",
+        "HSS10x10x3/8",
+        "HSS10x10x5/16",
+        "HSS10x10x1/4",
+        "HSS10x10x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq9.aspx",
+      "names": [
+        "HSS9x9x5/8",
+        "HSS9x9x1/2",
+        "HSS9x9x3/8",
+        "HSS9x9x5/16",
+        "HSS9x9x1/4",
+        "HSS9x9x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq8.aspx",
+      "names": [
+        "HSS8x8x5/8",
+        "HSS8x8x1/2",
+        "HSS8x8x3/8",
+        "HSS8x8x5/16",
+        "HSS8x8x1/4",
+        "HSS8x8x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq7.aspx",
+      "names": [
+        "HSS7x7x5/8",
+        "HSS7x7x1/2",
+        "HSS7x7x3/8",
+        "HSS7x7x5/16",
+        "HSS7x7x1/4",
+        "HSS7x7x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq6.aspx",
+      "names": [
+        "HSS6x6x5/8",
+        "HSS6x6x1/2",
+        "HSS6x6x3/8",
+        "HSS6x6x5/16",
+        "HSS6x6x1/4",
+        "HSS6x6x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq5-5.aspx",
+      "names": [
+        "HSS5-1/2x5-1/2x3/8",
+        "HSS5-1/2x5-1/2x5/16",
+        "HSS5-1/2x5-1/2x1/4",
+        "HSS5-1/2x5-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq5.aspx",
+      "names": [
+        "HSS5x5x1/2",
+        "HSS5x5x3/8",
+        "HSS5x5x5/16",
+        "HSS5x5x1/4",
+        "HSS5x5x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq4-5.aspx",
+      "names": [
+        "HSS4-1/2x4-1/2x1/2",
+        "HSS4-1/2x4-1/2x3/8",
+        "HSS4-1/2x4-1/2x5/16",
+        "HSS4-1/2x4-1/2x1/4",
+        "HSS4-1/2x4-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq4.aspx",
+      "names": [
+        "HSS4x4x1/2",
+        "HSS4x4x3/8",
+        "HSS4x4x5/16",
+        "HSS4x4x1/4",
+        "HSS4x4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq3-5.aspx",
+      "names": [
+        "HSS3-1/2x3-1/2x3/8",
+        "HSS3-1/2x3-1/2x5/16",
+        "HSS3-1/2x3-1/2x1/4",
+        "HSS3-1/2x3-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq3.aspx",
+      "names": [
+        "HSS3x3x3/8",
+        "HSS3x3x5/16",
+        "HSS3x3x1/4",
+        "HSS3x3x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq2-5.aspx",
+      "names": [
+        "HSS2-1/2x2-1/2x5/16",
+        "HSS2-1/2x2-1/2x1/4",
+        "HSS2-1/2x2-1/2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq2-25.aspx",
+      "names": [
+        "HSS2-1/4x2-1/4x1/4",
+        "HSS2-1/4x2-1/4x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085sq2.aspx",
+      "names": [
+        "HSS2x2x1/4",
+        "HSS2x2x3/16"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd18.aspx",
+      "names": [
+        "HSS18x0.5",
+        "HSS18x0.375"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd16.aspx",
+      "names": [
+        "HSS16x0.625",
+        "HSS16x0.5",
+        "HSS16x0.438",
+        "HSS16x0.375",
+        "HSS16x0.312",
+        "HSS16x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd14.aspx",
+      "names": [
+        "HSS14x0.625",
+        "HSS14x0.5",
+        "HSS14x0.375",
+        "HSS14x0.312",
+        "HSS14x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd12-75.aspx",
+      "names": [
+        "HSS12.75x0.5",
+        "HSS12.75x0.375",
+        "HSS12.75x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd10-75.aspx",
+      "names": [
+        "HSS10.75x0.5",
+        "HSS10.75x0.375",
+        "HSS10.75x0.25"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd10.aspx",
+      "names": [
+        "HSS10x0.625",
+        "HSS10x0.5",
+        "HSS10x0.375",
+        "HSS10x0.312",
+        "HSS10x0.25",
+        "HSS10x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd9-625.aspx",
+      "names": [
+        "HSS9.625x0.5",
+        "HSS9.625x0.375",
+        "HSS9.625x0.312",
+        "HSS9.625x0.25",
+        "HSS9.625x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd8-625.aspx",
+      "names": [
+        "HSS8.625x0.625",
+        "HSS8.625x0.5",
+        "HSS8.625x0.375",
+        "HSS8.625x0.322",
+        "HSS8.625x0.25",
+        "HSS8.625x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd7-625.aspx",
+      "names": [
+        "HSS7.625x0.375",
+        "HSS7.625x0.328"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd7-5.aspx",
+      "names": [
+        "HSS7.5x0.5",
+        "HSS7.5x0.375",
+        "HSS7.5x0.312",
+        "HSS7.5x0.25",
+        "HSS7.5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd7.aspx",
+      "names": [
+        "HSS7x0.5",
+        "HSS7x0.375",
+        "HSS7x0.312",
+        "HSS7x0.25",
+        "HSS7x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd6-875.aspx",
+      "names": [
+        "HSS6.875x0.5",
+        "HSS6.875x0.375",
+        "HSS6.875x0.312",
+        "HSS6.875x0.25",
+        "HSS6.875x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd6-625.aspx",
+      "names": [
+        "HSS6.625x0.5",
+        "HSS6.625x0.432",
+        "HSS6.625x0.375",
+        "HSS6.625x0.312",
+        "HSS6.625x0.28",
+        "HSS6.625x0.25",
+        "HSS6.625x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd6.aspx",
+      "names": [
+        "HSS6x0.5",
+        "HSS6x0.375",
+        "HSS6x0.312",
+        "HSS6x0.28",
+        "HSS6x0.25",
+        "HSS6x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd5-563.aspx",
+      "names": [
+        "HSS5.563x0.5",
+        "HSS5.563x0.375",
+        "HSS5.563x0.258",
+        "HSS5.563x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd5-5.aspx",
+      "names": [
+        "HSS5.5x0.5",
+        "HSS5.5x0.375",
+        "HSS5.5x0.258"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd5.aspx",
+      "names": [
+        "HSS5x0.5",
+        "HSS5x0.375",
+        "HSS5x0.312",
+        "HSS5x0.258",
+        "HSS5x0.25",
+        "HSS5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd4-5.aspx",
+      "names": [
+        "HSS4.5x0.375",
+        "HSS4.5x0.337",
+        "HSS4.5x0.237",
+        "HSS4.5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd4.aspx",
+      "names": [
+        "HSS4x0.313",
+        "HSS4x0.25",
+        "HSS4x0.237",
+        "HSS4x0.226",
+        "HSS4x0.22",
+        "HSS4x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd3-5.aspx",
+      "names": [
+        "HSS3.5x0.313",
+        "HSS3.5x0.3",
+        "HSS3.5x0.25",
+        "HSS3.5x0.216",
+        "HSS3.5x0.203",
+        "HSS3.5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd3.aspx",
+      "names": [
+        "HSS3x0.25",
+        "HSS3x0.216",
+        "HSS3x0.203",
+        "HSS3x0.188",
+        "HSS3x0.152"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd2-875.aspx",
+      "names": [
+        "HSS2.875x0.25",
+        "HSS2.875x0.203",
+        "HSS2.875x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd2-5.aspx",
+      "names": [
+        "HSS2.5x0.25",
+        "HSS2.5x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd2-375.aspx",
+      "names": [
+        "HSS2.375x0.25",
+        "HSS2.375x0.218",
+        "HSS2.375x0.188",
+        "HSS2.375x0.154"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/HSS1085rnd1-9.aspx",
+      "names": [
+        "HSS1.9x0.188"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C12.aspx",
+      "names": [
+        "C12x30",
+        "C12x25",
+        "C12x20.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C10.aspx",
+      "names": [
+        "C10x30",
+        "C10x25",
+        "C10x20",
+        "C10x15.3"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C9.aspx",
+      "names": [
+        "C9x20",
+        "C9x15",
+        "C9x13.4"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C8.aspx",
+      "names": [
+        "C8x18.75",
+        "C8x13.75",
+        "C8x11.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C7.aspx",
+      "names": [
+        "C7x14.75",
+        "C7x12.25",
+        "C7x9.8"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C6.aspx",
+      "names": [
+        "C6x13",
+        "C6x10.5",
+        "C6x8.2"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C5.aspx",
+      "names": [
+        "C5x9",
+        "C5x6.7"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C4.aspx",
+      "names": [
+        "C4x7.25",
+        "C4x6.25",
+        "C4x5.4",
+        "C4x4.5"
+      ]
+    },
+    {
+      "url": "https://steeldetail.aisc.org/C3.aspx",
+      "names": [
+        "C3x6",
+        "C3x5",
+        "C3x4.1",
+        "C3x3.5"
+      ]
+    }
+  ]
+}

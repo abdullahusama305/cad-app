@@ -1,0 +1,33 @@
+--- a/ACadSharp/Entities/AttributeEntity.cs
++++ b/ACadSharp/Entities/AttributeEntity.cs
+@@ -14,6 +14,9 @@
+ [DxfSubClass(DxfSubclassMarker.Attribute)]
+ public class AttributeEntity : AttributeBase
+ {
++	/// <summary>R2010+ AcDbXrecord duplicate-record policy (0 or 1).</summary>
++	public byte KeepDuplicateRecords { get; set; }
++
+ 	/// <inheritdoc/>
+ 	public override string ObjectName => DxfFileToken.EntityAttribute;
+ 
+--- a/ACadSharp/IO/DWG/DwgStreamWriters/DwgObjectWriter.Entities.cs
++++ b/ACadSharp/IO/DWG/DwgStreamWriters/DwgObjectWriter.Entities.cs
+@@ -34,6 +34,8 @@
+ 	private void writeAttribute(AttributeEntity att)
+ 	{
+ 		this.writeCommonAttData(att);
++		// R2010+ AcDbXrecord field follows lock-position; separate from handles.
++		if (this.R2010Plus) this._writer.WriteByte(att.KeepDuplicateRecords);
+ 	}
+ 
+ 	private void writeCadImage(CadWipeoutBase image)
+--- a/ACadSharp/IO/DWG/DwgStreamReaders/DwgObjectReader.cs
++++ b/ACadSharp/IO/DWG/DwgStreamReaders/DwgObjectReader.cs
+@@ -5884,6 +5884,7 @@
+ 
+ 			this.readCommonAttData(template);
+ 
++			if (this.R2010Plus) att.KeepDuplicateRecords = this._objectReader.ReadByte();
+ 			return template;
+ 		}
+ 

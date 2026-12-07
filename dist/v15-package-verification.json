@@ -1,0 +1,21 @@
+{
+  "version": "0.15.0",
+  "architecture": "PE AMD64",
+  "regressions_passed": 250,
+  "regressions_failed": 0,
+  "release_build": "passed, zero warnings/errors",
+  "publish": "passed",
+  "zip_crc": "passed",
+  "packaged_hashes": "passed",
+  "independent_dwg_reads": "9 samples + 2 package drawings + 128 metadata-boundary samples SUCCESS 0x0; diagnostic warnings retained",
+  "independent_excel_read": "4 workbooks; 9/9/10/10 sheets; exact BOM, bridging anchors and metadata reconciliation passed",
+  "package_consistency": "passed; 36 members, 2 plans, all workbook cells and file hashes match",
+  "windows_ui_execution": "pending",
+  "autocad_acceptance": "pending",
+  "archive": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Windows-CAD-v15.zip",
+  "archive_bytes": 60149010,
+  "archive_sha256": "b6431badc12d30dc32fade0eb1d018e8c9471bce8bb4c92649199e4b9a1ca712",
+  "exe_sha256": "4267c3efd96a8b1c640e5f62e38bbd9b10a55590cf1388038ce9f8c787157617",
+  "dwg_sample_zip": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-DWG-Samples-v15.zip",
+  "dwg_sample_zip_sha256": "115b81d8d992beef644d943bc5862d784e4887e68db7e1e2fb383d79d63c3b70"
+}

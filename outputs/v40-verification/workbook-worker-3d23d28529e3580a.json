@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "file": "deck-interactions/deck-interactions.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Zone Sheets",
+      "range": "A2:P7",
+      "preview": "deck-interaction-sheets-preview.png"
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Drafting",
+      "range": "A2:M5",
+      "preview": "deck-interaction-eod-preview.png"
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sheet": "Deck Takeoff Links",
+      "range": "A2:I4",
+      "preview": "deck-interaction-bundles-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

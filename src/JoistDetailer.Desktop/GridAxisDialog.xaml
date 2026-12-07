@@ -1,0 +1,35 @@
+<Window x:Class="JoistDetailer.Desktop.GridAxisDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Grid axis" Width="500" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner">
+  <StackPanel Margin="24">
+    <TextBlock Text="Grid axis" FontSize="24" FontWeight="SemiBold" />
+    <TextBlock Text="X: fixed X coordinate, line extends from Start Y to End Y. Y: fixed Y coordinate, line extends from Start X to End X."
+               Foreground="#526172" TextWrapping="Wrap" Margin="0,6,0,18" />
+    <Grid>
+      <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="18" /><ColumnDefinition /></Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock Text="Name" /><TextBox Text="{Binding Name, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Family" />
+        <ComboBox x:Name="FamilyPicker" SelectedItem="{Binding Family}" Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="Coordinate" /><TextBox Text="{Binding Coordinate, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="Start" /><TextBox Text="{Binding Start, UpdateSourceTrigger=PropertyChanged}" />
+        <TextBlock Text="End" /><TextBox Text="{Binding End, UpdateSourceTrigger=PropertyChanged}" />
+      </StackPanel>
+      <StackPanel Grid.Column="2">
+        <TextBlock Text="Bubbles" />
+        <ComboBox x:Name="BubblePicker" SelectedItem="{Binding Bubbles}" Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="Display state" />
+        <ComboBox x:Name="StatePicker" SelectedItem="{Binding State}" Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="Use explicit units such as 31', 7'-6&quot; or -4 1/2&quot;. End must be greater than Start. Grid names must be unique in the reference system."
+                   Foreground="#526172" TextWrapping="Wrap" Margin="0,12,0,0" />
+      </StackPanel>
+    </Grid>
+    <TextBlock x:Name="Error" Foreground="#A32929" TextWrapping="Wrap" Margin="0,6,0,12" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button Content="Cancel" IsCancel="True" />
+      <Button Content="Apply axis" IsDefault="True" Click="Apply" />
+    </StackPanel>
+  </StackPanel>
+</Window>

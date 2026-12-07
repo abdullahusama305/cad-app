@@ -1,0 +1,179 @@
+{
+  "status": "passed",
+  "method": "Independent LibreDWG native entities rendered with Pillow; approximate text and line patterns, not AutoCAD execution",
+  "previews": [
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "sha256": "672a73fd1fa035af1acada2a74aaded3b2575f643054adb83103fe5e927746af",
+      "preview": "deck-interactions-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-interactions/validation/deck-interactions-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 28,
+        "MTEXT": 3,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "9efc64abef50526547156edbddcaafd6af54067b065a6e65c62f9cc7e16ff21d",
+      "preview": "deck-zones-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-zones/validation/deck-zones-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 36,
+        "MTEXT": 3
+      },
+      "rendered_text_entities": 3,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "46576da0d7322718cb21e9fbc3bf6d866c987e7a44ca3e673f39486f970ce72a",
+      "preview": "deck-drafting-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-drafting/validation/deck-drafting-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 9,
+        "TEXT": 1,
+        "ARC": 4,
+        "MTEXT": 2,
+        "DIMENSION_LINEAR": 2
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "sha256": "b7c266b72c06aa5a5abc4ce15603cc51e8f98ee7d097b83a75bb7a11906d14cf",
+      "preview": "deck-page-1-AutoCad2018-native-preview.png",
+      "source_reader_json": "deck-schedules/validation/deck-page-1-AutoCad2018.json",
+      "model_entities": {
+        "MTEXT": 53,
+        "LINE": 62
+      },
+      "rendered_text_entities": 53,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "sha256": "8d481689eb1322732e8b1378fe62831d1724a2606b1c370315ae09adc89053b9",
+      "preview": "circular-arcs-AutoCad2018-native-preview.png",
+      "source_reader_json": "circular-arcs/validation/circular-arcs-AutoCad2018.json",
+      "model_entities": {
+        "ARC": 4,
+        "CIRCLE": 4,
+        "TEXT": 5,
+        "LINE": 6
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "curved-supports/curved-support-demo.dwg",
+      "sha256": "423037cc259d929023ac951df0ddc361365f132b0b42bbe0eef0971474483b92",
+      "preview": "curved-support-demo-native-preview.png",
+      "source_reader_json": "curved-supports/validation/curved-support-demo.json",
+      "model_entities": {
+        "ARC": 3,
+        "CIRCLE": 9,
+        "LINE": 24,
+        "TEXT": 4,
+        "MTEXT": 3
+      },
+      "rendered_text_entities": 7,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.dwg",
+      "sha256": "d5dad255ff5571410d115b0e8f428fd32d8643e0bc042149e43e072e8cb570b0",
+      "preview": "beam-continuation-demo-native-preview.png",
+      "source_reader_json": "beam-continuations/validation/beam-continuation-demo.json",
+      "model_entities": {
+        "LINE": 19,
+        "TEXT": 5
+      },
+      "rendered_text_entities": 5,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2018.dwg",
+      "sha256": "6330c98ba200bbc5ba51a155e858465e311023d6356abf6d6d51f52ae04eeda7",
+      "preview": "split-beam-AutoCad2018-native-preview.png",
+      "source_reader_json": "split-beam/validation/split-beam-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 60,
+        "TEXT": 8,
+        "CIRCLE": 16,
+        "MTEXT": 4,
+        "DIMENSION_LINEAR": 1
+      },
+      "rendered_text_entities": 13,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "sha256": "ca20ec777abd7d6b846b19e758928d684263d7661833992f78b22994a7de248b",
+      "preview": "dimension-preferences-AutoCad2018-native-preview.png",
+      "source_reader_json": "dimension-preferences/validation/dimension-preferences-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 3,
+        "CIRCLE": 4,
+        "TEXT": 4,
+        "DIMENSION_LINEAR": 5
+      },
+      "rendered_text_entities": 9,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.dwg",
+      "sha256": "3bbf9533c1ef98cbf9a39a1bc2767300af9aa4c8a2025a65c109908f55b5a129",
+      "preview": "support-elevation-demo-native-preview.png",
+      "source_reader_json": "support-elevations/validation/support-elevation-demo.json",
+      "model_entities": {
+        "LINE": 11,
+        "TEXT": 2
+      },
+      "rendered_text_entities": 2,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "sha256": "e1cda1fb6e8274f5558ca331eafc722766f917f3e74c39ad4c0ebcf3a50c0cf5",
+      "preview": "axis-levels-demo-Lower-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Lower-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 15,
+        "CIRCLE": 4,
+        "TEXT": 6
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "sha256": "3793ebd8d44e1627b5cb33a401fc5c6599cc0e4e1ece1c3e4cd8b281f1764c54",
+      "preview": "axis-levels-demo-Upper-AutoCad2018-native-preview.png",
+      "source_reader_json": "axis-levels/validation/axis-levels-demo-Upper-AutoCad2018.json",
+      "model_entities": {
+        "LINE": 2,
+        "CIRCLE": 4,
+        "TEXT": 4
+      },
+      "rendered_text_entities": 4,
+      "visual_inspection": "pending"
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.dwg",
+      "sha256": "58701dee3f725fa85f9a7b602e8fe1093fa5be98333a71d28e1a9698d2506965",
+      "preview": "drawn-length-demo-native-preview.png",
+      "source_reader_json": "drawn-length/validation/drawn-length-demo.json",
+      "model_entities": {
+        "LINE": 8,
+        "TEXT": 2,
+        "MTEXT": 4
+      },
+      "rendered_text_entities": 6,
+      "visual_inspection": "pending"
+    }
+  ]
+}

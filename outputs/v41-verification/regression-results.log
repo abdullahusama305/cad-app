@@ -1,0 +1,1416 @@
+PASS architectural input 15'-3 1/4"
+PASS architectural input 15' 3-1/4"
+PASS architectural input 183.25"
+PASS decimal feet preserve precision
+PASS negative extension
+PASS addition refuses silent decimal precision loss
+PASS decimal feet conversion refuses silent precision loss
+PASS exact cancellation and mixed-scale addition retain digits
+PASS fraction-only inch input
+PASS exact format does not round
+PASS exact architectural format
+PASS explicit display rounding carries a foot
+PASS display formatting does not change stored input
+PASS formatting and parsing ignore current locale
+PASS reject unsupported input ----
+PASS reject unsupported input 15
+PASS reject unsupported input 3/0"
+PASS reject unsupported input 1/3"
+PASS reject unsupported input 1/2048"
+PASS reject unsupported input 1.5' 3"
+PASS reject unsupported input 1 4/4"
+PASS reject unsupported input NaN"
+PASS reject unsupported input 0.00000000000000000000000000001"
+PASS Charlotte J1 matches printed overall length
+PASS Charlotte J2 matches printed overall length
+PASS Charlotte J3 matches printed overall length
+PASS Charlotte TJ4 matches printed overall length
+PASS Charlotte J5 matches printed overall length
+PASS Charlotte TJ6 matches printed overall length
+PASS Charlotte J7 matches printed overall length
+PASS Charlotte J8 matches printed overall length
+PASS Charlotte J9 matches printed overall length
+PASS Charlotte J10 matches printed overall length
+PASS Charlotte J11 matches printed overall length
+PASS Charlotte TJ12 matches printed overall length
+PASS Charlotte J13 matches printed overall length
+PASS Charlotte J14 matches printed overall length
+PASS Charlotte J15 matches printed overall length
+PASS Charlotte J16 matches printed overall length
+PASS Charlotte J17 matches printed overall length
+PASS Charlotte J18 matches printed overall length
+PASS Charlotte has 91 instances and 18 BOM marks
+PASS all BOM row quantities match independent PDF fixture
+PASS plan counts reconcile with drawing observations
+PASS matching geometry with different notes cannot share a mark
+PASS missing bottom chord dimension differs from explicit zero
+PASS changed note content revision cannot silently merge
+PASS revisioned project note library assigns current notes and preserves historical assignments
+PASS project note library rejects duplicate current codes and incompatible note assignment
+PASS revisioned end-detail library assigns exact left and right values and preserves history
+PASS end-detail library rejects duplicate current names and resolved value mismatches
+PASS end-detail revision identity participates in mark grouping and manual edits clear stale references
+PASS sequence counts do not duplicate physical pieces
+PASS duplicate physical IDs are rejected
+PASS edit, explicit mark split, undo and redo retain quantities
+PASS deletion and undo update the projected BOM
+PASS editing after undo clears redo
+PASS project JSON round-trip preserves IDs, notes, decimals and BOM
+PASS unknown project schema is rejected
+PASS disk save/reopen and invalid replacement preserve the previous project
+PASS autosave recovery is atomic validated and reopens as dirty work
+PASS application autosave preferences persist and validate observed interval controls
+PASS missing SJI reference data never reports valid
+PASS workspace retains conflicting draft definitions for re-marking with undo
+PASS workspace add/delete/undo/redo retains instance quantities
+PASS editor round-trip retains all modeled fields including optional details and revisions
+PASS editor distinguishes blank from zero and rejects malformed note revisions
+PASS save state follows undo and redo and failed open leaves current workspace usable
+PASS grid offsets reproduce selected G01 and G03 running-coordinate examples
+PASS negative grid offsets retain exact signed coordinates and explicit names
+PASS grid offset rejects duplicate names without changing workspace history
+PASS grid bubble and display states survive project persistence
+PASS legacy schema-one project without reference systems opens as an empty grid collection
+PASS project CAD settings draft preserves exact values and proposed layer defaults
+PASS project CAD settings reject invalid precision grid colors and missing required layers
+PASS project CAD settings edit participates in undo redo
+PASS project settings template saves reloads and creates a clean project
+PASS reference-system and grid identities and names are validated
+PASS grid workspace edits participate in shared undo redo and saved state
+PASS grid drafts preserve exact values and distinguish axis families
+PASS grid offset input rejects zero spacing excessive count and invalid numbering order
+PASS video offset workflow supports descending and numeric names independently of physical direction
+PASS offset overflow and negative numbers fail without changing data or history
+PASS offset dialog request parses auto mark prefix suffix and descending order
+PASS new drawing starts with independent perpendicular axes and persists video colors
+PASS general information dates and project header survive edit undo redo and JSON round trip
+PASS grid dimensions measure exact distance and survive persistence
+PASS grid dimensions reject missing crossed and duplicate references
+PASS dimension edits and axis movement share undo redo history
+PASS deleting an axis removes attached dimensions in one undoable edit
+PASS deleting a reference system removes its dimensions and undo restores both
+PASS bundled CAD interaction demo is valid and has exact reviewed fixture distances
+PASS support attachment interpolation and axis-aligned reference length are exact
+PASS workspace placement and support movement update reference length BOM and undo
+PASS skew placement derives plan length while attached supports cannot be deleted
+PASS support and placement drafts persist optional geometry fields
+PASS Excel BOM is a valid Open XML package with reconciled numeric quantities
+PASS Excel export includes current and historical project note definitions
+PASS Excel export includes current and historical end-detail definitions
+PASS Sample 2 grid chain preserves decimal labels and exact eight spacings
+PASS alphabetic offsets ascend and descend independently of direction
+PASS alphabetic offset range and duplicate rejection leave history intact
+PASS bubble jogs on both families preserve axis positions dimensions and BOM
+PASS axis extent edit retains coordinate and rejects crossing the other end
+PASS old grid JSON defaults to zero bubble offsets and property edits retain new jogs
+PASS axes table commits all cells as one edit and uses reference origin
+PASS invalid table edits reject the entire draft without creating history
+PASS clicked columns receive unique plan marks and exact points with undo persistence
+PASS dimension chain includes all intervening axes in either pick order
+PASS dimension chain is one transaction and remains linked after axes move
+PASS invalid chain endpoints and coincident axes are rejected before mutation
+PASS repeated beams use unused names, preserve exact points and undo separately
+PASS invalid or reversed duplicate beams preserve both data and redo
+PASS run preview and placement preserve 4 foot 2 spacing with opposite support directions
+PASS invalid final run position and invalid counts or directions never partially add
+PASS run rejects duplicate geometry including reversed bearing order
+PASS run rejects columns, perpendicular, skew, cross-plan and coincident supports
+PASS vertical runs use signed Y coordinates and descending exact spacing
+PASS exact station survives placement dialog round trip and support move
+PASS legacy normalized station and exact station reject ambiguous or invalid data
+PASS copied run keeps end templates notes slope and independent instance identifiers
+PASS support bulk update changes checked fields and only matching kinds
+PASS bulk keeps unselected objects and can clear nullable descriptive fields
+PASS mixed batch validation rolls back support and joist edits and retains redo
+PASS partial conflicting batch remains visible for re-marking and whole batch stays consistent
+PASS explicit temporary marks allow selected subset changes without touching shared peers
+PASS bulk notes preserve order, replace a revision, remove by code and reject incompatible data
+PASS bulk end assignments retain exact revisions and manual extension clears only its side
+PASS empty stale or no-op batches cannot create history entries
+PASS mark preview groups 18 pieces into eight J/TJ groups without mutating data
+PASS video note split re-marks J1 as J1 and J2 and shifts continuous TJ number
+PASS equalized properties merge groups after re-marking and quantities reconcile
+PASS changing every member of a mark still requires re-marking and undo restores current stamps
+PASS signature distinguishes every modeled end note slope role and template property
+PASS signature treats decimal scales equally and excludes instance plan sequence position and mark
+PASS selected-only marking reserves unselected marks and preserves all their records
+PASS selected-only regroup can reuse a matching unselected mark without renaming its members
+PASS retained inconsistent or stale groups are never reused
+PASS keep-existing marks only temporary pieces and respects retained regroup option
+PASS custom prefixes starts and independent TJ counters are supported
+PASS four scan corners control row and column ordering
+PASS unplaced order and repeated marking are stable across save reorder and reopening
+PASS plan filtering marks only its plan while exact groups can span plans and sequences
+PASS case-insensitive reserved marks and continuous TJ slots cannot collide
+PASS invalid scope prefix counters and exhausted numbering leave data and history untouched
+PASS stale preview cannot overwrite intervening edits or their undo history
+PASS property dialog and bulk classification preserve automatic history and invalidate changed pieces
+PASS support geometry change flags automatic marks even when all members still agree
+PASS repeated tie joists copy their classification but receive fresh temporary marks
+PASS draft mark conflicts and stamps survive save reopen and remain export-blocked
+PASS Excel rejects stale or temporary marks before touching an existing output and exports after marking
+PASS native AutoCad2013 DWG round-trip preserves editable geometry dimensions units and layers
+PASS native AutoCad2018 DWG round-trip preserves editable geometry dimensions units and layers
+PASS DWG layout stores 24x36 media and locked 1:96 viewport without scaling model geometry
+PASS DWG plan selection isolates geometry and checks pending marks in that plan
+PASS DWG final handoff refuses temporary stale and conflicting marks without replacing a file
+PASS DWG omits unplaced members only by explicit draft choice and refuses a drawing with no geometry
+PASS DWG grid origin does not translate world geometry and suppressed axes keep dimension references
+PASS DWG exact fractional coordinates survive CAD conversion and dimensions remain editable
+PASS DWG applies fixed colors and weights to legacy settings and reports fallback line types and precision
+PASS DWG paper orientation scale and fit checks do not change model lengths
+PASS DWG rejects invalid version path extreme coordinates and zero dimensions before file replacement
+PASS DWG grid-only sample retains the recorded 66 foot 4 inch chain and Unicode title
+PASS DWG can contain dimensions alone when every referenced grid axis is suppressed
+PASS DWG multi-page drawing preserves six hundred placed members and consistent section headers
+PASS reference checks distinguish missing inputs unknown rows boundaries and supported passes
+PASS reference import rejects duplicate rows invalid capacities and missing provenance transactionally
+PASS candidate selection rejects invented imported names without creating provenance
+PASS issued labels survive new matching pieces earlier in scan order and distinct identical issued groups
+PASS issue comparison includes support annotation catalog and label edits while archived project stays intact
+PASS property drafts parse paired loads and retain explicit nonstandard decisions
+PASS load edits invalidate marks and nonstandard acknowledgement expires after inputs or catalog change
+PASS missing reference data and invalid service loads cannot be acknowledged as reviewed
+PASS issued marks remain reserved after split deletion replacement and save reopen
+PASS issue archives survive undo without undoing the recorded issue or breaking ordinary saved state
+PASS manual issued-label reuse with changed fabrication properties blocks final BOM
+PASS member dimension chains use exact stations and group bars refresh after re-marking
+PASS annotation scopes geometry and member links reject invalid edits without changing history
+PASS revision clouds and rotated copied annotations persist and export as editable arcs and text
+PASS invalid clouds and text rotation reject before creating project history
+PASS grid alignment changes only selected extents or dimension lines with one-step undo
+PASS alignment refuses mixed families and invalid extents transactionally
+PASS label movement preserves fabrication fingerprints and survives ordinary property editing
+PASS grid attachment moves supports and recalculates members in one undoable transaction
+PASS grid-induced skew recomputes lengths and end skew with one undo
+PASS steel catalog assignment is descriptive and manual girder records persist
+PASS V12 fields promote schema one to two while original drawings remain readable
+PASS completed-workflow DWG and Excel retain annotations dimensions engineering and revision schedules
+PASS assembly copies remap bearings and retain exact values with one undo
+PASS joist offset along existing bearings moves exactly and rejects stale preview
+PASS invalid offset geometry count and collisions reject atomically
+PASS moving supports also follows unselected joists and reports affected members
+PASS column motion propagates through beams and attached joists
+PASS column attachment rejects missing cross-plan and cyclic links without mutation
+PASS linked assembly copies use copied columns and detach omitted anchors
+PASS grid-linked copies detach grids while original grid-column-beam cascade stays live
+PASS beam conversion uses explicit prototype bearings and temporary marks
+PASS beam conversion overlap and dependent source deletion fail atomically
+PASS condition applicability rejects incompatible and unplaced assignments atomically
+PASS following revisions change only opted-in ends and preserve issued snapshots
+PASS incompatible follow revision rejects before library or members mutate
+PASS manual end edits detach following policy only at changed end
+PASS labels persist through editing without changing piece identity or geometry
+PASS labels validate angles and section widths transactionally
+PASS beam dimension chains follow movement and prevent dangling references
+PASS schema one and two upgrade only when new detailing fields need storage
+PASS all assignment entry points reject support-restricted templates on unplaced members
+PASS unselected column-linked beams cannot be moved onto existing supports
+PASS DWG respects hidden marks and explicit support width edges
+PASS detailing DWG and Excel retain labels rotation beam dimensions and bridging metadata
+PASS empty plans and sheet overrides persist without altering piece geometry or identity
+PASS duplicate plan names sheet numbers and missing reference systems reject atomically
+PASS plan rename updates every live link while retaining issued history and marks
+PASS complete plan copying remaps geometry dimensions column links and independent grids
+PASS plan copy preserves grid dimension references and unplaced list data
+PASS plan reference prevents deleting a grid until the sheet is detached
+PASS bulk deletion previews dependencies and restores them with one undo
+PASS deleting a plan keeps unrelated plans reference systems and immutable issue history
+PASS note schedules use assigned historical revisions and opt-in current typical notes
+PASS drawing joist schedules match per-plan BOM counts and update after remarking
+PASS unresolved schedule references block normal DWG but remain visible in draft
+PASS schedule table geometry wraps descriptions within cells using exact row positions
+PASS end schedules use recorded values and do not imply derived fabrication rules
+PASS plan sheets and live schedules survive schema four persistence and issued snapshots
+PASS plan-specific native DWG retains schedule text sheet title and scale
+PASS complete drawing package hashes reconcile with source workbook and separate plan DWGs
+PASS canceling after the first DWG removes staging and leaves no partial package
+PASS package preflight blocks stale marks unplaced plans and sheet clipping before writing
+PASS package requires explicit sheet scope and rejects forged ready previews
+PASS package filenames are safe and distinct for Windows even when plan names normalize equally
+PASS orthogonal transforms retain exact fractions with inverse rotations and mirrors
+PASS incomplete assembly selection and grid detachment require explicit choices
+PASS rotated copy remaps bearings columns dimensions and bridging without changing source
+PASS rotating in place preserves identity issued history and linked annotation measurements
+PASS mirror preserves physical end definitions label vectors and reversible geometry
+PASS assembly collisions fail without adding members or history
+PASS assembly operations reject mixed plans and unplaced joists
+PASS linked bridging repeats exact stations and derives all adjacent bay segments
+PASS linked bridging follows support edits and rejects shortening past a row atomically
+PASS invalid bridging stations duplicate anchors and metadata reject transactionally
+PASS bridging copy changes stations along members and blocks transverse copies
+PASS new bridging rows handle opposite member directions and separate top bottom rows
+PASS bridging boundaries and large runs validate before committing
+PASS detaching a linked row retains its current geometry and removes deletion dependencies
+PASS reversing one joist keeps bridging positions end templates and label anchor physical
+PASS deleting a bridged member requires reviewing the dependent rows
+PASS plan copy remaps bridging anchors while retaining exact stations
+PASS linked bridging persistence promotes old projects to schema five and rejects malformed anchors
+PASS V15 native DWG includes transformed bridging bay geometry and exact workbook anchors
+PASS DWG summary metadata survives every page-boundary title length without losing user fields
+PASS girder panels derive exact bearing stations without calculating loads
+PASS girder invalid station depth loads tags and geometry reject atomically
+PASS girder fingerprint canonicalizes numeric scales and panel order but preserves unknowns
+PASS girder piece groups combine identical records and split changed end values
+PASS girder marking preview undo redo and stale preview guard preserve transactions
+PASS girder scoped marking reuses only valid retained properties and reserves names
+PASS joists and girders reserve one mark namespace during automatic allocation
+PASS manual cross-type mark collisions require repair on both BOMs
+PASS unchanged issued girders preserve own marks and changed girders reserve old labels
+PASS two unchanged issued girder groups with identical properties keep separate labels
+PASS girder-only projects can record and reload a drawing issue
+PASS malformed archived girder properties and colliding issue labels are rejected
+PASS girder notes support fixed revisions and incompatible types are rejected
+PASS detailed girder persistence upgrades old schemas and preserves exact quantities
+PASS support editor retains girder details and marks without losing decimal stations
+PASS changing support span invalidates marking and too-short span rejects atomically
+PASS girder panel positions preserve fractions in either axis direction
+PASS plan and rotated assembly copies remap girder diagrams and require fresh marks
+PASS translated girder copies require marks while moving preserves fabrication identity
+PASS live girder diagram follows depth and deletion requires dependency review
+PASS girder schedule groups current plan quantities and notes include girder assignments
+PASS missing girder marks block normal DWG Excel package and issue but permit explicit draft
+PASS girder DWG carries panel tags and live reference diagram dimensions
+PASS girder workbook includes end values panel loads and archived girder records
+PASS detail anchor resolves exact member start midpoint end and free coordinates
+PASS leader follows support movement and live mark changes without mutating joist properties
+PASS multiline leader text becomes separate upright labels with exact spacing
+PASS horizontal and vertical dimensions measure projections with source extension origins
+PASS both dimension anchors can reference opposite ends of the same member
+PASS detail markup rejects missing cross-plan unplaced and inconsistent references atomically
+PASS zero projected dimensions and coincident leaders reject before creating objects
+PASS callout bubbles retain references and route leaders outside both horizontal and vertical landings
+PASS markup preview stale guard and undo restore the exact source
+PASS free annotation copy translates points while linked copy relocates only label
+PASS detach freezes leader geometry and rendered member text through later changes
+PASS dependent deletion includes linked details while detached annotations survive
+PASS plan copies remap anchor ids and rename follows annotation plans
+PASS assembly rotations transform linked offsets free anchors and dimension direction
+PASS reversed joist ends retain physical leader and dimension anchor positions
+PASS joist end diagram shows exact signed end values and live reference and OAL
+PASS markup persistence upgrades schema six while older snapshots remain readable
+PASS issued detail annotations keep archived coordinates after editing and undo
+PASS native point dimensions retain real origins projected measurements and editable callout arcs
+PASS detail workbook reconciles linked coordinates labels measurements and saved references
+PASS DWG dimension blocks use readable plot-scaled text and explicit extension visibility
+PASS canvas snaps retain exact member endpoints and midpoints and exclude other plans
+PASS canvas options reject unsupported types and malformed content before activation
+PASS canvas hovering and partial picks never mutate the source or undo history
+PASS canvas final click creates exactly one undoable linked annotation
+PASS canvas cancel discards pending references and cannot be committed
+PASS completed canvas sessions cannot create duplicate annotations
+PASS canvas dimension requires three clicks and rejects zero projection without advancing
+PASS invalid final callout location retains points for a corrected final click
+PASS canvas joist diagram requires a placed joist and records no point anchors
+PASS canvas member links follow support edits while free points retain coordinates
+PASS label grip moves only presentation preserving free and linked reference coordinates
+PASS point grip relinking deduplicates members and supports explicit free conversion
+PASS invalid grip edits fail atomically including missing cross-plan and zero dimensions
+PASS canvas commit rejects project changes since the command began
+PASS grip edits preserve issued snapshots and member marking identity through undo
+PASS bundled SJI source has 6158 validated rows and 228 designations
+PASS published K and LH example cells retain their source values and units
+PASS SJI exact-boundary TL and LL pass and one-thousandth above fails
+PASS SJI interpolation evaluates actual intermediate span without rounding upward
+PASS SJI row gaps and extrapolation cannot produce a pass
+PASS SJI explicit span adjustment changes lookup without changing fabrication lengths
+PASS SJI self-weight adds to total only and is not counted twice
+PASS SJI deflection scaling uses L360 and caps relaxed live capacity at total
+PASS SJI missing inputs and unsupported conditions stay explicit
+PASS SJI input validation rejects impossible spans ratios and blank assumptions
+PASS SJI candidates are depth filtered and weight ordered at an interpolated span
+PASS SJI stale single candidates are rejected after load changes
+PASS SJI batch preview is transactional scoped and one undo restores selection
+PASS SJI batch failure and stale previews make no partial changes
+PASS SJI table input edit is atomic and retained by joist property editor
+PASS SJI support edits recompute table span and expire prior selection
+PASS SJI schema eight round trip retains catalog inputs and provenance
+PASS SJI reference data change invalidates selection without cached old results
+PASS SJI non-sloping end tables distinguish K LH lower and higher section groups
+PASS SJI standard seat application preserves other end fields and supports undo
+PASS SJI catalog validation rejects invalid profile metadata and K factored-load values
+PASS SJI exported workbook records numeric checked loads and source hashes
+PASS geometry hypot preserves axis dimensions and Pythagorean triples
+PASS geometry rounding is explicit symmetric and independent of display fractions
+PASS slope follows signed rise at bearings and planar top extensions
+PASS negative rise reverses elevation and seat fall without changing true lengths
+PASS unknown rise remains unknown and descriptive text is never parsed
+PASS confirmed level returns projected lengths and zero seat fall
+PASS invalid seat dimensions fail before bulk edit creates an undo entry
+PASS angled support stations resolve endpoints reversed direction and bounds
+PASS diagonal station transforms commute with exact orthogonal assembly transforms
+PASS end skew uses bearing direction and is invariant under support reversal
+PASS parallel bearing segments are rejected and column skew is unknown
+PASS skew offsets use entered transverse widths and retain signed values
+PASS station runs support skew unequal steps and atomic undo redo
+PASS station run failure on last member leaves no partially placed members
+PASS station runs reject duplicate existing geometry
+PASS separate station runs work on angled bearing beams
+PASS property editor derives square-end metadata before acknowledging numeric slope
+PASS station draft uses active fields and preserves slope from a template
+PASS slope property draft round trips unknown sizes and validates a missing rise
+PASS bulk geometry changes split piece identity and one undo restores all members
+PASS reverse swaps seat sizes and skew ends and negates the rise
+PASS mirror flips skew handedness and retains bearing rise
+PASS bearing direction changes expire marks even when reference length is unchanged
+PASS placed geometry validation detects stale skew before writing a project
+PASS schema nine round trip retains slope geometry skew and automatic signatures
+PASS sloped and skew geometry cannot inherit a horizontal table pass or flat seat defaults
+PASS straight-line end diagram depicts rise and keeps plan dimensions separate
+PASS slope and skew workbook and native DWG retain geometry labels and numeric lengths
+PASS connection pattern gives exact row-major centers and totals
+PASS round and both slot directions have native arcs and straight sides
+PASS hole boundary contact and outside slots reject geometrically
+PASS patterns reject overlap invalid counts and unused pitch
+PASS hole fit rejects oversize bolt unequal round dimensions and invalid enums
+PASS weld bounds and unknown seat dimensions are explicit
+PASS draft round trip keeps optional data and disabled fields are ignored
+PASS end property draft preserves connection but clears changed depth provenance
+PASS bulk connection editing handles joists and girders in one undo
+PASS invalid bulk connection cannot partially apply
+PASS stale connection preview cannot overwrite subsequent edits
+PASS connections split pieces and require joist and girder remarking
+PASS template revisions propagate connections only to following ends
+PASS reversing joist retains physical end of linked connection diagram
+PASS mirror reflects hole gauge origin and swaps weld side twice to identity
+PASS assembly mirror updates connection handedness while rotation retains it
+PASS linked connection cannot be cleared until its diagram is removed
+PASS schema ten round trip preserves connections and marks
+PASS special reaction depth evaluates K and standard baseline
+PASS reaction reference does not assume a combined skew detail
+PASS special reaction depth selects LH section group
+PASS special reaction reference excludes high end of positive and negative slope
+PASS published K sloped-seat chart matches all tabulated high depths
+PASS negative slope selects the opposite high end
+PASS sloped reference refuses ambiguous out-of-domain or combined end conditions
+PASS reference requires numeric rise and a supported published catalog
+PASS reference provenance expires on geometry changes but not connection entry
+PASS reference provenance does not split identical fabrication pieces
+PASS bulk depth reference previews and applies atomically with undo
+PASS native connection DWG and Excel include diagrams quantities and sources
+PASS review library preserves exact source records and all required families
+PASS catalog matching accepts case variants without constructing names or removing suffixes
+PASS wrong categories and incomplete names never pass as standard records
+PASS load and girder notation stays intact and requires engineering review
+PASS a current source record never establishes project suitability
+PASS unverified assignments reject atomically and explicit retention persists
+PASS changing a retained designation invalidates its acknowledgement
+PASS verified assignments preserve source hashes through save reopen and undo
+PASS manual columns reject free points and retain exact intersection ids
+PASS construction lines accept horizontal vertical and fractional angles
+PASS construction intersections update columns and block invalid deletion atomically
+PASS grid rotation preview and cancel leave saved geometry unchanged
+PASS arbitrary pivot grid rotation preserves local spacing and dimensions
+PASS quarter rotations and clockwise inverse preserve the grid exactly
+PASS single-axis rotation protects dependent parallel dimensions
+PASS single-axis rotation updates its intersection-linked column
+PASS layer visibility and construction references never change material quantities
+PASS copied plans own their construction references and column links
+PASS hidden reference layers cannot attract new columns
+PASS column copy and move require valid targets and retain target relationships
+PASS session edits cannot bypass the column intersection requirement
+PASS column grid offsets are rejected and true intersections are retained
+PASS axis substitution preserves intersection column ids and rejects the first axis
+PASS aligned dimensions retain true distance and both extension origins
+PASS parallel dimensions measure perpendicular spacing at an arbitrary orientation
+PASS mixed member chains include parallel beams and joists and stay linked
+PASS aligned point workflow accepts horizontal reference pairs
+PASS native dimensions with coincident extension origins contain only finite block lines
+PASS native rotated DWG exports editable dimensions layer visibility and exact designations
+PASS workbook audit retains full names provenance unknowns and suitability separation
+PASS published detailing fractions retain their original values and provenance
+PASS source assignment populates drawing width without inventing a manual override
+PASS explicit HSS source context survives verify save and reopen
+PASS manual widths remain explicit and stale source widths become unknown
+PASS AISC source snapshots contain published properties without generated capacities
+PASS video grid dashes retain model lengths through zoom and selection weight
+PASS video grid style changes only the grid layer and supports undo redo and reopen
+PASS AutoCad2013 grid pattern is by layer with solid jogs and circles at two sheet scales
+PASS AutoCad2018 grid pattern is by layer with solid jogs and circles at two sheet scales
+PASS drawing parameter edits preserve custom revision cloud defaults through save and undo
+PASS hidden annotation dimensions stay hidden without hiding ordinary dimensions on the shared native layer
+PASS legacy saved colors and weights cannot override the engineer standard
+PASS legacy projects gain separate bubble bearing deck rib and border styles without model edits
+PASS deck perimeter and secondary sheets retain distinct drawing roles
+PASS AutoCad2013 color DWG preserves physical stroke hierarchy and light labels
+PASS AutoCad2013 monochrome DWG preserves physical stroke hierarchy and light labels
+PASS AutoCad2018 color DWG preserves physical stroke hierarchy and light labels
+PASS AutoCad2018 monochrome DWG preserves physical stroke hierarchy and light labels
+PASS legacy casing displays canonically in group bars and detail summaries without editing source data
+PASS designation case aliases preserve exact reference identity across every supplied steel and joist family
+PASS incomplete HSS aliases share display spelling without an invented thickness or approval
+PASS load designation case normalization preserves every numeric value and requires explicit retention
+PASS a case edit preserves selected HSS material context provenance and drawing width
+PASS new and bulk edited members store library spelling while a numeric change still rejects atomically
+PASS case-only joist edits preserve piece identity and automatic mark including legacy lowercase snapshots
+PASS draft normalization is cancellable and does not overwrite untouched stored records
+PASS all 66 section choices have complete bounded vector artwork and standalone SVG
+PASS shoe holes extended chords and paired seats change their corresponding artwork
+PASS wall pocket face angle and top wall families have distinct concrete and bearing geometry
+PASS column face edge I-column and lower beam flange conditions retain their unique features
+PASS bottom-chord bearing and continuous bearing sketches have no generic seat placeholder
+PASS six girder side plate variants have different flange plate or dimension paths
+PASS related condition variants remain distinguishable without relying on their title
+PASS opposed short dimension captions stay apart and single girder bearings omit the opposite web
+PASS axis table KeepSpacing Running edit preserves exact origin and following-axis rules
+PASS axis table KeepSpacing Spacing edit preserves exact origin and following-axis rules
+PASS axis table KeepRunning Running edit preserves exact origin and following-axis rules
+PASS axis table KeepRunning Spacing edit preserves exact origin and following-axis rules
+PASS axis table first spacing uses the reference origin and length editing retains the start
+PASS axis table last coordinate field wins when correcting invalid input
+PASS axis duplicate and reference-offset additions retain presentation and do not move existing axes
+PASS invalid table values and propagation overflow leave the project and undo history intact
+PASS table propagation moves rotated linked columns beams and joists atomically without changing member lengths
+PASS table edits outside linked reference extents reject without moving columns
+PASS function keys migrate defaults and preserve remapping clearing and autosave through restart
+PASS invalid duplicate reserved and unknown shortcut bindings never replace saved preferences
+PASS custom grid text survives moves undo and schema migration without replacing measured geometry
+PASS custom point-dimension text and caption are independent of exact aligned measurements and BOM
+PASS canvas custom dimensions retain text through placement preview dragging and cancellation
+PASS AutoCad2013 custom dimension text survives native regeneration and clearing keeps measurements
+PASS AutoCad2018 custom dimension text survives native regeneration and clearing keeps measurements
+PASS ordered grid picks promote the last reference and never mix axes with dimensions
+PASS Left alignment at 0 degrees uses last selected extent and preserves grid data
+PASS Left alignment at 180 degrees uses last selected extent and preserves grid data
+PASS Right alignment at 0 degrees uses last selected extent and preserves grid data
+PASS Right alignment at 180 degrees uses last selected extent and preserves grid data
+PASS Top alignment at 0 degrees uses last selected extent and preserves grid data
+PASS Top alignment at 180 degrees uses last selected extent and preserves grid data
+PASS Bottom alignment at 0 degrees uses last selected extent and preserves grid data
+PASS Bottom alignment at 180 degrees uses last selected extent and preserves grid data
+PASS dimension alignment preserves both label offsets custom text and measurements with one undo
+PASS incompatible alignment or extents invalidating a linked column reject the entire transaction
+PASS construction targets keep original axes and exact signed offsets even with existing axis names
+PASS DraftLine placement preview cancel stale source edit copy and undo preserve the BOM
+PASS DraftRectangle placement preview cancel stale source edit copy and undo preserve the BOM
+PASS DraftEllipse placement preview cancel stale source edit copy and undo preserve the BOM
+PASS DraftPoint placement preview cancel stale source edit copy and undo preserve the BOM
+PASS draft rectangle ellipse and dot geometry uses exact corners and persistent snap points
+PASS schema 13 roundtrip and plan copies preserve primitives and displaced text while schema 12 still loads
+PASS native displaced grid text follows local axes through quarter turns and both axis families
+PASS AutoCad2013 native ellipses filled dots and displaced dimensions survive save reopen
+PASS AutoCad2018 native ellipses filled dots and displaced dimensions survive save reopen
+PASS combined marking groups joists and girders in one atomic undoable preview
+PASS combined marking selected mixed kinds and disabled kinds preserve everything outside scope
+PASS combined marker division scope and invalid selections are explicit
+PASS missing girder details stop combined marking before any joist mutation
+PASS combined marker retains existing marks and controls regrouping within the scope
+PASS combined selected regroup respects other girder marks and issued history
+PASS combined marking level order uses elevations and corner controls girder group order
+PASS combined marking is idempotent and shared prefixes cannot collide
+PASS DWG template inspection lists named blocks and attribute tags
+PASS native template block nested geometry and attributes survive both DWG versions
+PASS millimeter template uses explicit unit conversion and preserves paper attribute position
+PASS unknown template units require an explicit scale and invalid blocks or margins fail
+PASS template layers cannot recolor model grids and monochrome applies to imports
+PASS constant template attributes stay native definitions without duplicate visible attributes
+PASS external template references reject and preserve an existing destination
+PASS native ATTRIB duplicate policy and style references survive corrected writer and reader
+PASS transfer row overrides page metadata and template choice and round trips profile paths
+PASS transfer validates all rows before publishing and never overwrites earlier output
+PASS additional page count and office address persist with schema guard and one undo
+PASS invalid page count and overlong address reject without changing project
+PASS transfer creates TB rows separately and respects explicit no-grid plan settings
+PASS extra pages work even when the source model is not ready for final export
+PASS empty ordinary plan is still rejected instead of silently exporting a title page
+PASS generated title pages contain selected title page count dates status and address
+PASS template pages retain native attributes with edited page numbers and totals
+PASS selected row order controls automatic page numbering without mutating project metadata
+PASS invalid totals dates statuses and unknown options fail before any output
+PASS show plan size labels drawing extents without changing geometry
+PASS above labels remain separate and retain custom text and geometric measurement AutoCad2013
+PASS above labels remain separate and retain custom text and geometric measurement AutoCad2018
+PASS per-row dimension setting overrides the transfer default
+PASS profile v2 roundtrip preserves extra pages options per-row overrides and relative reference paths
+PASS legacy v1 profiles load with original grouped labels and no additional settings
+PASS legacy freeform date cannot silently produce an unreadable v2 profile
+PASS different reference sources with the same filename receive distinct portable paths
+PASS external reference overlay is copied unchanged and references-only excludes model entities
+PASS external references preserve source base point rotation offsets and unit scale
+PASS xref-only without attached drawings and unknown reference units reject clearly
+PASS missing references and nested dependencies do not publish a partial transfer
+PASS cancellation during writing removes staged drawings and preserves previous transfers
+PASS reference changes between preview and copying abort before publishing
+PASS designation bars follow contiguous spatial runs and ignore individual piece marks
+PASS designation arrows point outward and never exceed short spans
+PASS horizontal members produce a vertical designation bar with rotated labels
+PASS reversing member endpoints preserves ordered bar geometry
+PASS designation change splits bars live and retains singleton quantity without zero length arrows
+PASS legacy piece mark bars retain original content until explicitly converted
+PASS text and designation styles survive save reopen and upgrade only new data to schema 15
+PASS text style and bar edits are atomic undo redo operations without BOM changes
+PASS invalid heights fonts justifications layers and incompatible annotations are rejected atomically
+PASS clipboard preserves literal multiline text rotation and formatting across plans
+PASS paste preview and cancel leave project untouched and prevent late commit
+PASS one paste click creates one undo entry and stale source is rejected
+PASS primitive clipboard translation preserves both endpoints without creating member links
+PASS clipboard rejects unsupported versions linked entities oversize and blank external text
+PASS Sample 2 colors preserve settings line patterns and undo exactly
+PASS native sheet fitting includes long rotated text beyond its insertion point
+PASS text grip movement preserves rotation style and the rest of the drawing
+PASS native designation bars export filled triangles and live quantities AutoCad2013
+PASS native text attachment TopLeft and rotation survive AutoCad2013
+PASS native text attachment TopCenter and rotation survive AutoCad2013
+PASS native text attachment TopRight and rotation survive AutoCad2013
+PASS native text attachment MiddleLeft and rotation survive AutoCad2013
+PASS native text attachment MiddleCenter and rotation survive AutoCad2013
+PASS native text attachment MiddleRight and rotation survive AutoCad2013
+PASS native text attachment BottomLeft and rotation survive AutoCad2013
+PASS native text attachment BottomCenter and rotation survive AutoCad2013
+PASS native text attachment BottomRight and rotation survive AutoCad2013
+PASS literal MTEXT and styled font Arial survive AutoCad2013
+PASS literal MTEXT and styled font Arial Narrow survive AutoCad2013
+PASS literal MTEXT and styled font Courier New survive AutoCad2013
+PASS literal MTEXT and styled font Times New Roman survive AutoCad2013
+PASS native designation bars export filled triangles and live quantities AutoCad2018
+PASS native text attachment TopLeft and rotation survive AutoCad2018
+PASS native text attachment TopCenter and rotation survive AutoCad2018
+PASS native text attachment TopRight and rotation survive AutoCad2018
+PASS native text attachment MiddleLeft and rotation survive AutoCad2018
+PASS native text attachment MiddleCenter and rotation survive AutoCad2018
+PASS native text attachment MiddleRight and rotation survive AutoCad2018
+PASS native text attachment BottomLeft and rotation survive AutoCad2018
+PASS native text attachment BottomCenter and rotation survive AutoCad2018
+PASS native text attachment BottomRight and rotation survive AutoCad2018
+PASS literal MTEXT and styled font Arial survive AutoCad2018
+PASS literal MTEXT and styled font Arial Narrow survive AutoCad2018
+PASS literal MTEXT and styled font Courier New survive AutoCad2018
+PASS literal MTEXT and styled font Times New Roman survive AutoCad2018
+PASS bridging pointer preview is transient, cancel prevents commit and repeated endpoints reject
+PASS one bridging placement has one undo step and rejects stale project snapshots
+PASS linked canvas rows collect all crossed joists at exact decimal stations
+PASS linked row ignores reversed joist orientation and retains physical location
+PASS linked creation rejects unsupported endpoints and diagonal rows without silently changing extents
+PASS X drawing symbol is a pair of solid diagonals per linked bay
+PASS horizontal and uplift keep distinct shared line patterns through zoom and scale
+PASS row grips move free endpoints and center while tag grips only move text
+PASS linked center drag follows joists and out-of-span movement is rejected atomically
+PASS duplicate bridging rejects reversed endpoints but different category remains independent
+PASS styled linked row remains physically fixed after end reversal and follows support changes
+PASS styling and type records roundtrip through schema 16 while legacy rows stay legacy
+PASS all nine recorded X type descriptions persist without changing joist marking or BOM
+PASS invalid type material and symbol dimensions fail before modifying a project
+PASS rotating an assembly rotates bridging tag offsets as vectors
+PASS native bridging patterns X geometry white text and type metadata export AutoCad2013
+PASS native bridging patterns X geometry white text and type metadata export AutoCad2018
+PASS hiding other annotations hides native bridging geometry and labels
+PASS smart family selects K, KCS and LH values without asserting capacity
+PASS column face entered gap resolves signed extension shoe hole and BCX
+PASS face conversion requires explicit distance and rejects on beam sections
+PASS smart section preserves unknown values independently of entered zero
+PASS no-hole pictures reject shoe hole values and unsupported pictures reject
+PASS smart profile rejects inconsistent shared values base detail and bearing
+PASS smart profile disallows negative clearances and nonpositive known BD
+PASS mixed K LH assignment previews without mutation and saves as one undo
+PASS mixed bearing assignment rejection leaves every selected member unchanged
+PASS column assignment stores explicit per-end basis and overall length
+PASS revision updates followers while retaining fixed library and end values
+PASS fixed smart assignment changes series using its assigned profile
+PASS unsupported series with smart assignment rejects without mutation
+PASS joist draft manual end edit clears smart reference and follow flag
+PASS joist dropdown draft selects family and cancellation leaves source untouched
+PASS end reversal preserves physical column face and assigned section values
+PASS smart persistence promotes schema 17 and round trips profiles notes and references
+PASS assignment validation compares the designation-specific family
+PASS combined beam edit follows both columns and recalculates connected lengths
+PASS combined beam properties rejects stale source missing column and changed plan
+PASS beam attachment detach retains explicit coordinates
+PASS beam grid attachments resolve both ends in one edit
+PASS smart end labels use physical ends and follow end reversal
+PASS smart revisions invalidate marks while keeping issued profiles immutable
+PASS incompatible smart revision rejects atomically with followers intact
+PASS legacy section references retain their serialized mark identity shape
+PASS case-insensitive section references retain native end labels
+PASS smart end section names export as editable native TEXT AutoCad2013
+PASS smart end section names export as editable native TEXT AutoCad2018
+PASS additional condition validates explicit family values and bearing 601
+PASS additional condition validates explicit family values and bearing 601a
+PASS additional condition validates explicit family values and bearing 601c
+PASS additional condition validates explicit family values and bearing 602
+PASS additional condition validates explicit family values and bearing 602a
+PASS additional condition validates explicit family values and bearing 603
+PASS additional condition validates explicit family values and bearing 603a
+PASS additional condition validates explicit family values and bearing 603b
+PASS additional condition validates explicit family values and bearing 604a
+PASS additional condition validates explicit family values and bearing 604b
+PASS additional condition validates explicit family values and bearing 604c
+PASS additional condition validates explicit family values and bearing 605
+PASS additional condition validates explicit family values and bearing 605a
+PASS additional condition validates explicit family values and bearing 605b
+PASS additional condition validates explicit family values and bearing 605c
+PASS additional condition validates explicit family values and bearing 606
+PASS additional condition validates explicit family values and bearing 606a
+PASS additional condition validates explicit family values and bearing 607a
+PASS additional condition validates explicit family values and bearing 608
+PASS additional condition validates explicit family values and bearing 608a
+PASS additional condition validates explicit family values and bearing 609
+PASS additional condition validates explicit family values and bearing 609a
+PASS additional condition validates explicit family values and bearing 609b
+PASS additional condition validates explicit family values and bearing 609c
+PASS additional condition validates explicit family values and bearing 610
+PASS additional condition validates explicit family values and bearing 611
+PASS additional condition validates explicit family values and bearing 611a
+PASS additional condition validates explicit family values and bearing 612
+PASS additional condition validates explicit family values and bearing 613
+PASS additional condition validates explicit family values and bearing 614
+PASS additional condition validates explicit family values and bearing 614a
+PASS additional condition validates explicit family values and bearing 615
+PASS additional condition validates explicit family values and bearing 615a
+PASS additional condition validates explicit family values and bearing 616
+PASS additional condition validates explicit family values and bearing SP-JOIST
+PASS wall and special conditions require a dimension basis before resolution
+PASS face penetration gap and centerline produce distinct signed lengths
+PASS face gap conversions preserve blank quantities and reject invalid basis or negative inputs
+PASS paired conditions apply to each selected joist without creating or merging members
+PASS picture change clears disallowed shoe holes and preserves other entered values
+PASS duplicate sections revise independently of the original assignments
+PASS special joist conditions can explicitly target any one bearing kind
+PASS condition reference persists as schema 18 while older profile remains schema 17
+PASS draft roundtrip retains existing attachment distance and coordinates
+PASS support station rejects negative beyond-end column and cross-plan values
+PASS attachment preview updates lengths skew and BOM in one undo operation
+PASS incompatible reattachment requires explicit compatible section or manual end
+PASS reattachment refreshes compatible lists by actual bearing and family
+PASS changing columns requires face reconfirmation even with identical distance
+PASS draft confirmation resets on support changes and can reselect same face values
+PASS same support wrong station parallel geometry and same-support pair reject atomically
+PASS reattachment respects stale dialog and preserves issue history
+PASS new study covers wall penetration girder and column-top lengths
+PASS condition reattachment draws native endpoints and section labels AutoCad2013
+PASS condition reattachment draws native endpoints and section labels AutoCad2018
+PASS girder picture validates entered profile and resolves 700
+PASS girder picture validates entered profile and resolves 700a
+PASS girder picture validates entered profile and resolves 700b
+PASS girder picture validates entered profile and resolves 701
+PASS girder picture validates entered profile and resolves 702
+PASS girder picture validates entered profile and resolves 702a
+PASS girder picture validates entered profile and resolves 702b
+PASS girder picture validates entered profile and resolves 702c
+PASS girder picture validates entered profile and resolves 703
+PASS girder picture validates entered profile and resolves 703a
+PASS girder picture validates entered profile and resolves 704
+PASS girder picture validates entered profile and resolves 704a
+PASS girder picture validates entered profile and resolves 705
+PASS girder picture validates entered profile and resolves 705a
+PASS girder picture validates entered profile and resolves 706
+PASS girder picture validates entered profile and resolves 706a
+PASS girder picture validates entered profile and resolves 707
+PASS girder picture validates entered profile and resolves 707a
+PASS girder picture validates entered profile and resolves 707b
+PASS girder picture validates entered profile and resolves 708a
+PASS girder picture validates entered profile and resolves 709a
+PASS girder picture validates entered profile and resolves 710
+PASS girder picture validates entered profile and resolves 710a
+PASS girder picture validates entered profile and resolves SP-GIRDER
+PASS girder profiles reject different K LH storage and invalid reference choices
+PASS section parameters preserve exact zeros signed offset and unknowns
+PASS edge fields survive end draft and detach changed joist template
+PASS manual parameter marks canonicalize numeric scale without changing overall length
+PASS girder assignment preview undo redo and stale guard are atomic
+PASS joist and girder assignment entry points reject wrong member family
+PASS girder assignment checks bearing kind face distance and linked columns
+PASS girder invalid batch selection leaves every selected member untouched
+PASS girder revisions update followers retain fixed ends and preserve issued snapshots
+PASS incompatible girder picture revision rejects library and follower changes
+PASS girder assigned section revisions cannot be deleted
+PASS manual connection edit detaches only selected girder end and preserves parameters
+PASS girder revision and parameter fields participate in shared marking while follow policy does not
+PASS unresolved fixed girder sections block normal output without discarding references
+PASS schema 19 saves girder sections parameters and preserves legacy fingerprints
+PASS girder assembly copies retain assignments and require their own marks
+PASS mirrored connection detaches an unresolved fixed girder reference
+PASS rigid girder transforms retain unchanged section references
+PASS new section names appear at girder ends and diagram lists recorded parameters
+PASS native edge and girder section DWG AutoCad2013
+PASS native edge and girder section DWG AutoCad2018
+PASS section arithmetic 1 + 2 * 3
+PASS section arithmetic -(2 + 3)/2
+PASS section arithmetic EXT + OFFSET
+PASS section arithmetic FACE / 2 + SH
+PASS section arithmetic .5 * 2
+PASS section arithmetic rejects unsafe missing or inexact 1/0
+PASS section arithmetic rejects unsafe missing or inexact 1/3
+PASS section arithmetic rejects unsafe missing or inexact FACE + 1
+PASS section arithmetic rejects unsafe missing or inexact SH + 1
+PASS section arithmetic rejects unsafe missing or inexact System.IO.File()
+PASS section arithmetic rejects unsafe missing or inexact EXT.Length
+PASS section arithmetic rejects unsafe missing or inexact 1 +
+PASS section arithmetic rejects unsafe missing or inexact (2 + 3
+PASS section arithmetic rejects unsafe missing or inexact 2 ** 3
+PASS section arithmetic rejects unsafe missing or inexact 1e3
+PASS section arithmetic rejects unsafe missing or inexact ((((((((((((((((((((
+PASS signed rounding Nearest 1.0625
+PASS signed rounding Nearest -1.0625
+PASS signed rounding Up -1.07
+PASS signed rounding Down -1.07
+PASS signed rounding Up 1.07
+PASS signed rounding Down 1.07
+PASS signed rounding Nearest 0
+PASS rounding preserves unknown versus zero and rejects invalid increment
+PASS formula rejects decimal literal precision loss
+PASS rounding retains exact halfway comparison at decimal scale limit
+PASS section formulas read raw values simultaneously before face rounding
+PASS rules revision affects followers and marks but retains fixed ends
+PASS missing formula variable rejects revision without changing library or undo
+PASS schema 20 retains rules beam fields and old schema 19
+PASS beam draft preserves properties and malformed values reject
+PASS beam property edit undo and copy preserve attached joist geometry
+PASS sample BOM repeats sequence blocks without losing or double counting pieces
+PASS installer rejects unsafe path ../escape
+PASS installer rejects unsafe path a/../escape
+PASS installer rejects unsafe path C:/escape
+PASS installer rejects unsafe path a\escape
+PASS installer rejects unsafe path /absolute
+PASS installer rejects unsafe path a.
+PASS installer rejects unsafe path CON.txt
+PASS installer rejects unsafe path a/COM1
+PASS installer verifies payload and preserves projects on repeat install
+PASS installer rejects corrupt payload and cleans staging directory
+PASS sample print export includes negative and zero end values
+PASS beam fixed spacing count and exact endpoints
+PASS beam drawn percent is centered without changing supports or joist lengths
+PASS beam layout follows length changes without replacing manual quantity
+PASS beam layout permits one stud and does not round a remainder into another
+PASS invalid stud spacing clearance or count rejects BeamStudLayout { Spacing = Length { Inches = 0 }, StartClearance = Length { Inches = 0 }, EndClearance = Length { Inches = 0 } }
+PASS invalid stud spacing clearance or count rejects BeamStudLayout { Spacing = Length { Inches = 1 }, StartClearance = Length { Inches = -1 }, EndClearance = Length { Inches = 0 } }
+PASS invalid stud spacing clearance or count rejects BeamStudLayout { Spacing = Length { Inches = 1 }, StartClearance = Length { Inches = 70 }, EndClearance = Length { Inches = 70 } }
+PASS invalid stud spacing clearance or count rejects BeamStudLayout { Spacing = Length { Inches = 0.001 }, StartClearance = Length { Inches = 0 }, EndClearance = Length { Inches = 0 } }
+PASS invalid drawn percentage rejects 0
+PASS invalid drawn percentage rejects -1
+PASS invalid drawn percentage rejects 101
+PASS invalid drawn percentage rejects 80.0001
+PASS beam diagonal and reversed geometry retain station order
+PASS beam unknowns remain unknown and manual counts produce no invented positions
+PASS published gauge and HSS rotated width preserve explicit overrides
+PASS channel top and bottom use published depth and missing references stay unknown
+PASS beam level links resolve and track a changed plan elevation
+PASS removing or clearing a referenced level rejects atomically
+PASS plan copy remaps its own beam level and preserves external level references
+PASS beam workflow save reopen and support draft preserve schema and inputs
+PASS conflicting manual and calculated beam fields reject
+PASS beam endpoints update connected free-support joists and undo together
+PASS beam properties failed layout edit and stale preview preserve project
+PASS numeric depth bars merge contiguous equal published depths
+PASS unknown numeric depths stay separate and never parse an unverified prefix
+PASS depth-only mode rejects a nonbar annotation
+PASS beam slopes interpolate each station instead of using only an endpoint
+PASS linked beam level edit changes slopes and marks in one undo
+PASS following slope with unequal offsets and reversed joist preserves physical elevations
+PASS detaching a slope keeps the last rise while future beam levels change
+PASS clearing a required beam elevation rejects without changing the drawing
+PASS missing, unplaced and nonbeam slope links are rejected
+PASS linking a slope preserves explicit seat dimensions
+PASS a stale bearing preview is rejected
+PASS exact station and percentage interpolate the same beam elevation
+PASS unplacing a joist detaches its level link while retaining rise
+PASS unsupported slope notes do not silently override elevation links
+PASS linked elevations survive copied plan references and subsequent level changes
+PASS schema 22 and joist edit buffers preserve links and design labels
+PASS bridging fingerprint differentiates end and interior connections
+PASS bridging visual style and tags do not cause remarking
+PASS bridging type, material, station and plane changes invalidate marks
+PASS legacy bridging remains drawing-only unless explicitly included
+PASS free bridging cannot silently change fabrication grouping
+PASS bridge anchor storage order does not change a piece fingerprint
+PASS removing a marked bridging row requires remarking and undo restores marks
+PASS issued snapshots retain bridging fingerprints and reject changed type reuse
+PASS design mark assignment rejects missing and conflicting labels
+PASS design marks may group identical members
+PASS design marking honors selected scope and retained regroup policy
+PASS design marking preserves unchanged issued labels
+PASS design labels validate punctuation whitespace and control characters
+PASS combined design marks enforce shared joist and girder namespace
+PASS combined design marking cancellation preview and apply undo are atomic
+PASS bridging table K bands use inclusive upper endpoints and depth branches
+PASS bridging lookup rejects special lowercase missing and invalid spans
+PASS bridging force groups preserve published diagonal rounding
+PASS bridging LH and DLH terminal bands remain bounded to the series
+PASS bridging spacing uses feet for span inches for depth and chord ry
+PASS bridging spacing limit applies the 170 ry cap
+PASS bridging spacing validates missing negative and impractically small chord properties
+PASS bridging table minimum still controls for a large chord radius
+PASS bridging rounded stations keep every support interval within the limit
+PASS reference layout produces four both chord rows linked to all three joists
+PASS reference layout preview cancel apply and undo are atomic
+PASS reference layout rejects unconfirmed or unsourced inputs
+PASS reference layout rejects unequal designations and explicit nonzero span adjustments
+PASS reference layout rejects duplicate rows before mutation
+PASS reference layout handles reversed joist bearing stations
+PASS reference layout stale preview is rejected
+PASS reference layout save reopen preserves current provenance and schema 23
+PASS reference run all rows become stale after one station changes
+PASS reference run deletion invalidates remaining rows
+PASS reference run tags and label styling do not invalidate engineering inputs
+PASS reference run material and plane edits invalidate the complete run
+PASS reference run follows beam geometry but requires recalculation and supports undo
+PASS reference run regeneration replaces all rows and undo restores them
+PASS reference run invalid replacement cannot delete another selection
+PASS reference stored calculation rejects tampering
+PASS reference whole plan copy retains evidence and flags copied coordinates
+PASS copied reference runs regenerate independently and preserve the original
+PASS copying one reference row leaves the original run current
+PASS reference native export blocks stale layout unless explicitly draft
+PASS new Phase 1 drawing enables automatic marks and pinned references
+PASS automatic marking preview is cancellable and enables one undo transaction
+PASS a first placed member gets the first available automatic label
+PASS one changed piece splits while unchanged pieces retain labels
+PASS changed piece can regroup with an identical retained group
+PASS editing the entire group reserves its previous label
+PASS a newly added matching piece joins the retained group
+PASS visual-only and project-name edits preserve every mark and signature
+PASS tie classification uses separate prefix and reserves continuous numbers
+PASS turning automatic mode off retains labels then flags the next change
+PASS automatic marking protects issued labels while updating changed members
+PASS linked beam geometry edits and automatic labels undo together
+PASS automatic mode survives save reopen and advances only changed identities
+PASS legacy projects retain manual behavior and their schema
+PASS automatic joist and girder changes retain a shared nonconflicting namespace
+PASS enabling automatic mode clears a valid-stamped joist collision with a deleted issued girder
+PASS invalid automatic policy and exhausted numbering leave project unchanged
+PASS V corner symbol matches rail and diagonal endpoints TopFalling
+PASS oriented linked bridging follows assembly TopFalling / Rotate90
+PASS oriented linked bridging follows assembly TopFalling / Rotate180
+PASS oriented linked bridging follows assembly TopFalling / Rotate270
+PASS oriented linked bridging follows assembly TopFalling / MirrorVertical
+PASS oriented linked bridging follows assembly TopFalling / MirrorHorizontal
+PASS oriented linked bridging follows assembly TopFalling / RotateArbitrary
+PASS V corner symbol matches rail and diagonal endpoints TopRising
+PASS oriented linked bridging follows assembly TopRising / Rotate90
+PASS oriented linked bridging follows assembly TopRising / Rotate180
+PASS oriented linked bridging follows assembly TopRising / Rotate270
+PASS oriented linked bridging follows assembly TopRising / MirrorVertical
+PASS oriented linked bridging follows assembly TopRising / MirrorHorizontal
+PASS oriented linked bridging follows assembly TopRising / RotateArbitrary
+PASS V corner symbol matches rail and diagonal endpoints BottomRising
+PASS oriented linked bridging follows assembly BottomRising / Rotate90
+PASS oriented linked bridging follows assembly BottomRising / Rotate180
+PASS oriented linked bridging follows assembly BottomRising / Rotate270
+PASS oriented linked bridging follows assembly BottomRising / MirrorVertical
+PASS oriented linked bridging follows assembly BottomRising / MirrorHorizontal
+PASS oriented linked bridging follows assembly BottomRising / RotateArbitrary
+PASS V corner symbol matches rail and diagonal endpoints BottomFalling
+PASS oriented linked bridging follows assembly BottomFalling / Rotate90
+PASS oriented linked bridging follows assembly BottomFalling / Rotate180
+PASS oriented linked bridging follows assembly BottomFalling / Rotate270
+PASS oriented linked bridging follows assembly BottomFalling / MirrorVertical
+PASS oriented linked bridging follows assembly BottomFalling / MirrorHorizontal
+PASS oriented linked bridging follows assembly BottomFalling / RotateArbitrary
+PASS H linked bays share end legs and retain a solid center bar
+PASS free H symbols work on vertical and angled rows
+PASS V direction follows free pick order while linked end reversal preserves its symbol
+PASS linking a reverse picked V row preserves its directed corners
+PASS standard X and horizontal symbols are backward compatible
+PASS H and V edit preview undo persistence and schema 24
+PASS incompatible patterns invalid enums and chord planes reject atomically
+PASS opt-in piece identity distinguishes oriented symbols while legacy rows stay drawing only
+PASS native H and V symbols preserve editable line geometry AutoCad2013
+PASS native H and V symbols preserve editable line geometry AutoCad2018
+PASS extended SJI catalog retains legacy fingerprint inputs and adds sourced KCS DLH records
+PASS KCS published moment shear inertia and bridging metadata preserve units
+PASS KCS moment shear and 550 plf boundaries fail independently above the published limits
+PASS KCS live deflection uses published gross inertia with 15 percent shear adjustment
+PASS KCS self weight and actual span edits cannot reuse a favorable old capacity
+PASS DLH printed examples preserve total and L360 loads including final 240 ft column
+PASS DLH interpolation uses adjacent three and five foot columns and rejects a removed cell
+PASS DLH short-span maximum and safe-load pounds are converted without conflating units
+PASS DLH split shading columns retain MAX LOAD through 104 feet and actual 121 foot safe-load start
+PASS all DLH rows and short-span rules evaluate their own exact load boundaries
+PASS KCS DLH candidates remain series and depth scoped with deterministic weight ordering
+PASS extended catalog JSON roundtrip includes rules in fingerprint and rejects malformed unit metadata
+PASS KCS and DLH standard seat references use K and LH DLH groups
+PASS extended candidates roundtrip with current stamps and load edits expire selections
+PASS Charlotte observed inside faces resolve from physical centered walls
+PASS normal offset zero stays legacy while exact nonzero promotes schema 24
+PASS signed normal offsets follow directed horizontal vertical and diagonal supports
+PASS column offsets and invalid stations reject rather than guessing a face
+PASS placement and joist buffers retain exact face offsets
+PASS normal offset changing a face-bound section requires face reconfirmation
+PASS Charlotte support edit re-marks derives span and undo restores source
+PASS joist end reversal exchanges face offsets while retaining physical bearings
+PASS reversing a support direction uses the documented left side convention
+PASS assembly copy transforms normal offsets without changing physical geometry Rotate90
+PASS assembly copy transforms normal offsets without changing physical geometry Rotate180
+PASS assembly copy transforms normal offsets without changing physical geometry Rotate270
+PASS assembly copy transforms normal offsets without changing physical geometry MirrorVertical
+PASS assembly copy transforms normal offsets without changing physical geometry MirrorHorizontal
+PASS assembly copy transforms normal offsets without changing physical geometry RotateArbitrary
+PASS plan copy retains bearing offsets and remaps support links
+PASS move and repeated copy along bearing walls preserve the entered normal offset
+PASS repeated joist entry applies face offsets to every independent station
+PASS Charlotte native DWG reference endpoints dimensions and mark labels AutoCad2013
+PASS Charlotte native DWG reference endpoints dimensions and mark labels AutoCad2018
+PASS Charlotte save reopen package source BOM and every file hash reconcile
+PASS beam glyph exact primitive counts Legacy
+PASS beam glyph exact primitive counts Circle
+PASS beam glyph exact primitive counts Cross
+PASS beam glyph exact primitive counts CircleCross
+PASS beam glyph exact primitive counts Tick
+PASS beam glyph exact primitive counts None
+PASS new beam glyphs retain fixed model radius while legacy caller size remains intact
+PASS stud ticks follow angled beam perpendicular and do not move stations
+PASS channel orientation uses an explicit distinct U cue Near
+PASS channel cue follows transformed physical geometry Near / Rotate90
+PASS channel cue follows transformed physical geometry Near / Rotate180
+PASS channel cue follows transformed physical geometry Near / Rotate270
+PASS channel cue follows transformed physical geometry Near / MirrorVertical
+PASS channel cue follows transformed physical geometry Near / MirrorHorizontal
+PASS channel cue follows transformed physical geometry Near / RotateArbitrary
+PASS channel orientation uses an explicit distinct U cue Far
+PASS channel cue follows transformed physical geometry Far / Rotate90
+PASS channel cue follows transformed physical geometry Far / Rotate180
+PASS channel cue follows transformed physical geometry Far / Rotate270
+PASS channel cue follows transformed physical geometry Far / MirrorVertical
+PASS channel cue follows transformed physical geometry Far / MirrorHorizontal
+PASS channel cue follows transformed physical geometry Far / RotateArbitrary
+PASS channel orientation uses an explicit distinct U cue Top
+PASS channel cue follows transformed physical geometry Top / Rotate90
+PASS channel cue follows transformed physical geometry Top / Rotate180
+PASS channel cue follows transformed physical geometry Top / Rotate270
+PASS channel cue follows transformed physical geometry Top / MirrorVertical
+PASS channel cue follows transformed physical geometry Top / MirrorHorizontal
+PASS channel cue follows transformed physical geometry Top / RotateArbitrary
+PASS channel orientation uses an explicit distinct U cue Bottom
+PASS channel cue follows transformed physical geometry Bottom / Rotate90
+PASS channel cue follows transformed physical geometry Bottom / Rotate180
+PASS channel cue follows transformed physical geometry Bottom / Rotate270
+PASS channel cue follows transformed physical geometry Bottom / MirrorVertical
+PASS channel cue follows transformed physical geometry Bottom / MirrorHorizontal
+PASS channel cue follows transformed physical geometry Bottom / RotateArbitrary
+PASS channel cue requires verified channel and does not change reference endpoints or width
+PASS symbol choice preserves manual quantity without inventing stud positions
+PASS beam assembly mirror applies channel cue orientation policy
+PASS symbol edit undo and project persistence retain schema 24 and old default
+PASS invalid stud glyph and radius reject without mutating project
+PASS native beam drawing uses selected circles crosses and cues AutoCad2013
+PASS native beam drawing uses selected circles crosses and cues AutoCad2018
+PASS video fields promote ordinary saves and autosaves to schema25 without mutating legacy snapshots
+PASS recovery promotes legacy automatic-marking projects to the normal save schema
+PASS recovery promotes legacy catalog-three projects without changing catalog evidence
+PASS recovery promotes legacy bearing offsets and retains exact physical placement
+PASS legacy recovery stays legacy when it uses no newer features
+PASS recovery preserves the original path and full timestamp while promoting only its project
+PASS autosave does not mutate a saved live snapshot or add an undo transaction
+PASS edited autosave reopens exact geometry and marks as dirty work and can save normally
+PASS recovery rejects both future container and future embedded project versions
+PASS rejected future autosaves preserve the last valid checkpoint byte for byte
+PASS unsupported recovery reads leave shared-directory files untouched
+PASS family depth requests parse only K KCS LH DLH and never complete designations
+PASS all four family depth requests limit candidates to the requested depth and series
+PASS unsupported 24DLH gives an explicit no substitution result and an atomic batch refusal
+PASS depth family candidate selection records a current source stamp and one batch undo
+PASS property editor selects a complete verified designation without mutating the drawing and rejects stale choices
+PASS support edits immediately expose valid to outside issues for every affected joist and undo restores status
+PASS grid edits recalculate linked supports and engineering warnings in one transaction
+PASS bulk designation and load edits expose failed checks and undo clears changed issues
+PASS missing inputs and missing catalog remain visible and cannot be retained as engineering exceptions
+PASS batch exception retention is atomic preserves failure status and expires after a new edit
+PASS mixed pass and failure batch retention changes neither member nor undo history
+PASS a table pass never conceals unverified designation evidence or a stale candidate selection
+PASS DWG template reports preserve failed and retained engineering checks without changing export availability
+PASS DWG engineering warnings remain plan scoped and disclose missing inputs
+PASS Item Offset dispatch distinguishes joist beam construction axis and invalid selection
+PASS member offset side and spacing are relative to its directed line
+PASS member offset preview count excludes original and cancellation changes nothing
+PASS beam offset delegates copy retains source properties and undoes atomically
+PASS beam to joist offset delegates bearing conversion at exact first and repeated positions
+PASS joist offset preserves both bearing normal offsets and recorded definition
+PASS invalid offset inputs and stale source reject before mutation
+PASS joist offset out of bounds and overlaps reject atomically
+PASS repeat coordinate mode starts after selected member rather than previous run
+PASS repeat station mode advances separate selected stations and preserves opposite bearing directions
+PASS repeat converts normalized percentage attachments to exact station inputs
+PASS group selection spans model grids annotations dimensions and construction
+PASS group selection section designation division level and reference filters combine
+PASS missing-value selection stays category specific and temporary marks remain unissued
+PASS hidden selection and additive selection follow explicit choices
+PASS mixed deletion previews dependencies cancels unchanged and restores in one undo
+PASS axis deletion includes its dimensions and stale mixed previews reject atomically
+PASS automatic axis dimensions preserve existing pairs and are idempotent with undo
+PASS automatic dimensions reject coincidence and negative clearance without mutation
+PASS substitution beam to joist keeps endpoints division and explicit end properties
+PASS substitution placed joist to Beam preserves exact coordinates and can undo
+PASS substitution placed joist to JoistGirder preserves exact coordinates and can undo
+PASS beam girder substitutions retain dependent joist bearing IDs without transferring details
+PASS substitution requires explicit annotation removal and undo restores linked items
+PASS substitution rejects active bearing removal invalid endpoints and stale previews
+PASS continuous line keeps the last point as the next start and undo removes one segment
+PASS continuous line cancellation retains committed geometry and rejects stale extension
+PASS closed line grips translation copy and orthogonal transforms include every vertex
+PASS closed single segments and repeated vertices reject without partial edits
+PASS clipboard captures linked annotation dependencies as an immutable value snapshot
+PASS clipboard paste remaps members and bridging while preserving manual detailing values
+PASS clipboard paste is atomic and preserves exact snapshot through undo redo
+PASS clipboard collision rejection and stale preview do not overwrite an intervening edit
+PASS clipboard grid dimensions bring both axes and retain rotated dimension geometry
+PASS clipboard column intersections retain independent construction references after paste
+PASS clipboard external beam levels freeze to recorded elevations without importing source plans
+PASS clipboard library conflict is rejected and compatible note revision import remains fixed
+PASS clipboard free detail anchors and every closed-line vertex translate exactly once
+PASS clipboard cut explicitly expands full dependency group and undo restores original IDs
+PASS clipboard rejects malformed packets and cross-plan selections
+PASS repeated clipboard pastes allocate fresh IDs marks and reference names
+PASS clipboard linked deck labels freeze displayed values without importing quantities
+PASS clipboard independent deck label supports click paste while live unresolved bundle rejects
+PASS clipboard visibility remaps only copied items and source level suppression
+PASS project template preserves general defaults and libraries but clears job identity and geometry
+PASS template opt-in identity and old settings-only format remain separate and readable
+PASS general information edits retain mark and list preferences while exact old defaults stay null
+PASS length accuracy rounds only displayed lengths and preserves unknown signed exact data
+PASS selected division quantities are rebuilt for shared marks and leave other plans intact
+PASS unselected pending marks do not block selected lists; conflicting selected marks do
+PASS selected workbook follows division order with scoped notes and valid cached quantities
+PASS combined metric list exports exact or configured rounded lengths without optional sheets
+PASS invalid list selections preserve an existing deliverable and create no temporary files
+PASS document trace reports truthful versions without copying project identities or geometry
+PASS native DWG import applies units rotation translation and nested static block geometry
+PASS DWG circular arcs import while 3D and unsupported bulges remain explicit omissions
+PASS DWG unknown units require explicit conversion and changed source invalidates preview
+PASS DWG import is atomic undoable recoverable and reexports native editable geometry
+PASS DWG preview refuses nonpositive scale and transactional import refuses duplicate IDs
+PASS reference BOM default contains only the requested list and observed column order
+PASS single-division reference leaves sequence body empty and uses source total-cell boundaries
+PASS clean BOM normalizes legacy designation presentation without rewriting audit evidence
+PASS reference table preserves signed exact lengths and unknown versus entered zero
+PASS reference typical notes print without assignment and optional assigned notes can be omitted
+PASS seventeen reference notes create a plain separate notes list without audit columns
+PASS reference continuation sequences each retain exact quantities
+PASS explicit complete audit workbook retains review and note revision data
+PASS simple note library editing follows assigned current notes while retaining historical text
+PASS note library edits persist exact current and historical records on reopen
+PASS no-op note library close creates no edit transaction
+PASS note library duplicate names and descriptions reject the entire edit atomically
+PASS note library rejects deleting an assigned note and incompatible type changes
+PASS typical notes use hidden identifiers and need no entered note name
+PASS deleting an unassigned typical note hides it without erasing recorded history
+PASS renaming an assigned note retargets exact code and preserves original historical code
+PASS shared axes hide only on chosen level and all-level restore removes override
+PASS display management keeps real plan ownership and rejects invalid duplicate unknown levels
+PASS hidden bearing walls preserve placed joists exact geometry marks and quantities
+PASS visibility persists through project recovery with schema promotion and no stale ID forgiveness
+PASS deleting hidden references cleans visibility and undo restores both
+PASS hidden wall deletion and changing its type cannot leave stale display entries
+PASS plan rename retargets shared-axis and owned-element visibility without touching other levels
+PASS plan copy remaps visibility only to new IDs and destination level
+PASS deleting a level removes obsolete hidden levels but preserves shared remaining-axis state
+PASS visibility pruning is explicit and remapping never leaks unrelated levels
+PASS native DWG suppresses level-hidden axes and walls while its other level remains complete
+PASS complete workbook records display suppression without altering BOM projection
+PASS source spacing tool groups exact equal runs and retains true span measurements
+PASS equal spacing leaves unequal intervals individual and regroups on geometry edits
+PASS equal spacing does not combine across different element types
+PASS linked angle selects the actual acute and obtuse sectors
+PASS linked angle updates when the referenced line changes and blocks parallel or missing references
+PASS wall thickness dimension follows recorded thickness and station without altering the wall
+PASS linked wall thickness respects an arbitrary wall direction and rejects wrong references
+PASS linked dimensions remain live through save copy plan and undo
+PASS linked polyline segment references track the chosen segment
+PASS linked angle wall and collapsed spacing export native drawing geometry AutoCad2013
+PASS linked angle wall and collapsed spacing export native drawing geometry AutoCad2018
+PASS continuous grid dimension retains baseline exact distance and target references
+PASS continued dimensions follow moved reference axes and chain from last endpoint
+PASS continued dimension preview cancellation and dependent axis deletion are atomic
+PASS continued free-start dimension supports orthogonal turns and rejects parallel target lines
+PASS continued point dimensions retain exact offset anchors and follow member edits
+PASS cloud geometry closes outward scallops independently of input winding
+PASS cloud vertex and center grips retain every point and undo all geometry
+PASS cloud defaults outlines and linear tracking promote schema25 and survive recovery
+PASS invalid cloud shapes layers and excessive arc counts reject before mutation
+PASS native continued dimensions polygon clouds and multi-segment lines survive AutoCad2013
+PASS native continued dimensions polygon clouds and multi-segment lines survive AutoCad2018
+PASS personalized offset retains literal top bottom text and entered measured distance
+PASS personalized side follows stored member direction and station clamps to segment
+PASS personalized dimensions follow bearing edits with one undo and no load or quantity effect
+PASS personalized invalid distance and line references reject before modifying drawing
+PASS personalized copied grid reference resolves in an existing plan with another active system
+PASS personalized native DWG retains editable measured dimension labels and raw metadata
+PASS personalized schema and property editor draft preserve all four recorded fields
+PASS rectangle rotation around center retains dimensions and center
+PASS rectangle rotation around a corner fixes that world corner
+PASS rotated rectangle corner grip keeps the opposite corner fixed
+PASS rotated rectangle orthogonal copy and mirrors preserve all world vertices
+PASS rectangle angular move retains id and one undo restores its orientation
+PASS ellipse center and radii editing preserves exact dimensions
+PASS Shift circle uses equal signed corner spans in every quadrant
+PASS ellipse reference frame supports common rotated origin and rejects independently transformed axes
+PASS shape orientation save reopen and preview cancellation preserve state
+PASS rotated rectangle and ellipse native export preserves geometry AutoCad2013
+PASS rotated rectangle and ellipse native export preserves geometry AutoCad2018
+PASS leader picks remain transient until finish and text cancellation preserves bare path
+PASS leader one-point finish and cancelled multi-point session do not create geometry
+PASS leader styled text preserves rotation formatting and label at final vertex
+PASS leader vertices and label edit independently with atomic validation and undo
+PASS leader copy translation and mirror preserve every vertex and arrow endpoint
+PASS leader native DWG and workbook retain bare geometry styled text and point metadata
+PASS manual deck label retains entered fields and has no quantity effect
+PASS linked deck label follows current bundle product quantity length and mark
+PASS hidden deck label remains stored but exports no label geometry
+PASS deck labels reject unknown links and missing displayed gage
+PASS manual deck label rotation positioning and edit undo survive storage
+PASS deck label plan copy retains project-wide bundle reference without duplicating quantities
+PASS manual deck labels export native rotated editable text AutoCad2013
+PASS manual deck labels export native rotated editable text AutoCad2018
+PASS deck exact squares weight and unknown values preserve entered decimal quantities
+PASS deck draft roundtrip retains IDs fields global counts and exact fractions
+PASS deck replacement is one undoable edit and redo preserves complete schedule
+PASS deck storage and recovery promote old schema without mutating source
+PASS deck rejects ambiguous duplicate group but allows extra and other division
+PASS deck rejects duplicate object IDs marks excessive accessories and unknown enums
+PASS deck rejects invalid quantities lengths and decimal inputs without workspace mutation
+PASS linked deck bundle cannot be removed but standalone schedule can be cleared atomically
+PASS deck workbook separates supplier product division extra pages and uses numeric exact totals
+PASS deck-only workbook ignores unrelated pending joist marks without altering quantities
+PASS deck invalid workbook preserves existing export and leaves no temporary files
+PASS deck page native DWG contains editable entered table and no structural members AutoCad2013
+PASS deck page native DWG contains editable entered table and no structural members AutoCad2018
+PASS new notes reject duplicate current descriptions while legacy duplicates still load
+PASS note revision permits own description but rejects another current description
+PASS legacy user preferences retain autosave shortcuts and explicit global CAD defaults
+PASS CAD position history and shortcut preferences survive restart together
+PASS MRU ordering deduplicates and caps history without changing project files
+PASS invalid preference values and malformed history preserve existing saved defaults
+PASS reference position entry uses exact selected origin and roundtrips signed fractions
+PASS support coordinate view toggles preserve geometry metadata and exact stored global positions
+PASS new support reference default starts at reference origin and invalid switches are atomic
+PASS trace email composer escapes contents and validates recipients without sending
+PASS bridging library records five observed material marks stock lengths and extra values
+PASS bridging library buffered edits and cancellation cannot change saved source
+PASS bridging library empty list remains explicit through save with atomic undo redo
+PASS bridging library invalid marks lengths and percentages reject without partial edits
+PASS bridging material selection copies fixed fabrication inputs without geometry or quantity changes
+PASS bridging selected section distinguishes equal descriptions while library marks and stock do not
+PASS bridging material library edits do not rewrite existing rows or copied target library
+PASS bridging library storage retains exact definitions and optional old documents stay unchanged
+PASS bridging material workbook and native DWG retain chosen library provenance
+PASS arbitrary transform uses a fixed pivot and six decimal coordinate boundary
+PASS arbitrary assembly preview is cancellable and in place rotation retains station links with one undo
+PASS arbitrary assembly copies remap member and dimension references without modifying originals
+PASS rotated parallel bridging can place repeat and reverse rows at entered stations
+PASS nonparallel and nontransverse linked bridging still reject rather than projecting away errors
+PASS projected point dimension keeps projection through arbitrary rotation and later mirror
+PASS arbitrary rotation still requires explicit connected closure and destination column intersections
+PASS arbitrary assembly save reopen retains angles and editable linked rows
+PASS arbitrary assembly native export retains projected measurements and bridging AutoCad2013
+PASS arbitrary assembly native export retains projected measurements and bridging AutoCad2018
+PASS curved beam conversion uses the third point and preserves endpoints properties and identity
+PASS curved support percentage and exact stations follow circle with local normal offsets
+PASS curved bearing changes derive actual joist length and tangent skew with one undo
+PASS curved beam studs drawn length and midpoint labels follow actual arc
+PASS curved interpolation of recorded endpoint levels uses arc fraction
+PASS curved support linked column movement rejects atomically instead of replacing arc by chord
+PASS curved conversion rejects degenerate arcs and retains line dimension constraints
+PASS curved member copies translate center and preserve connected attachment stations
+PASS curved assembly mirrors preserve sweep direction and linked joist normal offsets
+PASS curved walls retain thickness as concentric outlines and no invented beam properties
+PASS curved native export preserves editable arcs centered labels and raw schema geometry
+PASS curved conversion back to line retains endpoints and recalculates dependent lengths
+PASS three point arcs retain the chosen through point and directed minor or major sweep
+PASS radius creation distinguishes both sides and major arcs and rejects impossible radius
+PASS decimal arc angles and tangents retain cardinal and quadrant directions
+PASS arc transforms preserve radius length and reverse sweep on mirrors
+PASS arc grips reshape via three points and center grip translates without changing radius
+PASS arc line intersections return both real crossings and exclude chord guesses
+PASS circle circle intersections filter both directed sweeps
+PASS clicked crossing branch persists through grid rotation and plan copy
+PASS grid attachments select the entered circular crossing rather than an implicit chord
+PASS arc axis substitution and conversion are atomic undoable and keep identity
+PASS arc line and construction trim retain the chosen portion and reject endpoint removal
+PASS curved grid line-only dimensions offsets and alignment reject without discarding curvature
+PASS curved grid properties retain metadata and changing radius updates or rejects real crossing dependencies
+PASS arc save reopen and mixed clipboard preserve circular geometry and selected branch
+PASS draft arcs export native editable ARC entities AutoCad2013
+PASS draft arcs export native editable ARC entities AutoCad2018
+PASS wall elevation links track level edits and undo exactly
+PASS wall elevations reject inverted bounds conflicting sources and missing levels
+PASS wall level deletion and unknown elevation reject atomically
+PASS wall unknown elevations remain unknown and nonwall detail rejects
+PASS wall plan copy remaps local level and retains external roof datum
+PASS wall drafts save and reopen retain exact arc and level fields
+PASS wall linked elevation detachment preserves known values for crossproject paste
+PASS wall arc conversion and return to line preserve recorded elevation fields
+PASS tie left side resolves exactly one column-linked girder at each end
+PASS tie right side and directed reversal select opposite physical side
+PASS tie column mode returns girder endpoints to recorded parent columns
+PASS tie ordinary joists excluded levels and missing preferences stay exact
+PASS tie ambiguous and missing left girders reject without mutation
+PASS tie apply preview cancel undo redo and stale preview are atomic
+PASS tie creation applies preferences and save reopen preserves exact target
+PASS tie unplaced members apply preferences when first placed
+PASS tie preferences plan copy delete and invalid references are consistent
+PASS beam continuation reproduces positive-shortens controller and extends adjoining beams
+PASS beam cantilever group updates are absolute preserve datum and undo all shared points
+PASS beam continuation tracks original column datum without accumulating cantilever offsets
+PASS beam continuation rejects negative consuming and conflicting updates atomically
+PASS beam property endpoint edits reconcile a positive length from the fixed datum
+PASS beam continuation creation rejects separated same-direction curved and self targets
+PASS beam continuation graph rejects cycles and two controllers for the same endpoint
+PASS beam continuation detaches without moving either beam and restores by undo
+PASS beam continuation clipboard closes dependencies remaps datum and is independent
+PASS beam continuation connected assembly mirror and plan copy retain independent links
+PASS beam continuation deleting connected group previews dependencies and undo restores links
+PASS beam continuation snapshot and editable support draft retain full datum provenance
+PASS split beam creates column-linked spans with unique names and conserved length
+PASS split beam remaps exact and boundary joist stations while retaining normal offsets
+PASS split beam calculated stud positions partition exactly without duplicates
+PASS split beam interpolates recorded endpoint levels and retains unknowns
+PASS split beam preview undo redo and linked dimensions preserve whole-span geometry
+PASS split beam rejects manual stud allocation curved members and absent cut columns
+PASS split beam reversed axis preserves ordered cuts and geometry
+PASS split beam retains spacing dimension reference without duplicate stations
+PASS split beam save reopen retains new bearings dimensions and exact lengths
+PASS axis level display changes only the requested plan's extents and bubbles
+PASS axis level display preserves actual structural grid intersections
+PASS axis level edits replace one override and undo redo exactly
+PASS axis null override fields inherit later base presentation changes
+PASS axis invalid extents missing levels duplicate rows and missing axes reject
+PASS axis display strict deserialization does not forgive stale rows
+PASS axis level save and recovery retain exact overrides and promote schema
+PASS axis level rename retargets overrides and undo restores source names
+PASS axis plan copy remaps only copied axes and destination level
+PASS axis deletion and plan deletion prune only affected overrides
+PASS arched axis permits per-level bubbles but rejects chord-like extents
+PASS native DWG uses selected level axis extents and bubbles AutoCad2013
+PASS native DWG uses selected level axis extents and bubbles AutoCad2018
+PASS column and wall elevations retain independent entered level offsets and unknowns
+PASS linked support elevations follow plan datum changes while plan geometry remains fixed
+PASS support elevation inversions conflicting references and missing levels reject atomically
+PASS attached column level edits lock while geometry and linked plan elevation remain editable
+PASS attached wall level mutation rejects without blocking drafting thickness edits
+PASS support elevation plan copy remaps own level and preserves external foundation
+PASS support elevation clipboard freezes resolved values without importing source levels
+PASS support elevation exact storage and editable support draft retain all fields
+PASS joist and girder drawn percent trims line symmetrically without moving bearings
+PASS drawn percent handles reversed diagonal legacy and boundary values
+PASS invalid joist and girder drawn percentages reject atomically
+PASS drawn percent is excluded from fabrication marks reference checks and quantities
+PASS drawn percent edit undo persistence and text drafts retain presentation fields
+PASS drawing length survives independent plan and clipboard copy
+PASS repeated joist creation inherits template drawing percent and permits explicit reset
+PASS native drawing and workbook preserve display length without truncating physical schedules
+PASS dimension creation defaults affect new IDs only and never change measured geometry
+PASS dimension defaults changed twice preserve saved rounding and undo new capture
+PASS dimension annotation capture preserves exact measurement and explicit text
+PASS dimension copies retain a legacy null snapshot after defaults are enabled
+PASS dimension copies retain a captured snapshot after current defaults change
+PASS dimension plan copy preserves both legacy null and captured display defaults
+PASS dimension crossproject clipboard copy retains a legacy null snapshot
+PASS dimension automatic leader threshold handles vector length enable and zero displacement
+PASS dimension precision formats signed midpoint metric and whole-degree values
+PASS dimension invalid precision threshold and leader space reject before mutation
+PASS dimension equidistant grouping uses element threshold and quantity option
+PASS dimension angle preference changes label precision while retaining true arc
+PASS dimension snapshots persist through save recovery and project templates
+PASS native dimensions preserve old new and metric text and exact measurements AutoCad2013
+PASS native dimensions preserve old new and metric text and exact measurements AutoCad2018
+PASS deck rectangular zone covers four full-width strips and derives quantities
+PASS deck maximum length includes overlap and never exceeds rounded maximum
+PASS deck forced end splits include half entered lap on each side
+PASS deck forced-end reference must be perpendicular and supports reversible removal
+PASS deck slope orientation adjusts either true cut length or projected sheet width
+PASS deck positive and per-edge offsets expand outward with exact directed start node
+PASS deck collinear perimeter split applies different extensions with explicit step join
+PASS deck schedule draft retains generated provenance and copied labels follow copied zones
+PASS deck triangle strips shorten with perimeter while full cut lengths round upward
+PASS deck grouping and editing keep manual rows and stable matching generated IDs
+PASS deck zone canvas move translates every perimeter node without adding quantities
+PASS deck preview cancellation undo redo and stale protection are atomic
+PASS deck deleted generated bundle freezes its label and undo restores link
+PASS deck zone copy plan clipboard cut and direct deletion keep generated provenance valid
+PASS deck invalid concave offsets stale sheet assignments and schedule edits reject without mutation
+PASS deck bundle assignments follow mirrored strip keys and survive storage
+PASS deck workbook includes exact individual sheet coordinates and generated links
+PASS deck zone native DWG exports editable strip outlines and labels AutoCad2013
+PASS deck zone native DWG exports editable strip outlines and labels AutoCad2018
+PASS start deck orientation rotates complete symbol and independent text direction
+PASS start deck canvas drag changes only placement and commits through canvas preview
+PASS edge deck left right follows member station and actual entered length
+PASS edge deck grip follows member station while retaining side length and text
+PASS edge deck linked member edits follow current geometry rather than stored point
+PASS edge deck curved beam uses circular station and tangent normal
+PASS edge deck excludes columns missing members invalid stations and nonpositive length
+PASS edge deck assembly mirror retains physical outward side and new member links
+PASS edge deck reversing joist preserves physical station and side
+PASS deck drafting clipboard brings member dependency and retains independent starts
+PASS deck drafting edit is undoable and native storage keeps all data
+PASS start deck and edge deck native DWG preserve editable arc text and dimensions AutoCad2013
+PASS start deck and edge deck native DWG preserve editable arc text and dimensions AutoCad2018
+PASS zone edge dimensions follow offsets and exact undo without adding material
+PASS zone clipboard closes dimension ownership and remaps all references in target
+PASS single zone copy includes its edge dimensions and quantities in one undo
+PASS plan copy connects zone dimensions only to copied deck zones
+PASS zone delete requires dependent acknowledgement and undo restores dimensions
+PASS deleting only a zone edge dimension retains zone and its takeoff
+PASS cut of a linked zone dimension preserves complete restorable zone group
+PASS splitting a perimeter edge retains edge dimension physical station
+PASS perimeter offset and new EOD dimension commit in one undo step
+PASS deck bundle overrides partition schedule pages without changing takeoff quantities or geometry
+PASS deck override inheritance follows zone edits while explicit bundle properties remain fixed
+PASS deck bundle page transfer preserves row links and resolves destination mark collisions
+PASS clearing deck bundle overrides merges matching pages and retains generated row identities
+PASS deck bundle destination material mismatch and invalid override reject atomically
+PASS deck default bundle override consistently applies to selected and remaining sheets with that number
+PASS deck case-variant default bundle assignments retain one group and stable IDs across regeneration
+PASS deck bundle overrides survive storage plan copy and cross-project clipboard with matching pages
+PASS deck override labels and exported schedule contain each bundle's entered material values
+PASS new project starting date is injected once and survives edits undo and reopening
+PASS template creation starts on the supplied date while legacy known and unknown dates stay intact
+PASS new native documents record observed creation version without claiming a user save
+PASS legacy save records current writer while original creation remains unknown
+PASS save as retains creation version and advances only the successful save version
+PASS failed save preserves project history file path dirty state and redo
+PASS undo redo change drafting content while retaining latest observed save history
+PASS autosave recovery preserves observed history and never claims a normal user save
+PASS templates start independent document history rather than inheriting source versions
+PASS mixed clipboard paste keeps target provenance and cannot overwrite creation history
+PASS document history validation and draft edits reject fabricated or malformed versions atomically
+PASS history promotes storage schema without source mutation and history-free storage remains legacy
+PASS plain storage and save APIs never invent an application version
+PASS local diagnostic trace distinguishes recorded provenance from unknown legacy history
+PASS deck perimeter element selection intersects ordered lines and records source identities
+PASS deck perimeter selection rejects repeated parallel and unordered edges without editing
+PASS deck canvas sheet hit and rectangle selection use actual sheet polygons
+PASS deck selected sheet reassignment preserves unselected memberships and quantity
+PASS deck offset dialog preview combines extension and linked EOD in one cancel and undo boundary
+PASS deck zone EOD resolves changed outward inward and zero offsets with stable captured length
+PASS deck bundle gauge is literal and rendered only for the selected bundle
+PASS deck interaction provenance and live zone dimensions survive storage without becoming member dependencies
+PASS deck interaction native output retains gauge editable live dimensions and zero witness AutoCad2013
+PASS deck interaction native output retains gauge editable live dimensions and zero witness AutoCad2018
+PASS video mark bars group adjacent piece marks and use source quantity format
+PASS mark bar creation uses separate mode and never combines nonadjacent equal marks
+PASS one moved run preserves other runs linked members and BOM and undo
+PASS run offsets survive label split and do not merge manually separated runs
+PASS bar offsets remap member IDs and mirror as vectors
+PASS copy plan retains independent bar positions with remapped references
+PASS invalid bar positions reject duplicate foreign and incompatible entries
+PASS equidistance tool retains individual unequal interval labels from source
+PASS grid label rotation and height preserve measurements and support atomic undo
+PASS grid label explicit rotation follows rotated grids and is relative to readable direction
+PASS grid label invalid text heights and rotations reject without mutation
+PASS new video drafting fields round trip exactly
+PASS native grid label style rotation and mark bars round trip AutoCad2013
+PASS native grid label style rotation and mark bars round trip AutoCad2018
+PASS automatic bridging reference dots match recorded two-row LH example and do not create annotations
+PASS reference dots disappear for unrecognized special and out of table designations
+PASS KCS reference rows use published equivalent section rather than the KCS suffix
+PASS reference dots follow support edits and undo without saving a stale dot cache
+PASS bridging properties preserve raw spacing and grouping override independently
+PASS imposed attachment types depths and difference in top are retained and affect optional piece identity
+PASS bridging malformed metadata is rejected without changing drawing or undo history
+PASS bridging detail property edits roundtrip with one atomic undo
+PASS drawing mark display changes labels while preserving fabrication identity and missing design labels
+PASS native DWG and workbook retain bridging properties and design display without changing BOM marks
+PASS angular offset creates exact positive and negative orthogonal copies
+PASS angular offset supports a nonorigin pivot and preserves reference line length
+PASS angular beam copies keep properties and source and undo atomically
+PASS angular line and dot copies retain diameter and exact geometry
+PASS angular duplicates full turns and repeated coincident copies reject atomically
+PASS angular count angle and stale requests reject before committing
+PASS angular offset rejects unsupported annotation kinds and attached beams
+PASS angular copied beam stud positions rotate with the beam line
+PASS angular move preserves identity properties and one undo restores coordinates
+PASS angular move line retains its id and rejects unchanged or multiple moves
+PASS angular move rotates every vertex of a closed drawing line
+PASS angular preview cancellation leaves the project and undo stack unchanged
+
+1413 passed; 0 failed.
+Scope: units/model/settings/templates/recovery/grid/dimension/support-placement/note-library/BOM/Excel/native-DWG read-back/workspace consistency; published SJI 2020 K/KCS/LH/DLH uniform-load screening boundaries and synthetic workflow examples. Windows UI execution, AutoCAD acceptance and complete engineering design remain unverified.

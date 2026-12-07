@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-11",
+  "purpose": "Independent parsing of application-generated native DWG; not AutoCAD application acceptance",
+  "reader": "GNU LibreDWG 0.14",
+  "reader_path": "/Users/abdullahusama/Desktop/cad-app/.tools/libredwg-build/libredwg-0.14/programs/dwgread",
+  "source": "https://ftp.gnu.org/gnu/libredwg/libredwg-0.14.tar.xz",
+  "build_dependency": "https://distfiles.ariadne.space/pkgconf/pkgconf-1.6.3.tar.xz",
+  "verification": "HTTPS downloads; SHA-256 recorded for reproducibility. Detached signatures were not verified.",
+  "sha256": {
+    ".tools/libredwg-build/libredwg-0.14.tar.xz": "62ebb73b984f865960f20ed26619ea5f8789d5e3fd088fa40a2598384da81275",
+    ".tools/libredwg-build/pkgconf-1.6.3.tar.xz": "61f0b31b0d5ea0e862b454a80c170f57bad47879c0c42bd8de89200ff62ea210",
+    ".tools/libredwg-build/libredwg-0.14/programs/dwgread": "4b85d1c2f9d64abdefc78c18c59c8a74531d965d4f339329ced4ace5b3cd15f2"
+  },
+  "pkgconf_configure": "./configure --disable-shared --enable-static --prefix=/Users/abdullahusama/Desktop/cad-app/.tools/libredwg-build/dependencies",
+  "libredwg_configure": "PKG_CONFIG=/Users/abdullahusama/Desktop/cad-app/.tools/libredwg-build/pkgconf-1.6.3/pkgconf ./configure --disable-bindings --disable-python --disable-docs --disable-shared --enable-static --disable-Werror CFLAGS=-O1",
+  "libredwg_build": [
+    "make -j4 -C src",
+    "make -j4 -C programs dwgread"
+  ],
+  "reported_version": "dwgread 0.14",
+  "source_changes": false,
+  "system_installation": false,
+  "logs": [
+    ".tools/libredwg-build/configure.log",
+    ".tools/libredwg-build/build.log",
+    ".tools/libredwg-build/pkgconf-configure.log",
+    ".tools/libredwg-build/pkgconf-build.log"
+  ]
+}

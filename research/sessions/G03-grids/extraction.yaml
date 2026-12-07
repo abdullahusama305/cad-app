@@ -1,0 +1,27 @@
+meta:
+  tag: G03-grids
+  area: grid-layout
+  reviewed_by: Codex
+  reviewed_on: '2026-09-21'
+  one_line: Axis dimension and display-state examples.
+  review_scope: Eight overview frames plus readable 2:03 and 3:15 frames. Machine
+    narration not fully audio-verified.
+features:
+- id: F-006
+  area: grid-layout
+  name: Separate grid bubbles and visibility
+  does: Axis table has independent Side and State fields. A1 has No bubble and Invisible
+    while neighboring rows remain visible.
+  evidence: observed
+  src: '[G03-grids@3:15]'
+  status: states observed; Hidden versus Invisible behavior unresolved
+entities: []
+ui: []
+workflows: []
+rules: []
+gotchas: []
+open_questions:
+- q: What are the exact differences between Hidden and Invisible, and do either affect
+    dimensions, export or attached objects?
+  src: '[G03-grids@3:15]'
+  blocks: Grid display/export semantics

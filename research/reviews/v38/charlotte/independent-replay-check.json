@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "scope": "Charlotte car-wash placed-joist subset; not complete 91-joist project acceptance",
+  "source_sha256": "d2bcdb07bb768bc333b24a3da35676e4fbd87d49fa83a243cf0ff360cbafabb0",
+  "placed_joists": 12,
+  "marks": {
+    "J15": 2,
+    "J16": 2,
+    "J17": 2,
+    "J18": 6
+  },
+  "wall_centerline_and_entered_face_offsets": "passed",
+  "source_dimension_chains": "passed",
+  "workbook_sheets": 15,
+  "package_files": 4,
+  "package_hashes_and_source": "passed",
+  "independent_dwg": [
+    {
+      "file": "charlotte-car-wash-AutoCad2013.dwg",
+      "reader": "LibreDWG",
+      "result": "SUCCESS 0x0",
+      "joists": 12,
+      "dimensions": 4
+    },
+    {
+      "file": "charlotte-car-wash-AutoCad2018.dwg",
+      "reader": "LibreDWG",
+      "result": "SUCCESS 0x0",
+      "joists": 12,
+      "dimensions": 4
+    }
+  ],
+  "engineering_signoff": "not established",
+  "windows_ui_and_autocad_acceptance": "not established"
+}

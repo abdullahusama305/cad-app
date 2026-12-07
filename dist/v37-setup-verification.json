@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "version": "0.37.0",
+  "file": "dist/JoistDetailer-Setup-v37.exe",
+  "bytes": 104734582,
+  "sha256": "6e5e28e76ee076ad3ecd9c35915a1a8350f6af88722d499623049cdf515a0a49",
+  "architecture": "Windows x64 GUI",
+  "self_contained_single_file": true,
+  "signed": false,
+  "portable_zip_sha256": "0f9f7b996d99161caa12c71c21c50c39a0cfc4acbeb727e433d02b0436861282",
+  "payload_checks": [
+    "embedded archive matches verified portable package",
+    "real payload staged extraction and all manifest hashes",
+    "repeat install preserves user-created files",
+    "modified application rejected without overwrite"
+  ],
+  "regression_tests_passed": 827,
+  "independent_dwgs": 40,
+  "independent_workbooks": 10,
+  "windows_launch_shortcuts_uninstall": "not run",
+  "autocad_acceptance": "not run",
+  "phase1_status": "incomplete; see docs/41-phase-1-acceptance.md"
+}

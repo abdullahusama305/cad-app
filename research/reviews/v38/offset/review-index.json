@@ -1,0 +1,10 @@
+{
+  "frame": "S2V15-0159.png",
+  "sha256": "e904e591ac1ffe6407ae8cc2f890c0429a241795276864773889dfe9fa87a410",
+  "source": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_15.mp4",
+  "citation": "[S2V15-sample2@1:59]",
+  "evidence": "observed",
+  "observation": "Item Offset (Beams) dialog; count 1, distance 4 feet 2 inches, Offset to joist(s) checked. Other conversion/radial controls are shown but not demonstrated here.",
+  "related_stated": "Beam and joist repeated offsets described at 1:56\u20132:50.",
+  "policy": "The rebuild requires explicit joist bearings and properties for beam conversion; no beam-capacity-to-joist designation inference."
+}

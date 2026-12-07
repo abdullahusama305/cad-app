@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "members": 5,
+  "calculations": {
+    "kcs": 1,
+    "dlh_exact": 1,
+    "dlh_interpolated": 1,
+    "dlh_short_span": 2
+  },
+  "workbook_sheets": 12,
+  "cad_check": "Independent DWG model-space reader verified five JOISTS lines",
+  "checks": [
+    "Independent feet-based KCS moment/shear and unit-load deflection",
+    "DLH CSV interpolation/short-span rules",
+    "No pound-total versus plf confusion",
+    "XLSX numeric/source cells",
+    "Saved catalog schema and reference selection stamps"
+  ],
+  "hashes": {
+    "extended-reference-demo.joist.json": "b337456362c039912007373a0b62d71ee83a38df22d2680a7ff41ea971b2d308",
+    "extended-reference-demo.xlsx": "b069bbdc2d6f31528b4b110bf7ce00825a58d937f623420b39cfd9f7f3787490",
+    "extended-reference-demo.dwg": "e7c399099a926419550be78728c5a0dcceecd863add0e64db5f8026e098b2f7c",
+    "extended-reference-checks.json": "0e618d735da6328be79581679f16f8937dae8611934966d5ff263bc61908db87"
+  }
+}

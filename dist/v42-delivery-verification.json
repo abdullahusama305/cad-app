@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "version": "0.42.0",
+  "installer": {
+    "path": "dist/JoistDetailer-Setup-v42.exe",
+    "bytes": 171884406,
+    "sha256": "188910e2a07893c258a8d5f5e421c523200a87c8d6f50a6ab673bb66d681fd90",
+    "pe_machine": "AMD64"
+  },
+  "portable": {
+    "status": "passed",
+    "zip": "dist/JoistDetailer-Windows-CAD-v42.zip",
+    "bytes": 134275209,
+    "sha256": "b66f846a7fab0b5d2e0917535fb4faa178204dd633fd8da48f7afc45eb64b173",
+    "exe_sha256": "92ef88366a08699077717e057f31164ac829ddc6680caa2b91e7f04003e5e452",
+    "files": 1437,
+    "version": "0.42.0",
+    "regression_tests": 1470,
+    "independent_dwgs": 95,
+    "independent_workbooks": 49,
+    "windows_ui": "not run",
+    "autocad_acceptance": "not run"
+  },
+  "installer_checks": {
+    "status": "passed",
+    "version": "0.42.0",
+    "embedded_zip_sha256": "b66f846a7fab0b5d2e0917535fb4faa178204dd633fd8da48f7afc45eb64b173",
+    "checks": [
+      "embedded archive matches verified portable package",
+      "real payload staged extraction and all manifest hashes",
+      "repeat install preserves user-created files",
+      "modified application rejected without overwrite"
+    ],
+    "windows_shortcuts_launch_uninstall": "not run; Windows required"
+  },
+  "mixed_model_workflow": {
+    "status": "passed",
+    "joists": 500,
+    "native_dwg_check": "outputs/v42-verification/mixed-model-native-check.json",
+    "workbook_check": "outputs/v42-verification/mixed-model-workbook-check.json"
+  }
+}

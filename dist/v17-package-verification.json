@@ -1,0 +1,21 @@
+{
+  "version": "0.17.0",
+  "architecture": "PE AMD64",
+  "regressions_passed": 295,
+  "regressions_failed": 0,
+  "release_build": "passed, zero warnings/errors",
+  "publish": "passed",
+  "zip_crc": "passed",
+  "packaged_hashes": "passed",
+  "independent_dwg_reads": "11 samples + 2 package drawings + 128 metadata-boundary samples SUCCESS 0x0; diagnostic warnings retained",
+  "independent_excel_read": "6 workbooks; 9/9/10/10/12/13 sheets; exact BOM, detail anchors, girder panels/ends, bridging anchors and metadata reconciliation passed",
+  "package_consistency": "passed; 36 members, 2 plans, all workbook cells and file hashes match",
+  "windows_ui_execution": "pending",
+  "autocad_acceptance": "pending",
+  "archive": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Windows-CAD-v17.zip",
+  "archive_bytes": 60422691,
+  "archive_sha256": "7526f2fcda306344c04acacd6136bfc24cb1ded91616650ff4a7bb90862fc281",
+  "exe_sha256": "8d351aba062bffc26250493209fe98c0c67d675dd6d2f06fa1ad3b97625f3fb6",
+  "dwg_sample_zip": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-DWG-Samples-v17.zip",
+  "dwg_sample_zip_sha256": "4401eab73e6999349a554a2199b8f8f361d0d63c2c3afc7923fefa5ea3098384"
+}

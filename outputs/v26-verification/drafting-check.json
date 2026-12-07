@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "drafting-before-AutoCad2013.dwg",
+      "sha256": "a601688986253be030bec2bdaa2ed11f72cf05aacf739fd40308783c007a5a5f",
+      "status": "passed",
+      "ellipses": 2,
+      "filled_dots": 4,
+      "rectangle_edges": 4,
+      "lines": 1,
+      "measurements_inches": [
+        120,
+        120
+      ],
+      "custom_text_position": [
+        68.0,
+        672.64
+      ]
+    },
+    {
+      "file": "drafting-before-AutoCad2018.dwg",
+      "sha256": "7533cd2a6e6a345cc930072fcfd10be7aad7bf2dd27a775957b1d7887afdf07b",
+      "status": "passed",
+      "ellipses": 2,
+      "filled_dots": 4,
+      "rectangle_edges": 4,
+      "lines": 1,
+      "measurements_inches": [
+        120,
+        120
+      ],
+      "custom_text_position": [
+        68.0,
+        672.64
+      ]
+    },
+    {
+      "file": "drafting-aligned-AutoCad2013.dwg",
+      "sha256": "211940fd26c1dfd358291081c0e4f04afb0bf1415d8edea1116524e41af9f28f",
+      "status": "passed",
+      "ellipses": 2,
+      "filled_dots": 4,
+      "rectangle_edges": 4,
+      "lines": 1,
+      "measurements_inches": [
+        120,
+        120
+      ],
+      "custom_text_position": [
+        68.0,
+        712.64
+      ]
+    },
+    {
+      "file": "drafting-aligned-AutoCad2018.dwg",
+      "sha256": "3b41c30ceda0780ab4212a83815c3bd21c1af6ae0e6c6d0271c086e10d3c1bf9",
+      "status": "passed",
+      "ellipses": 2,
+      "filled_dots": 4,
+      "rectangle_edges": 4,
+      "lines": 1,
+      "measurements_inches": [
+        120,
+        120
+      ],
+      "custom_text_position": [
+        68.0,
+        712.64
+      ]
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "drafting-before.xlsx",
+      "sha256": "0ad75f3feb3af4e216a0a761444dd13e4b520f60e66eb60a71fb09bcaaf4530b",
+      "status": "passed",
+      "sheets": 12,
+      "primitives": {
+        "DraftRectangle": 1,
+        "DraftLine": 1,
+        "DraftEllipse": 2,
+        "DraftPoint": 4
+      }
+    },
+    {
+      "file": "drafting-aligned.xlsx",
+      "sha256": "0ad75f3feb3af4e216a0a761444dd13e4b520f60e66eb60a71fb09bcaaf4530b",
+      "status": "passed",
+      "sheets": 12,
+      "primitives": {
+        "DraftRectangle": 1,
+        "DraftLine": 1,
+        "DraftEllipse": 2,
+        "DraftPoint": 4
+      }
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

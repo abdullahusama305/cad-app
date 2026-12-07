@@ -1,0 +1,22 @@
+{
+  "version": "V28",
+  "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_28.mp4",
+  "source_sha256": "d209d94accd42286b9c33bec35a23f08d8e80e045eabb3dccd3868bc2847f457",
+  "evidence": "Observed controls and narrated additional-page count; unshown option semantics remain implementation choices.",
+  "frames": [
+    {
+      "file": "frames/S2V28-0215.png",
+      "tag": "S2V28-sample2",
+      "time": "2:15",
+      "sha256": "059a00d571385696988988124af76d968c97b423b9ee426629c0bdd2666b95bf"
+    },
+    {
+      "file": "frames/S2V28-0255.png",
+      "tag": "S2V28-sample2",
+      "time": "2:55",
+      "sha256": "2b26a3eb432199afc5dae5911a22d24a34658c92f1ed06bad5f0c8c66408af1d"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

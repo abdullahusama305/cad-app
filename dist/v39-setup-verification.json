@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "version": "0.39.0",
+  "embedded_zip_sha256": "98adc6c7fb3d3d83ba010f79fd372fb5539693f28ad65b4108e2c16e52f1f95f",
+  "checks": [
+    "embedded archive matches verified portable package",
+    "real payload staged extraction and all manifest hashes",
+    "repeat install preserves user-created files",
+    "modified application rejected without overwrite"
+  ],
+  "windows_shortcuts_launch_uninstall": "not run; Windows required",
+  "exe": "dist/JoistDetailer-Setup-v39.exe",
+  "bytes": 106829174,
+  "sha256": "8eb41a2cfbccb3166dd4c1a57dfc110543d6b3051247117c02d84faec2db1856",
+  "architecture": "x64",
+  "subsystem": "Windows GUI",
+  "signed": false
+}

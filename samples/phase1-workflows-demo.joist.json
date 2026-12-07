@@ -1,0 +1,2656 @@
+{
+  "SchemaVersion": 25,
+  "ProjectName": "Edge and girder section study \u2014 synthetic",
+  "Joists": [
+    {
+      "Id": "58994770-f1fd-4c94-b2b7-02c272d7b695",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 600
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 1.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -3
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 6.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": {
+          "Name": "1",
+          "Revision": "r1"
+        },
+        "RightTemplate": {
+          "Name": "W-PEN",
+          "Revision": "r1",
+          "FaceDistance": {
+            "Inches": 5
+          }
+        },
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 598.5
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "3e27a26e-21b0-4d93-b7c1-069c7398cfb3",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        },
+        "End": {
+          "SupportId": "32eedb73-1d02-4d77-b7c3-b6279b7b359b",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J1",
+        "Signature": "B96C89984EE197A85601DC8B44C7CF43F1E9E4160D8B52BF984F022A4A9EBFAB"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": true,
+      "FollowRightTemplate": true
+    },
+    {
+      "Id": "97bd52eb-0a3e-41dd-a2a6-e7ebabf51701",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "J3",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 720
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 1.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 5
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": {
+          "Name": "1",
+          "Revision": "r1"
+        },
+        "RightTemplate": {
+          "Name": "G-SEAT",
+          "Revision": "r1"
+        },
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 723.5
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "3e27a26e-21b0-4d93-b7c1-069c7398cfb3",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        },
+        "End": {
+          "SupportId": "225bca68-3a12-40a3-9542-72ce292d58dd",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J3",
+        "Signature": "E70C34C9F65BE76B8B196FF1B6C59BED95093E04A8E7844E4212AA0E268DC482"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": true,
+      "FollowRightTemplate": true
+    },
+    {
+      "Id": "ccca9e79-ba03-4487-9db3-3e9a0ff5b556",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 600
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 1.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": null,
+            "THType": null,
+            "Side": null,
+            "TH2": null
+          }
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": {
+          "Name": "1",
+          "Revision": "r1"
+        },
+        "RightTemplate": {
+          "Name": "EDGE",
+          "Revision": "r1"
+        },
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 603.5
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "3e27a26e-21b0-4d93-b7c1-069c7398cfb3",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 500
+          }
+        },
+        "End": {
+          "SupportId": "f29b6d32-0e29-44b0-be4d-7bd3912e2de3",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 0
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "J2",
+        "Signature": "EC2AA3F16F4F0A1EEA2415F0B42DFD9E787958A48F7B0FDE2E04035DCB091F67"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": true
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [],
+  "ReferenceSystems": [
+    {
+      "Id": "23b150ba-2e85-4db8-becb-a1291257af6f",
+      "Name": "Global",
+      "OriginX": {
+        "Inches": 0
+      },
+      "OriginY": {
+        "Inches": 0
+      },
+      "Axes": [
+        {
+          "Id": "d1bc6d4a-139b-4738-a174-d57af40ddbd8",
+          "Name": "A",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -50
+          },
+          "End": {
+            "Inches": 550
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "43180f5c-a561-4360-96cf-5852592d7fdd",
+          "Name": "1",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -50
+          },
+          "End": {
+            "Inches": 1050
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "3e27a26e-21b0-4d93-b7c1-069c7398cfb3",
+      "PlanId": "Demo",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST BEAM",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST BEAM",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": {
+        "ColumnId": "5bd00504-b080-4246-9643-eef3ea420982",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "EndColumn": {
+        "ColumnId": "2531f439-69db-4862-a85e-e55a21af6300",
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "Label": null,
+      "SectionWidth": null,
+      "BeamDetail": {
+        "Gauge": {
+          "Inches": 3.5
+        },
+        "Studs": 12,
+        "Orientation": 1,
+        "LeftLevel": {
+          "Inches": 144
+        },
+        "RightLevel": {
+          "Inches": 150
+        },
+        "InvertHssDimensions": false,
+        "StudSpacing": {
+          "Inches": 12
+        },
+        "StudSymbol": "S1"
+      }
+    },
+    {
+      "Id": "ef610892-1927-4e59-86bf-07c7f6c83cd0",
+      "PlanId": "Demo",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST BEAM",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST BEAM",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "37381d17-6a99-4524-bbbe-673c635999d6",
+      "PlanId": "Demo",
+      "Name": "C3",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 500
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 500
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST COLUMN",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST COLUMN",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "5bd00504-b080-4246-9643-eef3ea420982",
+      "PlanId": "Demo",
+      "Name": "C1",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST COLUMN",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST COLUMN",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "2531f439-69db-4862-a85e-e55a21af6300",
+      "PlanId": "Demo",
+      "Name": "C2",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST COLUMN",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST COLUMN",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "32eedb73-1d02-4d77-b7c3-b6279b7b359b",
+      "PlanId": "Demo",
+      "Name": "W1",
+      "Kind": 2,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "DivisionId": "01",
+      "Section": null,
+      "Thickness": {
+        "Inches": 10
+      },
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "225bca68-3a12-40a3-9542-72ce292d58dd",
+      "PlanId": "Demo",
+      "Name": "G1",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 720
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 720
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST GIRDER",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST GIRDER",
+        "Category": "GIRDER",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": {
+        "Depth": {
+          "Inches": 36
+        },
+        "Left": {
+          "TopExtension": {
+            "Inches": -4.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 8
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 4.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Panels": [
+          {
+            "Tag": "P1",
+            "Station": {
+              "Inches": 300
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          }
+        ],
+        "Notes": [],
+        "LeftSection": {
+          "Reference": {
+            "Name": "G-WALL",
+            "Revision": "r2",
+            "FaceDistance": {
+              "Inches": 6
+            }
+          },
+          "Bearing": 2,
+          "Follow": true
+        },
+        "RightSection": {
+          "Reference": {
+            "Name": "G-COLUMN",
+            "Revision": "r1",
+            "FaceDistance": {
+              "Inches": 3
+            }
+          },
+          "Bearing": 0,
+          "Follow": true
+        }
+      },
+      "GirderMark": {
+        "PieceMark": "G1",
+        "Signature": "CC066EDCB315D86595D8DAED0E49CA9F24BA90E11AF5D7BE3B6FDF2A8A5D0E7B"
+      },
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "f29b6d32-0e29-44b0-be4d-7bd3912e2de3",
+      "PlanId": "Demo",
+      "Name": "C4",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 500
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 500
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST COLUMN",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST COLUMN",
+        "Category": "STEEL",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "1289ae4b-c068-4fe7-ba5e-f530b0212e70",
+      "PlanId": "Demo",
+      "Name": "G2",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 900
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 900
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST GIRDER",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST GIRDER",
+        "Category": "GIRDER",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": {
+        "Depth": {
+          "Inches": 36
+        },
+        "Left": {
+          "TopExtension": {
+            "Inches": -4
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 8
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": -5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 4.5
+          },
+          "BottomChordExtension": {
+            "Inches": 5
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Panels": [
+          {
+            "Tag": "P1",
+            "Station": {
+              "Inches": 300
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          }
+        ],
+        "Notes": [],
+        "LeftSection": {
+          "Reference": {
+            "Name": "G-WALL",
+            "Revision": "r1",
+            "FaceDistance": {
+              "Inches": 6
+            }
+          },
+          "Bearing": 2,
+          "Follow": false
+        },
+        "RightSection": {
+          "Reference": {
+            "Name": "G-COLUMN",
+            "Revision": "r1",
+            "FaceDistance": {
+              "Inches": 3
+            }
+          },
+          "Bearing": 0,
+          "Follow": false
+        }
+      },
+      "GirderMark": {
+        "PieceMark": "G2",
+        "Signature": "44C3F70329E48C448D2B784229E4F60C388358221BB0B6F74027FF6A6A6651BE"
+      },
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [
+    {
+      "Id": "842616b9-a58c-4010-9cd0-ce00c0306ad0",
+      "Name": "1",
+      "Description": "Synthetic beam condition",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 1.5
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": null,
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 1.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 1.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 5
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered dimensions; not a design approval."
+      },
+      "ConditionCode": "600",
+      "ApplicableSupports": [
+        1
+      ]
+    },
+    {
+      "Id": "d17d7354-4482-4db7-92dd-dff229bf53d2",
+      "Name": "2",
+      "Description": "Synthetic column-face condition",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 0.5
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": {
+          "Inches": 2.5
+        },
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 0.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 2.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 0.5
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 3.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": ""
+      },
+      "ConditionCode": "607",
+      "ApplicableSupports": [
+        0
+      ]
+    },
+    {
+      "Id": "ff3e62c8-eb1d-4336-bd93-af967ca864d9",
+      "Name": "W-PEN",
+      "Description": "Joist at wall pocket / seat",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": null,
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered example; not an engineered connection.",
+        "Basis": 2
+      },
+      "ConditionCode": "604a",
+      "ApplicableSupports": [
+        2
+      ]
+    },
+    {
+      "Id": "c01ae137-a2a0-4da8-97cf-c19a11eaf8cf",
+      "Name": "G-SEAT",
+      "Description": "Joist on a joist girder with shoe hole",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered example; not an engineered connection."
+      },
+      "ConditionCode": "603b",
+      "ApplicableSupports": [
+        3
+      ]
+    },
+    {
+      "Id": "7440805d-1d92-4cb1-9d83-54e0346e62a5",
+      "Name": "OPPOSED",
+      "Description": "Opposed joists on a beam without shoe holes",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": null,
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered example; not an engineered connection."
+      },
+      "ConditionCode": "601a",
+      "ApplicableSupports": [
+        1
+      ]
+    },
+    {
+      "Id": "3552c275-c2e0-4761-9f59-67364ed9f7de",
+      "Name": "C-TOP",
+      "Description": "Column face on an angle seat at column top",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered example; not an engineered connection."
+      },
+      "ConditionCode": "607a",
+      "ApplicableSupports": [
+        0
+      ]
+    },
+    {
+      "Id": "95623f15-eb68-47df-af01-b28e8bfc0b62",
+      "Name": "SPECIAL",
+      "Description": "SP Joist Section \u2014 entered values",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 2.5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 1.5
+        },
+        "Connection": null,
+        "DepthReference": null
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 2.5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 6
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 1.5
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Notes": "Synthetic entered example; not an engineered connection.",
+        "Basis": 0
+      },
+      "ConditionCode": "SP-JOIST",
+      "ApplicableSupports": [
+        1
+      ]
+    },
+    {
+      "Id": "7713c16e-64ad-402e-b770-15b5903eb5ee",
+      "Name": "EDGE",
+      "Description": "Synthetic entered section; not a structural connection approval",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 2
+        },
+        "Connection": null,
+        "DepthReference": null,
+        "SectionParameters": {
+          "Edge": {
+            "Inches": 1.25
+          },
+          "Offset": {
+            "Inches": -0.5
+          },
+          "TH": null,
+          "THType": null,
+          "Side": null,
+          "TH2": null
+        }
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": null,
+            "THType": null,
+            "Side": null,
+            "TH2": null
+          }
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": null,
+            "THType": null,
+            "Side": null,
+            "TH2": null
+          }
+        },
+        "Notes": "",
+        "Basis": 0
+      },
+      "ConditionCode": "609",
+      "ApplicableSupports": [
+        0
+      ]
+    },
+    {
+      "Id": "1fd849a0-2bfa-4bd9-9000-1ac6f0858d88",
+      "Name": "G-WALL",
+      "Description": "Synthetic entered section; not a structural connection approval",
+      "Revision": "r1",
+      "IsCurrent": false,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 5
+        },
+        "SeatHole": null,
+        "BottomChordExtension": {
+          "Inches": 2
+        },
+        "Connection": null,
+        "DepthReference": null,
+        "SectionParameters": {
+          "Edge": {
+            "Inches": 1.25
+          },
+          "Offset": {
+            "Inches": -0.5
+          },
+          "TH": {
+            "Inches": 6
+          },
+          "THType": "Entered-A",
+          "Side": "Near",
+          "TH2": {
+            "Inches": 4
+          }
+        }
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Notes": "",
+        "Basis": 2
+      },
+      "ConditionCode": "700a",
+      "ApplicableSupports": [
+        2
+      ]
+    },
+    {
+      "Id": "64436852-5672-4e0a-847d-31a36a63ba3c",
+      "Name": "G-COLUMN",
+      "Description": "Synthetic entered section; not a structural connection approval",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 2
+        },
+        "Connection": null,
+        "DepthReference": null,
+        "SectionParameters": {
+          "Edge": {
+            "Inches": 1.25
+          },
+          "Offset": {
+            "Inches": -0.5
+          },
+          "TH": {
+            "Inches": 6
+          },
+          "THType": "Entered-A",
+          "Side": "Near",
+          "TH2": {
+            "Inches": 4
+          }
+        }
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Notes": "",
+        "Basis": 1
+      },
+      "ConditionCode": "707",
+      "ApplicableSupports": [
+        0
+      ]
+    },
+    {
+      "Id": "bce3ac78-0c33-4bfb-a9b0-48c0de58d09d",
+      "Name": "G-SPECIAL",
+      "Description": "Synthetic entered section; not a structural connection approval",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 5
+        },
+        "SeatHole": {
+          "Inches": 1.5
+        },
+        "BottomChordExtension": {
+          "Inches": 2
+        },
+        "Connection": null,
+        "DepthReference": null,
+        "SectionParameters": {
+          "Edge": {
+            "Inches": 1.25
+          },
+          "Offset": {
+            "Inches": -0.5
+          },
+          "TH": {
+            "Inches": 6
+          },
+          "THType": "Entered-A",
+          "Side": "Near",
+          "TH2": {
+            "Inches": 4
+          }
+        }
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": {
+            "Inches": 1.5
+          },
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Notes": "",
+        "Basis": 0
+      },
+      "ConditionCode": "SP-GIRDER",
+      "ApplicableSupports": [
+        0
+      ]
+    },
+    {
+      "Id": "7c04dcce-d9b2-4b89-8dea-2b58d1ae1159",
+      "Name": "G-WALL",
+      "Description": "Synthetic entered section; not a structural connection approval",
+      "Revision": "r2",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": {
+          "Inches": 2
+        },
+        "SeatType": "F",
+        "Clearance": {
+          "Inches": 4
+        },
+        "BearingDepth": {
+          "Inches": 5
+        },
+        "SeatHole": null,
+        "BottomChordExtension": {
+          "Inches": 2
+        },
+        "Connection": null,
+        "DepthReference": null,
+        "SectionParameters": {
+          "Edge": {
+            "Inches": 1.25
+          },
+          "Offset": {
+            "Inches": -0.5
+          },
+          "TH": {
+            "Inches": 6
+          },
+          "THType": "Entered-A",
+          "Side": "Near",
+          "TH2": {
+            "Inches": 4
+          }
+        }
+      },
+      "SmartSection": {
+        "K": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "LH": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "F",
+          "Clearance": {
+            "Inches": 4
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 2
+          },
+          "Connection": null,
+          "DepthReference": null,
+          "SectionParameters": {
+            "Edge": {
+              "Inches": 1.25
+            },
+            "Offset": {
+              "Inches": -0.5
+            },
+            "TH": {
+              "Inches": 6
+            },
+            "THType": "Entered-A",
+            "Side": "Near",
+            "TH2": {
+              "Inches": 4
+            }
+          }
+        },
+        "Notes": "",
+        "Rules": {
+          "EXT": {
+            "Formula": "EXT \u002B OFFSET",
+            "Rounding": 3,
+            "Increment": {
+              "Inches": 0.125
+            }
+          },
+          "Clear": null,
+          "SH": null,
+          "BCX": null
+        },
+        "Basis": 2
+      },
+      "ConditionCode": "700a",
+      "ApplicableSupports": [
+        2
+      ]
+    }
+  ],
+  "Information": {
+    "ProjectNumber": "TEST-32",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "c491b408-dac8-459d-be6a-fcec40d71375",
+      "Plan": "Demo",
+      "Kind": 14,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -180
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -180
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "225bca68-3a12-40a3-9542-72ce292d58dd"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "3158cc14-e9d6-46ff-804c-023a959e0002",
+      "Plan": "Demo",
+      "Kind": 18,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -700
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "ccca9e79-ba03-4487-9db3-3e9a0ff5b556"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 4
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": true,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<Window x:Class="JoistDetailer.Desktop.PlacementDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Joist placement" Width="600" SizeToContent="Height" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" Loaded="DialogLoaded">
+  <StackPanel Margin="24">
+    <TextBlock x:Name="Heading" FontSize="24" FontWeight="SemiBold" />
+    <TextBlock Text="Choose two supports. A filled station field takes precedence over percentage. Distances follow each support's start-to-end direction; columns use zero. Diagonal derived lengths and station coordinates round to 0.000001 inch."
+               Foreground="#526172" TextWrapping="Wrap" Margin="0,6,0,18" />
+    <Grid>
+      <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="20" /><ColumnDefinition /></Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock Text="Start support" />
+        <ComboBox x:Name="StartSupportPicker" DisplayMemberPath="Label" SelectedValuePath="Id"
+                  SelectedValue="{Binding StartSupportId}" SelectionChanged="InputChanged" Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="Start position (%)" />
+        <TextBox Text="{Binding StartPercent, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+        <TextBlock Text="Station along support (optional)" />
+        <TextBox Text="{Binding StartDistance, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+        <TextBlock Text="Normal offset (+ left / − right)" />
+        <TextBox Text="{Binding StartNormalOffset, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+      </StackPanel>
+      <StackPanel Grid.Column="2">
+        <TextBlock Text="End support" />
+        <ComboBox x:Name="EndSupportPicker" DisplayMemberPath="Label" SelectedValuePath="Id"
+                  SelectedValue="{Binding EndSupportId}" SelectionChanged="InputChanged" Margin="0,3,0,10" Padding="4" />
+        <TextBlock Text="End position (%)" />
+        <TextBox Text="{Binding EndPercent, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+        <TextBlock Text="Station along support (optional)" />
+        <TextBox Text="{Binding EndDistance, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+        <TextBlock Text="Normal offset (+ left / − right)" />
+        <TextBox Text="{Binding EndNormalOffset, UpdateSourceTrigger=PropertyChanged}" TextChanged="InputChanged" />
+      </StackPanel>
+    </Grid>
+    <TextBlock Text="+ offset ↑ left side&#10;Support start ───→ end&#10;− offset ↓ right side&#10;View in plan, looking from each support's start toward its end. Enter a signed distance to the bearing line; no face is chosen automatically. Columns require zero." TextWrapping="Wrap" Margin="0,8" Foreground="#526172" />
+    <Border Background="#EEF3F7" CornerRadius="4" Padding="12" Margin="0,8,0,12">
+      <StackPanel>
+        <TextBlock Text="Derived reference length" FontWeight="SemiBold" />
+        <TextBlock x:Name="Preview" TextWrapping="Wrap" Foreground="#526172" Margin="0,4,0,0" />
+      </StackPanel>
+    </Border>
+    <TextBlock x:Name="Error" Foreground="#A32929" TextWrapping="Wrap" Margin="0,0,0,12" />
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+      <Button Content="Cancel" IsCancel="True" />
+      <Button Content="Apply placement" IsDefault="True" Click="Apply" />
+    </StackPanel>
+  </StackPanel>
+</Window>

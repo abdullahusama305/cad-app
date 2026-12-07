@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "file": "axis-levels/axis-levels-demo.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "axis-levels/axis-levels-demo.xlsx",
+      "sheet": "Axis Level Display",
+      "range": "A2:H3",
+      "preview": "axis-levels-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

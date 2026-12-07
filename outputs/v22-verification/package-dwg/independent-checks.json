@@ -1,0 +1,54 @@
+[
+  {
+    "file": "001-Lower roof.dwg",
+    "sha256": "7639c4f0b39d417c5f83ec67468f26183e1503032caee5f60d8a35d81f2bb312",
+    "reader": "LibreDWG 0.14",
+    "reader_status": "SUCCESS 0x0",
+    "model_entities": 380,
+    "placed_joists": 18,
+    "dimensions": 3,
+    "header_crc_and_counts": "passed",
+    "inch_units_layers_media_locked_scale": "passed",
+    "warnings": [
+      "Warning: TODO TABLESTYLE r2010+ missing fields",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/0",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/2C",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/0",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/2E",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/36",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/37",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/38",
+      "Warning: summaryinfo_address mismatch: 1792 != 2368"
+    ],
+    "autocad_open_edit_save_reopen": "pending"
+  },
+  {
+    "file": "002-Upper roof.dwg",
+    "sha256": "b58991a535f6d0222e15bba7cfad9e54e9439c99e2b0203c1f232b9bcf798aa3",
+    "reader": "LibreDWG 0.14",
+    "reader_status": "SUCCESS 0x0",
+    "model_entities": 380,
+    "placed_joists": 18,
+    "dimensions": 3,
+    "header_crc_and_counts": "passed",
+    "inch_units_layers_media_locked_scale": "passed",
+    "warnings": [
+      "Warning: TODO TABLESTYLE r2010+ missing fields",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/0",
+      "Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/2C",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/0",
+      "Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/2E",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 53/36",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 54/37",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/0",
+      "Warning: Unstable Class object 504 MATERIAL (0x481) 55/38",
+      "Warning: summaryinfo_address mismatch: 1760 != 2336"
+    ],
+    "autocad_open_edit_save_reopen": "pending"
+  }
+]

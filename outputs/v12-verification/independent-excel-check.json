@@ -1,0 +1,23 @@
+{
+  "reader": "openpyxl 3.1.5",
+  "file": "completion-workflow-demo.xlsx",
+  "sha256": "350167d62b637158ea0d9cbdee15c3dd8cb0d87e3909f51402d117c57eb737b9",
+  "sheets": [
+    "Joist BOM",
+    "Note Library",
+    "End Detail Library",
+    "Support Schedule",
+    "Reference Checks",
+    "Issue History",
+    "Bridging Schedule",
+    "Drawing Annotations",
+    "Member Details"
+  ],
+  "bom_quantity": 18,
+  "issued_members": 18,
+  "reference_checks": "18 unavailable; no approved catalog installed",
+  "annotations": 6,
+  "formula_cells": 0,
+  "status": "passed",
+  "excel_visual_print_review": "pending"
+}

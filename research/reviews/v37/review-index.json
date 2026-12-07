@@ -1,0 +1,38 @@
+{
+  "version": "0.37.0",
+  "reviewed_on": "2026-11-02",
+  "source": {
+    "url": "https://steeljoist.org/wp-content/uploads/2021/05/StandardSpecs_K_LH_DLH-Series_0820.pdf",
+    "sha256": "a84bcb969d277e78a78fa30b6eed00b61888c8c601416483f2e948d7649695c9",
+    "edition": "SJI 100-2020 (pinned, not latest)",
+    "pdf_pages": [
+      31,
+      32,
+      33,
+      34
+    ],
+    "printed_pages": [
+      51,
+      52,
+      53,
+      54
+    ],
+    "method": "Downloaded official PDF; rendered and visually inspected all four pages. Numeric table facts and equation inputs transcribed; source PDF not redistributed."
+  },
+  "implementation_policy": [
+    "Equal intervals across a coextensive level bay",
+    "Same designation and reference length for selected members",
+    "Explicit chord ry source and confirmation that bearing reference length equals SJI span",
+    "Horizontal both-chord automatic drawing limited to spans through 60 ft",
+    "Material and capacity not automatically selected",
+    "Conservative rounding downward to 0.000001 inch for limits and regular spacing; final interval checked",
+    "Saved run provenance and stale detection do not constitute design approval"
+  ],
+  "unimplemented": [
+    "long-span erection bridging zones",
+    "bottom-chord strength/slenderness and uplift layout",
+    "full chord-area demand and member capacity solver",
+    "anchorage and connection design",
+    "original H/V symbol and automatic-material semantics"
+  ]
+}

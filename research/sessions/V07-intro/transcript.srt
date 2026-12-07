@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:13,000
+So as I will start from here again.
+
+2
+00:00:15,000 --> 00:00:19,800
+See, these are all tools, okay, that are used.
+
+3
+00:00:20,800 --> 00:00:27,800
+So, for each tool, now I will be telling you that how each tool works, okay, and what's the function.
+
+4
+00:00:27,800 --> 00:00:42,799
+So starting from the bridging.
+
+5
+00:00:42,799 --> 00:00:49,799
+So this is how paging bar works.
+
+6
+00:01:02,299 --> 00:01:05,799
+Extending the cutting of page.
+
+7
+00:01:05,799 --> 00:01:20,140
+This is note library. We basically assign notes as per loading to each choice. So if it's
+
+8
+00:01:20,140 --> 00:01:26,420
+n1 then I can name it anything description about and the note type. I am assigning it
+
+9
+00:01:26,420 --> 00:01:32,140
+to the choice, I am assigning it to the girders or it's typical for all choice, it's typical
+
+10
+00:01:32,140 --> 00:01:40,540
+for all curdles etc. so you will see when I will do this in our project also
+
+11
+00:01:41,099 --> 00:01:47,700
+so the same note must not exist okay but the same number or with the same
+
+12
+00:01:47,700 --> 00:01:53,379
+description whenever I will do this this must give me this error
+
+13
+00:02:02,140 --> 00:02:09,139
+This is how we assign nodes
+
+14
+00:02:16,139 --> 00:02:19,139
+Printing, Bleeding, D and S
+
+15
+00:02:19,139 --> 00:02:22,139
+This is about how we print
+
+16
+00:02:22,139 --> 00:02:26,139
+The nodes, XS, XS
+
+17
+00:02:32,139 --> 00:03:02,119
+Thank you.
+
+18
+00:03:02,139 --> 00:03:10,139
+Ok, the most important thing and when I will click general preferences and go to the user
+
+19
+00:03:10,139 --> 00:03:14,139
+tag, make sure these options are very important.
+
+20
+00:03:14,139 --> 00:03:21,139
+We can save our files out of the formula just like you saw this dialog box open here.
+
+21
+00:03:21,139 --> 00:03:26,139
+Autosave, I can save it after every 3 minutes automatically.
+
+22
+00:03:26,139 --> 00:03:33,139
+okay so make sure these AutoCAD versions are up to 2026
+
+23
+00:03:33,139 --> 00:03:58,139
+So these are the bridging materialists and if I go to
+
+24
+00:03:58,139 --> 00:04:17,139
+these are the five bridging sizes I need for my software H2, H3, H4, H5, H6 and H5 and
+
+25
+00:04:17,139 --> 00:04:19,139
+and these are the sizes
+
+26
+00:04:19,139 --> 00:04:21,139
+ok
+
+27
+00:04:21,139 --> 00:04:23,139
+and make sure
+
+28
+00:04:23,139 --> 00:04:25,139
+this is the complete
+
+29
+00:04:27,139 --> 00:04:29,139
+material sizes
+
+30
+00:04:29,139 --> 00:04:31,139
+available in US and Canada
+
+31
+00:04:31,139 --> 00:04:35,139
+and these will be as per
+
+32
+00:04:35,139 --> 00:04:37,139
+Joyce requirement
+
+33
+00:04:37,139 --> 00:04:41,139
+if my Joyce needs
+
+34
+00:04:41,139 --> 00:04:43,139
+H2 bridging
+
+35
+00:04:43,139 --> 00:04:45,139
+or L1.255109 section
+
+36
+00:04:45,139 --> 00:04:52,139
+109 section. Okay make sure I can name it anything.
+
+37
+00:04:52,139 --> 00:04:59,139
+Okay. And actually I want I can add in.

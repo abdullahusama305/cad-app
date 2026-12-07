@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "file": "beam-continuations/beam-continuation-demo.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "beam-continuations/beam-continuation-demo.xlsx",
+      "sheet": "Beam Continuations",
+      "range": "A2:J4",
+      "preview": "beam-continuations-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

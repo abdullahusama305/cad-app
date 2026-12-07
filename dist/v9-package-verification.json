@@ -1,0 +1,15 @@
+{
+  "package": "dist/JoistDetailer-Windows-CAD-v9.zip",
+  "bytes": 59070280,
+  "zip_entries": 16,
+  "sha256": "272d1ec77b1a495f2f75b225976abc33c1eeadc5c8ab0a4c8c1f1c1444db1a92",
+  "executable_sha256": "aeacd6c1d3bb8391ca6525eb37a4344d65490749eca9e9e42345beb7e2fc2dd6",
+  "pe_machine": "AMD64 (0x8664)",
+  "zip_crc": "passed",
+  "bundled_samples_match": true,
+  "regression_checks": {
+    "passed": 129,
+    "failed": 0
+  },
+  "windows_runtime_test": "not run; macOS build host"
+}

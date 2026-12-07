@@ -1,0 +1,998 @@
+{
+  "SchemaVersion": 22,
+  "ProjectName": "Connected detailing workflows \u2014 synthetic",
+  "Joists": [
+    {
+      "Id": "2d93949e-6579-4e26-8c07-a36a40560c05",
+      "PlanId": "Beam study",
+      "SequenceId": "01",
+      "PieceMark": "DJ1",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K10",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.821906+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": 0
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": null,
+          "LeftSeatWidth": null,
+          "RightSeatWidth": null
+        },
+        "EndSkew": {
+          "LeftRatio": 0,
+          "RightRatio": 0
+        },
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "BeamSlopeLink": {
+        "LeftOffset": {
+          "Inches": 0
+        },
+        "RightOffset": {
+          "Inches": 0
+        }
+      },
+      "DesignMark": "DJ1",
+      "Placement": {
+        "Start": {
+          "SupportId": "15d458c3-8458-4318-924e-c7c713b9dcfc",
+          "Position": 0.0,
+          "DistanceFromStart": null
+        },
+        "End": {
+          "SupportId": "3f2fc5b6-a43f-495d-90ac-594c1e06cc80",
+          "Position": 0.0,
+          "DistanceFromStart": null
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "DJ1",
+        "Signature": "78285DA8F019636CD9E55D8B82C29B36968E443D880858BD806ECCED2A5B35CE"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "c879f068-4dc8-4360-a384-ffd4a54a41f4",
+      "PlanId": "Beam study",
+      "SequenceId": "01",
+      "PieceMark": "DJ2",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K10",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.821906+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -15
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": null,
+          "LeftSeatWidth": null,
+          "RightSeatWidth": null
+        },
+        "EndSkew": {
+          "LeftRatio": 0,
+          "RightRatio": 0
+        },
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "BeamSlopeLink": {
+        "LeftOffset": {
+          "Inches": 0
+        },
+        "RightOffset": {
+          "Inches": 0
+        }
+      },
+      "DesignMark": "DJ2",
+      "Placement": {
+        "Start": {
+          "SupportId": "15d458c3-8458-4318-924e-c7c713b9dcfc",
+          "Position": 0.5,
+          "DistanceFromStart": null
+        },
+        "End": {
+          "SupportId": "3f2fc5b6-a43f-495d-90ac-594c1e06cc80",
+          "Position": 0.5,
+          "DistanceFromStart": null
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "DJ2",
+        "Signature": "480FD73D87FE2B5F3F48FA076CDCF5CEFE80ECDF1B497DE239B116619EC09033"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "67f59071-bc7d-4ff7-8b76-8e1bf46f41d1",
+      "PlanId": "Beam study",
+      "SequenceId": "01",
+      "PieceMark": "DJ3",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 0,
+          "RecordId": "SJI45:24K10",
+          "Source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+          "Edition": "45th Edition / SJI 100-2020",
+          "SourceRecord": "SJI 45th Edition PDF page 79; exact printed table designation",
+          "SourceSha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+          "CheckedAt": "2026-11-11T09:27:51.821906+00:00",
+          "RetainedUnverified": false,
+          "Reason": ""
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": {
+          "Rise": {
+            "Inches": -30
+          },
+          "LeftSeatRun": null,
+          "RightSeatRun": null,
+          "LeftSeatWidth": null,
+          "RightSeatWidth": null
+        },
+        "EndSkew": {
+          "LeftRatio": 0,
+          "RightRatio": 0
+        },
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "BeamSlopeLink": {
+        "LeftOffset": {
+          "Inches": 0
+        },
+        "RightOffset": {
+          "Inches": 0
+        }
+      },
+      "DesignMark": "DJ3",
+      "Placement": {
+        "Start": {
+          "SupportId": "15d458c3-8458-4318-924e-c7c713b9dcfc",
+          "Position": 1.0,
+          "DistanceFromStart": null
+        },
+        "End": {
+          "SupportId": "3f2fc5b6-a43f-495d-90ac-594c1e06cc80",
+          "Position": 1.0,
+          "DistanceFromStart": null
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": {
+        "PieceMark": "DJ3",
+        "Signature": "5A091B9AA562143FC345B8BD63AF0675BC3F7F8A4298B7482694E71483CF3D28"
+      },
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "a5972f42-99dc-4cc4-bae5-6126bedbcf8a",
+      "Name": "Beam study",
+      "Title": "Beam workflow \u2014 synthetic",
+      "SheetNumber": "B1",
+      "Revision": "",
+      "ReferenceSystemId": null,
+      "Elevation": {
+        "Inches": 144
+      },
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    },
+    {
+      "Id": "fc2a8f7c-17b6-4474-8392-730cc8e2fa49",
+      "Name": "High level",
+      "Title": "High level datum",
+      "SheetNumber": "",
+      "Revision": "",
+      "ReferenceSystemId": null,
+      "Elevation": {
+        "Inches": 180
+      },
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "15d458c3-8458-4318-924e-c7c713b9dcfc",
+      "PlanId": "Beam study",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "W14x22",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "W14x22",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:W14.aspx:W14x22",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/W14.aspx \u2014 exact selection option W14x22",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-11-11T09:27:51.821733+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": true,
+        "ShowSection": true,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null,
+      "BeamDetail": {
+        "Gauge": null,
+        "Studs": null,
+        "Orientation": 0,
+        "LeftLevel": null,
+        "RightLevel": null,
+        "InvertHssDimensions": false,
+        "StudSpacing": null,
+        "StudSymbol": "S1",
+        "StudLayout": {
+          "Spacing": {
+            "Inches": 12
+          },
+          "StartClearance": {
+            "Inches": 6
+          },
+          "EndClearance": {
+            "Inches": 6
+          }
+        },
+        "LeftLevelReference": {
+          "PlanId": "a5972f42-99dc-4cc4-bae5-6126bedbcf8a",
+          "Offset": {
+            "Inches": 0
+          }
+        },
+        "RightLevelReference": {
+          "PlanId": "fc2a8f7c-17b6-4474-8392-730cc8e2fa49",
+          "Offset": {
+            "Inches": -6
+          }
+        },
+        "DrawnLengthPercent": 80
+      }
+    },
+    {
+      "Id": "3f2fc5b6-a43f-495d-90ac-594c1e06cc80",
+      "PlanId": "Beam study",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "DivisionId": "01",
+      "Section": "HSS10x6x5/8",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "HSS10x6x5/8",
+        "Category": "STEEL",
+        "Status": 0,
+        "RecordId": "AISC:HSS500rect10.aspx:HSS10x6x5/8",
+        "Source": "https://www.aisc.org/aisc/solutions-center/structural-steel-dimensioning-tool/",
+        "Edition": "Online dimensioning tool snapshot 2026-10-26; edition not stated on tool",
+        "SourceRecord": "https://steeldetail.aisc.org/HSS500rect10.aspx \u2014 exact selection option HSS10x6x5/8",
+        "SourceSha256": "8e9e23539f8ea2926248bed28d8d7327723d112da2bd9c747938622c719906f7",
+        "CheckedAt": "2026-11-11T09:27:51.821902+00:00",
+        "RetainedUnverified": false,
+        "Reason": ""
+      },
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": true,
+        "ShowSection": true,
+        "ShowWidth": true,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "SectionWidth": null,
+      "BeamDetail": {
+        "Gauge": null,
+        "Studs": null,
+        "Orientation": 0,
+        "LeftLevel": null,
+        "RightLevel": null,
+        "InvertHssDimensions": true,
+        "StudSpacing": null,
+        "StudSymbol": null,
+        "LeftLevelReference": {
+          "PlanId": "a5972f42-99dc-4cc4-bae5-6126bedbcf8a",
+          "Offset": {
+            "Inches": 0
+          }
+        },
+        "RightLevelReference": {
+          "PlanId": "a5972f42-99dc-4cc4-bae5-6126bedbcf8a",
+          "Offset": {
+            "Inches": 0
+          }
+        }
+      }
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "247988c4-928c-4b1a-8ab8-6ddde4bfa353",
+      "Plan": "Beam study",
+      "Kind": 4,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 120
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 120
+        }
+      },
+      "Text": "X1",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "2d93949e-6579-4e26-8c07-a36a40560c05",
+        "c879f068-4dc8-4360-a384-ffd4a54a41f4",
+        "67f59071-bc7d-4ff7-8b76-8e1bf46f41d1"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [
+        {
+          "Inches": 120
+        },
+        {
+          "Inches": 120
+        },
+        {
+          "Inches": 120
+        }
+      ],
+      "IsLinkedBridging": true,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "AffectsPieceMarks": true,
+        "TypeCode": "001",
+        "ShowLabel": true,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "93b8027a-b2b7-4135-b79a-ec8b1a66ca40",
+      "Plan": "Beam study",
+      "Kind": 7,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 200
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "2d93949e-6579-4e26-8c07-a36a40560c05",
+        "c879f068-4dc8-4360-a384-ffd4a54a41f4",
+        "67f59071-bc7d-4ff7-8b76-8e1bf46f41d1"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 12
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": true,
+      "GroupBarOffsets": [],
+      "UseNumericDepth": true,
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "MEMBER_LABELS",
+      "IsBridging": false
+    }
+  ]
+}

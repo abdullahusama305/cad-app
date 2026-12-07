@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "checks": [
+    "Reference default is one plain Arial table; 23 columns, six-row notes, natural mark order, signed exact length, blank/unknown data and cached total4",
+    "Selected division B has exactly2 joists and only applicable notes",
+    "Seventeen-note overflow is a plain notes page with descriptions and no internal revision fields",
+    "All18 Charlotte printed rows and91 joists match independently transcribed PDF quantities, designations, signed lengths, end fields and note codes"
+  ],
+  "workbooks": [
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sha256": "9b829ee583391bb0419aa8523621b8ead1b4ad6355fe3152343253e47f13340e",
+      "sheets": [
+        "Joist BOM Print"
+      ]
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sha256": "2642a62368a01f2046e5b5a8729d6800fac0f3cb61a43efddc000c61a7a62c62",
+      "sheets": [
+        "Division B"
+      ]
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sha256": "6beebc5033b1afb65a329c66a2bf1b0faa05b494220fa917081def4d351b36ae",
+      "sheets": [
+        "Division A",
+        "Notes"
+      ]
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sha256": "c0c36d65bc52a2283f7e1dcd977127c3a66305582106717a566f3327d6d6aa93",
+      "sheets": [
+        "Joist BOM Print"
+      ]
+    }
+  ],
+  "formula_tests": [
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E10",
+      "expected": 4
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E26",
+      "expected": 91
+    }
+  ],
+  "source_benchmark_sha256": "11ea5f7c8a2f7faf6dd713799fa74a0aa83e0941ce7e5a7918d7fceafa057e4a",
+  "visual_review": "pending generated previews"
+}

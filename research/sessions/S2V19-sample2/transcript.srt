@@ -1,0 +1,135 @@
+1
+00:00:00,000 --> 00:00:28,000
+Hello, so this is very important video about the sections, how we assign the sections and properties to the drawings. So, we are done with our framing basically now. Now we will proceed with these section parts, assigning them the section and preparing below the detail. The most important point in steel detailing basically. So, when I open my structure drawings,
+
+2
+00:00:30,000 --> 00:00:39,000
+you can see that at this point we have section 5 over S 5.0 and when I go to the sheet 5 over S 5.0
+
+3
+00:00:39,000 --> 00:00:49,000
+this is section 5 at 5.0 you can see the joist is resting at the beam
+
+4
+00:00:49,000 --> 00:00:56,000
+okay and it is passing the center line of beam so as the scale is given by 3 by 4 inches
+
+5
+00:00:56,000 --> 00:01:23,140
+So I will try to measure it what extension they have provided possibly. So when I measure it by 3 or 4 inches on X axis it is 17 by 8 inches. Okay. So beam flange is 5 inches so I can easily provide almost up to 2 inch of joyce extension. Okay. So see I will go to my libraries and smart sections.
+
+6
+00:01:23,140 --> 00:01:43,140
+First of all, we will pick some sections in our library, define sections from our Joyce
+
+7
+00:01:43,140 --> 00:01:51,019
+for example as this was my case the joist is resting on beam and it is passing the center
+
+8
+00:01:51,019 --> 00:02:03,260
+line so what case is it from these so these are all our joist sections so please note
+
+9
+00:02:03,260 --> 00:02:12,460
+you also need to show these sections i will give you pictures of each section one by one
+
+10
+00:02:12,460 --> 00:02:18,840
+So in our case as the joint strength is greater than 40 feet we will have a shoehole section
+
+11
+00:02:18,840 --> 00:02:20,360
+as per SJL.
+
+12
+00:02:20,360 --> 00:02:31,280
+So I will assign this section and until and I will name this section as 1 okay and I will
+
+13
+00:02:31,280 --> 00:02:32,280
+add.
+
+14
+00:02:32,280 --> 00:02:35,460
+So this section is added into my library now okay.
+
+15
+00:02:35,460 --> 00:02:40,740
+So if I want to change the properties of this section I can change it here.
+
+16
+00:02:40,740 --> 00:02:54,240
+So as the extension was 1 inch 7 by 8 inches for me 1 space 1 by 2 inches will work also.
+
+17
+00:02:54,240 --> 00:03:00,500
+Ok sorry I have ready smart section I have ready this was my first section I will add
+
+18
+00:03:00,500 --> 00:03:07,580
+extension as 1 space 1 by 2 inches and I will assign it time.
+
+19
+00:03:07,580 --> 00:03:14,480
+So we only make sure that when I am assigning the type these all types are available.
+
+20
+00:03:14,480 --> 00:03:21,300
+From S, R, C, F over S, S1, S2, S3, S2, S12, R1, R12.
+
+21
+00:03:21,300 --> 00:03:24,140
+So I want F type section.
+
+22
+00:03:24,140 --> 00:03:31,540
+And for the beam these are the properties that I can add it.
+
+23
+00:03:31,539 --> 00:03:44,840
+So for K series and LX series make sure the default seat bearing depth is 5 inches for LX and for K it is 2 1 by 2 but I can also change it according to the situation.
+
+24
+00:03:44,840 --> 00:03:48,840
+you will see when I will change in this project also
+
+25
+00:03:48,840 --> 00:03:57,840
+for this 5 inch beam flange I know that my shoe hole will be at left side of
+
+26
+00:03:57,840 --> 00:04:05,840
+this side will be at 1 to 1 by 2 inches
+
+27
+00:04:05,840 --> 00:04:08,840
+same condition is for LH
+
+28
+00:04:08,840 --> 00:04:12,840
+these boxes are for K series and these boxes are for LH series
+
+29
+00:04:12,840 --> 00:04:22,199
+okay and what is the type this is the type of bolt that will be used okay 5 by 8 inches into
+
+30
+00:04:23,720 --> 00:04:33,800
+slot 1 1 by 2 inches equals to 3 1 I don't use this type and I don't use this also okay so no
+
+31
+00:04:33,800 --> 00:04:42,020
+problem exclude this time so if I need my bottom code extension this mean that
+
+32
+00:04:42,020 --> 00:04:47,480
+what value of bottom code what will be the extension of this bottom code from
+
+33
+00:04:47,480 --> 00:04:53,300
+centerline BCX this is you can see this is BCX so in our beam cases we do not
+
+34
+00:04:53,300 --> 00:04:59,960
+basically extend bottom code so I will insert nothing in this so this will be my

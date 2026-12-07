@@ -1,0 +1,2820 @@
+{
+  "SchemaVersion": 25,
+  "ProjectName": "Bridging drawing study \u2014 synthetic",
+  "Joists": [
+    {
+      "Id": "4db572c0-33fa-40f9-90e7-2bb46af35556",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J1",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 60
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 60
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "fa159163-71fc-4d4e-bb22-0d4a27457912",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J2",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 120
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 120
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "aa56d162-038c-42dc-84ab-78d65a7e626b",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J3",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 180
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 180
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "faf96eac-eb4f-4335-b433-fe98c00390af",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J4",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 240
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 240
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "d9190ea6-5cde-4a92-9ea9-b59309645f70",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J5",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "f73c908f-79b0-43a6-8012-6d2820a2f91d",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J6",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 360
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 360
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "19372fed-756a-41ec-930f-01edd05304d4",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J7",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 420
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 420
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "9dc0e0b9-b3ec-44db-91f6-88deb12650b0",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J8",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 480
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 480
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "02cd3b7a-cbe3-43fb-88f2-9e44568ac9a0",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J9",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 540
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 540
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "c1bfde53-b112-4a68-a37c-e45f087e4063",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J10",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "7d9e7310-bc93-4aa2-89e7-0f4218744aa8",
+      "PlanId": "Text and bars",
+      "SequenceId": "1",
+      "PieceMark": "J11",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 360
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 0
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": null,
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 360
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 660
+          }
+        },
+        "End": {
+          "SupportId": "342e1616-604b-4898-9407-2d93192c25fe",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 660
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": false,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": {
+        "Anchor": 1,
+        "ShowMark": false,
+        "ShowSection": false,
+        "ShowWidth": false,
+        "RotationDegrees": 0,
+        "Offset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "346e5ddb-922d-4066-86b3-6cf077ad968a",
+      "Name": "Text and bars",
+      "Title": "Synthetic text and designation bars",
+      "SheetNumber": "S-29",
+      "Revision": "",
+      "ReferenceSystemId": "51d66cd0-ac88-42b4-a8b8-88a594cbf4e9",
+      "Elevation": null,
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [
+    {
+      "Id": "51d66cd0-ac88-42b4-a8b8-88a594cbf4e9",
+      "Name": "Global",
+      "OriginX": {
+        "Inches": 0
+      },
+      "OriginY": {
+        "Inches": 0
+      },
+      "Axes": [
+        {
+          "Id": "893b9ea6-9bc7-411e-b9b8-2e54f65dc5d6",
+          "Name": "A1",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "0372b93c-5316-4e57-8274-6370246e907b",
+          "Name": "1",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -120
+          },
+          "End": {
+            "Inches": 600
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "Transform": {
+            "Degrees": 0,
+            "Translation": {
+              "X": {
+                "Inches": 0
+              },
+              "Y": {
+                "Inches": 0
+              }
+            }
+          },
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "f5760da0-a5bd-4aa2-b4ed-933655bf1b45",
+      "PlanId": "Text and bars",
+      "Name": "B1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W14x22",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "342e1616-604b-4898-9407-2d93192c25fe",
+      "PlanId": "Text and bars",
+      "Name": "B2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W14x22",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "3c8a9297-8b29-41c5-b615-4cf990634a80",
+      "PlanId": "Text and bars",
+      "Name": "H0",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 480
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W8x18",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "84c7996d-4c2c-4670-929f-92c00d0f492d",
+      "PlanId": "Text and bars",
+      "Name": "H1",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 480
+        },
+        "Y": {
+          "Inches": 540
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 540
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W8x18",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "2459ab0e-e387-43c8-ac3a-6e029395902d",
+      "PlanId": "Text and bars",
+      "Name": "H2",
+      "Kind": 1,
+      "Start": {
+        "X": {
+          "Inches": 480
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "DivisionId": "1",
+      "Section": "W8x18",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": null,
+      "Intersection": null,
+      "GirderDetail": null,
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "TEST-30",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": [
+    {
+      "Id": "24064915-b2fb-43d8-a505-59b292a8faac",
+      "Plan": "Text and bars",
+      "Kind": 7,
+      "Start": {
+        "X": {
+          "Inches": 660
+        },
+        "Y": {
+          "Inches": 130
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "4db572c0-33fa-40f9-90e7-2bb46af35556",
+        "fa159163-71fc-4d4e-bb22-0d4a27457912",
+        "aa56d162-038c-42dc-84ab-78d65a7e626b",
+        "faf96eac-eb4f-4335-b433-fe98c00390af",
+        "d9190ea6-5cde-4a92-9ea9-b59309645f70",
+        "f73c908f-79b0-43a6-8012-6d2820a2f91d",
+        "19372fed-756a-41ec-930f-01edd05304d4",
+        "9dc0e0b9-b3ec-44db-91f6-88deb12650b0",
+        "02cd3b7a-cbe3-43fb-88f2-9e44568ac9a0",
+        "c1bfde53-b112-4a68-a37c-e45f087e4063",
+        "7d9e7310-bc93-4aa2-89e7-0f4218744aa8"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 12
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": true,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "MEMBER_LABELS",
+      "IsBridging": false
+    },
+    {
+      "Id": "162701e6-3c83-4cff-814c-2569e96171bd",
+      "Plan": "Text and bars",
+      "Kind": 7,
+      "Start": {
+        "X": {
+          "Inches": 600
+        },
+        "Y": {
+          "Inches": 600
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "2459ab0e-e387-43c8-ac3a-6e029395902d",
+        "84c7996d-4c2c-4670-929f-92c00d0f492d",
+        "3c8a9297-8b29-41c5-b615-4cf990634a80"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 12
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": true,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "MEMBER_LABELS",
+      "IsBridging": false
+    },
+    {
+      "Id": "111965bb-777b-4a53-8e29-da219f47648f",
+      "Plan": "Text and bars",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 25
+        },
+        "Y": {
+          "Inches": 80
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "W14x22(LOW)",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 90,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 12
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "6c913a1a-990c-4cb3-bb7e-d6fbab28c0d6",
+      "Plan": "Text and bars",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 480
+        },
+        "Y": {
+          "Inches": -24
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "W14x22(HIGH)",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 12
+        },
+        "Bold": false,
+        "Italic": false,
+        "Underline": false,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "0a130e3b-3e44-4cd6-9446-0d856db51252",
+      "Plan": "Text and bars",
+      "Kind": 0,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": -70
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Text": "TEST ONLY \u2014 NOT FOR CONSTRUCTION\nLiteral {braces}, \\P, 100% and %%d",
+      "Material": "",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": null,
+      "BridgingReference": null,
+      "TextStyle": {
+        "Font": "Arial",
+        "Height": {
+          "Inches": 8
+        },
+        "Bold": true,
+        "Italic": true,
+        "Underline": true,
+        "Justification": 0,
+        "Layer": "TEXT"
+      },
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "TEXT",
+      "IsBridging": false
+    },
+    {
+      "Id": "94bac65a-dc97-486e-9924-69a70616830f",
+      "Plan": "Text and bars",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 60
+        },
+        "Y": {
+          "Inches": 240
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 660
+        },
+        "Y": {
+          "Inches": 240
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "4db572c0-33fa-40f9-90e7-2bb46af35556",
+        "fa159163-71fc-4d4e-bb22-0d4a27457912",
+        "aa56d162-038c-42dc-84ab-78d65a7e626b",
+        "faf96eac-eb4f-4335-b433-fe98c00390af",
+        "d9190ea6-5cde-4a92-9ea9-b59309645f70",
+        "f73c908f-79b0-43a6-8012-6d2820a2f91d",
+        "19372fed-756a-41ec-930f-01edd05304d4",
+        "9dc0e0b9-b3ec-44db-91f6-88deb12650b0",
+        "02cd3b7a-cbe3-43fb-88f2-9e44568ac9a0",
+        "c1bfde53-b112-4a68-a37c-e45f087e4063",
+        "7d9e7310-bc93-4aa2-89e7-0f4218744aa8"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        },
+        {
+          "Inches": 240
+        }
+      ],
+      "IsLinkedBridging": true,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 3,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "",
+        "ShowLabel": true,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "b4170d1e-9bc8-4964-9097-4d99cedebb0a",
+      "Plan": "Text and bars",
+      "Kind": 5,
+      "Start": {
+        "X": {
+          "Inches": 60
+        },
+        "Y": {
+          "Inches": 300
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 660
+        },
+        "Y": {
+          "Inches": 300
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "4db572c0-33fa-40f9-90e7-2bb46af35556",
+        "fa159163-71fc-4d4e-bb22-0d4a27457912",
+        "aa56d162-038c-42dc-84ab-78d65a7e626b",
+        "faf96eac-eb4f-4335-b433-fe98c00390af",
+        "d9190ea6-5cde-4a92-9ea9-b59309645f70",
+        "f73c908f-79b0-43a6-8012-6d2820a2f91d",
+        "19372fed-756a-41ec-930f-01edd05304d4",
+        "9dc0e0b9-b3ec-44db-91f6-88deb12650b0",
+        "02cd3b7a-cbe3-43fb-88f2-9e44568ac9a0",
+        "c1bfde53-b112-4a68-a37c-e45f087e4063",
+        "7d9e7310-bc93-4aa2-89e7-0f4218744aa8"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        }
+      ],
+      "IsLinkedBridging": true,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 2,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "",
+        "ShowLabel": true,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "e56dab8e-3d11-4378-a6b9-416990497e7a",
+      "Plan": "Text and bars",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 80
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 720
+        },
+        "Y": {
+          "Inches": 80
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 3,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "",
+        "ShowLabel": true,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "1ffe67fb-2e40-42a3-a9f7-982fc8d6784e",
+      "Plan": "Text and bars",
+      "Kind": 4,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 240
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 60
+        },
+        "Y": {
+          "Inches": 240
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "001",
+        "ShowLabel": false,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "d912ad39-4e3e-4f95-833e-71e5574515d3",
+      "Plan": "Text and bars",
+      "Kind": 4,
+      "Start": {
+        "X": {
+          "Inches": 60
+        },
+        "Y": {
+          "Inches": 300
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 120
+        },
+        "Y": {
+          "Inches": 300
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [
+        "4db572c0-33fa-40f9-90e7-2bb46af35556",
+        "fa159163-71fc-4d4e-bb22-0d4a27457912"
+      ],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [
+        {
+          "Inches": 300
+        },
+        {
+          "Inches": 300
+        }
+      ],
+      "IsLinkedBridging": true,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "001",
+        "ShowLabel": false,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "bccf0c85-9947-4440-a52f-00b952ac15eb",
+      "Plan": "Text and bars",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 780
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 780
+        },
+        "Y": {
+          "Inches": 360
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 3,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "",
+        "ShowLabel": true,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    },
+    {
+      "Id": "d120f93c-cb4f-4d20-b5f1-1180b2378590",
+      "Plan": "Text and bars",
+      "Kind": 4,
+      "Start": {
+        "X": {
+          "Inches": 840
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 900
+        },
+        "Y": {
+          "Inches": 120
+        }
+      },
+      "Text": "H2",
+      "Material": "L 1 1/4 x 0.109 (25\u0027)",
+      "Quantity": 1,
+      "WeightPounds": null,
+      "Members": [],
+      "DimensionPreferences": null,
+      "StartDeck": null,
+      "EdgeOfDeck": null,
+      "DeckZone": null,
+      "DimensionLineReferences": [],
+      "IsLinkedDimension": false,
+      "LeaderPoints": [],
+      "IsLeaderPath": false,
+      "DetailAnchors": [],
+      "DetailTextHeight": {
+        "Inches": 6
+      },
+      "DetailNumber": "",
+      "SheetReference": "",
+      "ShowMemberSummary": true,
+      "DimensionDirection": 0,
+      "DimensionTextOverride": null,
+      "LinearDimensionAngleDegrees": null,
+      "LinearDimensionFreeStart": null,
+      "IsDraftPrimitive": false,
+      "DraftIntermediatePoints": [],
+      "DraftClosed": false,
+      "DraftLayer": null,
+      "PointDiameter": {
+        "Inches": 6
+      },
+      "ConnectionAtStart": true,
+      "IsDetailMarkup": false,
+      "BridgingStations": [],
+      "IsLinkedBridging": false,
+      "IsSchedule": false,
+      "IncludeTypicalNotes": true,
+      "ScheduleWidth": {
+        "Inches": 400
+      },
+      "ScheduleTextHeight": {
+        "Inches": 6
+      },
+      "BridgingPlane": 0,
+      "Division": "01",
+      "TextRotationDegrees": 0,
+      "BridgingStyle": {
+        "TypeCode": "001",
+        "ShowLabel": false,
+        "TextHeight": {
+          "Inches": 12
+        },
+        "SymbolHalfHeight": {
+          "Inches": 8
+        },
+        "LabelOffset": {
+          "X": {
+            "Inches": 0
+          },
+          "Y": {
+            "Inches": 0
+          }
+        }
+      },
+      "BridgingReference": null,
+      "TextStyle": null,
+      "UseDesignationBars": false,
+      "GroupBarOffsets": [],
+      "CloudVertices": [],
+      "CloudLayer": null,
+      "CloudArcSpan": {
+        "Inches": 24
+      },
+      "Layer": "BRIDGING",
+      "IsBridging": true
+    }
+  ]
+}

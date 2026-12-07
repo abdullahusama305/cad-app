@@ -1,0 +1,2559 @@
+{
+  "SchemaVersion": 11,
+  "ProjectName": "Combined marking and template study",
+  "Joists": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000001",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P1",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 50
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 50
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000002",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P2",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 100
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000003",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P3",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 150
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 150
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000004",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P4",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 200
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 200
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000005",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P5",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 250
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 250
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000006",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P6",
+      "Definition": {
+        "Designation": "24K10",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P3",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24K10",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 300
+          }
+        }
+      },
+      "IsTieJoist": true,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000007",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P7",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 350
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 350
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000008",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P8",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 400
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 400
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000009",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P9",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 450
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 450
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000010",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P10",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 500
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 500
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000011",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P11",
+      "Definition": {
+        "Designation": "24LH09",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P4",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "24LH09",
+          "Category": "LH",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 550
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 550
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000012",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P12",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P5",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18K7",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 600
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000013",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P13",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P5",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18K7",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 650
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 650
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000014",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P14",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P6",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18K7",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 700
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 700
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000015",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P15",
+      "Definition": {
+        "Designation": "18K7",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P6",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "18K7",
+          "Category": "K",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 750
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 750
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000016",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P16",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P7",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "14KCS3",
+          "Category": "KCS",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 800
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 800
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000017",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P17",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P8",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "14KCS3",
+          "Category": "KCS",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 850
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 850
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000018",
+      "PlanId": "Demo",
+      "SequenceId": "01",
+      "PieceMark": "P18",
+      "Definition": {
+        "Designation": "14KCS3",
+        "ReferenceLength": {
+          "Inches": 480
+        },
+        "ReferenceBasis": 1,
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": null,
+          "Clearance": null,
+          "BearingDepth": null,
+          "SeatHole": null,
+          "BottomChordExtension": null,
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Slope": null,
+        "Notes": [
+          {
+            "Code": "P8",
+            "ContentRevision": "demo-1"
+          }
+        ],
+        "DesignationEvidence": {
+          "Designation": "14KCS3",
+          "Category": "KCS",
+          "Status": 1,
+          "RecordId": null,
+          "Source": "",
+          "Edition": "",
+          "SourceRecord": "",
+          "SourceSha256": "",
+          "CheckedAt": "2026-01-01T00:00:00+00:00",
+          "RetainedUnverified": true,
+          "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+        },
+        "LeftTemplate": null,
+        "RightTemplate": null,
+        "Loads": null,
+        "TableInputs": null,
+        "SlopeGeometry": null,
+        "EndSkew": null,
+        "HorizontalOverallLength": {
+          "Inches": 484
+        }
+      },
+      "Placement": {
+        "Start": {
+          "SupportId": "00000000-0000-0000-0000-000000000100",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 900
+          }
+        },
+        "End": {
+          "SupportId": "00000000-0000-0000-0000-000000000101",
+          "Position": 0,
+          "DistanceFromStart": {
+            "Inches": 900
+          }
+        }
+      },
+      "IsTieJoist": false,
+      "IsTemporaryMark": true,
+      "AutomaticMark": null,
+      "NonStandardAcceptance": null,
+      "ReferenceSelection": null,
+      "LabelOffset": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "Label": null,
+      "FollowLeftTemplate": false,
+      "FollowRightTemplate": false
+    }
+  ],
+  "ConstructionLines": [],
+  "HiddenDrawingLayers": [],
+  "AxisLevelDisplays": [],
+  "ElementVisibility": [],
+  "Plans": [
+    {
+      "Id": "f6eb2fef-b469-4f52-ab7b-5a2cbaef72c9",
+      "Name": "Demo",
+      "Title": "JOIST AND GIRDER PLAN",
+      "SheetNumber": "J1",
+      "Revision": "A",
+      "ReferenceSystemId": null,
+      "Elevation": {
+        "Inches": 0
+      },
+      "ScaleDenominator": null,
+      "SheetSize": null,
+      "Orientation": null
+    }
+  ],
+  "ReferenceSystems": [],
+  "GridDimensions": [],
+  "Supports": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000100",
+      "PlanId": "Demo",
+      "Name": "B1",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 0
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST GIRDER",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST GIRDER",
+        "Category": "GIRDER",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": {
+        "Depth": {
+          "Inches": 36
+        },
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "TEST",
+          "Clearance": {
+            "Inches": 1
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 3
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "TEST",
+          "Clearance": {
+            "Inches": 1
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 3
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Panels": [
+          {
+            "Tag": "P1",
+            "Station": {
+              "Inches": 50
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P2",
+            "Station": {
+              "Inches": 100
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P3",
+            "Station": {
+              "Inches": 150
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P4",
+            "Station": {
+              "Inches": 200
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P5",
+            "Station": {
+              "Inches": 250
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P6",
+            "Station": {
+              "Inches": 300
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P7",
+            "Station": {
+              "Inches": 350
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P8",
+            "Station": {
+              "Inches": 400
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P9",
+            "Station": {
+              "Inches": 450
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P10",
+            "Station": {
+              "Inches": 500
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P11",
+            "Station": {
+              "Inches": 550
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P12",
+            "Station": {
+              "Inches": 600
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P13",
+            "Station": {
+              "Inches": 650
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P14",
+            "Station": {
+              "Inches": 700
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P15",
+            "Station": {
+              "Inches": 750
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P16",
+            "Station": {
+              "Inches": 800
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P17",
+            "Station": {
+              "Inches": 850
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P18",
+            "Station": {
+              "Inches": 900
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          }
+        ],
+        "Notes": []
+      },
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000101",
+      "PlanId": "Demo",
+      "Name": "B2",
+      "Kind": 3,
+      "Start": {
+        "X": {
+          "Inches": 0
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "End": {
+        "X": {
+          "Inches": 1000
+        },
+        "Y": {
+          "Inches": 480
+        }
+      },
+      "DivisionId": "01",
+      "Section": "TEST GIRDER",
+      "Thickness": null,
+      "RotationDegrees": 0,
+      "DesignationEvidence": {
+        "Designation": "TEST GIRDER",
+        "Category": "GIRDER",
+        "Status": 1,
+        "RecordId": null,
+        "Source": "",
+        "Edition": "",
+        "SourceRecord": "",
+        "SourceSha256": "",
+        "CheckedAt": "2026-01-01T00:00:00+00:00",
+        "RetainedUnverified": true,
+        "Reason": "Synthetic/observed regression fixture; explicitly unverified; not for construction"
+      },
+      "Intersection": null,
+      "GirderDetail": {
+        "Depth": {
+          "Inches": 36
+        },
+        "Left": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "TEST",
+          "Clearance": {
+            "Inches": 1
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 3
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Right": {
+          "TopExtension": {
+            "Inches": 2
+          },
+          "SeatType": "TEST",
+          "Clearance": {
+            "Inches": 1
+          },
+          "BearingDepth": {
+            "Inches": 5
+          },
+          "SeatHole": null,
+          "BottomChordExtension": {
+            "Inches": 3
+          },
+          "Connection": null,
+          "DepthReference": null
+        },
+        "Panels": [
+          {
+            "Tag": "P1",
+            "Station": {
+              "Inches": 50
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P2",
+            "Station": {
+              "Inches": 100
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P3",
+            "Station": {
+              "Inches": 150
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P4",
+            "Station": {
+              "Inches": 200
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P5",
+            "Station": {
+              "Inches": 250
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P6",
+            "Station": {
+              "Inches": 300
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P7",
+            "Station": {
+              "Inches": 350
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P8",
+            "Station": {
+              "Inches": 400
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P9",
+            "Station": {
+              "Inches": 450
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P10",
+            "Station": {
+              "Inches": 500
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P11",
+            "Station": {
+              "Inches": 550
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P12",
+            "Station": {
+              "Inches": 600
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P13",
+            "Station": {
+              "Inches": 650
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P14",
+            "Station": {
+              "Inches": 700
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P15",
+            "Station": {
+              "Inches": 750
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P16",
+            "Station": {
+              "Inches": 800
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P17",
+            "Station": {
+              "Inches": 850
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          },
+          {
+            "Tag": "P18",
+            "Station": {
+              "Inches": 900
+            },
+            "TotalKips": null,
+            "LiveKips": null
+          }
+        ],
+        "Notes": []
+      },
+      "GirderMark": null,
+      "StartGrid": null,
+      "EndGrid": null,
+      "StartColumn": null,
+      "EndColumn": null,
+      "Label": null,
+      "SectionWidth": null
+    }
+  ],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#244A9C",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GRAPHICS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D000A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BEARING",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.40
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#00B050",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.30
+      },
+      {
+        "Name": "DECK_RIBS",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "MEMBER_LABELS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "LEADERS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_MARKS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "SECTION_CUT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#808080",
+        "LineType": "Center",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#808080",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "CONSTRUCTION",
+        "ScreenColorHex": "#606060",
+        "LineType": "Dashed",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#606060",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#B0B0B0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "JD_SHEET",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.50
+      },
+      {
+        "Name": "SHEET_INNER",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      }
+    ],
+    "CloudPreferences": null,
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [
+    {
+      "Id": "00000000-0000-0000-0000-000000000201",
+      "Code": "P1",
+      "Description": "Demonstration note 1; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000202",
+      "Code": "P2",
+      "Description": "Demonstration note 2; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000203",
+      "Code": "P3",
+      "Description": "Demonstration note 3; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000204",
+      "Code": "P4",
+      "Description": "Demonstration note 4; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000205",
+      "Code": "P5",
+      "Description": "Demonstration note 5; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000206",
+      "Code": "P6",
+      "Description": "Demonstration note 6; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000207",
+      "Code": "P7",
+      "Description": "Demonstration note 7; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    },
+    {
+      "Id": "00000000-0000-0000-0000-000000000208",
+      "Code": "P8",
+      "Description": "Demonstration note 8; not a structural instruction",
+      "Type": 1,
+      "Revision": "demo-1",
+      "IsCurrent": true,
+      "CanAssignToJoist": true
+    }
+  ],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "TEST-27",
+    "Location": "",
+    "Customer": "SYNTHETIC STUDY",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "OfficeAddress": "",
+    "AdditionalTitleBoxes": 0,
+    "Detailer": "TEST",
+    "Checker": "REVIEW",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  },
+  "DimensionCreationPreferences": null,
+  "DeckCreationPreferences": null,
+  "Catalog": null,
+  "Issues": [],
+  "Annotations": []
+}

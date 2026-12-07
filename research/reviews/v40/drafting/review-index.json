@@ -1,0 +1,307 @@
+{
+  "review_date": "2026-11-11",
+  "scope": "Targeted full-resolution source help and demonstration frames; not continuous review of every second.",
+  "frames": [
+    {
+      "tag": "S2V15-sample2",
+      "seconds": 89,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_15.mp4",
+      "frame": "frames/S2V15-sample2-0089.png",
+      "sha256": "fb14c7caa4bdd33ccccc9f495cd815cfaf4f9d966c17b0d171066c7132c345a9"
+    },
+    {
+      "tag": "S2V17-sample2",
+      "seconds": 54,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "frame": "frames/S2V17-sample2-0054.png",
+      "sha256": "47da118bfa519745e1b6ef115ef236c8274fade363aff83bf5a4a226271462b2"
+    },
+    {
+      "tag": "S2V18-sample2",
+      "seconds": 15,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+      "frame": "frames/S2V18-sample2-0015.png",
+      "sha256": "442a6fa6ede4aece8529caf25550b0c3dc012c4c0cd28be52164d44df860b2f2"
+    },
+    {
+      "tag": "S2V30-sample2",
+      "seconds": 180,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_30.mp4",
+      "frame": "frames/S2V30-sample2-0180.png",
+      "sha256": "8e622fe9972557407e16aba78743c9ef60dc21e01c52f3fa624c2527fd7acd30"
+    },
+    {
+      "tag": "V02-intro",
+      "seconds": 104,
+      "source_video": "research/videos/joist-deck-2026-09/Software Introduction_2.mp4",
+      "frame": "frames/V02-intro-0104.png",
+      "sha256": "316a5835b798f9039b1243ca83ae57545ba43bc9d190d98ff7af223c087f5edd"
+    },
+    {
+      "tag": "V02-intro",
+      "seconds": 117,
+      "source_video": "research/videos/joist-deck-2026-09/Software Introduction_2.mp4",
+      "frame": "frames/V02-intro-0117.png",
+      "sha256": "19f2acf1f3cccd1ea6437b087e1e9218fbacea16d8c05ff07761aaf62d52a3ca"
+    },
+    {
+      "tag": "V04-intro",
+      "seconds": 180,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_4.mp4",
+      "frame": "frames/V04-intro-0180.png",
+      "sha256": "07fd7634d8a069bbee47d368c7cdb025b20d0e1a705cfc8c28e0f75ec3fb0de8"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 64,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0064.png",
+      "sha256": "3817e7522bfd132adb40f007b9768655d75859e23145573102cec7d118c1f24d"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 77,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0077.png",
+      "sha256": "7c76212fb42ee9ca588dae43a86d04072de0bb0c034ac92499fcc8c4202636ed"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 83,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0083.png",
+      "sha256": "f4d79c1086f03c0f22e02467c02ffa59e428408e394202d0e058cc37385a9fc5"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 91,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0091.png",
+      "sha256": "276b511eac38cfb560f763bfd3c219191d13d646af4a50b116fb9377210b2a2f"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 104,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0104.png",
+      "sha256": "64a53e97866f1c84ea4aa90ed109b29ccf43d5bdc02e4a90e244ae1014ca7c5c"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 110,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0110.png",
+      "sha256": "0128489b3e258162aacaf745ce1fc870e94ae5019815c0ec24cde02d5abed222"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 115,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0115.png",
+      "sha256": "5f77f175e9514d54facf37bb982003d28043862e1fa92c9598120e08ceabb5b2"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 124,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0124.png",
+      "sha256": "585d95d9c95ee2a03c729c0d231894acb117cf2e223ea14f56087d3cff943779"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 182,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0182.png",
+      "sha256": "4066af4dffd1abe2b5946e370dcb9c2ffa39e7a5c5a5dfb795bc9271baa73b22"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 190,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0190.png",
+      "sha256": "9cbecaf6afed6a346bf52b2b6d6e17a88ff16addaedba501ae9d9008568c0ce8"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 214,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0214.png",
+      "sha256": "f70f88dd1fd0ef2dc7f478bfdefccf7c3f4d4514898ee9da03e8ed2b5237f1fe"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 219,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0219.png",
+      "sha256": "02a3834bd54da034fd30507e6fac1eeb75a0b5c846627a2d269959491f4fc552"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 224,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0224.png",
+      "sha256": "8c79790360407baaecf0e8c79a8ddedc994ac5d0cbebc4f95cb79499c4abb936"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 231,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0231.png",
+      "sha256": "2d14bf1f0eb86dcc6d624ed03bdf498864f859d08f83b157161720cf81c5b5c9"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 260,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0260.png",
+      "sha256": "2369ebf5b7fa589779936d8ede7ec0bd5ee74973ec4b5176d2a1f83baf8bafef"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 270,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0270.png",
+      "sha256": "40b7c3c32fdff2a038350833fb3c55f8cf7c70a3bc41e00739085fd50cbb1081"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 280,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0280.png",
+      "sha256": "0ec0513c67d8af3ce604d59d5428c185399a20aa897ad78ff139813f9bf6539a"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 285,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0285.png",
+      "sha256": "cc84a85ab94aa53b560dbc0ccdd8a4ca124fee1fda9523f4a15b9eb4baab712d"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 290,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0290.png",
+      "sha256": "40b04fbadaf08e8c2a9ebea7f6aaf698ade104ceb594b312057d539e91541bed"
+    },
+    {
+      "tag": "V13-intro",
+      "seconds": 296,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_13.mp4",
+      "frame": "frames/V13-intro-0296.png",
+      "sha256": "3323576622003683edde96f8c41d3ec3b09718464e9ccaf3957959cc7b288b41"
+    },
+    {
+      "tag": "V14-intro",
+      "seconds": 62,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_14.mp4",
+      "frame": "frames/V14-intro-0062.png",
+      "sha256": "603c2c50053387dca24637ee6a18d3b2ed8844a7893ec4506da15c6638cbaec2"
+    },
+    {
+      "tag": "V14-intro",
+      "seconds": 197,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_14.mp4",
+      "frame": "frames/V14-intro-0197.png",
+      "sha256": "9f748a25777621a069a7b6a0266f6f28c0370a3de45ee0fdd1c628aa53c95df5"
+    },
+    {
+      "tag": "V14-intro",
+      "seconds": 215,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_14.mp4",
+      "frame": "frames/V14-intro-0215.png",
+      "sha256": "dc323461b4916318d005ef17f8f8fbf94bdda901dc115694693d1a16d64c6ac3"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 80,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0080.png",
+      "sha256": "e5b19cd86e1cde227afc6aa45ad64cb5b306a0ec616c70ea63a4e834e8f8fedc"
+    },
+    {
+      "tag": "V16-intro",
+      "seconds": 171,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_16.mp4",
+      "frame": "frames/V16-intro-0171.png",
+      "sha256": "4396b503137bf2d7a9a59b0a8d8df37f79e839b49d8e5f74b853f3f406db4ba0"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 84,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0084.png",
+      "sha256": "b0a30c34ceed41e361f43f410fb2121819468fcc977a0553275d0f9eec3f3647"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 97,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0097.png",
+      "sha256": "7c9e6b674e7ff96e7f4b22a33b1054b9f0df2eff0c106f39a199bc97b9409e7b"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 157,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0157.png",
+      "sha256": "af09e45a557d4e46e4df73237271ac738d65d49bac4c046c4bef468a799fb28f"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 163,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0163.png",
+      "sha256": "3a5127f1041e670cfcd3862700bd20a553f1b9e9a3452022c4cea357e5ddbcfd"
+    },
+    {
+      "tag": "V16-intro",
+      "seconds": 245,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_16.mp4",
+      "frame": "frames/V16-intro-0245.png",
+      "sha256": "438153d8033e531b03fdd129dbf142d0bfbc4c2c630a16b336338293ee852342"
+    },
+    {
+      "tag": "V08-intro",
+      "seconds": 121,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_8.mp4",
+      "frame": "frames/V08-intro-0121.png",
+      "sha256": "a7c435d44e261e728998d3ca910d6ffff861e99c2f4119481c7a25ddf8875fb4"
+    },
+    {
+      "tag": "V08-intro",
+      "seconds": 127,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_8.mp4",
+      "frame": "frames/V08-intro-0127.png",
+      "sha256": "b476446d81eb82deb694f1527488321b3f35de0e120bd39f2d07f89966fd12e8"
+    },
+    {
+      "tag": "V08-intro",
+      "seconds": 132,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_8.mp4",
+      "frame": "frames/V08-intro-0132.png",
+      "sha256": "d3aea65d38e93ede0f1d0eea32605d81957c3b6d7e67e1be0514ac11be745fd3"
+    },
+    {
+      "tag": "V08-intro",
+      "seconds": 144,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_8.mp4",
+      "frame": "frames/V08-intro-0144.png",
+      "sha256": "5e963d9c24cf4f52456b275a0540797d76e02eff473ad478b70c0d01ed73eaf0"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 170,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0170.png",
+      "sha256": "af0963f1b59377aaf776f1c68e8df302e2b962aa05ab775b15cc979741bff812"
+    },
+    {
+      "tag": "V15-intro",
+      "seconds": 197,
+      "source_video": "/Users/abdullahusama/Desktop/cad-app/research/videos/joist-deck-2026-09/Software Introduction_15.mp4",
+      "frame": "frames/V15-intro-0197.png",
+      "sha256": "482917de58a9791997807d871d629524c32923284cfd142b70888c3afa1614f9"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-zones/deck-zones-AutoCad2013.dwg",
+      "sha256": "e8a8b151c6549762c6fc8ec1bd3d5a34bdf8268f6556944a22d13fbe0ea0eefe",
+      "checks": "36 exact strip/perimeter lines; three MTEXT quantity/length/mark labels; source geometry metadata",
+      "status": "passed"
+    },
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "2485fbee388f8f4eae4a3ccede49584a5b53f42c22c9efa20f8a8c86d3a6eefb",
+      "checks": "36 exact strip/perimeter lines; three MTEXT quantity/length/mark labels; source geometry metadata",
+      "status": "passed"
+    },
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-drafting/deck-drafting-AutoCad2013.dwg",
+      "sha256": "bf80708598d1a9384699ea24794f11eeccacbc939e976a07fc215d23b8a44ae2",
+      "checks": "eight rotated glyph lines/four arcs/two multiline texts; EOD/EOS native dimension origins and 12/24 inch values",
+      "status": "passed"
+    },
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "4ab89169188818976f61b7c4ae9628e1e3244892d1e2c8958299fdceb279377d",
+      "checks": "eight rotated glyph lines/four arcs/two multiline texts; EOD/EOS native dimension origins and 12/24 inch values",
+      "status": "passed"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-zones/deck-zones.xlsx",
+      "sha256": "ecc7b409fbc737304af3063f0502980e47e7ca7bcc73562e33290d54ae61ae39",
+      "checks": "one zone; eight exact sheet coordinates; three generated ownership rows"
+    },
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-drafting/deck-drafting.xlsx",
+      "sha256": "2b29c178d4797a5f97fdd9f3158f208c56b30fdbebc7025e48fd6da2958d534e",
+      "checks": "four typed symbols with exact member/length/station/orientation fields"
+    }
+  ],
+  "projects": [
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-zones/deck-zones-demo.joist.json",
+      "sha256": "1eb4d07ee713203c3c5ccf63e4723080b44aa62473638cee3c710b3464c445a5",
+      "checks": "independent strip/lap count and owner IDs"
+    },
+    {
+      "file": "/Users/abdullahusama/Desktop/cad-app/outputs/dwg-v40/deck-drafting/deck-drafting-demo.joist.json",
+      "sha256": "e0e62f659d523dddde74077ba82b85716fe9f10e3c4313a37ea6f33812b47d04",
+      "checks": "two independent starts and two linked edge dimensions; no generated quantities"
+    }
+  ],
+  "scope": "independent synthetic geometry and native output; not manufacturer capacity validation",
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

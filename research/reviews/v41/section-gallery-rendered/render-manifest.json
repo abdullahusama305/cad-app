@@ -1,0 +1,464 @@
+[
+  {
+    "code": "600",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600.svg",
+    "svg_sha256": "373178c80f32dc667ad7f5dab87afb227e4b876ffb35e8488d3566c94a6906cd",
+    "png": "research/reviews/v41/section-gallery-rendered/600.png",
+    "png_sha256": "4941f118f175d06eb76654f3c90d1774e74e6015985b8da9a75aa31297d61fa6"
+  },
+  {
+    "code": "600a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600a.svg",
+    "svg_sha256": "04ac349779bc86cd56c41a22c6498e5af5c4bb9b315983a187f309b74b9a503c",
+    "png": "research/reviews/v41/section-gallery-rendered/600a.png",
+    "png_sha256": "810cc5451e37f6b35548f410a73a64c963e4ee02486ded8bfd82c617ad7beb75"
+  },
+  {
+    "code": "600b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600b.svg",
+    "svg_sha256": "c50f8e165cb7bfd402dea695299aa5448f4140386cc1cdb41b371bda48baac91",
+    "png": "research/reviews/v41/section-gallery-rendered/600b.png",
+    "png_sha256": "2485cb7f4263a4cb1500b6c048a2d4c83526cbe20b356b353add2ad54ab9f6f1"
+  },
+  {
+    "code": "600c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600c.svg",
+    "svg_sha256": "b51e4e944d3b7405ab2cead113b221ef9a974d267f217414158c866de05648cf",
+    "png": "research/reviews/v41/section-gallery-rendered/600c.png",
+    "png_sha256": "21156c9268903171c06f571ec094123a5592ad2263c84c31b9c4774054bf3c1f"
+  },
+  {
+    "code": "600d",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600d.svg",
+    "svg_sha256": "86a0e5eb446e57b3a042c91c0cd190817d3cbe077c8ffca5830bd923a69ef092",
+    "png": "research/reviews/v41/section-gallery-rendered/600d.png",
+    "png_sha256": "8baf761b414ead7caaa863d0f066ae80e007b18a11f7d0866ecbc4272b58d4d4"
+  },
+  {
+    "code": "600e",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/600e.svg",
+    "svg_sha256": "6f830db63793aab2b33cf114f39f5edcd9b4046da9e20c29de3a4f6e830cf4ce",
+    "png": "research/reviews/v41/section-gallery-rendered/600e.png",
+    "png_sha256": "269a38462f0d8b96e2a1ad34aaf6fb6396b5b674f6294043256cb1abc75e062b"
+  },
+  {
+    "code": "601",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/601.svg",
+    "svg_sha256": "f0dfa019c4d2f71cf0781252ffb667181fcbed1ecfb10d1b1fd255b5e262994e",
+    "png": "research/reviews/v41/section-gallery-rendered/601.png",
+    "png_sha256": "22c55582dea58b9e76c60a75bbc4c7b4ee0d1e9fad2f40bd74b6b2652439ffb1"
+  },
+  {
+    "code": "601a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/601a.svg",
+    "svg_sha256": "d9108da1262a2257f2cb74b0b959c992e9df6883a1cc8903d9177c205dbc7acb",
+    "png": "research/reviews/v41/section-gallery-rendered/601a.png",
+    "png_sha256": "786bb4b43c9109bcb5d935cc478be31efcf0af1fb6d647028a0e30a0caf09c7f"
+  },
+  {
+    "code": "601c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/601c.svg",
+    "svg_sha256": "fd063c0817c6ffd25ad4694765ab4462f84d6c6903dd702e28b123f8b2a7f9aa",
+    "png": "research/reviews/v41/section-gallery-rendered/601c.png",
+    "png_sha256": "4e058058b5d332c4299d04c15e89151266fbe89b325588b197cc0629a7752b49"
+  },
+  {
+    "code": "602",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/602.svg",
+    "svg_sha256": "25a2c725a3411ba4f37801dc541eff18bd26df1f5688cb75d2ebd73a35c26509",
+    "png": "research/reviews/v41/section-gallery-rendered/602.png",
+    "png_sha256": "287a71802c1b546d25d0cd14630ca55d5500f3312d7044997a8129b8a785cf60"
+  },
+  {
+    "code": "602a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/602a.svg",
+    "svg_sha256": "c453d966270615f2f3dead6743dcacb0f9732da3057fccd992c07c3bf760e761",
+    "png": "research/reviews/v41/section-gallery-rendered/602a.png",
+    "png_sha256": "1016547070a67e47da13921a8c80656c14bbf11b65c3f41952d93083f03299f0"
+  },
+  {
+    "code": "603",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/603.svg",
+    "svg_sha256": "ce831f2847e5ff67488feaf3f10edf308b26ee3754ae36a894f326752775f847",
+    "png": "research/reviews/v41/section-gallery-rendered/603.png",
+    "png_sha256": "64fa5309a982eae250d68fe6708d505ac144b0fe8f608bb769f49e32909b4844"
+  },
+  {
+    "code": "603a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/603a.svg",
+    "svg_sha256": "8e13958166580af0289e389c04e554399375152495972a4171de0b9a04034294",
+    "png": "research/reviews/v41/section-gallery-rendered/603a.png",
+    "png_sha256": "dba3c295b66d95b7a47d8f019208d42cc61a1d23436f5e61eeac8dccecc30ffb"
+  },
+  {
+    "code": "603b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/603b.svg",
+    "svg_sha256": "6cf08f4fec7eb1209af63e5eb252d3f992354cfe2bdb4f795ebe0282148b07ef",
+    "png": "research/reviews/v41/section-gallery-rendered/603b.png",
+    "png_sha256": "f37f62e56f9d0628ee59f394f04b85253afde4769b18c32e30ef78c847b250f3"
+  },
+  {
+    "code": "604a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/604a.svg",
+    "svg_sha256": "292104b22cffce3f3a8b4c6c38b194f177dda97a4dcf13707d7ee360590a27a0",
+    "png": "research/reviews/v41/section-gallery-rendered/604a.png",
+    "png_sha256": "f50f6afcef35f5467ff398a6a6f9464b4764035ea4f8c4780852950ee0a84fc3"
+  },
+  {
+    "code": "604b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/604b.svg",
+    "svg_sha256": "d281e663a8bd104b0e38d2a8c21da8ff448a95fae4d2c4ccf99d1be53123b3ee",
+    "png": "research/reviews/v41/section-gallery-rendered/604b.png",
+    "png_sha256": "b820e150fb57b8db2dd52f3ada868e7d6fae64224407163f2b7157b3bf52345d"
+  },
+  {
+    "code": "604c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/604c.svg",
+    "svg_sha256": "8ab7f265c62de05b08503fe0e9eb18c11e6723122c72a33ae0e385f84aae30f4",
+    "png": "research/reviews/v41/section-gallery-rendered/604c.png",
+    "png_sha256": "27ffdc0f99f019d24832da58b6f98394737a286028f3fcc2ea53a9e6d5b50140"
+  },
+  {
+    "code": "605",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/605.svg",
+    "svg_sha256": "1fdc8993b67b31e0a2747f44540e5192b16f3389fde67d87cce5dc5bd5db5bf3",
+    "png": "research/reviews/v41/section-gallery-rendered/605.png",
+    "png_sha256": "776801fd81f5cc365148372d2ea509cdfc2d0e419fd47351a0d1a3fca876f23d"
+  },
+  {
+    "code": "605a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/605a.svg",
+    "svg_sha256": "82594a8f34fc53f1b086f5bb8ba4cf1b7d73f4db25faccee95ea7623048fdc77",
+    "png": "research/reviews/v41/section-gallery-rendered/605a.png",
+    "png_sha256": "f5a894f8b067ffcbe228b8d128836072c91c50edcdd8cead6b6d261d22e39137"
+  },
+  {
+    "code": "605b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/605b.svg",
+    "svg_sha256": "62ecfa276a23cc709c9bb16cb082feba264850d4042149e5a9b3e6ee8bb5a583",
+    "png": "research/reviews/v41/section-gallery-rendered/605b.png",
+    "png_sha256": "375c9adf156d18d3f5c34fe70c479b52fe8c16a48277b8d48a57f8762aef5c64"
+  },
+  {
+    "code": "605c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/605c.svg",
+    "svg_sha256": "64e32ec34fb5ab3da3957a3e72e0a329905462106937d63737f71f6a6e7941e4",
+    "png": "research/reviews/v41/section-gallery-rendered/605c.png",
+    "png_sha256": "1fe8618a5099b5bc5ed954c5e94289bc1fd1879085b3605f215a6ff3a0b5c64c"
+  },
+  {
+    "code": "606",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/606.svg",
+    "svg_sha256": "00ee3b975b809b14679c2cfcfcba38506fddb6f6bef3293b2304e4ed9cf86756",
+    "png": "research/reviews/v41/section-gallery-rendered/606.png",
+    "png_sha256": "a26f9ab439dfb826f7c5ec610e79c4225129a80cc3cfe3450e155944f8365842"
+  },
+  {
+    "code": "606a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/606a.svg",
+    "svg_sha256": "0c3ea9efcad99d8ce2d045195d0c64ad8ebfe15d40c11542d44e605c4fdcd8d4",
+    "png": "research/reviews/v41/section-gallery-rendered/606a.png",
+    "png_sha256": "ea02a59e0ce735108a5c8248277aaeb20c6cca81454d3846fe6cd2e4d07fdc45"
+  },
+  {
+    "code": "607",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/607.svg",
+    "svg_sha256": "0224f06dd774a544a95e7d63dce77736053b2e99510137b25666c0f50c693ecb",
+    "png": "research/reviews/v41/section-gallery-rendered/607.png",
+    "png_sha256": "c5e7da026534ab5c998726f5cc5818fcf99b4b21eedf7a7c8ed25cad8db893f3"
+  },
+  {
+    "code": "607a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/607a.svg",
+    "svg_sha256": "dbfb60d18775f1a77a9a067a230cb0da90041e0b50940c2e18b0ecd96c12cc21",
+    "png": "research/reviews/v41/section-gallery-rendered/607a.png",
+    "png_sha256": "9d64fd7570d5cf6ff4a478c409b8f3e0ed9fdc4fb84f38ed9d741876a7c199da"
+  },
+  {
+    "code": "608",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/608.svg",
+    "svg_sha256": "45f42b1c0ca19432f9369e679b28f8b8a2f5c9ff9718028e3b1cfe70ff0973ec",
+    "png": "research/reviews/v41/section-gallery-rendered/608.png",
+    "png_sha256": "64eecc5076eb8d00454217e822d5a2f789dd34d404b3e454fab0da7e21f6e3b2"
+  },
+  {
+    "code": "608a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/608a.svg",
+    "svg_sha256": "ba24447ac1be7534bdafc998a58a5c478a15594b4a2af35bd5e4b7a15f96217b",
+    "png": "research/reviews/v41/section-gallery-rendered/608a.png",
+    "png_sha256": "f30e494d42a3f117705b1f0c4ab009b785fa574b9eeb1bd20e5f09355791e84f"
+  },
+  {
+    "code": "609",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/609.svg",
+    "svg_sha256": "32dd102d487fee9eba9b65b8dd553324c67451de42e7c1d463f4659c30d1471f",
+    "png": "research/reviews/v41/section-gallery-rendered/609.png",
+    "png_sha256": "ce0c9b56fd9a23733e45f514df648fd4c1b528fa479342ab84deda2f1e827cf3"
+  },
+  {
+    "code": "609a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/609a.svg",
+    "svg_sha256": "886039f1db0c2c4d8886acec68a0c493751cab128af58681c0bdf9037f52408a",
+    "png": "research/reviews/v41/section-gallery-rendered/609a.png",
+    "png_sha256": "e1d41dc95d558bf93eceabe7ee10397b365633aaeb3fed29979d6c1d53efabe0"
+  },
+  {
+    "code": "609b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/609b.svg",
+    "svg_sha256": "abdd40cc03f5fa960ea69e42289131e526077f5843e728d97841579c94ceaf90",
+    "png": "research/reviews/v41/section-gallery-rendered/609b.png",
+    "png_sha256": "4951b9fa8b20cc3ad8e89d4b704bbfa18e43824474374b4eba82f81a17053d1f"
+  },
+  {
+    "code": "609c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/609c.svg",
+    "svg_sha256": "8401d50de074eba759d000ecab5d14914e95a3e79d2a882a704f9deb6e5f1858",
+    "png": "research/reviews/v41/section-gallery-rendered/609c.png",
+    "png_sha256": "492f88657a1cc5b403272538330aac2c33e5e44f5a72198236a277185b9a3171"
+  },
+  {
+    "code": "610",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/610.svg",
+    "svg_sha256": "a2ffede531c8e6ef176534a35d8249f107370dc4b2608b35b00949beafaa7f27",
+    "png": "research/reviews/v41/section-gallery-rendered/610.png",
+    "png_sha256": "1c3439964dd912c76383d223affe68c9b1134d0241cc8fbca1a825a25b92e32d"
+  },
+  {
+    "code": "611",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/611.svg",
+    "svg_sha256": "13f3ccd9f02c2fdc0cfb79291ad8bb5f800903dd23534da3fbba1dfd81cdf0b0",
+    "png": "research/reviews/v41/section-gallery-rendered/611.png",
+    "png_sha256": "6fea156fd8613e40cec4b5dfc38ee73711b6edbdca045a438fbeb65f2970012a"
+  },
+  {
+    "code": "611a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/611a.svg",
+    "svg_sha256": "4b287b32a345b7e3e0f1e6c6f06bbaa643240de2f1d302d1de13b962fd0bb4a8",
+    "png": "research/reviews/v41/section-gallery-rendered/611a.png",
+    "png_sha256": "b887d968b870a73c8c96543cca4793e3d3d8801a9d6868ea5610ffee1fc2013b"
+  },
+  {
+    "code": "612",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/612.svg",
+    "svg_sha256": "2add4e96e30812a408fa47ee4abde96122ec019ebf678345fbe0456021d605d7",
+    "png": "research/reviews/v41/section-gallery-rendered/612.png",
+    "png_sha256": "0fbf889e7872f1693c338d39a1ca4891ec6d8a1656578e164170cbe1be992836"
+  },
+  {
+    "code": "613",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/613.svg",
+    "svg_sha256": "0a78c1eb2dbf8cfe5d79207b82b1301fb9730d2c267c2093dcc1f7f7e80eed79",
+    "png": "research/reviews/v41/section-gallery-rendered/613.png",
+    "png_sha256": "26393e86d10ed61ab3a08833fb604cb5286beadd8141e8190186d19df3e993cd"
+  },
+  {
+    "code": "614",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/614.svg",
+    "svg_sha256": "f37caa9b6e00f2de16795958dcbf3aed7f4da18d4e6d623c96809889b76f7ebf",
+    "png": "research/reviews/v41/section-gallery-rendered/614.png",
+    "png_sha256": "79f32cc70a69736e197c47e54555d3c064d20954e3d0297d92e0929a1bf20f4b"
+  },
+  {
+    "code": "614a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/614a.svg",
+    "svg_sha256": "ae9757b760d662766d7b9f39420af5657c4e10c96b364a506e257ce842e1abb6",
+    "png": "research/reviews/v41/section-gallery-rendered/614a.png",
+    "png_sha256": "245f30590126d619fc0e91b44e38700f572f7d12aee47221b51aca27350e4859"
+  },
+  {
+    "code": "615",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/615.svg",
+    "svg_sha256": "ea183aa5412faf63a77a16bfedfdc9bb54f73bc7e23e88182fd415a2d9d69570",
+    "png": "research/reviews/v41/section-gallery-rendered/615.png",
+    "png_sha256": "ef94fbfbb656efd666bf0aaedac6acf14cd363d1fa9a3084f31f9f1480422586"
+  },
+  {
+    "code": "615a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/615a.svg",
+    "svg_sha256": "7237a8f4522dbf5b406cf113c931a0917a16f80bdc370be272094b50af0ab165",
+    "png": "research/reviews/v41/section-gallery-rendered/615a.png",
+    "png_sha256": "2a7ca22a55c4be9b7c042e2d87a76cdc6865ebc029854e2236f256f4ecb4bbe9"
+  },
+  {
+    "code": "616",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/616.svg",
+    "svg_sha256": "85830f5a3a38f81c3e4f112cbaa074956133ba534bb3f12aa4753925822ee27b",
+    "png": "research/reviews/v41/section-gallery-rendered/616.png",
+    "png_sha256": "a172a76946e71a075c14f4964c3015d8e047b3dc05c9ab1413e537872680b7c2"
+  },
+  {
+    "code": "700",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/700.svg",
+    "svg_sha256": "f5d078ebe794a916303244e7b9dff956c6236f1a63c752e13a58427cb7b76ad0",
+    "png": "research/reviews/v41/section-gallery-rendered/700.png",
+    "png_sha256": "e7ab4ec888280822f8213f8f775c4e42677991d404454c6cc0c43248f9a57086"
+  },
+  {
+    "code": "700a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/700a.svg",
+    "svg_sha256": "026a2b6f58e9d04d87701b328fcc3a2ed929b0a710fded90b9b9a3ed7593ee62",
+    "png": "research/reviews/v41/section-gallery-rendered/700a.png",
+    "png_sha256": "4686b151e40418f8ce96237a1c164a1d15661e862b6f193b3b83854c6b6bd592"
+  },
+  {
+    "code": "700b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/700b.svg",
+    "svg_sha256": "87aeaf25129c538f6ab0c1f2359bf2cea6ee0593b2324564bdcf9d05f674f0d0",
+    "png": "research/reviews/v41/section-gallery-rendered/700b.png",
+    "png_sha256": "d6b7fff5dc7d05c4487966a4eee51e0e4e5bd7d98e7e13e179fd2146a5208330"
+  },
+  {
+    "code": "701",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/701.svg",
+    "svg_sha256": "8c12d5bbfb5b1299a5e9a6ef88e8964b98628325ee8e50ce1fa90ecb50673cd4",
+    "png": "research/reviews/v41/section-gallery-rendered/701.png",
+    "png_sha256": "0e4e9c5b7876bbc99f334b17f63fc50b101fe9315005abe54689c37aa9121ad5"
+  },
+  {
+    "code": "702",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/702.svg",
+    "svg_sha256": "3328678ee1075b6e1945ce972e93c9872aa199962a41be13cdb372de52efe0c7",
+    "png": "research/reviews/v41/section-gallery-rendered/702.png",
+    "png_sha256": "0024f1e316b192b7945f310b9444eaa2838f0583ef1f48dde868469bcc901498"
+  },
+  {
+    "code": "702a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/702a.svg",
+    "svg_sha256": "dd2d477818a61e777b6bf881057907e9c6992294b5cb88a5495383d8b4bbad52",
+    "png": "research/reviews/v41/section-gallery-rendered/702a.png",
+    "png_sha256": "1c17b2078f1639a1db017d7c285f340733bebbff18e2cf55ba45df28c367b2af"
+  },
+  {
+    "code": "702b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/702b.svg",
+    "svg_sha256": "1e84d82f2b25d6fbf8a9df6a636895ce0a1a934aa4dedff743e42a504d284487",
+    "png": "research/reviews/v41/section-gallery-rendered/702b.png",
+    "png_sha256": "09587d6c0aa34aca67caaba6e11946801b09142d94f675dc416c6ffa5dcbfcbd"
+  },
+  {
+    "code": "702c",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/702c.svg",
+    "svg_sha256": "76f1c63da9f6303fe7079d5c59e193fff0c021e3fed0082ed209ece9625e35ed",
+    "png": "research/reviews/v41/section-gallery-rendered/702c.png",
+    "png_sha256": "c2390cb26aca00aa65f2dc605f0e7bdcdc95ebc73dd3b1d2682c57b7ef99d1c0"
+  },
+  {
+    "code": "703",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/703.svg",
+    "svg_sha256": "d6f6d81156878dada1b623f1d975ec4aa3b8f621dc93356dca0749e0aead88c7",
+    "png": "research/reviews/v41/section-gallery-rendered/703.png",
+    "png_sha256": "f7fdcfa848684af9dfaa2d4004c26424ce47385065a75867aacd36772157b2e5"
+  },
+  {
+    "code": "703a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/703a.svg",
+    "svg_sha256": "e3fa5dca0d81cc41ca8844368be8f2df3215611d252268f55e9ecf8d700c7574",
+    "png": "research/reviews/v41/section-gallery-rendered/703a.png",
+    "png_sha256": "2fb5828bedac3799a0725d1226e5df1d7455dee41bf47fa8f40a0a2eba783b33"
+  },
+  {
+    "code": "704",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/704.svg",
+    "svg_sha256": "a29e319587ceeb15e5b18276797da7c97659219e4565f0347cf38664b80f2542",
+    "png": "research/reviews/v41/section-gallery-rendered/704.png",
+    "png_sha256": "80f4933e06037850db247f0bdbc2865483a5653abe87d61e074e0d56d59619fd"
+  },
+  {
+    "code": "704a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/704a.svg",
+    "svg_sha256": "22e91e6f72b9e7f23c062a0fdc36094f33694522b462d0bb9b2eca7ea8e50f97",
+    "png": "research/reviews/v41/section-gallery-rendered/704a.png",
+    "png_sha256": "f73f6c44e7dbd9624d393468cbc12e0f6cdd2ea8bce7459ad3db0af8402efcbe"
+  },
+  {
+    "code": "705",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/705.svg",
+    "svg_sha256": "168d5684525cef6a6d42bdd27a13f531563002b23783061e2ccaa2239a140dd8",
+    "png": "research/reviews/v41/section-gallery-rendered/705.png",
+    "png_sha256": "2d716278ebc669cb52fa6d0a80916d7d65906430b5fdac17d664228ada11b925"
+  },
+  {
+    "code": "705a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/705a.svg",
+    "svg_sha256": "c46b96fa7ba9d25003ea44f3d44b7eec04d4cc59b3a5e22dd46fdafe56b46dc3",
+    "png": "research/reviews/v41/section-gallery-rendered/705a.png",
+    "png_sha256": "8cbc004297e3ebdf021d9f39a9c32dafc697b803001651e7837d7ceeb5a560ab"
+  },
+  {
+    "code": "706",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/706.svg",
+    "svg_sha256": "0157c8379255ae93396130ded975d7ee8a539a9bc50faaa0c3ade3097c78ed1f",
+    "png": "research/reviews/v41/section-gallery-rendered/706.png",
+    "png_sha256": "f7b1ed396e8536a045de5451f0faeb4d05b48185bba3c1974d5b529304ed01b3"
+  },
+  {
+    "code": "706a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/706a.svg",
+    "svg_sha256": "74143cb56130909ad47aaa882e8d52e84107e29b924206a5fc8e0cfc25e6c9cf",
+    "png": "research/reviews/v41/section-gallery-rendered/706a.png",
+    "png_sha256": "8bbc774f080e8a3c690ad097e24933947c1e71232617979c88914e5a1feba835"
+  },
+  {
+    "code": "707",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/707.svg",
+    "svg_sha256": "821d8f28bef26e08dd09b7ef1083ff604c8391c031fa322c73a6de806d962590",
+    "png": "research/reviews/v41/section-gallery-rendered/707.png",
+    "png_sha256": "cf31e441a6234c713eff94304e50400185225ad67fbd09aebc0b2ab614933564"
+  },
+  {
+    "code": "707a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/707a.svg",
+    "svg_sha256": "d0e4969cde2a0e5af4537fa99f85b887cd83508655e66becaa7a97cf3c28d664",
+    "png": "research/reviews/v41/section-gallery-rendered/707a.png",
+    "png_sha256": "8c8b575e08fc31ca34985117800524073e74767ab3276e6c3e9532659bf481a8"
+  },
+  {
+    "code": "707b",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/707b.svg",
+    "svg_sha256": "a5a3b4225bc6a64bab0a7ea1076996a8797da9672c0f70bf86c5634a59753ffc",
+    "png": "research/reviews/v41/section-gallery-rendered/707b.png",
+    "png_sha256": "b5564818f821ed767ef2fdf606b3405ef0ff8c0605d86b5c63084786848a8e5e"
+  },
+  {
+    "code": "708a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/708a.svg",
+    "svg_sha256": "a7c7323eab164c04de9915aaf602bc10badc97e3190fe7888a74170c3766e00c",
+    "png": "research/reviews/v41/section-gallery-rendered/708a.png",
+    "png_sha256": "796fa41d692ced01ea332f46a6de71a147bdc0253f107f7ac43337e9427dfde4"
+  },
+  {
+    "code": "709a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/709a.svg",
+    "svg_sha256": "717802ddd4214d9bab452b874a40cd07e2673752fd293e0ccbf192d901e0e6f6",
+    "png": "research/reviews/v41/section-gallery-rendered/709a.png",
+    "png_sha256": "8f7df53b1464bcbe2e75bee489db2bc86d72175ac2b5c8f3a446c6f3952c6fc8"
+  },
+  {
+    "code": "710",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/710.svg",
+    "svg_sha256": "3e15614f8a6f196fa9a051bec2957e468d3b05d81d2da26fc1b0311feade17f7",
+    "png": "research/reviews/v41/section-gallery-rendered/710.png",
+    "png_sha256": "dd149adc9973802c76e2b045b090ebad3ff1d46962d17920e6e09478e83c6bd7"
+  },
+  {
+    "code": "710a",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/710a.svg",
+    "svg_sha256": "dc08975f7dc8c2b3a82401e9c7a9e42928fc9f00c49d5aabfda4734c9b747dd5",
+    "png": "research/reviews/v41/section-gallery-rendered/710a.png",
+    "png_sha256": "d0867810fbe8e877a3ddb0458e70e5379fdb0a180813aa09525d6f29560c4b18"
+  },
+  {
+    "code": "SP-GIRDER",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/SP-GIRDER.svg",
+    "svg_sha256": "3ba58f28a70eae97cdf38c227b0d967640c869b7f2d2bfa91050a690bcdfb669",
+    "png": "research/reviews/v41/section-gallery-rendered/SP-GIRDER.png",
+    "png_sha256": "66e62a528e8de1bb5e44c71f2f6ed0beee2ad4620ee6b4030018197fe8c6e318"
+  },
+  {
+    "code": "SP-JOIST",
+    "svg": "outputs/v41-verification/section-gallery-finalreview/SP-JOIST.svg",
+    "svg_sha256": "58d2751e89a00c63d8cf06eda40ec2ac6f01962fd384f5e7feba5181caedf988",
+    "png": "research/reviews/v41/section-gallery-rendered/SP-JOIST.png",
+    "png_sha256": "2c1909f23554509a2fc54d1009bed578dec9e318e3d438f9da9dc72fe0516277"
+  }
+]

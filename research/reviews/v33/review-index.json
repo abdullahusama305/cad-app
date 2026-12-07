@@ -1,0 +1,205 @@
+{
+  "version": "V33",
+  "date": "2026-11-01",
+  "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_19.mp4",
+  "source_sha256": "3b30f941e4302e96db1102e7030bc16372f49ff10ec88e47faa266dbbcd65bd3",
+  "frames": [
+    {
+      "file": "frames/S2V19-113.1.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.1,
+      "sha256": "eea5a4f4bbe122168eedc981e625019bb523baa7883b03672d472f375585f522",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Edge/column gallery: 608a,609/a/b/c,610"
+    },
+    {
+      "file": "frames/S2V19-113.15.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.15,
+      "sha256": "01ab3cd79f58bd8178b1d85c99eae90faba50db7e7168e97369dabfccf8fc61d",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Edge/column gallery: 608a,609/a/b/c,610"
+    },
+    {
+      "file": "frames/S2V19-113.16.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.16,
+      "sha256": "01ab3cd79f58bd8178b1d85c99eae90faba50db7e7168e97369dabfccf8fc61d",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Edge/column gallery: 608a,609/a/b/c,610"
+    },
+    {
+      "file": "frames/S2V19-113.17.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.17,
+      "sha256": "156abb018557e096d25b4e4146b1bbfd46c849d95938469e41cff1bcd619e628",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "612/613 column web pictures; 614/614a bottom bearing; 615 wall offset"
+    },
+    {
+      "file": "frames/S2V19-113.18.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.18,
+      "sha256": "156abb018557e096d25b4e4146b1bbfd46c849d95938469e41cff1bcd619e628",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "612/613 column web pictures; 614/614a bottom bearing; 615 wall offset"
+    },
+    {
+      "file": "frames/S2V19-113.19.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.19,
+      "sha256": "156abb018557e096d25b4e4146b1bbfd46c849d95938469e41cff1bcd619e628",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "612/613 column web pictures; 614/614a bottom bearing; 615 wall offset"
+    },
+    {
+      "file": "frames/S2V19-113.20.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.2,
+      "sha256": "1f663859a7fa7add41189abec15eadd38aec3aafaea1b2f6e665643b3380555a",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "614/614a,615/615a,616 and 700"
+    },
+    {
+      "file": "frames/S2V19-113.25.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.25,
+      "sha256": "cf9db4439b16c105964d63ac4d71b2114cb5457bb64a2cd0770b5a9fd984dd29",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "615/615a,616,700 and wall/pocket variants 700a/700b"
+    },
+    {
+      "file": "frames/S2V19-113.3.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.3,
+      "sha256": "cf9db4439b16c105964d63ac4d71b2114cb5457bb64a2cd0770b5a9fd984dd29",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "615/615a,616,700 and wall/pocket variants 700a/700b"
+    },
+    {
+      "file": "frames/S2V19-113.35.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.35,
+      "sha256": "77fc8e41edf13c5f91ae7e5c5929a150f9653027399ce3cc988237a8d414cefc",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "615/615a,616,700 and wall/pocket variants 700a/700b"
+    },
+    {
+      "file": "frames/S2V19-113.40.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.4,
+      "sha256": "01e86290eb8ec7b2871a49e799f6eb42a938a82bd7a44be431332331ca894007",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "700/a/b,701,702/702a wall and column variants"
+    },
+    {
+      "file": "frames/S2V19-113.45.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.45,
+      "sha256": "28af4627f3ab8e1fb31f46e77d3401f7ab294460639e7cc454d10f235b33df71",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "702a/b/c,703/703a and 704 side/column variants"
+    },
+    {
+      "file": "frames/S2V19-113.5.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.5,
+      "sha256": "0b596449cbce7399f47d42430dd5c3dfb680ef63028c7fdc90316b5c47765a5d",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "703a,704/704a,705/705a,706"
+    },
+    {
+      "file": "frames/S2V19-113.7.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.7,
+      "sha256": "cd7195ec476784af5381db9c51929ed9b404ab92424f828b80cfd38ace11d694",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "705a,706/706a,707/707a/707b"
+    },
+    {
+      "file": "frames/S2V19-113.9.png",
+      "tag": "S2V19-sample2",
+      "seconds": 113.9,
+      "sha256": "c4b4498917946d91cd8e42ad97a158e8b0ef65ae28f943461c910153261f56d8",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    },
+    {
+      "file": "frames/S2V19-114.1.png",
+      "tag": "S2V19-sample2",
+      "seconds": 114.1,
+      "sha256": "f94bf80ee86cc57585a5a2bac45f47f136f66f0d2efbc506ce2ab60b07cba64d",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    },
+    {
+      "file": "frames/S2V19-114.3.png",
+      "tag": "S2V19-sample2",
+      "seconds": 114.3,
+      "sha256": "16dcae9475c6d03dee9e93525502fd0f127dc53993f92514bc9056273c848337",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    },
+    {
+      "file": "frames/S2V19-114.5.png",
+      "tag": "S2V19-sample2",
+      "seconds": 114.5,
+      "sha256": "9a8148691255620effe7865464a8939085cb82fb302482dfca4444c2706d6751",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    },
+    {
+      "file": "frames/S2V19-114.7.png",
+      "tag": "S2V19-sample2",
+      "seconds": 114.7,
+      "sha256": "cc81c73a9fb49410c561837dc404c1755bab0fa22c2c6eda0406eb2382f4fe3a",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    },
+    {
+      "file": "frames/S2V19-114.9.png",
+      "tag": "S2V19-sample2",
+      "seconds": 114.9,
+      "sha256": "6f570f821f7bfb420b9d4bdc30ddfb50b002102fa16f8d11a7e3d5c2b621d5a2",
+      "review_mode": "gallery crop in contact sheet",
+      "observation": "Lower gallery: 708a,709a,710,710a and special section text tiles"
+    }
+  ],
+  "contact_sheets": [
+    {
+      "file": "frames/contact-0.jpg",
+      "sha256": "96084fcfcb8fd08da5756eccb65210ce6ff6a1b1b01f6cf650ffd8d6ab403bb2"
+    },
+    {
+      "file": "frames/contact-1.jpg",
+      "sha256": "3268b7eedd4773f6147c016c5629c392ed6383bbaa5d5e610d83ddc1e054d83f"
+    },
+    {
+      "file": "frames/contact-2.jpg",
+      "sha256": "a58db49b97ac44a08f14d4a4149948297f11480e76b171ef41df441c2444ed4e"
+    },
+    {
+      "file": "frames/fine-0.jpg",
+      "sha256": "766b30768024c20ee7e8cb25712442777294090bf40762f359eb46b32b923d66"
+    },
+    {
+      "file": "frames/fine-1.jpg",
+      "sha256": "d9e7b6424a2e778d563ffc3987e01e3832e7a8dc60375425dfb0606f565b2963"
+    },
+    {
+      "file": "frames/fine-2.jpg",
+      "sha256": "43e8c54dfece8d790be3a3bddf16c0686bd2a2ed7f90c0fc1346babcf25ea9ca"
+    }
+  ],
+  "prior_frames_revisited": [
+    "research/reviews/v31/frames/S2V19-0155.png",
+    "research/reviews/v32/frames/S2V19-0152.png",
+    "research/reviews/v32/frames/S2V19-0153.png",
+    "research/reviews/v32/frames/S2V19-0158.png",
+    "research/reviews/v32/frames/S2V22-0417.png"
+  ],
+  "correction": "The revisited S2V22-0417 frame shows 605\u2013607; its V32 description mentioning 607a was imprecise. 607a has separate S2V19 evidence.",
+  "interpretation": "Girder classification/support mappings and new explicit face choices are rebuild interpretations. Edge/Offset/TH fields are recorded only. Sketches do not establish fabrication or structural rules.",
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

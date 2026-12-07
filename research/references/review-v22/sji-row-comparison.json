@@ -1,0 +1,42 @@
+{
+  "source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+  "sha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+  "rows": 6158,
+  "designations": 228,
+  "missingCompanionRows": [],
+  "excludedConflicts": [],
+  "changesFromPreviousSource": [],
+  "changesFromV21": [
+    {
+      "designation": "28LH07",
+      "span_inches": 648,
+      "previousTotalPlf": 319,
+      "previousL360Plf": 158,
+      "approved": {
+        "designation": "28LH07",
+        "series": "LH",
+        "span_inches": "648",
+        "total_plf": "316",
+        "deflection_l360_plf": "158",
+        "weight_plf": "17",
+        "page": "138"
+      }
+    },
+    {
+      "designation": "32LH09",
+      "span_inches": 708,
+      "previousTotalPlf": 379,
+      "previousL360Plf": 196,
+      "approved": {
+        "designation": "32LH09",
+        "series": "LH",
+        "span_inches": "708",
+        "total_plf": "379",
+        "deflection_l360_plf": "198",
+        "weight_plf": "21",
+        "page": "139"
+      }
+    }
+  ],
+  "addedComparedToV21": []
+}

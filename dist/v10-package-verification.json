@@ -1,0 +1,17 @@
+{
+  "version": "0.10.0",
+  "architecture": "PE AMD64",
+  "regressions_passed": 151,
+  "regressions_failed": 0,
+  "release_build": "passed (zero warnings/errors)",
+  "publish": "passed",
+  "windows_ui_execution": "pending",
+  "samples_match_sources": 4,
+  "required_documents_and_review_command": "present",
+  "zip_crc": "passed",
+  "all_packaged_hashes": "passed",
+  "archive": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Windows-CAD-v10.zip",
+  "archive_bytes": 59100279,
+  "archive_sha256": "8668a96f4a49ff9805c977d5e33a13a972e14970fc3ab00aeab794842510ac71",
+  "exe_sha256": "5cb8fd937709f5f7d4bf3476cc6baddd8218baa1890f8d3208c2d3b9d63b2d87"
+}

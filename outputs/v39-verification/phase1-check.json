@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "phase1-workflows-AutoCad2013.dwg",
+      "sha256": "985d67011e28cf762d02545568c68b70e5a3624176370d54f0d29aabf2d25088",
+      "status": "passed",
+      "beam_metadata": "native XData independently decoded"
+    },
+    {
+      "file": "phase1-workflows-AutoCad2018.dwg",
+      "sha256": "db2867bad4e1360735947c8c9be66ac6cbe64ed9e2aee8e997a70e35ce3c0ef5",
+      "status": "passed",
+      "beam_metadata": "native XData independently decoded"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "phase1-workflows.xlsx",
+      "sha256": "4b8360f6c399bdae4e974f086f2caac5dcfbe073080b779befb20717922dd038",
+      "status": "passed",
+      "checks": "exact rules, beam fields, following/fixed revision and split girder quantities/OAL, cached joist SUM"
+    },
+    {
+      "file": "charlotte-sample-bom.xlsx",
+      "sha256": "2a0c8a80a110b45195f06b2048e2180ce0f1b0ba24b5b430723dd078e94c0f6b",
+      "status": "passed",
+      "rows": 18,
+      "quantity": 91,
+      "note_definitions": 14,
+      "benchmark_sha256": "11ea5f7c8a2f7faf6dd713799fa74a0aa83e0941ce7e5a7918d7fceafa057e4a",
+      "checks": "all printed end columns, signed lengths, note codes, natural mark order, numeric quantities, unknowns and cached SUM"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run",
+  "engineering_approval": "not claimed"
+}

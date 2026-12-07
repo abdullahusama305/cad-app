@@ -1,0 +1,168 @@
+{
+  "date": "2026-10-27",
+  "new_video_count": 0,
+  "identical_videos": 31,
+  "method": "Reused prior transcript and sampled-frame survey; targeted full-resolution review of unresolved controls and gridline appearance. Not continuous audiovisual review.",
+  "frames": [
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V02-0045.png",
+      "tag": "S2V02-sample2",
+      "seconds": 45,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_2.mp4",
+      "source_sha256": "e948479fa0021681956dfa277c08f5a6952e3b1a0b35c1205d9df9926adaa74b",
+      "frame_sha256": "724e162660e5006a46928c1bbeeaa0365740b85e62d4073e41194362fb972cda",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V02-0055.png",
+      "tag": "S2V02-sample2",
+      "seconds": 55,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_2.mp4",
+      "source_sha256": "e948479fa0021681956dfa277c08f5a6952e3b1a0b35c1205d9df9926adaa74b",
+      "frame_sha256": "96a1b8f78b4c1600e7485f354888222723a55bef8ef9c09f6a9bf21b983005f9",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V05-0130.png",
+      "tag": "S2V05-sample2",
+      "seconds": 90,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_5.mp4",
+      "source_sha256": "fee8176c615d4639a33e81b2fb52343cd847fd03f164bb2cca5fc4f8d8131814",
+      "frame_sha256": "dbbfa782deba414e9e4540cf3b7a3b6041dee7ada8bfdba0cb25f93270d89eed",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V10-0200.png",
+      "tag": "S2V10-sample2",
+      "seconds": 120,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_10.mp4",
+      "source_sha256": "ab8ba45f79f7d07e93094aa8d3e8354d479868d45e7b1344a0bb1a137e4984cc",
+      "frame_sha256": "d2375e0038c2995782acffc12c732c76f92e2f7811866651e022486d31a4182d",
+      "surface": "external PDF viewer; not app evidence",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0100.png",
+      "tag": "S2V17-sample2",
+      "seconds": 60,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "f41c8544dd82a3bf31ce3ba084c7dd0ddd5676e96ddd455951d10950ec17e392",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0105.png",
+      "tag": "S2V17-sample2",
+      "seconds": 65,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "ee14de65c05b981c4f3135433e1330cc2a9f65d643f88903a17e4cc0d2d83b17",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0110.png",
+      "tag": "S2V17-sample2",
+      "seconds": 70,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "7fe9dc22ff789560ce47409f9b16d3053362706192a151da8ae4ef7f0228f29c",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0115.png",
+      "tag": "S2V17-sample2",
+      "seconds": 75,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "ce3691e932a9291ae849d7e1d1563ba13bf63718deeaf36bc27db1ae037b6c22",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0120.png",
+      "tag": "S2V17-sample2",
+      "seconds": 80,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "a8fc71d75a81530ba0a209b0dad147033aa3ac3bf0c45bdb1be5cee76177fb43",
+      "surface": "external PDF viewer; not app evidence",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0125.png",
+      "tag": "S2V17-sample2",
+      "seconds": 85,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "a78b792d682a5d165760ba2f3ecaee7275fefc75dfd6c8572d4696af7c07c83f",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V17-0130.png",
+      "tag": "S2V17-sample2",
+      "seconds": 90,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_17.mp4",
+      "source_sha256": "c0f01d5bcbe43deaedb658e09dac539f0dda2a625e7771020ddf072730668468",
+      "frame_sha256": "4d6ff10280f5e6d93516c1e36933c05d66b2861c5f68d47614384281818d6f62",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V18-0015.png",
+      "tag": "S2V18-sample2",
+      "seconds": 15,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_18.mp4",
+      "source_sha256": "c90abad57f193102ea4f6e2f277136b0966be3588fe1f111b7195b73228c336e",
+      "frame_sha256": "442a6fa6ede4aece8529caf25550b0c3dc012c4c0cd28be52164d44df860b2f2",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V27-0250.png",
+      "tag": "S2V27-sample2",
+      "seconds": 170,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_27.mp4",
+      "source_sha256": "b7e965c4eb25ed28fa4e28cc73f1947bfb780cf735cb1a9229b56a3c26140475",
+      "frame_sha256": "ae5669ad66d20b72317c59c48be974b072c2f5a0339c24adb0555a5aa1b7bea7",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V27-0352.png",
+      "tag": "S2V27-sample2",
+      "seconds": 232,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_27.mp4",
+      "source_sha256": "b7e965c4eb25ed28fa4e28cc73f1947bfb780cf735cb1a9229b56a3c26140475",
+      "frame_sha256": "eee9b33fae505b2debc42e0674fe41201672915c9e26c8b0467597ab1bf00947",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V28-0240.png",
+      "tag": "S2V28-sample2",
+      "seconds": 160,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_28.mp4",
+      "source_sha256": "d209d94accd42286b9c33bec35a23f08d8e80e045eabb3dccd3868bc2847f457",
+      "frame_sha256": "64e97a8d480e90a48c634b74791db0de531c0f3ea5f318e767ef1366a245a8e6",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    },
+    {
+      "frame": "research/reviews/2026-10-27/frames/S2V30-0145.png",
+      "tag": "S2V30-sample2",
+      "seconds": 105,
+      "source_video": "/Users/abdullahusama/Downloads/Complete Sample Project no.2/Sample Project No.2_30.mp4",
+      "source_sha256": "51d3fa27f2ad75f06b0688a07a78f4ed86d60f1b2c6002578e125d327e572962",
+      "frame_sha256": "bef9869bb117d06ea9668d54609c218c9dd4aff24531f18286be2c6ae766099a",
+      "surface": "Joist Modeler",
+      "review": "targeted full-resolution frame or contact-sheet inspection"
+    }
+  ]
+}

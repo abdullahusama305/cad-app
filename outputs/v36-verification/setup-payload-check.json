@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "version": "0.36.0",
+  "embedded_zip_sha256": "5cee9dcc914c62cd8f9e54ae90661f66f1b4ca284ad75bdeea6f9401fa22d6c2",
+  "checks": [
+    "embedded archive matches verified portable package",
+    "real payload staged extraction and all manifest hashes",
+    "repeat install preserves user-created files",
+    "modified application rejected without overwrite"
+  ],
+  "windows_shortcuts_launch_uninstall": "not run; Windows required"
+}

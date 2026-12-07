@@ -1,0 +1,167 @@
+1
+00:00:00,000 --> 00:00:16,000
+So, this is another thing that I can do. I can select all my C2 columns and give them designation in ones. For example, the column at 2.9 was C2. Then the column at...
+
+2
+00:00:16,000 --> 00:00:30,000
+So first I will select all C2 columns.
+
+3
+00:00:30,000 --> 00:00:37,000
+this is the c2 column at grip 3.9
+
+4
+00:00:37,000 --> 00:00:41,000
+ok so i will select this column
+
+5
+00:00:41,000 --> 00:00:46,000
+and i will find next
+
+6
+00:00:46,000 --> 00:00:51,000
+this is c2 at grip 3.9 again at the downside
+
+7
+00:00:51,000 --> 00:00:57,000
+so i will select this also
+
+8
+00:00:57,000 --> 00:01:05,640
+this is also c2 okay add grid 3 and get f okay so i will select this column also
+
+9
+00:01:06,680 --> 00:01:11,000
+and where are the other c2 this is also c2 okay
+
+10
+00:01:15,560 --> 00:01:23,240
+that's it so i have selected these i will press ctrl shift left click update element okay so as i
+
+11
+00:01:23,239 --> 00:01:28,479
+I have selected columns it will only update these columns okay so I will
+
+12
+00:01:28,480 --> 00:01:34,960
+give them hss 10x6x3.8 okay
+
+13
+00:01:42,400 --> 00:01:43,040
+hss
+
+14
+00:01:49,280 --> 00:01:55,040
+10x6x3.8 okay
+
+15
+00:01:58,480 --> 00:02:02,480
+these are my C2 columns. Now I want, I will move
+
+16
+00:02:05,480 --> 00:02:08,480
+toward my next column. This is C1, this is C1
+
+17
+00:02:08,480 --> 00:02:13,480
+and this is C1. So 1, 2, 3
+
+18
+00:02:13,480 --> 00:02:18,480
+These all are C1's. Update element. What was my size of C1?
+
+19
+00:02:18,480 --> 00:02:24,480
+C1 was HSS 6 and 6. Ok. So I will HSS 6 and 6. Ok.
+
+20
+00:02:24,479 --> 00:02:40,479
+thickness do not matter. Okay so next is C4 volumes. This is C4, this is C4, this is C4, this is C4.
+
+21
+00:02:40,479 --> 00:02:55,479
+Ok, so I select this, this is C4, ok, so this is C4, this is C4 and some other, this, ok.
+
+22
+00:02:55,479 --> 00:02:58,479
+So these are C4 columns.
+
+23
+00:02:58,479 --> 00:03:03,479
+Click update, Ctrl Shift, update element
+
+24
+00:03:03,479 --> 00:03:06,479
+What was the size of C4?
+
+25
+00:03:06,479 --> 00:03:11,479
+X, SS centros
+
+26
+00:03:11,479 --> 00:03:15,479
+Form of SS centros 6
+
+27
+00:03:20,479 --> 00:03:23,479
+Cos C4 8
+
+28
+00:03:23,479 --> 00:03:24,479
+Ok
+
+29
+00:03:24,479 --> 00:03:31,479
+So this is our next one. Now we are left with this one.
+
+30
+00:03:31,479 --> 00:03:34,479
+For this is column at grid D.
+
+31
+00:03:34,479 --> 00:03:38,479
+To get the all sizes and go 6 foot.
+
+32
+00:03:42,479 --> 00:03:46,479
+Ok. So we are left with this column now.
+
+33
+00:03:46,479 --> 00:03:49,479
+This is C1 here. You can see.
+
+34
+00:03:49,479 --> 00:04:04,479
+This is C1, so this is C1 and this is iPhone.
+
+35
+00:04:04,479 --> 00:04:09,479
+Now we are left with T4 column, 1, 2, 3, 4, add grid E.
+
+36
+00:04:09,479 --> 00:04:16,480
+This is C1, this is C1, this is C1, all these four columns are C1.
+
+37
+00:04:16,480 --> 00:04:22,480
+So I can update the element and assign it to SSSS.
+
+38
+00:04:22,480 --> 00:04:25,480
+So this is how my columns are numbered.
+
+39
+00:04:25,480 --> 00:04:27,480
+Now here is another column.
+
+40
+00:04:27,480 --> 00:04:34,480
+So I will go to my structure lines and press here it is to SSS for the full force.
+
+41
+00:04:34,480 --> 00:04:39,480
+So I will add SSS for the full force.
+
+42
+00:04:39,480 --> 00:04:43,420
+This is not in this case.

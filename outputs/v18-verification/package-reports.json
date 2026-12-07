@@ -1,0 +1,36 @@
+{
+  "001-Lower roof": {
+    "Plan": "Lower roof",
+    "Version": "AC1027",
+    "PlacedJoists": 18,
+    "UnplacedJoists": 0,
+    "Supports": 4,
+    "GridAxes": 4,
+    "Dimensions": 3,
+    "PendingMarks": 0,
+    "ModelEntities": 380,
+    "SheetWidthInches": 36,
+    "SheetHeightInches": 24,
+    "ScaleDenominator": 96,
+    "FitsSheet": true,
+    "CanExport": true,
+    "Warnings": []
+  },
+  "002-Upper roof": {
+    "Plan": "Upper roof",
+    "Version": "AC1027",
+    "PlacedJoists": 18,
+    "UnplacedJoists": 0,
+    "Supports": 4,
+    "GridAxes": 4,
+    "Dimensions": 3,
+    "PendingMarks": 0,
+    "ModelEntities": 380,
+    "SheetWidthInches": 34,
+    "SheetHeightInches": 22,
+    "ScaleDenominator": 192,
+    "FitsSheet": true,
+    "CanExport": true,
+    "Warnings": []
+  }
+}

@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:10,439
+So as we were done with our framing, now I am placing some, doing some drafting work or placing my RTUs and on the, on the drawings, okay.
+
+2
+00:00:10,439 --> 00:00:24,760
+So now, this is just the line work and simply we have to show the rope top units, the hanging units on our drawings also.
+
+3
+00:00:24,760 --> 00:00:46,760
+So I have drawn 1, 2, 3, 4, 5, 5 RTOS till now. Now I will tell you that how basically this function works. So I have another RTOS now at 3 feet 3 by 4 inches from grid B.
+
+4
+00:00:46,759 --> 00:00:57,759
+So I will give it an offset, I will right click on this grid B, give it an offset, offset of 3 by 4 inches.
+
+5
+00:00:57,759 --> 00:01:03,759
+So I am giving offset to construction line, so it will draw construction line here.
+
+6
+00:01:03,759 --> 00:01:16,759
+ok so now I need another offset ok so the offset will be 2 feet ramon number 4 inches
+
+7
+00:01:16,759 --> 00:01:32,759
+ok so we have another construction line here now ok now we will
+
+8
+00:01:32,760 --> 00:01:51,760
+so the RTU is at 63 by 4 inches from this twice ok from this twice the first twice and then 2 feet 4 by 2 inches
+
+9
+00:01:51,760 --> 00:02:12,759
+So this is the box of my rtu now. This is the exact location where my rtu will be placed. So I will select this rectangle command and draw a rectangle here.
+
+10
+00:02:12,759 --> 00:02:17,759
+So it will snap the points where the construction line are meeting.
+
+11
+00:02:17,759 --> 00:02:21,759
+It will automatically snap the point and this is how I draw.
+
+12
+00:02:21,759 --> 00:02:22,759
+I will repeat.
+
+13
+00:02:22,759 --> 00:02:23,759
+See.
+
+14
+00:02:23,759 --> 00:02:24,759
+Okay.
+
+15
+00:02:24,759 --> 00:02:26,759
+So this is draw a box.
+
+16
+00:02:26,759 --> 00:02:29,759
+I have drawn a box here.
+
+17
+00:02:29,759 --> 00:02:31,759
+Now this is a line command.
+
+18
+00:02:31,759 --> 00:02:35,759
+Where the load of this RD gonna act?
+
+19
+00:02:35,759 --> 00:02:40,759
+This will act on as a concentrated load on this choice.
+
+20
+00:02:40,759 --> 00:02:46,500
+another constant reload on this wire at this location similar at this location
+
+21
+00:02:46,500 --> 00:02:53,239
+and at this location okay so now I have this option okay reference point dot it
+
+22
+00:02:53,239 --> 00:03:00,919
+is basically a dot so I will check click this and click on these four buttons
+
+23
+00:03:00,919 --> 00:03:08,000
+okay now I'll delete my construction lines so this is my RTO okay now what I
+
+24
+00:03:08,000 --> 00:03:15,400
+I will do I will add a text here the text will be fcu5 name of the rtube and hashtag
+
+25
+00:03:15,400 --> 00:03:32,900
+the load total in pounds it will be 84 okay so so let's reduce the size of the text to 8 inches
+
+26
+00:03:32,900 --> 00:03:48,400
+so it's better to place it here at this location okay so this is how the rtus can be placed
+
+27
+00:03:48,400 --> 00:03:55,400
+and this is how my line command rectangle command ellipse command will work okay i can
+
+28
+00:03:55,400 --> 00:04:06,280
+also add a text like this okay arrow and like this okay this is another option of adding text
+
+29
+00:04:10,680 --> 00:04:16,360
+now i'm done with the RTUs these are the locations of my RTUs i can show them
+
+30
+00:04:17,000 --> 00:04:23,639
+at what point and the location my RT is from my one end so this is the location of my RTU
+
+31
+00:04:23,639 --> 00:04:36,360
+and this is the width so this is how I can show it also okay so the the designer will come to know
+
+32
+00:04:36,360 --> 00:04:45,399
+that the art is placed at 21 feet 19 by 16 inches from the tag and and the next point will be at
+
+33
+00:04:45,399 --> 00:04:48,399
+2ft 4, 716 from this point
+
+34
+00:04:48,399 --> 00:04:51,399
+ok so you will design the choice according
+
+35
+00:04:55,399 --> 00:04:57,399
+now I have 2 more RTUs
+
+36
+00:04:57,399 --> 00:05:00,399
+maybe one this as

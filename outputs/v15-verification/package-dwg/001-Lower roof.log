@@ -1,0 +1,2203 @@
+Reading DWG file outputs/dwg-v15/Complete-Package/001-Lower roof.dwg
+This file's version code is: AC1027 (r2013)
+Page count 1 in area 0
+Page count 1 in area 1
+Page count 3 in area 2
+Page count 1 in area 3
+Page count 4 in area 4
+Page count 0 in area 5
+Page count 0 in area 6
+Page count 1 in area 7
+Page count 3 in area 8
+Page count 1 in area 9
+Page count 0 in area 10
+Page count 1 in area 11
+=== Section AcDb:Header (0) @256 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x2e5/741 (compressed)
+Page size:        0x320/800 (decompressed)
+=== Section AcDb:SummaryInfo (0) @1760 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x100/256 (compressed)
+Page size:        0x120/288 (decompressed)
+=== Section AcDb:SummaryInfo (1) @2048 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x100/256 (compressed)
+Page size:        0x120/288 (decompressed)
+=== Section AcDb:SummaryInfo (2) @2336 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x100/256 (compressed)
+Page size:        0x120/288 (decompressed)
+Warning: summaryinfo_address mismatch: 1792 != 2368
+=== Section AcDb:Classes (0) @1056 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x282/642 (compressed)
+Page size:        0x2c0/704 (decompressed)
+=== Section AcDb:AcDbObjects (0) @4544 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x2077/8311 (compressed)
+Page size:        0x20a0/8352 (decompressed)
+=== Section AcDb:AcDbObjects (1) @12896 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0xf42/3906 (compressed)
+Page size:        0xf80/3968 (decompressed)
+=== Section AcDb:AcDbObjects (2) @16864 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x1151/4433 (compressed)
+Page size:        0x1180/4480 (decompressed)
+=== Section AcDb:Handles (0) @21568 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x2d9/729 (compressed)
+Page size:        0x300/768 (decompressed)
+==========================================
+Object number: 0/0, Size: 17 [MS], Hdlsize: 0x5D [UMC] , Type: 48 [BOT]
+Add object BLOCK_CONTROL [0] Decode object BLOCK_CONTROL
+==========================================
+Object number: 1/1, Size: 51 [MS], Hdlsize: 0x16D [UMC] , Type: 50 [BOT]
+Add object LAYER_CONTROL [1] Decode object LAYER_CONTROL
+==========================================
+Object number: 2/2, Size: 12 [MS], Hdlsize: 0x2D [UMC] , Type: 68 [BOT]
+Add object DIMSTYLE_CONTROL [2] Decode object DIMSTYLE_CONTROL
+==========================================
+Object number: 3/3, Size: 13 [MS], Hdlsize: 0x3D [UMC] , Type: 52 [BOT]
+Add object STYLE_CONTROL [3] Decode object STYLE_CONTROL
+==========================================
+Object number: 4/4, Size: 19 [MS], Hdlsize: 0x6D [UMC] , Type: 56 [BOT]
+Add object LTYPE_CONTROL [4] Decode object LTYPE_CONTROL
+==========================================
+Object number: 5/5, Size: 6 [MS], Hdlsize: 0xD [UMC] , Type: 60 [BOT]
+Add object VIEW_CONTROL [5] Decode object VIEW_CONTROL
+==========================================
+Object number: 6/6, Size: 6 [MS], Hdlsize: 0xD [UMC] , Type: 62 [BOT]
+Add object UCS_CONTROL [6] Decode object UCS_CONTROL
+==========================================
+Object number: 7/7, Size: 9 [MS], Hdlsize: 0x1D [UMC] , Type: 64 [BOT]
+Add object VPORT_CONTROL [7] Decode object VPORT_CONTROL
+==========================================
+Object number: 8/8, Size: 11 [MS], Hdlsize: 0x2D [UMC] , Type: 66 [BOT]
+Add object APPID_CONTROL [8] Decode object APPID_CONTROL
+==========================================
+Object number: 9/9, Size: 501 [MS], Hdlsize: 0xFD [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [9] Decode object DICTIONARY
+==========================================
+Object number: 10/A, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [10] Decode object DICTIONARY
+==========================================
+Object number: 11/B, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [11] Decode object DICTIONARY
+==========================================
+Object number: 12/C, Size: 42 [MS], Hdlsize: 0x37 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [12] Decode object DICTIONARY
+==========================================
+Object number: 13/D, Size: 61 [MS], Hdlsize: 0x45 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [13] Decode object DICTIONARY
+==========================================
+Object number: 14/E, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [14] Decode object DICTIONARY
+==========================================
+Object number: 15/F, Size: 30 [MS], Hdlsize: 0x21 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [15] Decode object DICTIONARY
+==========================================
+Object number: 16/10, Size: 30 [MS], Hdlsize: 0x21 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [16] Decode object DICTIONARY
+==========================================
+Object number: 17/11, Size: 30 [MS], Hdlsize: 0x21 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [17] Decode object DICTIONARY
+==========================================
+Object number: 18/12, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [18] Decode object DICTIONARY
+==========================================
+Object number: 19/13, Size: 189 [MS], Hdlsize: 0x77 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [19] Decode object DICTIONARY
+==========================================
+Object number: 20/14, Size: 190 [MS], Hdlsize: 0x121 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [20] Decode object DICTIONARY
+==========================================
+Object number: 21/15, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [21] Decode object DICTIONARY
+==========================================
+Object number: 22/16, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [22] Decode object DICTIONARY
+==========================================
+Object number: 23/17, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [23] Decode object DICTIONARY
+==========================================
+Object number: 24/18, Size: 17 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [24] Decode object SCALE
+==========================================
+Object number: 25/19, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [25] Decode object SCALE
+==========================================
+Object number: 26/1A, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [26] Decode object SCALE
+==========================================
+Object number: 27/1B, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [27] Decode object SCALE
+==========================================
+Object number: 28/1C, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [28] Decode object SCALE
+==========================================
+Object number: 29/1D, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [29] Decode object SCALE
+==========================================
+Object number: 30/1E, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [30] Decode object SCALE
+==========================================
+Object number: 31/1F, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [31] Decode object SCALE
+==========================================
+Object number: 32/20, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [32] Decode object SCALE
+==========================================
+Object number: 33/21, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [33] Decode object SCALE
+==========================================
+Object number: 34/22, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [34] Decode object SCALE
+==========================================
+Object number: 35/23, Size: 29 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [35] Decode object SCALE
+==========================================
+Object number: 36/24, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [36] Decode object SCALE
+==========================================
+Object number: 37/25, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [37] Decode object SCALE
+==========================================
+Object number: 38/26, Size: 25 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [38] Decode object SCALE
+==========================================
+Object number: 39/27, Size: 27 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [39] Decode object SCALE
+==========================================
+Object number: 40/28, Size: 29 [MS], Hdlsize: 0x16 [UMC] , Type: 500 [BOT]
+Add object SCALE [40] Decode object SCALE
+==========================================
+Object number: 41/29, Size: 77 [MS], Hdlsize: 0x11 [UMC] , Type: 73 [BOT]
+Add object MLINESTYLE [41] Decode object MLINESTYLE
+==========================================
+Object number: 42/2A, Size: 28 [MS], Hdlsize: 0x1F [UMC] , Type: 57 [BOT]
+Add table record LTYPE [42] Decode table record LTYPE
+==========================================
+Object number: 43/2B, Size: 88 [MS], Hdlsize: 0x46 [UMC] , Type: 501 [BOT]
+Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/0
+Add object MLEADERSTYLE [43] Decode object MLEADERSTYLE
+==========================================
+Object number: 44/2C, Size: 31 [MS], Hdlsize: 0x25 [UMC] , Type: 53 [BOT]
+Add table record STYLE [44] Decode table record STYLE
+==========================================
+Object number: 45/2D, Size: 149 [MS], Hdlsize: 0x59 [UMC] , Type: 502 [BOT]
+Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/0
+Add object TABLESTYLE [45] Decode object TABLESTYLE
+Warning: TODO TABLESTYLE r2010+ missing fields
+==========================================
+Object number: 46/2E, Size: 8 [MS], Hdlsize: 0x13 [UMC] , Type: 42 [BOT]
+Add object DICTIONARY [46] Decode object DICTIONARY
+==========================================
+Object number: 47/2F, Size: 27 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [47] Decode object DICTIONARYVAR
+==========================================
+Object number: 48/30, Size: 17 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [48] Decode object DICTIONARYVAR
+==========================================
+Object number: 49/31, Size: 27 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [49] Decode object DICTIONARYVAR
+==========================================
+Object number: 50/32, Size: 13 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [50] Decode object DICTIONARYVAR
+==========================================
+Object number: 51/33, Size: 27 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [51] Decode object DICTIONARYVAR
+==========================================
+Object number: 52/34, Size: 27 [MS], Hdlsize: 0x15 [UMC] , Type: 503 [BOT]
+Add object DICTIONARYVAR [52] Decode object DICTIONARYVAR
+==========================================
+Object number: 53/35, Size: 88 [MS], Hdlsize: 0x13 [UMC] , Type: 504 [BOT]
+Warning: Unstable Class object 504 MATERIAL (0x481) 53/0
+Add object MATERIAL [53] Decode object MATERIAL
+==========================================
+Object number: 54/36, Size: 90 [MS], Hdlsize: 0x13 [UMC] , Type: 504 [BOT]
+Warning: Unstable Class object 504 MATERIAL (0x481) 54/0
+Add object MATERIAL [54] Decode object MATERIAL
+==========================================
+Object number: 55/37, Size: 90 [MS], Hdlsize: 0x13 [UMC] , Type: 504 [BOT]
+Warning: Unstable Class object 504 MATERIAL (0x481) 55/0
+Add object MATERIAL [55] Decode object MATERIAL
+==========================================
+Object number: 56/38, Size: 20 [MS], Hdlsize: 0x1B [UMC] , Type: 67 [BOT]
+Add table record APPID [56] Decode table record APPID
+==========================================
+Object number: 57/39, Size: 28 [MS], Hdlsize: 0x1F [UMC] , Type: 57 [BOT]
+Add table record LTYPE [57] Decode table record LTYPE
+==========================================
+Object number: 58/3A, Size: 34 [MS], Hdlsize: 0x1F [UMC] , Type: 57 [BOT]
+Add table record LTYPE [58] Decode table record LTYPE
+==========================================
+Object number: 59/3B, Size: 26 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [59] Decode table record LAYER
+==========================================
+Object number: 60/3C, Size: 170 [MS], Hdlsize: 0x66 [UMC] , Type: 69 [BOT]
+Add table record DIMSTYLE [60] Decode table record DIMSTYLE
+==========================================
+Object number: 61/3D, Size: 171 [MS], Hdlsize: 0x45 [UMC] , Type: 65 [BOT]
+Add table record VPORT [61] Decode table record VPORT
+==========================================
+Object number: 62/3E, Size: 205 [MS], Hdlsize: 0x4D [UMC] , Type: 82 [BOT]
+Add object LAYOUT [62] Decode object LAYOUT
+==========================================
+Object number: 63/3F, Size: 1068 [MS], Hdlsize: 0x2015 [UMC] , Type: 49 [BOT]
+Add table record BLOCK_HEADER [63] Decode table record BLOCK_HEADER
+==========================================
+Object number: 64/40, Size: 38 [MS], Hdlsize: 0x13 [UMC] , Type: 4 [BOT]
+Add entity BLOCK [64] Decode entity BLOCK
+==========================================
+Object number: 65/41, Size: 11 [MS], Hdlsize: 0x15 [UMC] , Type: 5 [BOT]
+Add entity ENDBLK [65] Decode entity ENDBLK
+==========================================
+Object number: 66/42, Size: 208 [MS], Hdlsize: 0x75 [UMC] , Type: 82 [BOT]
+Add object LAYOUT [66] Decode object LAYOUT
+==========================================
+Object number: 67/43, Size: 77 [MS], Hdlsize: 0x135 [UMC] , Type: 49 [BOT]
+Add table record BLOCK_HEADER [67] Decode table record BLOCK_HEADER
+==========================================
+Object number: 68/44, Size: 38 [MS], Hdlsize: 0x13 [UMC] , Type: 4 [BOT]
+Add entity BLOCK [68] Decode entity BLOCK
+==========================================
+Object number: 69/45, Size: 11 [MS], Hdlsize: 0x15 [UMC] , Type: 5 [BOT]
+Add entity ENDBLK [69] Decode entity ENDBLK
+==========================================
+Object number: 70/46, Size: 141 [MS], Hdlsize: 0x4E [UMC] , Type: 34 [BOT]
+Add entity VIEWPORT [70] Decode entity VIEWPORT
+==========================================
+Object number: 71/47, Size: 86 [MS], Hdlsize: 0x2B [UMC] , Type: 57 [BOT]
+Add table record LTYPE [71] Decode table record LTYPE
+==========================================
+Object number: 72/48, Size: 139 [MS], Hdlsize: 0x3F [UMC] , Type: 57 [BOT]
+Add table record LTYPE [72] Decode table record LTYPE
+==========================================
+Object number: 73/49, Size: 86 [MS], Hdlsize: 0x2B [UMC] , Type: 57 [BOT]
+Add table record LTYPE [73] Decode table record LTYPE
+==========================================
+Object number: 74/4A, Size: 34 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [74] Decode table record LAYER
+==========================================
+Object number: 75/4B, Size: 35 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [75] Decode table record LAYER
+==========================================
+Object number: 76/4C, Size: 49 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [76] Decode table record LAYER
+==========================================
+Object number: 77/4D, Size: 39 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [77] Decode table record LAYER
+==========================================
+Object number: 78/4E, Size: 38 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [78] Decode table record LAYER
+==========================================
+Object number: 79/4F, Size: 31 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [79] Decode table record LAYER
+==========================================
+Object number: 80/50, Size: 33 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [80] Decode table record LAYER
+==========================================
+Object number: 81/51, Size: 43 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [81] Decode table record LAYER
+==========================================
+Object number: 82/52, Size: 31 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [82] Decode table record LAYER
+==========================================
+Object number: 83/53, Size: 31 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [83] Decode table record LAYER
+==========================================
+Object number: 84/54, Size: 40 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [84] Decode table record LAYER
+==========================================
+Object number: 85/55, Size: 32 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [85] Decode table record LAYER
+==========================================
+Object number: 86/56, Size: 38 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [86] Decode table record LAYER
+==========================================
+Object number: 87/57, Size: 44 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [87] Decode table record LAYER
+==========================================
+Object number: 88/58, Size: 35 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [88] Decode table record LAYER
+==========================================
+Object number: 89/59, Size: 42 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [89] Decode table record LAYER
+==========================================
+Object number: 90/5A, Size: 50 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [90] Decode table record LAYER
+==========================================
+Object number: 91/5B, Size: 40 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [91] Decode table record LAYER
+==========================================
+Object number: 92/5C, Size: 48 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [92] Decode table record LAYER
+==========================================
+Object number: 93/5D, Size: 40 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [93] Decode table record LAYER
+==========================================
+Object number: 94/5E, Size: 48 [MS], Hdlsize: 0x25 [UMC] , Type: 53 [BOT]
+Add table record STYLE [94] Decode table record STYLE
+==========================================
+Object number: 95/5F, Size: 54 [MS], Hdlsize: 0x25 [UMC] , Type: 53 [BOT]
+Add table record STYLE [95] Decode table record STYLE
+==========================================
+Object number: 96/60, Size: 184 [MS], Hdlsize: 0x66 [UMC] , Type: 69 [BOT]
+Add table record DIMSTYLE [96] Decode table record DIMSTYLE
+==========================================
+Object number: 97/61, Size: 40 [MS], Hdlsize: 0x1B [UMC] , Type: 67 [BOT]
+Add table record APPID [97] Decode table record APPID
+==========================================
+Object number: 98/62, Size: 137 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [98] Decode entity LINE
+==========================================
+Object number: 99/63, Size: 28 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [99] Decode entity CIRCLE
+==========================================
+Object number: 100/64, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [100] Decode entity TEXT
+==========================================
+Object number: 101/65, Size: 28 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [101] Decode entity CIRCLE
+==========================================
+Object number: 102/66, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [102] Decode entity TEXT
+==========================================
+Object number: 103/67, Size: 137 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [103] Decode entity LINE
+==========================================
+Object number: 104/68, Size: 36 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [104] Decode entity CIRCLE
+==========================================
+Object number: 105/69, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [105] Decode entity TEXT
+==========================================
+Object number: 106/6A, Size: 36 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [106] Decode entity CIRCLE
+==========================================
+Object number: 107/6B, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [107] Decode entity TEXT
+==========================================
+Object number: 108/6C, Size: 137 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [108] Decode entity LINE
+==========================================
+Object number: 109/6D, Size: 28 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [109] Decode entity CIRCLE
+==========================================
+Object number: 110/6E, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [110] Decode entity TEXT
+==========================================
+Object number: 111/6F, Size: 28 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [111] Decode entity CIRCLE
+==========================================
+Object number: 112/70, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [112] Decode entity TEXT
+==========================================
+Object number: 113/71, Size: 137 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [113] Decode entity LINE
+==========================================
+Object number: 114/72, Size: 36 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [114] Decode entity CIRCLE
+==========================================
+Object number: 115/73, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [115] Decode entity TEXT
+==========================================
+Object number: 116/74, Size: 36 [MS], Hdlsize: 0x13 [UMC] , Type: 18 [BOT]
+Add entity CIRCLE [116] Decode entity CIRCLE
+==========================================
+Object number: 117/75, Size: 46 [MS], Hdlsize: 0x21 [UMC] , Type: 1 [BOT]
+Add entity TEXT [117] Decode entity TEXT
+==========================================
+Object number: 118/76, Size: 129 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [118] Decode entity LINE
+==========================================
+Object number: 119/77, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [119] Decode entity LINE
+==========================================
+Object number: 120/78, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [120] Decode entity LINE
+==========================================
+Object number: 121/79, Size: 179 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [121] Decode entity TEXT
+==========================================
+Object number: 122/7A, Size: 129 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [122] Decode entity LINE
+==========================================
+Object number: 123/7B, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [123] Decode entity LINE
+==========================================
+Object number: 124/7C, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [124] Decode entity LINE
+==========================================
+Object number: 125/7D, Size: 179 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [125] Decode entity TEXT
+==========================================
+Object number: 126/7E, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [126] Decode entity LINE
+==========================================
+Object number: 127/7F, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [127] Decode entity LINE
+==========================================
+Object number: 128/80, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [128] Decode entity LINE
+==========================================
+Object number: 129/81, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [129] Decode entity LINE
+==========================================
+Object number: 130/82, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [130] Decode entity LINE
+==========================================
+Object number: 131/83, Size: 181 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [131] Decode entity TEXT
+==========================================
+Object number: 132/84, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [132] Decode entity LINE
+==========================================
+Object number: 133/85, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [133] Decode entity LINE
+==========================================
+Object number: 134/86, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [134] Decode entity LINE
+==========================================
+Object number: 135/87, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [135] Decode entity LINE
+==========================================
+Object number: 136/88, Size: 36 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [136] Decode entity LINE
+==========================================
+Object number: 137/89, Size: 181 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [137] Decode entity TEXT
+==========================================
+Object number: 138/8A, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [138] Decode entity LINE
+==========================================
+Object number: 139/8B, Size: 175 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [139] Decode entity TEXT
+==========================================
+Object number: 140/8C, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [140] Decode entity LINE
+==========================================
+Object number: 141/8D, Size: 169 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [141] Decode entity TEXT
+==========================================
+Object number: 142/8E, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [142] Decode entity LINE
+==========================================
+Object number: 143/8F, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [143] Decode entity TEXT
+==========================================
+Object number: 144/90, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [144] Decode entity LINE
+==========================================
+Object number: 145/91, Size: 165 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [145] Decode entity TEXT
+==========================================
+Object number: 146/92, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [146] Decode entity LINE
+==========================================
+Object number: 147/93, Size: 165 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [147] Decode entity TEXT
+==========================================
+Object number: 148/94, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [148] Decode entity LINE
+==========================================
+Object number: 149/95, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [149] Decode entity TEXT
+==========================================
+Object number: 150/96, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [150] Decode entity LINE
+==========================================
+Object number: 151/97, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [151] Decode entity TEXT
+==========================================
+Object number: 152/98, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [152] Decode entity LINE
+==========================================
+Object number: 153/99, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [153] Decode entity TEXT
+==========================================
+Object number: 154/9A, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [154] Decode entity LINE
+==========================================
+Object number: 155/9B, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [155] Decode entity TEXT
+==========================================
+Object number: 156/9C, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [156] Decode entity LINE
+==========================================
+Object number: 157/9D, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [157] Decode entity TEXT
+==========================================
+Object number: 158/9E, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [158] Decode entity LINE
+==========================================
+Object number: 159/9F, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [159] Decode entity TEXT
+==========================================
+Object number: 160/A0, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [160] Decode entity LINE
+==========================================
+Object number: 161/A1, Size: 163 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [161] Decode entity TEXT
+==========================================
+Object number: 162/A2, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [162] Decode entity LINE
+==========================================
+Object number: 163/A3, Size: 163 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [163] Decode entity TEXT
+==========================================
+Object number: 164/A4, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [164] Decode entity LINE
+==========================================
+Object number: 165/A5, Size: 163 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [165] Decode entity TEXT
+==========================================
+Object number: 166/A6, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [166] Decode entity LINE
+==========================================
+Object number: 167/A7, Size: 163 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [167] Decode entity TEXT
+==========================================
+Object number: 168/A8, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [168] Decode entity LINE
+==========================================
+Object number: 169/A9, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [169] Decode entity TEXT
+==========================================
+Object number: 170/AA, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [170] Decode entity LINE
+==========================================
+Object number: 171/AB, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [171] Decode entity TEXT
+==========================================
+Object number: 172/AC, Size: 157 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [172] Decode entity LINE
+==========================================
+Object number: 173/AD, Size: 167 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [173] Decode entity TEXT
+==========================================
+Object number: 174/AE, Size: 229 [MS], Hdlsize: 0x34 [UMC] , Type: 21 [BOT]
+Add entity DIMENSION_LINEAR [174] Decode entity DIMENSION_LINEAR
+==========================================
+Object number: 175/AF, Size: 42 [MS], Hdlsize: 0xC5 [UMC] , Type: 49 [BOT]
+Add table record BLOCK_HEADER [175] Decode table record BLOCK_HEADER
+==========================================
+Object number: 176/B0, Size: 26 [MS], Hdlsize: 0x23 [UMC] , Type: 4 [BOT]
+Add entity BLOCK [176] Decode entity BLOCK
+==========================================
+Object number: 177/B1, Size: 13 [MS], Hdlsize: 0x25 [UMC] , Type: 5 [BOT]
+Add entity ENDBLK [177] Decode entity ENDBLK
+==========================================
+Object number: 178/B2, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [178] Decode entity POINT
+==========================================
+Object number: 179/B3, Size: 42 [MS], Hdlsize: 0x45 [UMC] , Type: 51 [BOT]
+Add table record LAYER [179] Decode table record LAYER
+==========================================
+Object number: 180/B4, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [180] Decode entity POINT
+==========================================
+Object number: 181/B5, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [181] Decode entity POINT
+==========================================
+Object number: 182/B6, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [182] Decode entity POINT
+==========================================
+Object number: 183/B7, Size: 38 [MS], Hdlsize: 0x26 [UMC] , Type: 19 [BOT]
+Add entity LINE [183] Decode entity LINE
+==========================================
+Object number: 184/B8, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [184] Decode entity SOLID
+==========================================
+Object number: 185/B9, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [185] Decode entity SOLID
+==========================================
+Object number: 186/BA, Size: 59 [MS], Hdlsize: 0x34 [UMC] , Type: 44 [BOT]
+Add entity MTEXT [186] Decode entity MTEXT
+==========================================
+Object number: 187/BB, Size: 229 [MS], Hdlsize: 0x34 [UMC] , Type: 21 [BOT]
+Add entity DIMENSION_LINEAR [187] Decode entity DIMENSION_LINEAR
+==========================================
+Object number: 188/BC, Size: 42 [MS], Hdlsize: 0xC5 [UMC] , Type: 49 [BOT]
+Add table record BLOCK_HEADER [188] Decode table record BLOCK_HEADER
+==========================================
+Object number: 189/BD, Size: 26 [MS], Hdlsize: 0x23 [UMC] , Type: 4 [BOT]
+Add entity BLOCK [189] Decode entity BLOCK
+==========================================
+Object number: 190/BE, Size: 13 [MS], Hdlsize: 0x25 [UMC] , Type: 5 [BOT]
+Add entity ENDBLK [190] Decode entity ENDBLK
+==========================================
+Object number: 191/BF, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [191] Decode entity POINT
+==========================================
+Object number: 192/C0, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [192] Decode entity POINT
+==========================================
+Object number: 193/C1, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [193] Decode entity POINT
+==========================================
+Object number: 194/C2, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [194] Decode entity POINT
+==========================================
+Object number: 195/C3, Size: 38 [MS], Hdlsize: 0x26 [UMC] , Type: 19 [BOT]
+Add entity LINE [195] Decode entity LINE
+==========================================
+Object number: 196/C4, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [196] Decode entity SOLID
+==========================================
+Object number: 197/C5, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [197] Decode entity SOLID
+==========================================
+Object number: 198/C6, Size: 59 [MS], Hdlsize: 0x34 [UMC] , Type: 44 [BOT]
+Add entity MTEXT [198] Decode entity MTEXT
+==========================================
+Object number: 199/C7, Size: 139 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [199] Decode entity LINE
+==========================================
+Object number: 200/C8, Size: 245 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [200] Decode entity TEXT
+==========================================
+Object number: 201/C9, Size: 139 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [201] Decode entity LINE
+==========================================
+Object number: 202/CA, Size: 139 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [202] Decode entity LINE
+==========================================
+Object number: 203/CB, Size: 139 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [203] Decode entity LINE
+==========================================
+Object number: 204/CC, Size: 139 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [204] Decode entity LINE
+==========================================
+Object number: 205/CD, Size: 199 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [205] Decode entity TEXT
+==========================================
+Object number: 206/CE, Size: 135 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [206] Decode entity LINE
+==========================================
+Object number: 207/CF, Size: 135 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [207] Decode entity LINE
+==========================================
+Object number: 208/D0, Size: 135 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [208] Decode entity LINE
+==========================================
+Object number: 209/D1, Size: 135 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [209] Decode entity LINE
+==========================================
+Object number: 210/D2, Size: 159 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [210] Decode entity TEXT
+==========================================
+Object number: 211/D3, Size: 159 [MS], Hdlsize: 0x24 [UMC] , Type: 19 [BOT]
+Add entity LINE [211] Decode entity LINE
+==========================================
+Object number: 212/D4, Size: 305 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [212] Decode entity TEXT
+==========================================
+Object number: 213/D5, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [213] Decode entity ARC
+==========================================
+Object number: 214/D6, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [214] Decode entity ARC
+==========================================
+Object number: 215/D7, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [215] Decode entity ARC
+==========================================
+Object number: 216/D8, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [216] Decode entity ARC
+==========================================
+Object number: 217/D9, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [217] Decode entity ARC
+==========================================
+Object number: 218/DA, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [218] Decode entity ARC
+==========================================
+Object number: 219/DB, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [219] Decode entity ARC
+==========================================
+Object number: 220/DC, Size: 162 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [220] Decode entity ARC
+==========================================
+Object number: 221/DD, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [221] Decode entity ARC
+==========================================
+Object number: 222/DE, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [222] Decode entity ARC
+==========================================
+Object number: 223/DF, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [223] Decode entity ARC
+==========================================
+Object number: 224/E0, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [224] Decode entity ARC
+==========================================
+Object number: 225/E1, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [225] Decode entity ARC
+==========================================
+Object number: 226/E2, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [226] Decode entity ARC
+==========================================
+Object number: 227/E3, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [227] Decode entity ARC
+==========================================
+Object number: 228/E4, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [228] Decode entity ARC
+==========================================
+Object number: 229/E5, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [229] Decode entity ARC
+==========================================
+Object number: 230/E6, Size: 170 [MS], Hdlsize: 0x15 [UMC] , Type: 17 [BOT]
+Add entity ARC [230] Decode entity ARC
+==========================================
+Object number: 231/E7, Size: 163 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [231] Decode entity TEXT
+==========================================
+Object number: 232/E8, Size: 229 [MS], Hdlsize: 0x34 [UMC] , Type: 21 [BOT]
+Add entity DIMENSION_LINEAR [232] Decode entity DIMENSION_LINEAR
+==========================================
+Object number: 233/E9, Size: 42 [MS], Hdlsize: 0xC5 [UMC] , Type: 49 [BOT]
+Add table record BLOCK_HEADER [233] Decode table record BLOCK_HEADER
+==========================================
+Object number: 234/EA, Size: 26 [MS], Hdlsize: 0x23 [UMC] , Type: 4 [BOT]
+Add entity BLOCK [234] Decode entity BLOCK
+==========================================
+Object number: 235/EB, Size: 13 [MS], Hdlsize: 0x25 [UMC] , Type: 5 [BOT]
+Add entity ENDBLK [235] Decode entity ENDBLK
+==========================================
+Object number: 236/EC, Size: 22 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [236] Decode entity POINT
+==========================================
+Object number: 237/ED, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [237] Decode entity POINT
+==========================================
+Object number: 238/EE, Size: 22 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [238] Decode entity POINT
+==========================================
+Object number: 239/EF, Size: 30 [MS], Hdlsize: 0x23 [UMC] , Type: 27 [BOT]
+Add entity POINT [239] Decode entity POINT
+==========================================
+Object number: 240/F0, Size: 38 [MS], Hdlsize: 0x26 [UMC] , Type: 19 [BOT]
+Add entity LINE [240] Decode entity LINE
+==========================================
+Object number: 241/F1, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [241] Decode entity SOLID
+==========================================
+Object number: 242/F2, Size: 77 [MS], Hdlsize: 0x21 [UMC] , Type: 31 [BOT]
+Add entity SOLID [242] Decode entity SOLID
+==========================================
+Object number: 243/F3, Size: 61 [MS], Hdlsize: 0x34 [UMC] , Type: 44 [BOT]
+Add entity MTEXT [243] Decode entity MTEXT
+==========================================
+Object number: 244/F4, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [244] Decode entity LINE
+==========================================
+Object number: 245/F5, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [245] Decode entity LINE
+==========================================
+Object number: 246/F6, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [246] Decode entity LINE
+==========================================
+Object number: 247/F7, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [247] Decode entity LINE
+==========================================
+Object number: 248/F8, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [248] Decode entity LINE
+==========================================
+Object number: 249/F9, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [249] Decode entity LINE
+==========================================
+Object number: 250/FA, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [250] Decode entity LINE
+==========================================
+Object number: 251/FB, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [251] Decode entity LINE
+==========================================
+Object number: 252/FC, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [252] Decode entity LINE
+==========================================
+Object number: 253/FD, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [253] Decode entity LINE
+==========================================
+Object number: 254/FE, Size: 145 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [254] Decode entity LINE
+==========================================
+Object number: 255/FF, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [255] Decode entity LINE
+==========================================
+Object number: 256/100, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [256] Decode entity LINE
+==========================================
+Object number: 257/101, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [257] Decode entity LINE
+==========================================
+Object number: 258/102, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [258] Decode entity LINE
+==========================================
+Object number: 259/103, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [259] Decode entity LINE
+==========================================
+Object number: 260/104, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [260] Decode entity LINE
+==========================================
+Object number: 261/105, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [261] Decode entity LINE
+==========================================
+Object number: 262/106, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [262] Decode entity LINE
+==========================================
+Object number: 263/107, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [263] Decode entity LINE
+==========================================
+Object number: 264/108, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [264] Decode entity LINE
+==========================================
+Object number: 265/109, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [265] Decode entity LINE
+==========================================
+Object number: 266/10A, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [266] Decode entity LINE
+==========================================
+Object number: 267/10B, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [267] Decode entity LINE
+==========================================
+Object number: 268/10C, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [268] Decode entity LINE
+==========================================
+Object number: 269/10D, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [269] Decode entity LINE
+==========================================
+Object number: 270/10E, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [270] Decode entity LINE
+==========================================
+Object number: 271/10F, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [271] Decode entity LINE
+==========================================
+Object number: 272/110, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [272] Decode entity LINE
+==========================================
+Object number: 273/111, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [273] Decode entity LINE
+==========================================
+Object number: 274/112, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [274] Decode entity LINE
+==========================================
+Object number: 275/113, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [275] Decode entity LINE
+==========================================
+Object number: 276/114, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [276] Decode entity LINE
+==========================================
+Object number: 277/115, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [277] Decode entity LINE
+==========================================
+Object number: 278/116, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [278] Decode entity LINE
+==========================================
+Object number: 279/117, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [279] Decode entity LINE
+==========================================
+Object number: 280/118, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [280] Decode entity LINE
+==========================================
+Object number: 281/119, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [281] Decode entity LINE
+==========================================
+Object number: 282/11A, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [282] Decode entity LINE
+==========================================
+Object number: 283/11B, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [283] Decode entity LINE
+==========================================
+Object number: 284/11C, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [284] Decode entity LINE
+==========================================
+Object number: 285/11D, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [285] Decode entity LINE
+==========================================
+Object number: 286/11E, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [286] Decode entity LINE
+==========================================
+Object number: 287/11F, Size: 146 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [287] Decode entity LINE
+==========================================
+Object number: 288/120, Size: 174 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [288] Decode entity TEXT
+==========================================
+Object number: 289/121, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [289] Decode entity TEXT
+==========================================
+Object number: 290/122, Size: 168 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [290] Decode entity TEXT
+==========================================
+Object number: 291/123, Size: 174 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [291] Decode entity TEXT
+==========================================
+Object number: 292/124, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [292] Decode entity TEXT
+==========================================
+Object number: 293/125, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [293] Decode entity TEXT
+==========================================
+Object number: 294/126, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [294] Decode entity TEXT
+==========================================
+Object number: 295/127, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [295] Decode entity TEXT
+==========================================
+Object number: 296/128, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [296] Decode entity TEXT
+==========================================
+Object number: 297/129, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [297] Decode entity TEXT
+==========================================
+Object number: 298/12A, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [298] Decode entity TEXT
+==========================================
+Object number: 299/12B, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [299] Decode entity TEXT
+==========================================
+Object number: 300/12C, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [300] Decode entity TEXT
+==========================================
+Object number: 301/12D, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [301] Decode entity TEXT
+==========================================
+Object number: 302/12E, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [302] Decode entity TEXT
+==========================================
+Object number: 303/12F, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [303] Decode entity TEXT
+==========================================
+Object number: 304/130, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [304] Decode entity TEXT
+==========================================
+Object number: 305/131, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [305] Decode entity TEXT
+==========================================
+Object number: 306/132, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [306] Decode entity TEXT
+==========================================
+Object number: 307/133, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [307] Decode entity TEXT
+==========================================
+Object number: 308/134, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [308] Decode entity TEXT
+==========================================
+Object number: 309/135, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [309] Decode entity TEXT
+==========================================
+Object number: 310/136, Size: 162 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [310] Decode entity TEXT
+==========================================
+Object number: 311/137, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [311] Decode entity TEXT
+==========================================
+Object number: 312/138, Size: 252 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [312] Decode entity TEXT
+==========================================
+Object number: 313/139, Size: 262 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [313] Decode entity TEXT
+==========================================
+Object number: 314/13A, Size: 176 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [314] Decode entity TEXT
+==========================================
+Object number: 315/13B, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [315] Decode entity LINE
+==========================================
+Object number: 316/13C, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [316] Decode entity LINE
+==========================================
+Object number: 317/13D, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [317] Decode entity LINE
+==========================================
+Object number: 318/13E, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [318] Decode entity LINE
+==========================================
+Object number: 319/13F, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [319] Decode entity LINE
+==========================================
+Object number: 320/140, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [320] Decode entity LINE
+==========================================
+Object number: 321/141, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [321] Decode entity LINE
+==========================================
+Object number: 322/142, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [322] Decode entity LINE
+==========================================
+Object number: 323/143, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [323] Decode entity LINE
+==========================================
+Object number: 324/144, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [324] Decode entity LINE
+==========================================
+Object number: 325/145, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [325] Decode entity LINE
+==========================================
+Object number: 326/146, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [326] Decode entity LINE
+==========================================
+Object number: 327/147, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [327] Decode entity LINE
+==========================================
+Object number: 328/148, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [328] Decode entity LINE
+==========================================
+Object number: 329/149, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [329] Decode entity LINE
+==========================================
+Object number: 330/14A, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [330] Decode entity LINE
+==========================================
+Object number: 331/14B, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [331] Decode entity LINE
+==========================================
+Object number: 332/14C, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [332] Decode entity LINE
+==========================================
+Object number: 333/14D, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [333] Decode entity LINE
+==========================================
+Object number: 334/14E, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [334] Decode entity LINE
+==========================================
+Object number: 335/14F, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [335] Decode entity LINE
+==========================================
+Object number: 336/150, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [336] Decode entity LINE
+==========================================
+Object number: 337/151, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [337] Decode entity LINE
+==========================================
+Object number: 338/152, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [338] Decode entity LINE
+==========================================
+Object number: 339/153, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [339] Decode entity LINE
+==========================================
+Object number: 340/154, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [340] Decode entity LINE
+==========================================
+Object number: 341/155, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [341] Decode entity LINE
+==========================================
+Object number: 342/156, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [342] Decode entity LINE
+==========================================
+Object number: 343/157, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [343] Decode entity LINE
+==========================================
+Object number: 344/158, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [344] Decode entity LINE
+==========================================
+Object number: 345/159, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [345] Decode entity LINE
+==========================================
+Object number: 346/15A, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [346] Decode entity LINE
+==========================================
+Object number: 347/15B, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [347] Decode entity LINE
+==========================================
+Object number: 348/15C, Size: 156 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [348] Decode entity LINE
+==========================================
+Object number: 349/15D, Size: 202 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [349] Decode entity TEXT
+==========================================
+Object number: 350/15E, Size: 174 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [350] Decode entity TEXT
+==========================================
+Object number: 351/15F, Size: 168 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [351] Decode entity TEXT
+==========================================
+Object number: 352/160, Size: 170 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [352] Decode entity TEXT
+==========================================
+Object number: 353/161, Size: 168 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [353] Decode entity TEXT
+==========================================
+Object number: 354/162, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [354] Decode entity TEXT
+==========================================
+Object number: 355/163, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [355] Decode entity TEXT
+==========================================
+Object number: 356/164, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [356] Decode entity TEXT
+==========================================
+Object number: 357/165, Size: 168 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [357] Decode entity TEXT
+==========================================
+Object number: 358/166, Size: 170 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [358] Decode entity TEXT
+==========================================
+Object number: 359/167, Size: 180 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [359] Decode entity TEXT
+==========================================
+Object number: 360/168, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [360] Decode entity TEXT
+==========================================
+Object number: 361/169, Size: 170 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [361] Decode entity TEXT
+==========================================
+Object number: 362/16A, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [362] Decode entity TEXT
+==========================================
+Object number: 363/16B, Size: 174 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [363] Decode entity TEXT
+==========================================
+Object number: 364/16C, Size: 174 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [364] Decode entity TEXT
+==========================================
+Object number: 365/16D, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [365] Decode entity TEXT
+==========================================
+Object number: 366/16E, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [366] Decode entity TEXT
+==========================================
+Object number: 367/16F, Size: 178 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [367] Decode entity TEXT
+==========================================
+Object number: 368/170, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [368] Decode entity TEXT
+==========================================
+Object number: 369/171, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [369] Decode entity TEXT
+==========================================
+Object number: 370/172, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [370] Decode entity TEXT
+==========================================
+Object number: 371/173, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [371] Decode entity TEXT
+==========================================
+Object number: 372/174, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [372] Decode entity TEXT
+==========================================
+Object number: 373/175, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [373] Decode entity TEXT
+==========================================
+Object number: 374/176, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [374] Decode entity TEXT
+==========================================
+Object number: 375/177, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [375] Decode entity LINE
+==========================================
+Object number: 376/178, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [376] Decode entity LINE
+==========================================
+Object number: 377/179, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [377] Decode entity LINE
+==========================================
+Object number: 378/17A, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [378] Decode entity LINE
+==========================================
+Object number: 379/17B, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [379] Decode entity LINE
+==========================================
+Object number: 380/17C, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [380] Decode entity LINE
+==========================================
+Object number: 381/17D, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [381] Decode entity LINE
+==========================================
+Object number: 382/17E, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [382] Decode entity LINE
+==========================================
+Object number: 383/17F, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [383] Decode entity LINE
+==========================================
+Object number: 384/180, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [384] Decode entity LINE
+==========================================
+Object number: 385/181, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [385] Decode entity LINE
+==========================================
+Object number: 386/182, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [386] Decode entity LINE
+==========================================
+Object number: 387/183, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [387] Decode entity LINE
+==========================================
+Object number: 388/184, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [388] Decode entity LINE
+==========================================
+Object number: 389/185, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [389] Decode entity LINE
+==========================================
+Object number: 390/186, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [390] Decode entity LINE
+==========================================
+Object number: 391/187, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [391] Decode entity LINE
+==========================================
+Object number: 392/188, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [392] Decode entity LINE
+==========================================
+Object number: 393/189, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [393] Decode entity LINE
+==========================================
+Object number: 394/18A, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [394] Decode entity LINE
+==========================================
+Object number: 395/18B, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [395] Decode entity LINE
+==========================================
+Object number: 396/18C, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [396] Decode entity LINE
+==========================================
+Object number: 397/18D, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [397] Decode entity LINE
+==========================================
+Object number: 398/18E, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [398] Decode entity LINE
+==========================================
+Object number: 399/18F, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [399] Decode entity LINE
+==========================================
+Object number: 400/190, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [400] Decode entity LINE
+==========================================
+Object number: 401/191, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [401] Decode entity LINE
+==========================================
+Object number: 402/192, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [402] Decode entity LINE
+==========================================
+Object number: 403/193, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [403] Decode entity LINE
+==========================================
+Object number: 404/194, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [404] Decode entity LINE
+==========================================
+Object number: 405/195, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [405] Decode entity LINE
+==========================================
+Object number: 406/196, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [406] Decode entity LINE
+==========================================
+Object number: 407/197, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [407] Decode entity LINE
+==========================================
+Object number: 408/198, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [408] Decode entity LINE
+==========================================
+Object number: 409/199, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [409] Decode entity LINE
+==========================================
+Object number: 410/19A, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [410] Decode entity LINE
+==========================================
+Object number: 411/19B, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [411] Decode entity LINE
+==========================================
+Object number: 412/19C, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [412] Decode entity LINE
+==========================================
+Object number: 413/19D, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [413] Decode entity LINE
+==========================================
+Object number: 414/19E, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [414] Decode entity LINE
+==========================================
+Object number: 415/19F, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [415] Decode entity LINE
+==========================================
+Object number: 416/1A0, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [416] Decode entity LINE
+==========================================
+Object number: 417/1A1, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [417] Decode entity LINE
+==========================================
+Object number: 418/1A2, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [418] Decode entity LINE
+==========================================
+Object number: 419/1A3, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [419] Decode entity LINE
+==========================================
+Object number: 420/1A4, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [420] Decode entity LINE
+==========================================
+Object number: 421/1A5, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [421] Decode entity LINE
+==========================================
+Object number: 422/1A6, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [422] Decode entity LINE
+==========================================
+Object number: 423/1A7, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [423] Decode entity LINE
+==========================================
+Object number: 424/1A8, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [424] Decode entity LINE
+==========================================
+Object number: 425/1A9, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [425] Decode entity LINE
+==========================================
+Object number: 426/1AA, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [426] Decode entity LINE
+==========================================
+Object number: 427/1AB, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [427] Decode entity LINE
+==========================================
+Object number: 428/1AC, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [428] Decode entity LINE
+==========================================
+Object number: 429/1AD, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [429] Decode entity LINE
+==========================================
+Object number: 430/1AE, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [430] Decode entity LINE
+==========================================
+Object number: 431/1AF, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [431] Decode entity LINE
+==========================================
+Object number: 432/1B0, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [432] Decode entity LINE
+==========================================
+Object number: 433/1B1, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [433] Decode entity LINE
+==========================================
+Object number: 434/1B2, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [434] Decode entity LINE
+==========================================
+Object number: 435/1B3, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [435] Decode entity LINE
+==========================================
+Object number: 436/1B4, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [436] Decode entity LINE
+==========================================
+Object number: 437/1B5, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [437] Decode entity LINE
+==========================================
+Object number: 438/1B6, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [438] Decode entity LINE
+==========================================
+Object number: 439/1B7, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [439] Decode entity LINE
+==========================================
+Object number: 440/1B8, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [440] Decode entity LINE
+==========================================
+Object number: 441/1B9, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [441] Decode entity LINE
+==========================================
+Object number: 442/1BA, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [442] Decode entity LINE
+==========================================
+Object number: 443/1BB, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [443] Decode entity LINE
+==========================================
+Object number: 444/1BC, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [444] Decode entity LINE
+==========================================
+Object number: 445/1BD, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [445] Decode entity LINE
+==========================================
+Object number: 446/1BE, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [446] Decode entity LINE
+==========================================
+Object number: 447/1BF, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [447] Decode entity LINE
+==========================================
+Object number: 448/1C0, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [448] Decode entity LINE
+==========================================
+Object number: 449/1C1, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [449] Decode entity LINE
+==========================================
+Object number: 450/1C2, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [450] Decode entity LINE
+==========================================
+Object number: 451/1C3, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [451] Decode entity LINE
+==========================================
+Object number: 452/1C4, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [452] Decode entity LINE
+==========================================
+Object number: 453/1C5, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [453] Decode entity LINE
+==========================================
+Object number: 454/1C6, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [454] Decode entity LINE
+==========================================
+Object number: 455/1C7, Size: 148 [MS], Hdlsize: 0x14 [UMC] , Type: 19 [BOT]
+Add entity LINE [455] Decode entity LINE
+==========================================
+Object number: 456/1C8, Size: 182 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [456] Decode entity TEXT
+==========================================
+Object number: 457/1C9, Size: 162 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [457] Decode entity TEXT
+==========================================
+Object number: 458/1CA, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [458] Decode entity TEXT
+==========================================
+Object number: 459/1CB, Size: 176 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [459] Decode entity TEXT
+==========================================
+Object number: 460/1CC, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [460] Decode entity TEXT
+==========================================
+Object number: 461/1CD, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [461] Decode entity TEXT
+==========================================
+Object number: 462/1CE, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [462] Decode entity TEXT
+==========================================
+Object number: 463/1CF, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [463] Decode entity TEXT
+==========================================
+Object number: 464/1D0, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [464] Decode entity TEXT
+==========================================
+Object number: 465/1D1, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [465] Decode entity TEXT
+==========================================
+Object number: 466/1D2, Size: 153 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [466] Decode entity TEXT
+==========================================
+Object number: 467/1D3, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [467] Decode entity TEXT
+==========================================
+Object number: 468/1D4, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [468] Decode entity TEXT
+==========================================
+Object number: 469/1D5, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [469] Decode entity TEXT
+==========================================
+Object number: 470/1D6, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [470] Decode entity TEXT
+==========================================
+Object number: 471/1D7, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [471] Decode entity TEXT
+==========================================
+Object number: 472/1D8, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [472] Decode entity TEXT
+==========================================
+Object number: 473/1D9, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [473] Decode entity TEXT
+==========================================
+Object number: 474/1DA, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [474] Decode entity TEXT
+==========================================
+Object number: 475/1DB, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [475] Decode entity TEXT
+==========================================
+Object number: 476/1DC, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [476] Decode entity TEXT
+==========================================
+Object number: 477/1DD, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [477] Decode entity TEXT
+==========================================
+Object number: 478/1DE, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [478] Decode entity TEXT
+==========================================
+Object number: 479/1DF, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [479] Decode entity TEXT
+==========================================
+Object number: 480/1E0, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [480] Decode entity TEXT
+==========================================
+Object number: 481/1E1, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [481] Decode entity TEXT
+==========================================
+Object number: 482/1E2, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [482] Decode entity TEXT
+==========================================
+Object number: 483/1E3, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [483] Decode entity TEXT
+==========================================
+Object number: 484/1E4, Size: 162 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [484] Decode entity TEXT
+==========================================
+Object number: 485/1E5, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [485] Decode entity TEXT
+==========================================
+Object number: 486/1E6, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [486] Decode entity TEXT
+==========================================
+Object number: 487/1E7, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [487] Decode entity TEXT
+==========================================
+Object number: 488/1E8, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [488] Decode entity TEXT
+==========================================
+Object number: 489/1E9, Size: 162 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [489] Decode entity TEXT
+==========================================
+Object number: 490/1EA, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [490] Decode entity TEXT
+==========================================
+Object number: 491/1EB, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [491] Decode entity TEXT
+==========================================
+Object number: 492/1EC, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [492] Decode entity TEXT
+==========================================
+Object number: 493/1ED, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [493] Decode entity TEXT
+==========================================
+Object number: 494/1EE, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [494] Decode entity TEXT
+==========================================
+Object number: 495/1EF, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [495] Decode entity TEXT
+==========================================
+Object number: 496/1F0, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [496] Decode entity TEXT
+==========================================
+Object number: 497/1F1, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [497] Decode entity TEXT
+==========================================
+Object number: 498/1F2, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [498] Decode entity TEXT
+==========================================
+Object number: 499/1F3, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [499] Decode entity TEXT
+==========================================
+Object number: 500/1F4, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [500] Decode entity TEXT
+==========================================
+Object number: 501/1F5, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [501] Decode entity TEXT
+==========================================
+Object number: 502/1F6, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [502] Decode entity TEXT
+==========================================
+Object number: 503/1F7, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [503] Decode entity TEXT
+==========================================
+Object number: 504/1F8, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [504] Decode entity TEXT
+==========================================
+Object number: 505/1F9, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [505] Decode entity TEXT
+==========================================
+Object number: 506/1FA, Size: 153 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [506] Decode entity TEXT
+==========================================
+Object number: 507/1FB, Size: 160 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [507] Decode entity TEXT
+==========================================
+Object number: 508/1FC, Size: 156 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [508] Decode entity TEXT
+==========================================
+Object number: 509/1FD, Size: 164 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [509] Decode entity TEXT
+==========================================
+Object number: 510/1FE, Size: 166 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [510] Decode entity TEXT
+==========================================
+Object number: 511/1FF, Size: 158 [MS], Hdlsize: 0x23 [UMC] , Type: 1 [BOT]
+Add entity TEXT [511] Decode entity TEXT
+==========================================
+Object number: 512/200, Size: 146 [MS], Hdlsize: 0x4E [UMC] , Type: 34 [BOT]
+Add entity VIEWPORT [512] Decode entity VIEWPORT
+==========================================
+Object number: 513/201, Size: 37 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [513] Decode entity LINE
+==========================================
+Object number: 514/202, Size: 37 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [514] Decode entity LINE
+==========================================
+Object number: 515/203, Size: 37 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [515] Decode entity LINE
+==========================================
+Object number: 516/204, Size: 37 [MS], Hdlsize: 0x16 [UMC] , Type: 19 [BOT]
+Add entity LINE [516] Decode entity LINE
+==========================================
+Object number: 517/205, Size: 225 [MS], Hdlsize: 0x25 [UMC] , Type: 1 [BOT]
+Add entity TEXT [517] Decode entity TEXT
+==========================================
+Object number: 518/206, Size: 205 [MS], Hdlsize: 0x25 [UMC] , Type: 1 [BOT]
+Add entity TEXT [518] Decode entity TEXT
+==========================================
+Object number: 519/207, Size: 193 [MS], Hdlsize: 0x25 [UMC] , Type: 1 [BOT]
+Add entity TEXT [519] Decode entity TEXT
+==========================================
+Object number: 520/208, Size: 197 [MS], Hdlsize: 0x25 [UMC] , Type: 1 [BOT]
+Add entity TEXT [520] Decode entity TEXT
+=== Section AcDb:AuxHeader (0) @4320 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0xbb/187 (compressed)
+Page size:        0xe0/224 (decompressed)
+=== Section AcDb:Preview (0) @2624 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x400/1024 (compressed)
+Page size:        0x420/1056 (decompressed)
+num_headers: 0 [RC]
+=== Section AcDb:AppInfo (0) @3680 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x80/128 (compressed)
+Page size:        0xa0/160 (decompressed)
+=== Section AcDb:AppInfo (1) @3840 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x80/128 (compressed)
+Page size:        0xa0/160 (decompressed)
+=== Section AcDb:AppInfo (2) @4000 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x80/128 (compressed)
+Page size:        0xa0/160 (decompressed)
+=== Section AcDb:AppInfo (3) @4160 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0x80/128 (compressed)
+Page size:        0xa0/160 (decompressed)
+AppInfoHistory section not found
+FileDepList section not found
+Security section not found
+RevHistory section not found
+=== Section AcDb:ObjFreeSpace (0) @21344 ===
+page_type:      0x4163043b
+Section Type:     0
+Data size:        0xa4/164 (compressed)
+Page size:        0xe0/224 (decompressed)
+
+Writing JSON file outputs/v15-verification/package-dwg/001-Lower roof.json
+Object BLOCK_CONTROL:
+Object LAYER_CONTROL:
+Object DIMSTYLE_CONTROL:
+Object STYLE_CONTROL:
+Object LTYPE_CONTROL:
+Object VIEW_CONTROL:
+Object UCS_CONTROL:
+Object VPORT_CONTROL:
+Object APPID_CONTROL:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object DICTIONARY:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object SCALE:
+Object MLINESTYLE:
+Object LTYPE:
+Warning: Unstable Class object 501 MLEADERSTYLE (0xfff) 43/2C
+Object MLEADERSTYLE:
+Object STYLE:
+Warning: Unstable Class object 502 TABLESTYLE (0xfff) 45/2E
+Object TABLESTYLE:
+Warning: TODO TABLESTYLE r2010+ missing fields
+Object DICTIONARY:
+Object DICTIONARYVAR:
+Object DICTIONARYVAR:
+Object DICTIONARYVAR:
+Object DICTIONARYVAR:
+Object DICTIONARYVAR:
+Object DICTIONARYVAR:
+Warning: Unstable Class object 504 MATERIAL (0x481) 53/36
+Object MATERIAL:
+Warning: Unstable Class object 504 MATERIAL (0x481) 54/37
+Object MATERIAL:
+Warning: Unstable Class object 504 MATERIAL (0x481) 55/38
+Object MATERIAL:
+Object APPID:
+Object LTYPE:
+Object LTYPE:
+Object LAYER:
+Object DIMSTYLE:
+Object VPORT:
+Object LAYOUT:
+Object BLOCK_HEADER:
+Entity BLOCK:
+Entity ENDBLK:
+Object LAYOUT:
+Object BLOCK_HEADER:
+Entity BLOCK:
+Entity ENDBLK:
+Entity VIEWPORT:
+Object LTYPE:
+Object LTYPE:
+Object LTYPE:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object LAYER:
+Object STYLE:
+Object STYLE:
+Object DIMSTYLE:
+Object APPID:
+Entity LINE:
+Entity CIRCLE:
+Entity TEXT:
+Entity CIRCLE:
+Entity TEXT:
+Entity LINE:
+Entity CIRCLE:
+Entity TEXT:
+Entity CIRCLE:
+Entity TEXT:
+Entity LINE:
+Entity CIRCLE:
+Entity TEXT:
+Entity CIRCLE:
+Entity TEXT:
+Entity LINE:
+Entity CIRCLE:
+Entity TEXT:
+Entity CIRCLE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity DIMENSION_LINEAR:
+Object BLOCK_HEADER:
+Entity BLOCK:
+Entity ENDBLK:
+Entity POINT:
+Object LAYER:
+Entity POINT:
+Entity POINT:
+Entity POINT:
+Entity LINE:
+Entity SOLID:
+Entity SOLID:
+Entity MTEXT:
+Entity DIMENSION_LINEAR:
+Object BLOCK_HEADER:
+Entity BLOCK:
+Entity ENDBLK:
+Entity POINT:
+Entity POINT:
+Entity POINT:
+Entity POINT:
+Entity LINE:
+Entity SOLID:
+Entity SOLID:
+Entity MTEXT:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity LINE:
+Entity TEXT:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity ARC:
+Entity TEXT:
+Entity DIMENSION_LINEAR:
+Object BLOCK_HEADER:
+Entity BLOCK:
+Entity ENDBLK:
+Entity POINT:
+Entity POINT:
+Entity POINT:
+Entity POINT:
+Entity LINE:
+Entity SOLID:
+Entity SOLID:
+Entity MTEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity VIEWPORT:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity LINE:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+Entity TEXT:
+
+============
+dwg_free
+Warning: TODO TABLESTYLE r2010+ missing fields
+SUCCESS 0x0

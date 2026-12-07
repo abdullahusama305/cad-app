@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "members": 5,
+  "connection_ends": 8,
+  "bolt_holes": 32,
+  "weld_inches": 32,
+  "depth_references": 8,
+  "diagrams": 4,
+  "workbook_sheets": 20,
+  "project_sha256": "91549e281515f0731d59a175e98cf85010902a5e434b7a8c1b473c7a961b5887",
+  "workbook_sha256": "4c8301fe8973c0a3906c9cc81ab44c3732f63c6544c5dde3dc2e681226bff9ed",
+  "dwg_sha256": "10bca3e95e56b978c3a0b689e8c0dd49f2bbfa18b4b5799ee3debc77a6435f35",
+  "checks": [
+    "Exact hole centers and slot orientation",
+    "Native DWG arc centers/radii and dimensions",
+    "Bolt/weld quantity reconciliation",
+    "Independent SJI reference equations",
+    "Unknown thickness retained"
+  ]
+}

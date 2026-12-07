@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:27,000
+So, I have removed my uplift from here. I want an offset to this grid and offset to a construction line at 48 and this and this is how it works. Okay, now I want an uplift for this wise at this position and for this wise at this position. Okay.
+
+2
+00:00:30,000 --> 00:00:41,380
+and for these joists i want another offset of construction line and for these joists
+
+3
+00:00:41,380 --> 00:00:51,240
+i need an uplift bridging at this location ok so what about x bridging so i will select
+
+4
+00:00:51,240 --> 00:00:57,480
+bridging again whenever you are ending bridging at joist to provide increase we provide x bridging
+
+5
+00:00:57,479 --> 00:01:03,979
+and now for X bridging here is the type of dash bridging which type of bridging do you
+
+6
+00:01:03,979 --> 00:01:12,239
+want here ok so note these bridging ok now I want 001 welded welded joist edge bridging
+
+7
+00:01:12,239 --> 00:01:20,159
+I will select ok this will help in piece marking in the last press this ok so this is my X bridging
+
+8
+00:01:20,159 --> 00:01:23,159
+I want another X Beijing at this position.
+
+9
+00:01:23,159 --> 00:01:26,159
+Ok, so this is my second X Beijing.
+
+10
+00:01:26,159 --> 00:01:29,159
+I am done with my Beijing bot now.
+
+11
+00:01:29,159 --> 00:01:32,159
+And this is how it works.
+
+12
+00:01:32,159 --> 00:01:34,159
+Ok.
+
+13
+00:01:34,159 --> 00:01:37,159
+Done, done, done.
+
+14
+00:01:37,159 --> 00:01:43,159
+Ok, so this is all about Beijing.
+
+15
+00:01:43,159 --> 00:01:45,159
+Fluže

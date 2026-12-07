@@ -1,0 +1,61 @@
+meta:
+  tag: G01-grids
+  area: grid-layout
+  reviewed_by: Codex
+  reviewed_on: '2026-09-21'
+  one_line: Selected grid-offset and axis-table review.
+  review_scope: Overview and readable offset/axis-table frames reviewed; machine narration
+    read but not fully audio-verified. Keep-spacing/keep-running edit effects unverified.
+features:
+- id: F-002
+  area: grid-layout
+  name: Grid axes settings screen
+  does: 'Shows an Axes - ANC dialog with X Axes and Y Axes tabs; Name, Spacing, Running,
+    Start, End, Length, Side, and State columns; and Keep Spacing and Keep Running
+    options. Axis bubbles are visible behind the dialog.
+
+    '
+  trigger: Axes dialog; grid double-click described in machine narration, not independently
+    input-event verified.
+  evidence: observed
+  src: '[G01-grids@4:58]'
+  priority: null
+  complexity: null
+  depends_on: []
+  status: screen observed; behavior unverified
+  notes: 'Field names do not establish coordinate conventions or the effects of either
+    modification option. No formula is inferred from them.
+
+    '
+- id: F-005
+  area: grid-layout
+  name: Grid offset controls
+  does: Offset dialog includes item count, distance, auto mark, prefix/suffix and
+    ascending/descending options. Later frames show added named axes. Intermediate
+    typed values may not be final submitted inputs.
+  evidence: observed
+  src: '[G01-grids@2:00]'
+  status: controls and selected resulting axes observed; exact naming algorithm pending
+entities: []
+ui:
+- surface: Axes - ANC
+  kind: dialog
+  reached_from: Unknown
+  purpose: Axis configuration; editing semantics remain unverified.
+  fields: []
+  actions:
+  - Apply
+  - Close
+  src: '[G01-grids@4:58]'
+workflows: []
+rules: []
+gotchas: []
+open_questions:
+- q: 'When one grid spacing changes, which axes move under Keep Spacing versus Keep
+    Running, and what happens to attached structural objects?
+
+    '
+  blocks: F-002 / coordinate model / grid edit acceptance examples
+  src: '[G01-grids@4:58]'
+  asked_on: null
+  answer: null

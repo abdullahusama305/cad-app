@@ -1,0 +1,4 @@
+PASS: 18 mark rows, 91 joists
+Plan totals: low_roof=37, high_roof=42, car_wash=12
+PASS: 18 exact signed-length reconciliations; rendered SD2 notes retained
+Scope: sample consistency only; engineer review remains pending

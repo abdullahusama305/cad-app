@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "samples": 128,
+  "checks": [
+    "exact Unicode title and boundary length",
+    "empty author",
+    "writer provenance"
+  ]
+}

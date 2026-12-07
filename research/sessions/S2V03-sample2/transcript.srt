@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,600
+So this function is working well in our case also.
+
+2
+00:00:03,600 --> 00:00:09,200
+For example, I want to start bubble, apply crisis, this will only be starting start bubble.
+
+3
+00:00:09,200 --> 00:00:10,900
+So, very good on that.
+
+4
+00:00:10,900 --> 00:00:11,900
+Okay.
+
+5
+00:00:11,900 --> 00:00:19,600
+So, now, you can see, it's now 1.9.
+
+6
+00:00:19,600 --> 00:00:24,100
+1.9 is at 9 feet 4 inches from 1.
+
+7
+00:00:24,100 --> 00:00:25,100
+Okay.
+
+8
+00:00:25,100 --> 00:00:29,900
+And, the running is basically from 0.
+
+9
+00:00:29,899 --> 00:00:36,259
+okay it's again remain the same and start and end point are the same similar
+
+10
+00:00:36,259 --> 00:00:47,000
+now what is now 2 you can see this is my grid 2 now grid 2 is at 8 inches from
+
+11
+00:00:47,000 --> 00:00:56,539
+1.9 so it is 8 inches distance from 1.9 so it will be spacing and it is 10 feet
+
+12
+00:00:56,539 --> 00:01:05,480
+but from 0 axis 1 ok so this distance for all grids in running is from 0 0 ok
+
+13
+00:01:05,480 --> 00:01:12,319
+for example now if I show you by this command you can see my grid 2 is at 10
+
+14
+00:01:12,319 --> 00:01:20,299
+feet this is what I can see in my running value similar if you can see my
+
+15
+00:01:20,299 --> 00:01:31,179
+grid 2.9 is at 26 feet from 1 so if I click grid 2.9 you can see that grid 2.9 is at 26
+
+16
+00:01:31,179 --> 00:01:40,299
+feet from 0 axis okay and 16 feet from 2 okay so you can see the distance that grid 2.9
+
+17
+00:01:40,299 --> 00:01:49,819
+is at 16 feet from 2 okay so this is how it works now if I drag this if I open this tool
+
+18
+00:01:49,819 --> 00:01:57,179
+bar you can see I have multiple options for dimensioning okay if I want dimensioning one
+
+19
+00:01:57,179 --> 00:02:06,619
+by one from one grid to another grid you can see I can do it like this okay okay okay okay
+
+20
+00:02:06,619 --> 00:02:11,740
+I can this is my one option and please make sure for example if I am adding
+
+21
+00:02:11,740 --> 00:02:20,780
+this I can cannot select it like this dragging down if but in our case I can select migrate
+
+22
+00:02:20,780 --> 00:02:26,860
+dimensions by dragging them down in this box okay so anything in this box will be
+
+23
+00:02:26,860 --> 00:02:39,500
+dead selected so see this if I press shift ctrl press 9 8 16 2.1 and 12 feet 8 inches
+
+24
+00:02:39,500 --> 00:02:46,500
+I can align them into align them and set by using align dimension

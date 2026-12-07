@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "file": "customer-replay/charlotte-car-wash-bom.xlsx",
+  "formulas": [
+    {
+      "file": "customer-replay/charlotte-car-wash-bom.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E10",
+      "source_range": "E6:E9",
+      "expected": 12,
+      "recalculation": "passed",
+      "input_change_restore": "passed"
+    }
+  ],
+  "renders": [],
+  "original_unchanged": true
+}

@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "interaction-custom-AutoCad2013.dwg",
+      "sha256": "7f04a7a6ae640b8b7b64769c6b9a2ce2e996aefe9ccf13417f6baaeb96e0a8d7",
+      "status": "passed",
+      "actual_measurements_inches": [
+        8,
+        112,
+        120,
+        500
+      ],
+      "custom_text": {
+        "112": "450",
+        "500": "EQ."
+      },
+      "native_override_and_block_text": "passed"
+    },
+    {
+      "file": "interaction-custom-AutoCad2018.dwg",
+      "sha256": "a224603b1fa2a92fb16a042f0eec16d1089ed642b2ffbac52b60775bbf67b4e6",
+      "status": "passed",
+      "actual_measurements_inches": [
+        8,
+        112,
+        120,
+        500
+      ],
+      "custom_text": {
+        "112": "450",
+        "500": "EQ."
+      },
+      "native_override_and_block_text": "passed"
+    },
+    {
+      "file": "interaction-measured-AutoCad2013.dwg",
+      "sha256": "989d5d5875d91749e0353fef02714bf23e7ba85fe9f562370afab9fa1b76a50c",
+      "status": "passed",
+      "actual_measurements_inches": [
+        8,
+        112,
+        120,
+        500
+      ],
+      "custom_text": {},
+      "native_override_and_block_text": "passed"
+    },
+    {
+      "file": "interaction-measured-AutoCad2018.dwg",
+      "sha256": "11e111dae661f19d6eea591ad308b5f9579ccecdee6cdd705e07d94995698403",
+      "status": "passed",
+      "actual_measurements_inches": [
+        8,
+        112,
+        120,
+        500
+      ],
+      "custom_text": {},
+      "native_override_and_block_text": "passed"
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "interaction-custom.xlsx",
+      "sha256": "52e34c6b064d78d702e586ae2b6805543682ca8e79aec6b03608a02cb8ac548d",
+      "status": "passed",
+      "sheets": 13,
+      "measured_and_displayed_values_separate": true
+    },
+    {
+      "file": "interaction-measured.xlsx",
+      "sha256": "a256bc27ccc4ef759ee71364518d1fa699e4fadd8c5431f271a3395dd4c47c3b",
+      "status": "passed",
+      "sheets": 12,
+      "measured_and_displayed_values_separate": true
+    }
+  ],
+  "dimension_geometry_unchanged_after_clearing": true,
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

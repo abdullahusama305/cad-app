@@ -1,0 +1,202 @@
+[
+  {
+    "target": "samples/charlotte-car-wash-replay.joist.json",
+    "source": "outputs/dwg-v40/customer-replay/charlotte-car-wash-replay.joist.json",
+    "sha256": "9eb0cd9407a122d4ee7b34ca1f2647dfa394e0b69b142ff00b953aec8d67a4fc"
+  },
+  {
+    "target": "samples/extended-reference-demo.joist.json",
+    "source": "outputs/dwg-v40/extended-reference/extended-reference-demo.joist.json",
+    "sha256": "b337456362c039912007373a0b62d71ee83a38df22d2680a7ff41ea971b2d308"
+  },
+  {
+    "target": "samples/beam-symbols-demo.joist.json",
+    "source": "outputs/dwg-v40/beam-symbols/beam-symbols-demo.joist.json",
+    "sha256": "211f16b72ea00593aeed86fd07cb20b9b5078d74fa87f289535360293624cb8e"
+  },
+  {
+    "target": "samples/bridging-orientations-demo.joist.json",
+    "source": "outputs/dwg-v40/bridging-orientations/bridging-orientations-demo.joist.json",
+    "sha256": "063014c4d7a9de69e3c8d0c7aaec678bdabb39d5853915079cff1f1a725ab0af"
+  },
+  {
+    "target": "samples/bridging-reference-demo.joist.json",
+    "source": "outputs/dwg-v40/bridging-reference/bridging-reference-demo.joist.json",
+    "sha256": "c2138d39180fae696ac14a198f60527b54aa26a6a58ed782e0ad93eeb6616c96"
+  },
+  {
+    "target": "samples/connected-workflows-demo.joist.json",
+    "source": "outputs/dwg-v40/connected-workflows/connected-workflows-demo.joist.json",
+    "sha256": "a16e91ceae8a55ea01cd21ed6d2655cab98655982f173c4375c27797ccffac65"
+  },
+  {
+    "target": "samples/beam-workflows-demo.joist.json",
+    "source": "outputs/dwg-v40/beam-workflows/beam-workflows-demo.joist.json",
+    "sha256": "58a9af348c22cdcd7db6371f441646fa02b1a5452c09c4845ba9a5dec1d240bd"
+  },
+  {
+    "target": "samples/phase1-workflows-demo.joist.json",
+    "source": "outputs/dwg-v40/phase1/phase1-workflows-demo.joist.json",
+    "sha256": "44987509b8034044dfe88b60edcae950699568d1fe12e919a65042050bced370"
+  },
+  {
+    "target": "samples/edge-girder-sections-demo.joist.json",
+    "source": "outputs/dwg-v40/edge-girder/edge-girder-sections-demo.joist.json",
+    "sha256": "a6a3ed0671bddeffa284f724bd078748cadd8e350228be592710cf213521f069"
+  },
+  {
+    "target": "samples/conditions-attachments-demo.joist.json",
+    "source": "outputs/dwg-v40/conditions/conditions-attachments-demo.joist.json",
+    "sha256": "a81f162fb834696ab26bf98343e19ea6e86e995c97d76b8db712cbdb6fea0300"
+  },
+  {
+    "target": "samples/smart-sections-demo.joist.json",
+    "source": "outputs/dwg-v40/smart-sections/smart-sections-demo.joist.json",
+    "sha256": "9ecd967166100d2fe32a2da9ff37e9a639ea38409295c5b51c88788002c41dab"
+  },
+  {
+    "target": "samples/bridging-drawing-demo.joist.json",
+    "source": "outputs/dwg-v40/bridging/bridging-drawing-demo.joist.json",
+    "sha256": "36b0ead81eca4c77d9adb1fdecb9eb16754a8254e9d4769801ea93c9d07f634e"
+  },
+  {
+    "target": "samples/drawn-length-demo.joist.json",
+    "source": "outputs/dwg-v40/drawn-length/drawn-length-demo.joist.json",
+    "sha256": "2f994853ce9e80090d287f234484449a40d2717af3847642926b1f4b6dfe18e9"
+  },
+  {
+    "target": "samples/combined-marking-demo.joist.json",
+    "source": "outputs/dwg-v40/baseline-v27/combined-before.joist.json",
+    "sha256": "7ba1b12b613ab19c0c7f760a53d5deb114c24a88d6659a96f428a9c6761d933e"
+  },
+  {
+    "target": "samples/additional-pages-demo.joist.json",
+    "source": "outputs/dwg-v40/additional-pages-demo.joist.json",
+    "sha256": "19ddb6048c7dbf6ae4008ee536960d2687711654e112a26fe94fb0b995074afa"
+  },
+  {
+    "target": "samples/text-bars-demo.joist.json",
+    "source": "outputs/dwg-v40/text-bars/text-bars-demo.joist.json",
+    "sha256": "0d7aba998f38e002198e941933a4b9022e570f506d5bc71823a4cf747ee6693b"
+  },
+  {
+    "target": "samples/drafting-extensions-demo.joist.json",
+    "source": "outputs/dwg-v40/drafting-extensions/drafting-extensions-demo.joist.json",
+    "sha256": "4af017b6cf857902a4c3c1ccb470f189d94bfab820a97933029fe1b8229ac397"
+  },
+  {
+    "target": "samples/draft-shapes-demo.joist.json",
+    "source": "outputs/dwg-v40/draft-shapes/draft-shapes-demo.joist.json",
+    "sha256": "e6f7e59397c72baf965cbda4a8aea2edfac13d1c6464e5a98fe173f5a5b579c8"
+  },
+  {
+    "target": "samples/video-drafting-demo.joist.json",
+    "source": "outputs/dwg-v40/video-drafting/video-drafting-demo.joist.json",
+    "sha256": "8da24c95b1425f9bc4df30acc1c566522ba853d6a9257fb458661ac3bd31a419"
+  },
+  {
+    "target": "samples/video-detailing-demo.joist.json",
+    "source": "outputs/dwg-v40/video-detailing/video-detailing-demo.joist.json",
+    "sha256": "b493bf6c6a981903952ef1cea2b0698f60766c1dbc36dbe4fc03c86683181962"
+  },
+  {
+    "target": "samples/angular-offset-demo.joist.json",
+    "source": "outputs/dwg-v40/angular-offset/angular-offset-demo.joist.json",
+    "sha256": "a47fd09f13935459bb350ea9af52061d391e4ee45f523ac549dc0c5ae6b40f4a"
+  },
+  {
+    "target": "samples/linked-dimensions-demo.joist.json",
+    "source": "outputs/dwg-v40/linked-dimensions/linked-dimensions-demo.joist.json",
+    "sha256": "89cad0e40840b9c882acdfc30e6d3f1b5fe4732c3b741d396b2ddfe3dac9dd33"
+  },
+  {
+    "target": "samples/personalized-offset-demo.joist.json",
+    "source": "outputs/dwg-v40/personalized-offset/personalized-dimension-demo.joist.json",
+    "sha256": "60c0a064f99099e922b371c302bcd8f38e8312797d8e7593ab8dfc388cbffc0e"
+  },
+  {
+    "target": "samples/continuous-leader-demo.joist.json",
+    "source": "outputs/dwg-v40/continuous-leader/continuous-leader-demo.joist.json",
+    "sha256": "67ef36ba335d7de2c8e9110b85fc9e995caebdc5457b6ecc1f81387283a4999f"
+  },
+  {
+    "target": "samples/manual-deck-labels-demo.joist.json",
+    "source": "outputs/dwg-v40/manual-deck-labels/manual-deck-labels-demo.joist.json",
+    "sha256": "66dc4aed5f919c8d071c96deabb8f3d957fb18e479b691bcf014f5a3fd8e2bcc"
+  },
+  {
+    "target": "samples/deck-schedules-demo.joist.json",
+    "source": "outputs/dwg-v40/deck-schedules/entered-deck-schedule.joist.json",
+    "sha256": "25361985798c542c655b8c9de91b6775c7b4f674f19304335fa4208299134aa5"
+  },
+  {
+    "target": "samples/bridging-materials-demo.joist.json",
+    "source": "outputs/dwg-v40/bridging-materials/bridging-material-library-demo.joist.json",
+    "sha256": "876d9e706ebdeb0b1f4e824e0f45b95625dba5cfe53a76acba8a4d5c24dec541"
+  },
+  {
+    "target": "samples/assembly-rotation-demo.joist.json",
+    "source": "outputs/dwg-v40/arbitrary-assembly/arbitrary-assembly-demo.joist.json",
+    "sha256": "8f63aed7247b827ddc1e3043650eb4a7242846f8e9c86e5d596c7aa21b8a2d1b"
+  },
+  {
+    "target": "samples/file-workflows-demo.joist.json",
+    "source": "outputs/dwg-v40/file-workflows/native-import-study.joist.json",
+    "sha256": "f12d042d2f35eef62da38ce8f0dd153207f2e3bde9e6321b7eda950a44b9947e"
+  },
+  {
+    "target": "samples/circular-arcs-demo.joist.json",
+    "source": "outputs/dwg-v40/circular-arcs/circular-arcs-demo.joist.json",
+    "sha256": "83f9776b0ed92a99195456bd57cef03d233d7eacfb077505c03eedc9c42faff0"
+  },
+  {
+    "target": "samples/curved-supports-demo.joist.json",
+    "source": "outputs/dwg-v40/curved-supports/curved-support-demo.joist.json",
+    "sha256": "f9817b0ac882b6338e6eddc21f20970bde8f1ef4975fa32f1e2d4d6d5ba0f2a6"
+  },
+  {
+    "target": "samples/beam-continuations-demo.joist.json",
+    "source": "outputs/dwg-v40/beam-continuations/beam-continuation-demo.joist.json",
+    "sha256": "31d945fb88d82f652416e8fb5fa7735222fb2609d761ddc0f2dfba5eda5acd8f"
+  },
+  {
+    "target": "samples/support-elevations-demo.joist.json",
+    "source": "outputs/dwg-v40/support-elevations/support-elevation-demo.joist.json",
+    "sha256": "7653ba187e99f503c033066e63d6ab8aee3be72f90668ed1c11f449fae5dbf14"
+  },
+  {
+    "target": "samples/dimension-preferences-demo.joist.json",
+    "source": "outputs/dwg-v40/dimension-preferences/dimension-preferences.joist.json",
+    "sha256": "5943965b7eb702c84980ccde99dfc47da44ec0c5b8486ea31161e03471e745d3"
+  },
+  {
+    "target": "samples/deck-zones-demo.joist.json",
+    "source": "outputs/dwg-v40/deck-zones/deck-zones-demo.joist.json",
+    "sha256": "1eb4d07ee713203c3c5ccf63e4723080b44aa62473638cee3c710b3464c445a5"
+  },
+  {
+    "target": "samples/deck-interactions-demo.joist.json",
+    "source": "outputs/dwg-v40/deck-interactions/deck-interactions-demo.joist.json",
+    "sha256": "a7588248437d797b1c6b0bbf7291fd354bc2dd120ea34bba1bf80bb06c2a2127"
+  },
+  {
+    "target": "samples/deck-drafting-demo.joist.json",
+    "source": "outputs/dwg-v40/deck-drafting/deck-drafting-demo.joist.json",
+    "sha256": "e0e62f659d523dddde74077ba82b85716fe9f10e3c4313a37ea6f33812b47d04"
+  },
+  {
+    "target": "samples/split-beam-demo.joist.json",
+    "source": "outputs/dwg-v40/split-beam/split-beam.joist.json",
+    "sha256": "f1ac730b0d9817e3b2899dacd5f5f2104b345155858b08ba3b8835bee3d07af9"
+  },
+  {
+    "target": "samples/axis-levels-demo.joist.json",
+    "source": "outputs/dwg-v40/axis-levels/axis-levels-demo.joist.json",
+    "sha256": "2b608bf65a1ae8dc91f5d72a098a6d334b917de3d42ff7b10b7d437101615376"
+  },
+  {
+    "target": "samples/tie-joists-demo.joist.json",
+    "source": "outputs/dwg-v40/tie-joists/tie-joists-demo.joist.json",
+    "sha256": "15ca554f1f0df392e6cd49db1087e8cca5f2deecbe8afce001ba0256442bf35b"
+  }
+]

@@ -1,0 +1,14 @@
+Walkthrough of Joist Modeler, software for detailing open web steel joists and
+metal deck. Terms used: Joist Modeler, joist, bar joist, open web steel joist,
+metal deck, steel deck, deck list, joist girder, K-series, KCS, LH, DLH, SLH,
+joist substitute, top chord, bottom chord, web member, panel point, bridging,
+horizontal bridging, diagonal bridging, bridging row, bridging anchor, bearing
+seat, seat depth, bearing plate, camber, span, depth, designation, 22K9, 28LH09,
+joist mark, piece mark, erection mark, placement plan, erection drawing, shop
+drawing, SJI, Steel Joist Institute, ASD, LRFD, detailing method, uplift, top
+chord extension, extended end, ceiling extension, sloped seat, pitch, gable,
+header, opening, KLF, PLF, uniform load, concentrated load, bundle, shipping,
+bill of materials, BOM, standard list, takeoff, tonnage, division, DESGO, BIM
+transfer, title block, cover page, revision cloud, smart sections, anchor clips,
+grid line, column line, bay, elevation, section, detail, DWG, DXF, AutoCAD,
+template, Vulcraft, Canam, New Millennium, Nucor.

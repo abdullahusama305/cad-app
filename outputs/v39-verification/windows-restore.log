@@ -1,0 +1,6 @@
+  Determining projects to restore...
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+  Restored /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Core/JoistDetailer.Core.csproj (in 46 ms).
+  Restored /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/JoistDetailer.Desktop.csproj (in 24 ms).
+  Restored /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Workspace/JoistDetailer.Workspace.csproj (in 2 ms).
+  2 of 5 projects are up-to-date for restore.

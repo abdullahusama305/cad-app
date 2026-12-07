@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "annotations": 5,
+  "anchors": 6,
+  "projected_measurements": [
+    "480",
+    "275.250"
+  ],
+  "workbook_sheets": 14,
+  "project_sha256": "4f79973fb6aa5c57ffa535905063dd2e02ab9317cc9c39d13aafe4f2d53ffabb",
+  "dwg_sha256": "e418b71bef0dd5db1c2bb24c2a415e8d17657e11e53d7074c92dcedebbd4c80b",
+  "workbook_sha256": "fe9428faf1473c907c6b488efce389f1da69e08acf7cd0b436721eaa04ad5d1f",
+  "checks": [
+    "exact resolved anchors and offsets",
+    "actual dimension extension origins and projected measurements",
+    "detail bubble arcs and sheet references",
+    "separate multiline leader entities",
+    "live joist end dimensions and marks",
+    "model-sized dimension block text and extension visibility"
+  ]
+}

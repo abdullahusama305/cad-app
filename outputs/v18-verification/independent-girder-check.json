@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "girders": 2,
+  "panel_records": 36,
+  "reference_diagrams": 2,
+  "workbook_sheets": 12,
+  "project_sha256": "dcc050fa0e80cfbaa296accbded43ac3fec790a8737c51bc8c4cd81c63ba0687",
+  "dwg_sha256": "fd1416d201b137716a672ef60e250087636e30dc950340a0d377cacab013add1",
+  "workbook_sha256": "8f51ced09a95056321c10d0652d08d3ed3914728c3511575a7c8dd491436689c",
+  "checks": [
+    "mark quantities and exact end values",
+    "blank versus numeric loads",
+    "all plan panel stations",
+    "live diagram marks and load labels",
+    "archived girder signatures",
+    "original summary title"
+  ]
+}

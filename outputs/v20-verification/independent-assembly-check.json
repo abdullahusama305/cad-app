@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "project_sha256": "f3a45b96110e8baf41e95344bf3f842f0e958696c2435ebfd6475d5fb22f3d68",
+  "dwg_sha256": "4994659a8e9062dd2ec43361bd3c76c11270b343860d2544b5b6022c9c25fb8c",
+  "workbook_sha256": "1f494382e4cea0610941308777e4654b4c18ce86dd0c90583862cc92bbfa6cbb",
+  "linked_rows": [
+    {
+      "id": "90bc4fc4-b5ca-4886-afdc-fcab7f17a09d",
+      "tag": "LINK-1",
+      "bay_segments": 17,
+      "members": 18
+    },
+    {
+      "id": "1f0afe8a-4bfb-494c-bfc7-0373a6ed955c",
+      "tag": "LINK-2",
+      "bay_segments": 17,
+      "members": 18
+    },
+    {
+      "id": "e5f6e02d-fff4-4ad0-82e3-b0274eaec158",
+      "tag": "LINK-3",
+      "bay_segments": 17,
+      "members": 18
+    },
+    {
+      "id": "a3870d81-d62d-4277-a226-266a746f87f9",
+      "tag": "LINK-1",
+      "bay_segments": 17,
+      "members": 18
+    },
+    {
+      "id": "2f687e8e-4d56-4bd1-90ef-72fd40f32557",
+      "tag": "LINK-2",
+      "bay_segments": 17,
+      "members": 18
+    },
+    {
+      "id": "05316c33-5374-44d2-a150-8c0b8154d0b8",
+      "tag": "LINK-3",
+      "bay_segments": 17,
+      "members": 18
+    }
+  ],
+  "checks": [
+    "exact per-member stations",
+    "all 102 DWG bridging segments",
+    "Excel endpoints marks materials quantities and stations",
+    "DWG summary title preserved"
+  ]
+}

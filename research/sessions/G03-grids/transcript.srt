@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:09,759
+So I want to align this A6 with A5. I will simply click this, CTRL, SHIFT, and I want to align it with A5.
+
+2
+00:00:10,259 --> 00:00:21,660
+Okay, so this is A5 is now reference for A6 and I click, okay, this option, align axis right. It will align these grids at this bit.
+
+3
+00:00:21,660 --> 00:00:30,660
+Similarly for left side, if for example I had some grids that these are not aligned.
+
+4
+00:00:30,660 --> 00:00:39,659
+Now I want to align them. I will press these grids. I want to align them as per this A3.
+
+5
+00:00:39,659 --> 00:00:49,659
+So I will click align axis left. So this will automatically align these at the left side.
+
+6
+00:00:49,659 --> 00:00:53,659
+and if I want to extend all of these
+
+7
+00:00:53,659 --> 00:01:01,659
+I can extend these
+
+8
+00:01:01,659 --> 00:01:05,659
+ok, so I am extending these anywhere I want
+
+9
+00:01:05,659 --> 00:01:09,659
+so if I click this again align xz
+
+10
+00:01:09,659 --> 00:01:13,659
+left, this will align all gridz left side
+
+11
+00:01:13,659 --> 00:01:17,659
+similar the case is from
+
+12
+00:01:17,659 --> 00:01:23,659
+the grid for the grid on x-axis
+
+13
+00:01:23,659 --> 00:01:26,659
+these are already aligned so there will be no change
+
+14
+00:01:26,659 --> 00:01:30,659
+so this is what I want to tell you about the grid
+
+15
+00:01:30,659 --> 00:01:33,659
+one more important point
+
+16
+00:01:33,659 --> 00:01:39,659
+for each grid I must know what's the location of this grid
+
+17
+00:01:39,659 --> 00:01:42,659
+if I double click this I will have this dialog box
+
+18
+00:01:42,659 --> 00:02:12,639
+ok so this grid is A2 ok so if I double check this I know that this grid is at 31 feet from A1 ok so this will tell you the spacing ok so if I see this my grid A2 is at 31 feet from A1 so this will tell you about 31 feet and what's
+
+19
+00:02:12,659 --> 00:02:20,579
+its start value and its end value mean from on our global axis system where
+
+20
+00:02:20,579 --> 00:02:25,680
+what's its starting point versus ending point and do I want to show bubbles at
+
+21
+00:02:25,680 --> 00:02:30,960
+both ends or I want to show bubbles at one end or at only start bubble or end
+
+22
+00:02:30,960 --> 00:02:39,060
+bubble so for example if I click this option I want only my start bubble and I
+
+23
+00:02:39,060 --> 00:02:49,860
+click this close see from A1 my start button will vanish start bubble will vanish and I will have
+
+24
+00:02:49,860 --> 00:02:57,300
+an bubble here at this time so if I double click this I want end bubble now I don't want the start
+
+25
+00:02:57,300 --> 00:03:06,659
+bubble you'll see I'll have my end bubble visible but the start button disappeared if I double click
+
+26
+00:03:06,659 --> 00:03:32,139
+I don't want no I want no bubble there will be no bubble at all. The next is visible, hidden, invisible. I want this invisible. You will see this script will become invisible. How will I make this visible again? So I want to make this visible again. Library option. Here is an access option.
+
+27
+00:03:32,139 --> 00:03:39,139
+I want to find my grid, this is A1, I want to make it visible, accessible here now.
+
+28
+00:03:39,139 --> 00:03:44,139
+I want my bubbles at fourth hands.
+
+29
+00:03:44,139 --> 00:03:50,139
+So this is all about grids, this is how the grid functions in the works.
+
+30
+00:03:50,139 --> 00:03:55,139
+I hope you understand, if you have any questions, do let me know.

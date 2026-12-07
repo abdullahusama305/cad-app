@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "file": "curved-supports/curved-support-demo.xlsx",
+  "formulas": [],
+  "renders": [
+    {
+      "file": "curved-supports/curved-support-demo.xlsx",
+      "sheet": "Curved Supports",
+      "range": "A2:J3",
+      "preview": "curved-supports-preview.png"
+    }
+  ],
+  "original_unchanged": true
+}

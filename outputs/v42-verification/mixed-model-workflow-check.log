@@ -1,0 +1,154 @@
+{
+  "status": "passed",
+  "runtime": ".NET 10.0.12",
+  "host": "macOS 26.5.1",
+  "scope": "Synthetic 500-joist mixed model: core/workspace edit, geometry, copy, batch designation, linked bridging, labels, dimensions, sheet, native DWG, workbook, save/reopen/recovery. Timings are actual measurements, not Windows pan/zoom or UI acceptance; no structural design approval.",
+  "workload": {
+    "joists": 500,
+    "girders": 5,
+    "beams": 15,
+    "columns": 22,
+    "axes": 13,
+    "bridgingRows": 20,
+    "dimensions": 20,
+    "deckZones": 10,
+    "deckSheets": 340
+  },
+  "multiEdit": {
+    "committedMoves": 20,
+    "joistsPerMove": 50,
+    "undoRedoPairs": 20,
+    "minimumMs": 41.888,
+    "medianMs": 47.9895,
+    "maximumMs": 204.7495
+  },
+  "measurements": [
+    {
+      "name": "Create 500-joist mixed project",
+      "elapsedMs": 629.852
+    },
+    {
+      "name": "Initial project file write",
+      "elapsedMs": 262.1307
+    },
+    {
+      "name": "Open mixed project",
+      "elapsedMs": 304.615
+    },
+    {
+      "name": "Copy joist twice with stable source and fabrication marks",
+      "elapsedMs": 483.0945
+    },
+    {
+      "name": "Undo and redo 20 multi-member moves exactly",
+      "elapsedMs": 1354.0859
+    },
+    {
+      "name": "Batch change designation and division for 100 joists",
+      "elapsedMs": 143.0903
+    },
+    {
+      "name": "Add linked bridging row across 50 joists",
+      "elapsedMs": 52.6432
+    },
+    {
+      "name": "Edit labels for 50 selected joists",
+      "elapsedMs": 22.8052
+    },
+    {
+      "name": "Add linked support dimension",
+      "elapsedMs": 21.947
+    },
+    {
+      "name": "Change drawing sheet properties",
+      "elapsedMs": 22.3583
+    },
+    {
+      "name": "Save completed workflow",
+      "elapsedMs": 45.2653
+    },
+    {
+      "name": "Reopen saved drawing and compare exact state",
+      "elapsedMs": 154.7504
+    },
+    {
+      "name": "Recovery save and restore exact state",
+      "elapsedMs": 239.6179
+    },
+    {
+      "name": "Export complete audit workbook",
+      "elapsedMs": 187.8387
+    },
+    {
+      "name": "Export editable native DWG",
+      "elapsedMs": 393.5795
+    }
+  ],
+  "distributions": [
+    {
+      "name": "Read cached BOM and engineering status",
+      "repeats": 1000,
+      "minimumMs": 0,
+      "medianMs": 0,
+      "p95Ms": 0,
+      "maximumMs": 0.0016
+    },
+    {
+      "name": "Select every visible object",
+      "repeats": 20,
+      "minimumMs": 0.3173,
+      "medianMs": 0.335,
+      "p95Ms": 0.4149,
+      "maximumMs": 1.2694
+    },
+    {
+      "name": "Exact duplicate geometry scan",
+      "repeats": 20,
+      "minimumMs": 2.6945,
+      "medianMs": 2.8847,
+      "p95Ms": 5.6212,
+      "maximumMs": 9.2386
+    },
+    {
+      "name": "Generate all annotation geometry",
+      "repeats": 5,
+      "minimumMs": 15.8926,
+      "medianMs": 16.8635,
+      "p95Ms": 20.6692,
+      "maximumMs": 20.6692
+    }
+  ],
+  "files": [
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/export-reports.json",
+      "sha256": "9cdbe88e96aeceee9720b26f47c4c2cb9d436fb06b9732e9edcb18516d14f9b3",
+      "bytes": 3000
+    },
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model-AutoCad2018.dwg",
+      "sha256": "ec9e6e60e4cbc0846e7332e5c071308b3e39f31a5e3066941f319d54c7e85058",
+      "bytes": 149771
+    },
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model-final.joist.json",
+      "sha256": "00c46b9e1767c0efc7fd6c4de17a21b9693992f454377ec14a5a4b1452d2203f",
+      "bytes": 4746122
+    },
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model-initial.joist.json",
+      "sha256": "7c7deec15176cbbd1996852b65983f466e148726afa42b62c654f131fd7ca81c",
+      "bytes": 4752945
+    },
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model-recovery.json",
+      "sha256": "eca74d1cd5cb6c5ebebaa878d29bc9ba5ebea7f835c814f1fe23c64fea878bf3",
+      "bytes": 5125958
+    },
+    {
+      "file": "outputs/v42-verification/mixed-model-artifacts/mixed-model.xlsx",
+      "sha256": "8fefe3ab675664313fb5f498ab7038a96eee6fd3dc7cb9cbbfcaf41298a5e643",
+      "bytes": 195308
+    }
+  ],
+  "finalSnapshotSha256": "00C46B9E1767C0EFC7FD6C4DE17A21B9693992F454377EC14A5A4B1452D2203F"
+}

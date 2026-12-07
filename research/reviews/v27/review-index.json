@@ -1,0 +1,26 @@
+{
+  "version": "V27",
+  "evidence": "observed frames; narrated semantics separately cited in docs/36",
+  "frames": [
+    {
+      "file": "frames/S2V28-0240.png",
+      "tag": "S2V28-sample2",
+      "time": "2:40",
+      "sha256": "64e97a8d480e90a48c634b74791db0de531c0f3ea5f318e767ef1366a245a8e6"
+    },
+    {
+      "file": "frames/S2V28-0255.png",
+      "tag": "S2V28-sample2",
+      "time": "2:55",
+      "sha256": "2b26a3eb432199afc5dae5911a22d24a34658c92f1ed06bad5f0c8c66408af1d"
+    },
+    {
+      "file": "frames/S2V30-0145.png",
+      "tag": "S2V30-sample2",
+      "time": "1:45",
+      "sha256": "bef9869bb117d06ea9668d54609c218c9dd4aff24531f18286be2c6ae766099a"
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "version": "0.41.0",
+  "installer": {
+    "path": "dist/JoistDetailer-Setup-v41.exe",
+    "bytes": 159035254,
+    "sha256": "406558c4597af00b35ae09f09490b9a1411618f30c57b50a267db3a704f56bb4",
+    "pe_machine": "AMD64"
+  },
+  "portable": {
+    "status": "passed",
+    "zip": "dist/JoistDetailer-Windows-CAD-v41.zip",
+    "bytes": 121426193,
+    "sha256": "46ae79e4fd2f830a49a88f488bae6ce446309a5954507e698e31ba9a72dc4199",
+    "exe_sha256": "b8b91b8d1da429afa9e443cc09597725399b1ab8ec57a2c4a2919b38164e0580",
+    "files": 1375,
+    "version": "0.41.0",
+    "regression_tests": 1413,
+    "independent_dwgs": 95,
+    "independent_workbooks": 49,
+    "windows_ui": "not run",
+    "autocad_acceptance": "not run"
+  },
+  "installer_checks": {
+    "status": "passed",
+    "version": "0.41.0",
+    "embedded_zip_sha256": "46ae79e4fd2f830a49a88f488bae6ce446309a5954507e698e31ba9a72dc4199",
+    "checks": [
+      "embedded archive matches verified portable package",
+      "real payload staged extraction and all manifest hashes",
+      "repeat install preserves user-created files",
+      "modified application rejected without overwrite"
+    ],
+    "windows_shortcuts_launch_uninstall": "not run; Windows required"
+  }
+}

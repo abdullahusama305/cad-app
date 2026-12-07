@@ -1,0 +1,147 @@
+1
+00:00:00,000 --> 00:00:04,000
+So hello and good morning.
+
+2
+00:00:05,240 --> 00:00:13,200
+The purpose of this video is to demonstrate your software that we are trying to develop for our own company.
+
+3
+00:00:14,080 --> 00:00:21,199
+So let's start the video and the video is prepared for the scoping purpose only.
+
+4
+00:00:21,760 --> 00:00:29,000
+We are planning to develop a new software application that will be similar to the existing software
+
+5
+00:00:29,000 --> 00:00:36,119
+software that is being demonstrated here in this video and the primary purpose and the
+
+6
+00:00:36,119 --> 00:00:43,560
+functionality of the software will remain the same okay so the software you as you're
+
+7
+00:00:43,560 --> 00:00:52,920
+seeing in this video is named as twice modular and this is used by several or some of the
+
+8
+00:00:52,920 --> 00:01:03,400
+big companies in us and canada so we are trying to develop a similar software which will be used
+
+9
+00:01:03,400 --> 00:01:11,640
+to detail joists and deck okay so we the purpose of the this software basically detail open web
+
+10
+00:01:11,640 --> 00:01:23,879
+steel joys and metal deck so so in this video the focus on understanding the
+
+11
+00:01:23,879 --> 00:01:29,640
+the video the purpose is the understanding of this existing software
+
+12
+00:01:29,640 --> 00:01:38,159
+its features its tools and overall workflow that how this software operates
+
+13
+00:01:38,159 --> 00:01:48,959
+so first of all if you look at the top we have a main menu menu bar and you can see here at the
+
+14
+00:01:48,959 --> 00:01:59,840
+file option so if you click a file option you can see here a new new tab if you want to open a new
+
+15
+00:01:59,840 --> 00:02:09,920
+file from scratch you can click ctrl plus n or new if you want to open a save file in your pc you
+
+16
+00:02:09,920 --> 00:02:17,599
+can click ctrl plus o okay or you can click here open cloudlet file from your pc and you can open
+
+17
+00:02:17,599 --> 00:02:27,439
+the save file the next option is saving the front file the next option is save as if you want to
+
+18
+00:02:27,439 --> 00:02:34,960
+save the front file with a different name you can click here save as is save as a template template
+
+19
+00:02:34,960 --> 00:02:41,680
+file if you want to make sure that some of the properties uh remains constant in every project
+
+20
+00:02:41,680 --> 00:02:47,840
+you will do for example if i want that detailing method to be us mark to display to be erection
+
+21
+00:02:47,840 --> 00:02:56,879
+and the loading to be as per the asd loads so if i mark this item as okay and save this file as a
+
+22
+00:02:56,879 --> 00:03:02,960
+template i can use the template file to detail a new project every time so the properties basic
+
+23
+00:03:02,960 --> 00:03:09,280
+properties remain the same okay so here is a print option we don't need that right now
+
+24
+00:03:10,479 --> 00:03:17,919
+okay we need that properties option file repair option properties basically tells you where the
+
+25
+00:03:17,919 --> 00:03:28,479
+file is saved in your pc the file name and the location of the file okay so the next is if you
+
+26
+00:03:28,479 --> 00:03:33,839
+want to import some files and the software if you want to export some files and the software here is
+
+27
+00:03:33,839 --> 00:03:39,839
+the list option list is basically build of materials so you can name the list as build of
+
+28
+00:03:39,839 --> 00:03:47,599
+material also so if this is a debt job currently open in this software you can see so if i go to
+
+29
+00:03:47,599 --> 00:03:55,519
+the standard list you will see I can print a dead list and if you see options
+
+30
+00:03:56,259 --> 00:04:05,240
+so this is how I can print it but what will be the print format I will let you
+
+31
+00:04:05,240 --> 00:04:11,799
+know later it will be kind of an Excel sheet and that will come out of this
+
+32
+00:04:11,800 --> 00:04:20,540
+option so the next is tag transfer if you want to transfer this whole plan you are seeing on the
+
+33
+00:04:20,540 --> 00:04:29,319
+screen we will click here tag transfer and then plan so here the number of sheets how many sheets
+
+34
+00:04:29,319 --> 00:04:37,960
+you want to transfer this is the interface you are the file name the directory of the file what is the
+
+35
+00:04:37,959 --> 00:04:45,399
+stage of the project the project checking date date you sent it for the field use and yes you
+
+36
+00:04:45,399 --> 00:04:53,959
+can see here so this is a cad block we assign on a cover page that's it and there are the next is
+
+37
+00:04:55,560 --> 00:04:59,959
+nothing quit if you want to put the file this is about the

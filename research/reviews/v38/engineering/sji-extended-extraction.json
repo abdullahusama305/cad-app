@@ -1,0 +1,22 @@
+{
+  "source": "https://cscsteelusa.com/wp-content/uploads/2022/11/SJI-45-Edition-120221-akbmaj.pdf",
+  "sha256": "c5afdfb9b83b0f43941be6f3d97eaaa98efe37643e729c0b4bca9a5d72c78029",
+  "reviewDate": "2026-11-02",
+  "kcsDesignations": 40,
+  "dlhDesignations": 78,
+  "dlhRows": 1206,
+  "dlhExtractedRows": 1206,
+  "excludedConflicts": [],
+  "companionCheck": "ASD/LRFD strength 1.5x within integer rounding tolerance; identical deflection, weight, gross inertia and span metadata",
+  "standaloneVisualCheck": {
+    "source": "https://steeljoist.org/wp-content/uploads/2021/05/LoadTables_K_LH_DLH-Series_0820.pdf",
+    "sha256": "a644ba245373a6d4b02c0171006bdf7bcd4051345680767676d1d46eff88e2d1",
+    "pages": [
+      82,
+      83,
+      156,
+      157,
+      158
+    ]
+  }
+}

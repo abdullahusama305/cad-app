@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:29,980
+Okay, so basically, I only want the designation, these width, the flange widths of the beams on which my joists are resting, for the rest, I can turn them off to avoid the mess, basically, so I will just press F4, add it level, double click both of them, and I will show beam, there is an option, show beam width, I will just turn it off, okay, so you can see, this is slowly, slowly becoming a bit,
+
+2
+00:00:30,000 --> 00:00:49,439
+messy so avoid this all stuff we are going to test ok so this beam is at 12 feet 18 x 46 this beam was at higher end maybe at 14 feet 33.2
+
+3
+00:00:49,439 --> 00:00:58,439
+So for the beams on which our joists are not resting, I will turn the flange width off.
+
+4
+00:00:58,439 --> 00:01:02,439
+So 1, 2, 3, on these 3 beams my joists are not resting.
+
+5
+00:01:02,439 --> 00:01:14,439
+Similar on 1, 2, 3, on these beams, this beam and this beam, there is no joists resting.
+
+6
+00:01:14,439 --> 00:01:21,679
+okay so similar here this beam this beam and this beam and this beam there is no
+
+7
+00:01:21,679 --> 00:01:30,280
+device testing okay so what I will do now I will just double click turn the
+
+8
+00:01:30,280 --> 00:01:36,640
+plan wave off and press F2 okay whenever I press F2 I can't now add any
+
+9
+00:01:36,640 --> 00:01:45,340
+text okay you can see neither this is a text option so I cannot move this text okay so anything
+
+10
+00:01:45,340 --> 00:01:49,319
+that we write in with the text we can move that
+
+11
+00:01:49,319 --> 00:02:04,319
+OK.

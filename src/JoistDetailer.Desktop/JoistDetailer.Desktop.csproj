@@ -1,0 +1,77 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>JoistDetailer</AssemblyName>
+    <Version>0.42.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../samples/circular-arcs-demo.joist.json" Link="Samples/circular-arcs-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/circular-arcs-demo.joist.json')" />
+    <None Include="../../samples/curved-supports-demo.joist.json" Link="Samples/curved-supports-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/curved-supports-demo.joist.json')" />
+    <None Include="../../samples/beam-continuations-demo.joist.json" Link="Samples/beam-continuations-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/beam-continuations-demo.joist.json')" />
+    <None Include="../../samples/support-elevations-demo.joist.json" Link="Samples/support-elevations-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/support-elevations-demo.joist.json')" />
+    <None Include="../../samples/dimension-preferences-demo.joist.json" Link="Samples/dimension-preferences-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/dimension-preferences-demo.joist.json')" />
+    <None Include="../../samples/deck-zones-demo.joist.json" Link="Samples/deck-zones-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/deck-zones-demo.joist.json')" />
+    <None Include="../../samples/deck-interactions-demo.joist.json" Link="Samples/deck-interactions-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/deck-interactions-demo.joist.json')" />
+    <None Include="../../samples/deck-drafting-demo.joist.json" Link="Samples/deck-drafting-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/deck-drafting-demo.joist.json')" />
+    <None Include="../../samples/split-beam-demo.joist.json" Link="Samples/split-beam-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/split-beam-demo.joist.json')" />
+    <None Include="../../samples/axis-levels-demo.joist.json" Link="Samples/axis-levels-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/axis-levels-demo.joist.json')" />
+    <None Include="../../samples/tie-joists-demo.joist.json" Link="Samples/tie-joists-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/tie-joists-demo.joist.json')" />
+    <None Include="../../samples/drawn-length-demo.joist.json" Link="Samples/drawn-length-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/drawn-length-demo.joist.json')" />
+
+    <None Include="../../samples/drafting-extensions-demo.joist.json" Link="Samples/drafting-extensions-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/drafting-extensions-demo.joist.json')" />
+    <None Include="../../samples/draft-shapes-demo.joist.json" Link="Samples/draft-shapes-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/draft-shapes-demo.joist.json')" />
+    <None Include="../../samples/video-drafting-demo.joist.json" Link="Samples/video-drafting-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/video-drafting-demo.joist.json')" />
+    <None Include="../../samples/video-detailing-demo.joist.json" Link="Samples/video-detailing-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/video-detailing-demo.joist.json')" />
+    <None Include="../../samples/angular-offset-demo.joist.json" Link="Samples/angular-offset-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/angular-offset-demo.joist.json')" />
+    <None Include="../../samples/linked-dimensions-demo.joist.json" Link="Samples/linked-dimensions-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/linked-dimensions-demo.joist.json')" />
+    <None Include="../../samples/personalized-offset-demo.joist.json" Link="Samples/personalized-offset-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/personalized-offset-demo.joist.json')" />
+    <None Include="../../samples/continuous-leader-demo.joist.json" Link="Samples/continuous-leader-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/continuous-leader-demo.joist.json')" />
+    <None Include="../../samples/manual-deck-labels-demo.joist.json" Link="Samples/manual-deck-labels-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/manual-deck-labels-demo.joist.json')" />
+    <None Include="../../samples/deck-schedules-demo.joist.json" Link="Samples/deck-schedules-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/deck-schedules-demo.joist.json')" />
+    <None Include="../../samples/bridging-materials-demo.joist.json" Link="Samples/bridging-materials-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/bridging-materials-demo.joist.json')" />
+    <None Include="../../samples/assembly-rotation-demo.joist.json" Link="Samples/assembly-rotation-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/assembly-rotation-demo.joist.json')" />
+    <None Include="../../samples/file-workflows-demo.joist.json" Link="Samples/file-workflows-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/file-workflows-demo.joist.json')" />
+    <None Include="../../samples/charlotte-car-wash-replay.joist.json" Link="Samples/charlotte-car-wash-replay.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/charlotte-car-wash-replay.joist.json')" />
+    <None Include="../../samples/bridging-orientations-demo.joist.json" Link="Samples/bridging-orientations-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/bridging-orientations-demo.joist.json')" />
+    <None Include="../../samples/extended-reference-demo.joist.json" Link="Samples/extended-reference-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/extended-reference-demo.joist.json')" />
+    <None Include="../../samples/beam-symbols-demo.joist.json" Link="Samples/beam-symbols-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/beam-symbols-demo.joist.json')" />
+
+    <None Include="../../samples/bridging-reference-demo.joist.json" Link="Samples/bridging-reference-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/bridging-reference-demo.joist.json')" />
+    <None Include="../../samples/connected-workflows-demo.joist.json" Link="Samples/connected-workflows-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/connected-workflows-demo.joist.json')" />
+    <None Include="../../samples/beam-workflows-demo.joist.json" Link="Samples/beam-workflows-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/beam-workflows-demo.joist.json')" />
+    <None Include="../../samples/phase1-workflows-demo.joist.json" Link="Samples/phase1-workflows-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/phase1-workflows-demo.joist.json')" />
+    <None Include="../../samples/edge-girder-sections-demo.joist.json" Link="Samples/edge-girder-sections-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/edge-girder-sections-demo.joist.json')" />
+    <None Include="../../samples/conditions-attachments-demo.joist.json" Link="Samples/conditions-attachments-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/conditions-attachments-demo.joist.json')" />
+    <None Include="../../samples/smart-sections-demo.joist.json" Link="Samples/smart-sections-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/smart-sections-demo.joist.json')" />
+    <None Include="../../samples/bridging-drawing-demo.joist.json" Link="Samples/bridging-drawing-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/bridging-drawing-demo.joist.json')" />
+    <None Include="../../samples/text-bars-demo.joist.json" Link="Samples/text-bars-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/text-bars-demo.joist.json')" />
+    <None Include="../../samples/additional-pages-demo.joist.json" Link="Samples/additional-pages-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/additional-pages-demo.joist.json')" />
+    <None Include="../../samples/combined-marking-demo.joist.json" Link="Samples/combined-marking-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/synthetic-title-block.dwg" Link="Samples/synthetic-title-block.dwg" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/alignment-drafting-demo.joist.json" Link="Samples/alignment-drafting-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/interaction-workflow-demo.joist.json" Link="Samples/interaction-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../JoistDetailer.Export/JoistDetailer.Export.csproj" />
+    <ProjectReference Include="../JoistDetailer.Workspace/JoistDetailer.Workspace.csproj" />
+    <None Include="../../third-party/ACadSharp-LICENSE.txt" Link="ThirdParty/ACadSharp-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../third-party/CSUtilities-LICENSE.txt" Link="ThirdParty/CSUtilities-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../third-party/README.md" Link="ThirdParty/README.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/review-workflow-demo.joist.json" Link="Samples/review-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/review-workflow-demo.joist.json')" />
+    <None Include="../../samples/connection-workflow-demo.joist.json" Link="Samples/connection-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/connection-workflow-demo.joist.json')" />
+    <None Include="../../samples/slope-skew-workflow-demo.joist.json" Link="Samples/slope-skew-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/slope-skew-workflow-demo.joist.json')" />
+    <None Include="../../samples/reference-workflow-demo.joist.json" Link="Samples/reference-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../../samples/reference-workflow-demo.joist.json')" />
+    <None Include="../../samples/canvas-detail-workflow-demo.joist.json" Link="Samples/canvas-detail-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/markup-workflow-demo.joist.json" Link="Samples/markup-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/girder-workflow-demo.joist.json" Link="Samples/girder-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/assembly-workflow-demo.joist.json" Link="Samples/assembly-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/deliverables-workflow-demo.joist.json" Link="Samples/deliverables-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/detailing-workflow-demo.joist.json" Link="Samples/detailing-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/completion-workflow-demo.joist.json" Link="Samples/completion-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/charlotte-observed.joist.json" Link="Samples/charlotte-observed.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/marking-workflow-demo.joist.json" Link="Samples/marking-workflow-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/cad-interaction-demo.joist.json" Link="Samples/cad-interaction-demo.joist.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../samples/sample2-grid-study.joist.json" Link="Samples/sample2-grid-study.joist.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

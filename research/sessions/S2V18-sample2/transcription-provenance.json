@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c90abad57f193102ea4f6e2f277136b0966be3588fe1f111b7195b73228c336e",
+  "model": "models/whisper-large-v3-turbo",
+  "word_timestamps": false,
+  "status": "machine transcript; human review pending"
+}

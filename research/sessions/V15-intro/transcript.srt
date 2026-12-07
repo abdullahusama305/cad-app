@@ -1,0 +1,123 @@
+1
+00:00:00,000 --> 00:00:04,240
+We can divide our project in different divisions like this.
+
+2
+00:00:04,240 --> 00:00:04,639
+Okay.
+
+3
+00:00:07,360 --> 00:00:08,560
+So this is how do we know.
+
+4
+00:00:11,279 --> 00:00:12,800
+And this is the zoom bar.
+
+5
+00:00:13,519 --> 00:00:19,359
+As for as similar to the AutoCAD, maybe we can zoom by scrolling button.
+
+6
+00:00:20,960 --> 00:00:21,519
+This is all.
+
+7
+00:00:21,519 --> 00:00:22,480
+How do we zoom?
+
+8
+00:00:30,000 --> 00:00:37,000
+okay
+
+9
+00:00:42,399 --> 00:00:47,000
+let's make sure
+
+10
+00:00:47,000 --> 00:00:52,000
+we are done with fluid
+
+11
+00:01:00,000 --> 00:01:07,000
+This is about volts connection system?
+
+12
+00:01:30,000 --> 00:01:37,000
+So this triangle is very important.
+
+13
+00:01:37,000 --> 00:01:44,000
+Make sure we can rotate to 360 degree and we can rotate not our angle.
+
+14
+00:01:44,000 --> 00:01:49,000
+So this triangle is very important.
+
+15
+00:01:49,000 --> 00:01:56,000
+Make sure we can rotate to 360 degree and we can rotate not our angle.
+
+16
+00:01:56,000 --> 00:02:03,040
+60 degree and we can rotate not our intersection lines or
+
+17
+00:02:03,040 --> 00:02:11,560
+threads also and beam them each element so it's very important about the grades
+
+18
+00:02:11,560 --> 00:02:21,639
+so you need one reference point okay from there you will be rotating
+
+19
+00:02:26,000 --> 00:02:33,000
+This is about smart sections again.
+
+20
+00:02:41,000 --> 00:02:48,000
+This is about art themes.
+
+21
+00:02:48,000 --> 00:02:55,000
+This is about decoys.
+
+22
+00:02:56,000 --> 00:02:59,000
+I'm in attack, I'm in attack
+
+23
+00:03:02,000 --> 00:03:03,000
+Close sentence
+
+24
+00:03:23,000 --> 00:03:25,000
+Watch this man
+
+25
+00:03:26,000 --> 00:03:55,979
+Thank you.
+
+26
+00:03:56,000 --> 00:04:09,479
+fast
+
+27
+00:04:09,479 --> 00:04:16,560
+club
+
+28
+00:04:16,560 --> 00:04:37,360
+Just column check the choice creation preferences.
+
+29
+00:04:37,360 --> 00:04:46,080
+So this is also important. If I want to cantilever my beam, for example my B1 is cantilevered up to 5 feet from X2.
+
+30
+00:04:46,080 --> 00:04:55,139
+So I want cantilever here. So if my joist is resting on B1 after cantilever, so that's an important option I need in my loins.
+
+31
+00:04:56,139 --> 00:04:57,259
+So this is how it works.

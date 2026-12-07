@@ -1,0 +1,586 @@
+{
+  "fixture_id": "CHARLOTTE-OBSERVED-01",
+  "status": "visually transcribed sample observations; pending detailing-team confirmation",
+  "source": {
+    "bom": "PCLT-BOM",
+    "page": 2,
+    "drawing": "PCLT-DRAW",
+    "plan_pages": {
+      "low_roof": 2,
+      "high_roof": 3,
+      "car_wash": 4
+    }
+  },
+  "scope": "All 18 printed joist BOM rows: quantities, designations, lengths, both end details and note codes, plus 14 note definitions. No reconstructed plan placement or structural validation.",
+  "length_unit": "inch",
+  "length_representation": "architectural strings parsed into exact rational inches by the research verifier",
+  "expected_piece_mark_rows": 18,
+  "expected_total_quantity": 91,
+  "expected_plan_quantities": {
+    "low_roof": 37,
+    "high_roof": 42,
+    "car_wash": 12
+  },
+  "visual_corrections_to_extracted_text": [
+    "SD2 is visible on J15-J18 in rendered BOM page 2 and is defined on rendered page 4; it is absent from extracted PDF text."
+  ],
+  "rows": [
+    {
+      "mark": "J1",
+      "quantity": 2,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "4 1/2\"",
+      "overall_length": "24'-9 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P4",
+        "P5",
+        "P6",
+        "SD1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J2",
+      "quantity": 7,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "4 1/2\"",
+      "overall_length": "24'-9 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P4",
+        "P5",
+        "SD1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J3",
+      "quantity": 2,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "4 1/2\"",
+      "overall_length": "24'-9 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P3",
+        "P4",
+        "P5",
+        "SD1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "TJ4",
+      "quantity": 1,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "-4 1/2\"",
+      "overall_length": "24'-0 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P3",
+        "P4",
+        "P5",
+        "SD1",
+        "DT"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "1 1/2\"",
+        "bottom_chord_extension": "3 1/2\""
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "8\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "6 1/2\"",
+        "bottom_chord_extension": "5 1/2\""
+      }
+    },
+    {
+      "mark": "J5",
+      "quantity": 7,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "4 1/2\"",
+      "overall_length": "24'-9 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P1",
+        "P4",
+        "P5",
+        "SD1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "TJ6",
+      "quantity": 1,
+      "designation": "16K168/84",
+      "reference_length": "24'-0 3/4\"",
+      "extension_left": "4 1/2\"",
+      "extension_right": "-4 1/2\"",
+      "overall_length": "24'-0 3/4\"",
+      "note_codes": [
+        "NU1",
+        "P1",
+        "P4",
+        "P5",
+        "SD1",
+        "DT"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "1 1/2\"",
+        "bottom_chord_extension": "3 1/2\""
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "8\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "6 1/2\"",
+        "bottom_chord_extension": "5 1/2\""
+      }
+    },
+    {
+      "mark": "J7",
+      "quantity": 3,
+      "designation": "2.5K1",
+      "reference_length": "5'-6\"",
+      "extension_left": "7 1/8\"",
+      "extension_right": "-1\"",
+      "overall_length": "6'-0 1/8\"",
+      "note_codes": [
+        "NU1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "F",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "-1\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J8",
+      "quantity": 11,
+      "designation": "12K154/77",
+      "reference_length": "13'-2 3/4\"",
+      "extension_left": "1'-6\"",
+      "extension_right": "4 1/2\"",
+      "overall_length": "15'-1 1/4\"",
+      "note_codes": [
+        "NU1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "3 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "3 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J9",
+      "quantity": 3,
+      "designation": "2.5K1",
+      "reference_length": "5'-4 1/2\"",
+      "extension_left": "-1\"",
+      "extension_right": "1'-6\"",
+      "overall_length": "6'-9 1/2\"",
+      "note_codes": [
+        "NU1"
+      ],
+      "plan": "low_roof",
+      "left_detail": {
+        "type": "F",
+        "clearance": "-1\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J10",
+      "quantity": 2,
+      "designation": "24K230/115",
+      "reference_length": "34'-4 1/2\"",
+      "extension_left": "3'-7\"",
+      "extension_right": "5'-6\"",
+      "overall_length": "43'-5 1/2\"",
+      "note_codes": [
+        "NU2"
+      ],
+      "plan": "high_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J11",
+      "quantity": 10,
+      "designation": "24K230/115",
+      "reference_length": "34'-4 1/2\"",
+      "extension_left": "11\"",
+      "extension_right": "5'-6\"",
+      "overall_length": "40'-9 1/2\"",
+      "note_codes": [
+        "NU2"
+      ],
+      "plan": "high_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "TJ12",
+      "quantity": 4,
+      "designation": "24K230/115",
+      "reference_length": "34'-4 1/2\"",
+      "extension_left": "11\"",
+      "extension_right": "-4 1/2\"",
+      "overall_length": "34'-11\"",
+      "note_codes": [
+        "NU2",
+        "DT"
+      ],
+      "plan": "high_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "1 1/2\"",
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "8\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": "6 1/2\"",
+        "bottom_chord_extension": "5 1/2\""
+      }
+    },
+    {
+      "mark": "J13",
+      "quantity": 13,
+      "designation": "2.5K1",
+      "reference_length": "4'-1 1/2\"",
+      "extension_left": "4'-0\"",
+      "extension_right": "-1\"",
+      "overall_length": "8'-0 1/2\"",
+      "note_codes": [
+        "NU2"
+      ],
+      "plan": "high_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "-1\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J14",
+      "quantity": 13,
+      "designation": "2.5K1",
+      "reference_length": "4'-1 1/8\"",
+      "extension_left": "4'-0\"",
+      "extension_right": "-1\"",
+      "overall_length": "8'-0 1/8\"",
+      "note_codes": [
+        "NU2"
+      ],
+      "plan": "high_roof",
+      "left_detail": {
+        "type": "S",
+        "clearance": "4\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "-1\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J15",
+      "quantity": 2,
+      "designation": "18KCS2",
+      "reference_length": "26'-8 3/4\"",
+      "extension_left": "5\"",
+      "extension_right": "5\"",
+      "overall_length": "27'-6 3/4\"",
+      "note_codes": [
+        "NU3",
+        "P7",
+        "SD3",
+        "SD2"
+      ],
+      "plan": "car_wash",
+      "left_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J16",
+      "quantity": 2,
+      "designation": "18KCS2",
+      "reference_length": "26'-8 3/4\"",
+      "extension_left": "5\"",
+      "extension_right": "5\"",
+      "overall_length": "27'-6 3/4\"",
+      "note_codes": [
+        "NU3",
+        "P7",
+        "SD4",
+        "SD2"
+      ],
+      "plan": "car_wash",
+      "left_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J17",
+      "quantity": 2,
+      "designation": "18KCS2",
+      "reference_length": "26'-8 3/4\"",
+      "extension_left": "5\"",
+      "extension_right": "5\"",
+      "overall_length": "27'-6 3/4\"",
+      "note_codes": [
+        "NU3",
+        "P7",
+        "SD5",
+        "SD2"
+      ],
+      "plan": "car_wash",
+      "left_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    },
+    {
+      "mark": "J18",
+      "quantity": 6,
+      "designation": "18KCS2",
+      "reference_length": "26'-8 3/4\"",
+      "extension_left": "5\"",
+      "extension_right": "5\"",
+      "overall_length": "27'-6 3/4\"",
+      "note_codes": [
+        "NU3",
+        "P7",
+        "SD2"
+      ],
+      "plan": "car_wash",
+      "left_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      },
+      "right_detail": {
+        "type": "F",
+        "clearance": "0\"",
+        "bearing_depth": "2 1/2\"",
+        "shoe_hole": null,
+        "bottom_chord_extension": null
+      }
+    }
+  ],
+  "reviewer": null,
+  "reviewed_on": null,
+  "note_definitions": {
+    "NU1": "NET UPLIFT = 105 PLF.",
+    "NU2": "NET UPLIFT =  132 PLF.",
+    "NU3": "NET UPLIFT = 91 PLF.",
+    "P1": "ADD'L (2) 0.6 KIP @  ANYWHERE ALONG THE JOIST.(DOAS-1/RTU-1)",
+    "P3": "ADD'L (2) 0.1 KIP  ANYWHERE ALONG THE JOIST.(KEF-1A/1B)",
+    "P4": "DESIGN JOIST FOR ADD'L 1.08KIP ON TOP CHORD & 0.75KIP ON BOTTOM CHORD AXIAL LOAD.(WIND)",
+    "P5": "ADD'L0.35KIP ON TOP CHORD @  2'-8\" FROM TE. (SCREEN WALL)",
+    "P6": "ADD'L 24PLF UNIFROM LOAD FOR 2'-8\" TO 16'-8\" FROM TE. (SCREEN WALL)",
+    "P7": "DESIGN JOIST BOTTOM CHORD FOR 0.16KIP AXIAL LAOD.",
+    "SD1": "ADD'L  SNOW DRIFT OF 84 TO 0 PLF FOR  2'-8\" TO 9'-6\" FROM TE & 84 PLF TO 0 PLF FOR 6'-10\" FROM NON-TE . (SNOW DRIFT)",
+    "SD3": "ADD'L UNIFRM SNOW LOAD OF 70 PLF THROUGH JOIST.",
+    "SD4": "ADD'L UNIFRM SNOW LOAD OF 45 PLF THROUGH JOIST.",
+    "SD5": "ADD'L UNIFRM SNOW LOAD OF 20 PLF THROUGH JOIST.",
+    "SD2": "ADD'L SNOW DRIFT OF 110PLF TO 0 PLF FOR 5'-3\" FROM BOTH ENDS."
+  },
+  "v34_visual_review": {
+    "date": "2026-11-02",
+    "pages": [
+      2,
+      4
+    ],
+    "source_sha256": "eb347daab3cda898e1815f8267f4775ec17a0c327511320920da747ec331d131",
+    "frames": [
+      "research/reviews/v34/charlotte-bom.png",
+      "research/reviews/v34/charlotte-notes.png"
+    ],
+    "unresolved": [
+      "DT is a printed marker with no definition on the supplied note page.",
+      "Full plan geometry and design calculations are outside this BOM transcription."
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:03,620
+oe...
+
+2
+00:00:04,280 --> 00:00:15,500
+...BS filialoc light, 250G, stem,
+
+3
+00:00:19,500 --> 00:00:24,500
+...BS .
+
+4
+00:00:24,500 --> 00:00:39,500
+Now I want to drag these down.
+
+5
+00:00:39,500 --> 00:01:05,859
+Now, see what I want next is, so along x axis you can see similar thing, grid G, this grid
+
+6
+00:01:05,859 --> 00:01:14,620
+grid G is at 0,0 so grid F is at 3 feet from grid G so the running will be 3 feet from
+
+7
+00:01:14,620 --> 00:01:23,680
+G similar grid E is at 2 inches from grid F so the running will be 3 feet 2 inches from
+
+8
+00:01:23,680 --> 00:01:34,480
+grid G so what is the running basically the addition of these ok 0 plus 3 3 3 plus 2 inches
+
+9
+00:01:34,480 --> 00:01:56,480
+3ft 2 inches ok so 5 feet 2 inches 2 inches 3 feet equal to 8 feet 4 inches similar 7 feet 6 inches plus 5 feet 2 inches 2 inches 3 feet 0 inches this will make 50 feet 10 inches this is how the running works ok so close
+
+10
+00:01:56,480 --> 00:02:03,480
+I can drag them to
+
+11
+00:02:03,480 --> 00:02:11,480
+you can see I have one grid that needs to be aligned with this
+
+12
+00:02:11,480 --> 00:02:14,480
+I will press this
+
+13
+00:02:14,480 --> 00:02:16,480
+this will be my reference grid
+
+14
+00:02:16,480 --> 00:02:18,480
+align at right side
+
+15
+00:02:18,480 --> 00:02:21,480
+this will align the grid
+
+16
+00:02:21,480 --> 00:02:25,480
+so this is how the grid system works
+
+17
+00:02:25,479 --> 00:02:27,479
+Thank you.

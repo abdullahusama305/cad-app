@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:01,000
+!
+
+2
+00:00:30,000 --> 00:00:59,980
+Thank you.
+
+3
+00:01:00,000 --> 00:01:24,700
+This is all about transferring smart session layout to AutoCAD.
+
+4
+00:01:24,700 --> 00:01:31,700
+This is all about exporting the layout plans, so we will draw this and the software to add the path.
+
+5
+00:01:54,700 --> 00:02:01,700
+finding the labels
+
+6
+00:02:10,699 --> 00:02:13,699
+this is again about the choice bars
+
+7
+00:02:13,699 --> 00:02:20,699
+I am making sure that I miss nothing
+
+8
+00:02:20,699 --> 00:02:27,699
+So these are some shortcuts, very important.
+
+9
+00:02:27,699 --> 00:02:33,699
+Hold this down.
+
+10
+00:02:33,699 --> 00:02:49,699
+This is about moving axis problem.
+
+11
+00:02:49,699 --> 00:02:51,699
+okay
+
+12
+00:02:55,699 --> 00:02:59,699
+so this is again about the CST session library
+
+13
+00:02:59,699 --> 00:03:07,699
+make sure you install all the designations from SCI from AISC dimension 2
+
+14
+00:03:07,699 --> 00:03:17,739
+These are about the substitution.
+
+15
+00:03:17,739 --> 00:03:24,879
+If I want to convert my beam into choice, I will just go offset into the substitution
+
+16
+00:03:24,879 --> 00:03:28,939
+option and will change it from beam to choice.
+
+17
+00:03:28,939 --> 00:03:33,259
+If it's a beam, it will be converted into choice and girdle.
+
+18
+00:03:33,259 --> 00:03:36,419
+If it's a joist, it can be converted into beam and girdle.
+
+19
+00:03:36,419 --> 00:03:42,739
+it's good we can convert it to the beam and joints
+
+20
+00:04:06,419 --> 00:04:13,419
+So its about updating the text.
+
+21
+00:04:13,419 --> 00:04:16,419
+So its about group selection.
+
+22
+00:04:16,419 --> 00:04:23,419
+As I will demonstrate it and maybe I have demonstrated in my video that how the group selection works.
+
+23
+00:04:23,420 --> 00:04:33,420
+So its about group selection. As I will demonstrate it and maybe I have demonstrated in my video that how the group selection works.
+
+24
+00:04:37,420 --> 00:04:43,420
+One, two, three. Haha, tada. I am swapping on each for three seconds.
+
+25
+00:04:43,420 --> 00:04:55,420
+This is all about working with divisions as I told you that if you want to work in divisions
+
+26
+00:04:55,420 --> 00:04:59,420
+floor by floor wise, if we have floor choice then we have second floor choice then we have
+
+27
+00:04:59,420 --> 00:05:01,600
+at

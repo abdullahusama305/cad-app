@@ -1,0 +1,12 @@
+  JoistDetailer.Core -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Core/bin/Release/net10.0/JoistDetailer.Core.dll
+  ACadSharp.Patched -> /Users/abdullahusama/Desktop/cad-app/third-party/acadsharp-patched/bin/Debug/net10.0/ACadSharp.dll
+  JoistDetailer.Export -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Export/bin/Release/net10.0/JoistDetailer.Export.dll
+  JoistDetailer.Workspace -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Workspace/bin/Release/net10.0/JoistDetailer.Workspace.dll
+  JoistDetailer.Desktop -> /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Desktop/bin/Release/net10.0-windows/JoistDetailer.dll
+  JoistDetailer.Specs -> /Users/abdullahusama/Desktop/cad-app/tests/JoistDetailer.Specs/bin/Release/net10.0/JoistDetailer.Specs.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.19

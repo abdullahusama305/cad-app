@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "version": "0.40.0",
+  "scope": "Host-side build, regressions, output verification, portable archive and installer payload checks; no Windows UI or AutoCAD execution",
+  "artifacts": [
+    {
+      "path": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Setup-v40.exe",
+      "bytes": 146390390,
+      "sha256": "c37e00971e4ef3ea7f9a61ea20259db98803fb3c0cc49a54edc84e523324d755",
+      "architecture": "Windows x64",
+      "subsystem": "Windows GUI",
+      "signed": false
+    },
+    {
+      "path": "/Users/abdullahusama/Desktop/cad-app/dist/windows-cad-preview-v40/JoistDetailer.exe",
+      "bytes": 162304,
+      "sha256": "bc7db57838f5c937c52217961e344484457dac6c5afac9aad17a59745b674f60",
+      "architecture": "Windows x64",
+      "subsystem": "Windows GUI",
+      "signed": false
+    },
+    {
+      "path": "/Users/abdullahusama/Desktop/cad-app/dist/JoistDetailer-Windows-CAD-v40.zip",
+      "bytes": 108781268,
+      "sha256": "d78856ac3fbf1dceeb3a1bc205c295463fdce7098dbf0a0f0d6cecdc753c2d82"
+    }
+  ],
+  "regression": {
+    "passed": 1372,
+    "failed": 0
+  },
+  "independent_dwgs": 95,
+  "independent_workbooks": 45,
+  "package_report": "dist/v40-package-verification.json",
+  "installer_report": "dist/v40-installer-verification.json",
+  "feature_inventory": "docs/59-video-feature-completion.md",
+  "windows_execution": "not run",
+  "autocad_acceptance": "not run",
+  "exact_original_app_equivalence": "not established; documented supported behavior and source limits"
+}

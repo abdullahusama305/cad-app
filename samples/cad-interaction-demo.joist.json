@@ -1,0 +1,227 @@
+{
+  "SchemaVersion": 1,
+  "ProjectName": "CAD interaction demo",
+  "Joists": [
+    {
+      "Id": "51000000-0000-0000-0000-000000000001",
+      "PlanId": "plan_1",
+      "SequenceId": "01",
+      "PieceMark": "JD1",
+      "Definition": {
+        "Designation": "DEMO-VERIFY",
+        "ReferenceLength": { "Inches": 240 },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": { "Inches": 3 }, "SeatType": "DEMO-BEAM", "Clearance": { "Inches": 1 },
+          "BearingDepth": { "Inches": 4 }, "SeatHole": { "Inches": 0.75 }, "BottomChordExtension": { "Inches": 6 }
+        },
+        "Right": {
+          "TopExtension": { "Inches": 0 }, "SeatType": null, "Clearance": null,
+          "BearingDepth": null, "SeatHole": null, "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": [
+          { "Code": "N1", "ContentRevision": "r1" }
+        ],
+        "LeftTemplate": { "Name": "DEMO-BEAM", "Revision": "r1" }
+      },
+      "Placement": {
+        "Start": { "SupportId": "61000000-0000-0000-0000-000000000001", "Position": 0.25 },
+        "End": { "SupportId": "61000000-0000-0000-0000-000000000002", "Position": 0.25 }
+      }
+    },
+    {
+      "Id": "51000000-0000-0000-0000-000000000002",
+      "PlanId": "plan_1",
+      "SequenceId": "01",
+      "PieceMark": "JD2",
+      "Definition": {
+        "Designation": "DEMO-VERIFY",
+        "ReferenceLength": { "Inches": 240 },
+        "ReferenceBasis": 0,
+        "Left": {
+          "TopExtension": { "Inches": 0 }, "SeatType": null, "Clearance": null,
+          "BearingDepth": null, "SeatHole": null, "BottomChordExtension": null
+        },
+        "Right": {
+          "TopExtension": { "Inches": 0 }, "SeatType": null, "Clearance": null,
+          "BearingDepth": null, "SeatHole": null, "BottomChordExtension": null
+        },
+        "Slope": null,
+        "Notes": []
+      },
+      "Placement": {
+        "Start": { "SupportId": "61000000-0000-0000-0000-000000000001", "Position": 0.75 },
+        "End": { "SupportId": "61000000-0000-0000-0000-000000000002", "Position": 0.75 }
+      }
+    }
+  ],
+  "ReferenceSystems": [
+    {
+      "Id": "21000000-0000-0000-0000-000000000001",
+      "Name": "Global",
+      "OriginX": { "Inches": 0 },
+      "OriginY": { "Inches": 0 },
+      "Axes": [
+        {
+          "Id": "11000000-0000-0000-0000-000000000001",
+          "Name": "A1",
+          "Family": 0,
+          "Coordinate": { "Inches": 0 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 600 },
+          "Bubbles": 3,
+          "State": 0
+        },
+        {
+          "Id": "11000000-0000-0000-0000-000000000002",
+          "Name": "A2",
+          "Family": 0,
+          "Coordinate": { "Inches": 372 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 600 },
+          "Bubbles": 3,
+          "State": 0
+        },
+        {
+          "Id": "11000000-0000-0000-0000-000000000003",
+          "Name": "A3",
+          "Family": 0,
+          "Coordinate": { "Inches": 559.5 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 600 },
+          "Bubbles": 3,
+          "State": 2
+        },
+        {
+          "Id": "12000000-0000-0000-0000-000000000001",
+          "Name": "1",
+          "Family": 1,
+          "Coordinate": { "Inches": 0 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 720 },
+          "Bubbles": 3,
+          "State": 0
+        },
+        {
+          "Id": "12000000-0000-0000-0000-000000000002",
+          "Name": "2",
+          "Family": 1,
+          "Coordinate": { "Inches": 240 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 720 },
+          "Bubbles": 3,
+          "State": 0
+        },
+        {
+          "Id": "12000000-0000-0000-0000-000000000003",
+          "Name": "3",
+          "Family": 1,
+          "Coordinate": { "Inches": 480 },
+          "Start": { "Inches": -120 },
+          "End": { "Inches": 720 },
+          "Bubbles": 3,
+          "State": 1
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [
+    {
+      "Id": "31000000-0000-0000-0000-000000000001",
+      "ReferenceSystemId": "21000000-0000-0000-0000-000000000001",
+      "FirstAxisId": "11000000-0000-0000-0000-000000000001",
+      "SecondAxisId": "11000000-0000-0000-0000-000000000002",
+      "LineCoordinate": { "Inches": -72 },
+      "LabelOffset": { "Inches": 0 }
+    },
+    {
+      "Id": "31000000-0000-0000-0000-000000000002",
+      "ReferenceSystemId": "21000000-0000-0000-0000-000000000001",
+      "FirstAxisId": "11000000-0000-0000-0000-000000000002",
+      "SecondAxisId": "11000000-0000-0000-0000-000000000003",
+      "LineCoordinate": { "Inches": -72 },
+      "LabelOffset": { "Inches": 0 }
+    },
+    {
+      "Id": "31000000-0000-0000-0000-000000000003",
+      "ReferenceSystemId": "21000000-0000-0000-0000-000000000001",
+      "FirstAxisId": "12000000-0000-0000-0000-000000000001",
+      "SecondAxisId": "12000000-0000-0000-0000-000000000002",
+      "LineCoordinate": { "Inches": -72 },
+      "LabelOffset": { "Inches": 0 }
+    }
+  ],
+  "Supports": [
+    {
+      "Id": "61000000-0000-0000-0000-000000000001",
+      "PlanId": "plan_1", "Name": "B1", "Kind": 1,
+      "Start": { "X": { "Inches": 0 }, "Y": { "Inches": 0 } },
+      "End": { "X": { "Inches": 600 }, "Y": { "Inches": 0 } },
+      "DivisionId": "1", "Section": "W18x35", "Thickness": null, "RotationDegrees": 0
+    },
+    {
+      "Id": "61000000-0000-0000-0000-000000000002",
+      "PlanId": "plan_1", "Name": "B2", "Kind": 1,
+      "Start": { "X": { "Inches": 0 }, "Y": { "Inches": 240 } },
+      "End": { "X": { "Inches": 600 }, "Y": { "Inches": 240 } },
+      "DivisionId": "1", "Section": "W18x35", "Thickness": null, "RotationDegrees": 0
+    },
+    {
+      "Id": "61000000-0000-0000-0000-000000000003",
+      "PlanId": "plan_1", "Name": "C1", "Kind": 0,
+      "Start": { "X": { "Inches": 0 }, "Y": { "Inches": 0 } },
+      "End": { "X": { "Inches": 0 }, "Y": { "Inches": 0 } },
+      "DivisionId": "1", "Section": "W4x13", "Thickness": null, "RotationDegrees": 30
+    },
+    {
+      "Id": "61000000-0000-0000-0000-000000000004",
+      "PlanId": "plan_1", "Name": "C2", "Kind": 0,
+      "Start": { "X": { "Inches": 600 }, "Y": { "Inches": 240 } },
+      "End": { "X": { "Inches": 600 }, "Y": { "Inches": 240 } },
+      "DivisionId": "1", "Section": "W4x13", "Thickness": null, "RotationDegrees": 0
+    },
+    {
+      "Id": "61000000-0000-0000-0000-000000000005",
+      "PlanId": "plan_1", "Name": "W1", "Kind": 2,
+      "Start": { "X": { "Inches": 0 }, "Y": { "Inches": 0 } },
+      "End": { "X": { "Inches": 0 }, "Y": { "Inches": 240 } },
+      "DivisionId": "1", "Section": null, "Thickness": { "Inches": 8 }, "RotationDegrees": 0
+    }
+  ],
+  "NoteLibrary": [
+    {
+      "Id": "71000000-0000-0000-0000-000000000001",
+      "Code": "N1",
+      "Description": "Demo note for reviewing assignment and revision behavior.",
+      "Type": 1,
+      "Revision": "r1",
+      "IsCurrent": true
+    },
+    {
+      "Id": "71000000-0000-0000-0000-000000000002",
+      "Code": "T1",
+      "Description": "Demo typical joist-list note; it is not assignable to an individual joist.",
+      "Type": 3,
+      "Revision": "r1",
+      "IsCurrent": true
+    }
+  ],
+  "EndDetailLibrary": [
+    {
+      "Id": "81000000-0000-0000-0000-000000000001",
+      "Name": "DEMO-BEAM",
+      "Description": "Non-production example values for reviewing revision and left/right assignment behavior.",
+      "Revision": "r1",
+      "IsCurrent": true,
+      "Detail": {
+        "TopExtension": { "Inches": 3 },
+        "SeatType": "DEMO-BEAM",
+        "Clearance": { "Inches": 1 },
+        "BearingDepth": { "Inches": 4 },
+        "SeatHole": { "Inches": 0.75 },
+        "BottomChordExtension": { "Inches": 6 }
+      }
+    }
+  ]
+}

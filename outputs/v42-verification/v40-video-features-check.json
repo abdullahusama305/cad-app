@@ -1,0 +1,765 @@
+{
+  "status": "passed",
+  "samples": [
+    {
+      "file": "angular-offset/angular-offset-AutoCad2013.dwg",
+      "sha256": "f83d69c791916d36762146328be64082b320d336f4e65c1de8adc0fe30c6df2d",
+      "status": "passed",
+      "model_entities": 76
+    },
+    {
+      "file": "angular-offset/angular-offset-AutoCad2018.dwg",
+      "sha256": "8623d96c62ea07469f0e34a032ebfeaca0ccb1ada2d33374e729021931721c16",
+      "status": "passed",
+      "model_entities": 76
+    },
+    {
+      "file": "arbitrary-assembly/arbitrary-assembly-AutoCad2013.dwg",
+      "sha256": "061d078f734d4f7821ea2edfdd5eca32ffa6bbfce10efab71c8ae20452f3e756",
+      "status": "passed",
+      "model_entities": 32
+    },
+    {
+      "file": "arbitrary-assembly/arbitrary-assembly-AutoCad2018.dwg",
+      "sha256": "55feecbf3f7523cc9b823614b00092756135958f55744fb81b61a75cd6518af4",
+      "status": "passed",
+      "model_entities": 32
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2013.dwg",
+      "sha256": "54be254b6db3d9b1c641546bf5602ae8a796bf8eb699e17bad8ac1de35936237",
+      "status": "passed",
+      "model_entities": 25
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Lower-AutoCad2018.dwg",
+      "sha256": "e1cda1fb6e8274f5558ca331eafc722766f917f3e74c39ad4c0ebcf3a50c0cf5",
+      "status": "passed",
+      "model_entities": 25
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2013.dwg",
+      "sha256": "55bd09855680455a1980c54877b2d254f255e64b8789c98e2bac183940aebb77",
+      "status": "passed",
+      "model_entities": 10
+    },
+    {
+      "file": "axis-levels/axis-levels-demo-Upper-AutoCad2018.dwg",
+      "sha256": "3793ebd8d44e1627b5cb33a401fc5c6599cc0e4e1ece1c3e4cd8b281f1764c54",
+      "status": "passed",
+      "model_entities": 10
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.dwg",
+      "sha256": "d5dad255ff5571410d115b0e8f428fd32d8643e0bc042149e43e072e8cb570b0",
+      "status": "passed",
+      "model_entities": 24
+    },
+    {
+      "file": "bridging-materials/bridging-material-library-demo.dwg",
+      "sha256": "f93d58929315ebfb3398f3aa9737a42b0efbdbebd9409faf812269ded43a4398",
+      "status": "passed",
+      "model_entities": 13
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2013.dwg",
+      "sha256": "0ca5ab86e8c1fb535a87ce5b299213da3ac5c26d074b5a408852a6db70fbdd70",
+      "status": "passed",
+      "model_entities": 19
+    },
+    {
+      "file": "circular-arcs/circular-arcs-AutoCad2018.dwg",
+      "sha256": "8d481689eb1322732e8b1378fe62831d1724a2606b1c370315ae09adc89053b9",
+      "status": "passed",
+      "model_entities": 19
+    },
+    {
+      "file": "continuous-leader/continuous-leader-demo.dwg",
+      "sha256": "9cf4f3c02df84d9b703592b805606c830b794a55d0387359b8ae066cb11ea1e0",
+      "status": "passed",
+      "model_entities": 9
+    },
+    {
+      "file": "curved-supports/curved-support-demo.dwg",
+      "sha256": "423037cc259d929023ac951df0ddc361365f132b0b42bbe0eef0971474483b92",
+      "status": "passed",
+      "model_entities": 43
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2013.dwg",
+      "sha256": "5a834f20831eaba0d57fc1bfb6e8a1297255b6f90c96d9e0b6c0232d890a4985",
+      "status": "passed",
+      "model_entities": 18
+    },
+    {
+      "file": "deck-drafting/deck-drafting-AutoCad2018.dwg",
+      "sha256": "46576da0d7322718cb21e9fbc3bf6d866c987e7a44ca3e673f39486f970ce72a",
+      "status": "passed",
+      "model_entities": 18
+    },
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2013.dwg",
+      "sha256": "80195d83ed9d19696e736bfe959165f459d2c0e5696ae2aec989a876045b3c83",
+      "status": "passed",
+      "model_entities": 33
+    },
+    {
+      "file": "deck-interactions/deck-interactions-AutoCad2018.dwg",
+      "sha256": "672a73fd1fa035af1acada2a74aaded3b2575f643054adb83103fe5e927746af",
+      "status": "passed",
+      "model_entities": 33
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2013.dwg",
+      "sha256": "fd8e550b40b6181a1161ecff5ef48bb159df875c345c48ed3f851cca35bc2a19",
+      "status": "passed",
+      "model_entities": 115
+    },
+    {
+      "file": "deck-schedules/deck-page-2-AutoCad2013.dwg",
+      "sha256": "f5e26ee9d77abedfe0079c2297e4525e2da18bc0738acd0b20946b02a9f8693e",
+      "status": "passed",
+      "model_entities": 53
+    },
+    {
+      "file": "deck-schedules/deck-page-3-AutoCad2013.dwg",
+      "sha256": "f84b6b741465f0f19668f9337104b91bde295a32b6c4f6c2b3c176e64b6239d2",
+      "status": "passed",
+      "model_entities": 51
+    },
+    {
+      "file": "deck-schedules/deck-page-1-AutoCad2018.dwg",
+      "sha256": "b7c266b72c06aa5a5abc4ce15603cc51e8f98ee7d097b83a75bb7a11906d14cf",
+      "status": "passed",
+      "model_entities": 115
+    },
+    {
+      "file": "deck-schedules/deck-page-2-AutoCad2018.dwg",
+      "sha256": "0fd5a3d730c7deee1619e7cdeac6fdf8c803feecd4ddd38a062e732f07e46e59",
+      "status": "passed",
+      "model_entities": 53
+    },
+    {
+      "file": "deck-schedules/deck-page-3-AutoCad2018.dwg",
+      "sha256": "7095eeb28b123f6d86a8d2d60e4e641a8ada5c20f96ecc9ab64918540d443e3e",
+      "status": "passed",
+      "model_entities": 51
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2013.dwg",
+      "sha256": "dd19ac3b92acbb3bbb8452eaba57aea29c10236521f0abc13d32bc5e933e9e9b",
+      "status": "passed",
+      "model_entities": 39
+    },
+    {
+      "file": "deck-zones/deck-zones-AutoCad2018.dwg",
+      "sha256": "9efc64abef50526547156edbddcaafd6af54067b065a6e65c62f9cc7e16ff21d",
+      "status": "passed",
+      "model_entities": 39
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2013.dwg",
+      "sha256": "f25065bfcd1e7497bfd1f9e44100d9938959b3c1fa14cf49a37479346ab17e64",
+      "status": "passed",
+      "model_entities": 16
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences-AutoCad2018.dwg",
+      "sha256": "ca20ec777abd7d6b846b19e758928d684263d7661833992f78b22994a7de248b",
+      "status": "passed",
+      "model_entities": 16
+    },
+    {
+      "file": "draft-shapes/draft-shapes-AutoCad2013.dwg",
+      "sha256": "0bc9d762dab8dc51ddb6335f74903e0eede98555b35b30192ea70b1ef6cd8718",
+      "status": "passed",
+      "model_entities": 6
+    },
+    {
+      "file": "draft-shapes/draft-shapes-AutoCad2018.dwg",
+      "sha256": "980f0abb537872ac94f9aa09dbbd2c46cb5c0c92f1b2a9b89c4e05caa6e96771",
+      "status": "passed",
+      "model_entities": 6
+    },
+    {
+      "file": "drafting-extensions/drafting-extensions-AutoCad2013.dwg",
+      "sha256": "6304a30218c8e87980b8422e6806cf5cfc9514db98b7d53aba8a55c53202d1d3",
+      "status": "passed",
+      "model_entities": 49
+    },
+    {
+      "file": "drafting-extensions/drafting-extensions-AutoCad2018.dwg",
+      "sha256": "10132d2aa0f27fb6146ac425a64003622fa89f0c45dad5f552ee9d36fe0041be",
+      "status": "passed",
+      "model_entities": 49
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.dwg",
+      "sha256": "58701dee3f725fa85f9a7b602e8fe1093fa5be98333a71d28e1a9698d2506965",
+      "status": "passed",
+      "model_entities": 14
+    },
+    {
+      "file": "file-workflows/native-import-result.dwg",
+      "sha256": "eb66c1c76c8543a90230e9eadcdbe3d10c7608072d8556f80e225ef7144fb103",
+      "status": "passed",
+      "model_entities": 9
+    },
+    {
+      "file": "linked-dimensions/linked-dimensions-AutoCad2013.dwg",
+      "sha256": "ec5583646e0c52ecf947c2d8214997c18ae1f264fdde02c5434582e55623068e",
+      "status": "passed",
+      "model_entities": 31
+    },
+    {
+      "file": "linked-dimensions/linked-dimensions-AutoCad2018.dwg",
+      "sha256": "bbcf0900e7e5490058dbe7aa38aa7d5814e1099497e09cb601ab0661ed03d67e",
+      "status": "passed",
+      "model_entities": 31
+    },
+    {
+      "file": "manual-deck-labels/manual-deck-labels-AutoCad2013.dwg",
+      "sha256": "18de15e86632275050c5506209b020f10b1db6784f6434718f29391ce610a943",
+      "status": "passed",
+      "model_entities": 2
+    },
+    {
+      "file": "manual-deck-labels/manual-deck-labels-AutoCad2018.dwg",
+      "sha256": "11b67409734c7c3e5d98fe42f7a3afec2d1adfe27694b38c13af528ea602c810",
+      "status": "passed",
+      "model_entities": 2
+    },
+    {
+      "file": "personalized-offset/personalized-dimension-demo.dwg",
+      "sha256": "9f00404dc412ea6ed80ab09ac7b72ac0073f61c9d95457678b50e1d29d6bd809",
+      "status": "passed",
+      "model_entities": 41
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2013.dwg",
+      "sha256": "a7b5d2cd73720bd2d3bf44c267bd2ca702a0f5da46eb0b823ec9e677b8483a2a",
+      "status": "passed",
+      "model_entities": 89
+    },
+    {
+      "file": "split-beam/split-beam-AutoCad2018.dwg",
+      "sha256": "6330c98ba200bbc5ba51a155e858465e311023d6356abf6d6d51f52ae04eeda7",
+      "status": "passed",
+      "model_entities": 89
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.dwg",
+      "sha256": "3bbf9533c1ef98cbf9a39a1bc2767300af9aa4c8a2025a65c109908f55b5a129",
+      "status": "passed",
+      "model_entities": 13
+    },
+    {
+      "file": "tie-joists/tie-joists-demo-Roof-AutoCad2013.dwg",
+      "sha256": "a9d45bfa90c845dc8186272b9e70cdb3c5a13ff2fec9be0bc71813ae9f016f72",
+      "status": "passed",
+      "model_entities": 37
+    },
+    {
+      "file": "tie-joists/tie-joists-demo-Roof-AutoCad2018.dwg",
+      "sha256": "d83d71ef1ce57000f07ac81251a6f75cd565a80e5bed24da55354bb2b35a481d",
+      "status": "passed",
+      "model_entities": 37
+    },
+    {
+      "file": "video-detailing/video-detailing-demo.dwg",
+      "sha256": "cd33d978b757b6e853eebe663c9372e323f3e2ecc35fe472020a86c78dd1a3f8",
+      "status": "passed",
+      "model_entities": 13
+    },
+    {
+      "file": "video-drafting/video-drafting-AutoCad2013.dwg",
+      "sha256": "ecd089563d961cfbfd31602f3dd377a74d9f23e3e07020b6b404d54f4cf80dc0",
+      "status": "passed",
+      "model_entities": 63
+    },
+    {
+      "file": "video-drafting/video-drafting-AutoCad2018.dwg",
+      "sha256": "c76a2ba04ebb5fb214cd896368e68c5a9ee9b3e3744d17ffe6f7ba78d6f9dafb",
+      "status": "passed",
+      "model_entities": 63
+    }
+  ],
+  "workbooks": [
+    {
+      "file": "angular-offset/angular-offset.xlsx",
+      "sha256": "1cb5dd6f78d11a3d53a8348dd97ac42be59f929e29679f05a3fdd15afe19798d",
+      "status": "passed",
+      "sheets": 14,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "arbitrary-assembly/arbitrary-assembly.xlsx",
+      "sha256": "1493f0a8ece91193ed9d97106111c475d2a8596cccfec08a740f69680c8cc7d2",
+      "status": "passed",
+      "sheets": 14,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "axis-levels/axis-levels-demo.xlsx",
+      "sha256": "97e7bc99a6405ad4c6e44721eb38216f52b09bbbba23b7d4dc4de40eeeee616f",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "baseline-v27/combined-marked.xlsx",
+      "sha256": "5dad3edf2def26828e778ee8820401bd980b8ed16569c0703f2d94525f1f26c5",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-aligned.xlsx",
+      "sha256": "425097a681da56fe7ea276bc48543c671eb72cd1e82e18ef4403229cd7eedca8",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "baseline-v27/drafting/drafting-before.xlsx",
+      "sha256": "425097a681da56fe7ea276bc48543c671eb72cd1e82e18ef4403229cd7eedca8",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "beam-continuations/beam-continuation-demo.xlsx",
+      "sha256": "ca50c8824f438738f9ce0807c6875729b672fe17c70393e003e5463d9989541e",
+      "status": "passed",
+      "sheets": 11,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "beam-symbols/beam-symbols.xlsx",
+      "sha256": "e5da7b2b055c34bd764da1d52592c35f5a0047db41037c836e732e12733e6b86",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "beam-workflows/beam-workflows.xlsx",
+      "sha256": "3937543b72e48d3c4841d3c690442f12c4d78ae047d4d11ae112b9c7f820487a",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "bridging/bridging-drawing.xlsx",
+      "sha256": "b62b76e2ef1f48ddcaafd2016f4f0d6727e49e7a951d6ea9d7edce0ff46a6d98",
+      "status": "passed",
+      "sheets": 11,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "bridging-materials/bridging-material-library-demo.xlsx",
+      "sha256": "2cc171a65fede12f37f13e164281e229ff6da40d977ae2d0c7a74e8ec6100739",
+      "status": "passed",
+      "sheets": 14,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "bridging-orientations/bridging-orientations.xlsx",
+      "sha256": "96a51837c17d2d664af75e2974c427cc087217726090f09fbc0d01eccb9ebc93",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "bridging-reference/bridging-reference.xlsx",
+      "sha256": "a6582520cc3be0443e5b9a002c30ddd7e1706f00a32588ce6f3f8a472e8cbf6a",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "circular-arcs/circular-arcs.xlsx",
+      "sha256": "46da5139e3efbf9ce0c61930ad35f43b4b75277c354a303fbf3c4a98a0650610",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "conditions/conditions-attachments.xlsx",
+      "sha256": "23dd61007d8dc2574e47d0cf41a136b48239dd6501d23c9b914edaf1db65ea36",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "connected-workflows/connected-workflows.xlsx",
+      "sha256": "9ee46f5442e322a2c5ad2188456e8f601e4a55eba4fe507e5d9ce16526c18905",
+      "status": "passed",
+      "sheets": 19,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "continuous-leader/continuous-leader-demo.xlsx",
+      "sha256": "97eda81e5d3d0c74d74c365b50da5d0ffc8b501f6eaba081b1991f36900f1fd4",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "curved-supports/curved-support-demo.xlsx",
+      "sha256": "7c69ebc8cb0e6b159841e7f3654607f011e835bf1e20b164ecd4ff5019fa6b43",
+      "status": "passed",
+      "sheets": 16,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "customer-replay/Package/Joist-BOM.xlsx",
+      "sha256": "da54b429b6a18e2ffffa187a9b32dfc8306ed718e45ed7c13928a63c14364bc5",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "customer-replay/charlotte-car-wash-bom.xlsx",
+      "sha256": "da54b429b6a18e2ffffa187a9b32dfc8306ed718e45ed7c13928a63c14364bc5",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "deck-drafting/deck-drafting.xlsx",
+      "sha256": "d8cf26dbaa9e3dd28bc8a0f40fcaed180a35621bf8653eef605359b483f05f8f",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "deck-interactions/deck-interactions.xlsx",
+      "sha256": "1520bc5e95d84cb826342d347e3c309223807cb198006451251ce9617f7e2dff",
+      "status": "passed",
+      "sheets": 18,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "deck-schedules/deck-bundle-lists.xlsx",
+      "sha256": "c54ef103f23222054fdc1af4f825eb468c340b47fa571c01087862f2a0835938",
+      "status": "passed",
+      "sheets": 6,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "deck-schedules/deck-complete-project.xlsx",
+      "sha256": "6cd7067b67ef578a4e9ef619b36e8c92d874ba98d46414c84354af57cfda6e25",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "deck-zones/deck-zone-bundles.xlsx",
+      "sha256": "8deedd1c3c3676553e71a89562e1c59a016cf09e83ce3cfe59832d19f9c70b2f",
+      "status": "passed",
+      "sheets": 4,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "deck-zones/deck-zones.xlsx",
+      "sha256": "b41c658ca65d33c5f3bb55f6727e430d414a346e2dfe25a3c60f1bd335f282f2",
+      "status": "passed",
+      "sheets": 17,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "dimension-preferences/dimension-preferences.xlsx",
+      "sha256": "e63bd6f94b78ba2f93e332dec050eb36aa25b3da76d7be120241811de3e90484",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "draft-shapes/draft-shapes.xlsx",
+      "sha256": "3ccea6e917d15299f6a69aa312b0994c1cd02bf23e0756abe7e1fcb6303ac8c5",
+      "status": "passed",
+      "sheets": 11,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "drafting-extensions/drafting-extensions.xlsx",
+      "sha256": "e36216969d0a603c1d9148e1b6b96b3cc5b9f065f8f767f9a77841c5858f1f8a",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "drawn-length/drawn-length-demo.xlsx",
+      "sha256": "ff2f77deb8aaf9840eafdb8ce8310b01ec2060f0616389beed6a7c12a6d7ed2f",
+      "status": "passed",
+      "sheets": 16,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "edge-girder/edge-girder-sections.xlsx",
+      "sha256": "dfad1b088abd152c58cba8b1a0d5148ad77cf602398aff1770dff0fde8890c28",
+      "status": "passed",
+      "sheets": 17,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "extended-reference/extended-reference-demo.xlsx",
+      "sha256": "4e0a1207a2d9ddb92614e44e6ca867c543c72e734da0abc28ac52177bd3b01a8",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sha256": "3089c9d7975a16f4b44608d81766388f336d386f1bc82739941b2b4d1fe31edd",
+      "status": "passed",
+      "sheets": 1,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sha256": "e82e33af3ef48f9b0a388807c4eb7a45864607bb13e366423e4d27ea3fa35f0e",
+      "status": "passed",
+      "sheets": 1,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sha256": "37df129235417e105957c9d3b95352ac4b01ee29a4dc212fa2c7ef2bdf3de3ba",
+      "status": "passed",
+      "sheets": 1,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sha256": "e6ca7af0c21eedef41b2e5153d50dce38bdc65911451f752a1852340e4da40dd",
+      "status": "passed",
+      "sheets": 2,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sha256": "0f5b7daa1df116cfd1ece566af283795e3bfcdf14d95cabb40091fbfcea0121b",
+      "status": "passed",
+      "sheets": 2,
+      "independently_recomputed_formulas": 2
+    },
+    {
+      "file": "file-workflows/selected-metric.xlsx",
+      "sha256": "89486a56274b7d245ceaa6432d83e01b221748d13f1033ebf69b89c21b846787",
+      "status": "passed",
+      "sheets": 1,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "linked-dimensions/linked-dimensions.xlsx",
+      "sha256": "9817d9df56b5cbb77bd4200147e50ccb88bc57c4a641a17805ff6a8a4af7decd",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "manual-deck-labels/manual-deck-labels.xlsx",
+      "sha256": "b7016c5955fd6dd6e62a33049982656bd396e860505b0894b23ea389009dd05a",
+      "status": "passed",
+      "sheets": 15,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "personalized-offset/personalized-dimension-demo.xlsx",
+      "sha256": "45c0431f20683057af40cb1943b3508d88b92304241500cdbbf2a421a92bdb8f",
+      "status": "passed",
+      "sheets": 16,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "phase1/charlotte-sample-bom.xlsx",
+      "sha256": "be4586ff9fc610393d7109b021ead41137bb08162903d4c9fe1dbda97c987014",
+      "status": "passed",
+      "sheets": 11,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "phase1/phase1-workflows.xlsx",
+      "sha256": "a0582fe21e96cab2ae271f963940dfe0f051cdfaeec5ccf79434eb0dd134572d",
+      "status": "passed",
+      "sheets": 20,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "smart-sections/smart-sections.xlsx",
+      "sha256": "ad8ed7a80c2d910e8523829ef458e4064df9360f08a81af7214a0cec839a2ea8",
+      "status": "passed",
+      "sheets": 12,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "split-beam/split-beam.xlsx",
+      "sha256": "73561c15873e1cd0f815ea36bfea57cd55650a6457ec2e7a8414846d852ffcd5",
+      "status": "passed",
+      "sheets": 17,
+      "independently_recomputed_formulas": 1
+    },
+    {
+      "file": "support-elevations/support-elevation-demo.xlsx",
+      "sha256": "c9686b41523dffe5ca4bb3283000dc903005f4cd1178049e0f3ed2b9463f0a86",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "tie-joists/tie-joists-demo.xlsx",
+      "sha256": "216768e54d73d9afb62cd0babade7fa59a0b2a2d923bcb52a568cfaa7255fe8e",
+      "status": "passed",
+      "sheets": 11,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "video-detailing/video-detailing-demo.xlsx",
+      "sha256": "7cacab222e294e7fe5546631ea0f8b100d62f382a0cf1f71d0a0bc77bf3d3ba3",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    },
+    {
+      "file": "video-drafting/video-drafting.xlsx",
+      "sha256": "855e7d7a0378f5234520d7edd6f015fb35bcd37a4a697e0396bac1efeec886fb",
+      "status": "passed",
+      "sheets": 13,
+      "independently_recomputed_formulas": 0
+    }
+  ],
+  "checks": [
+    "All XLSX archives and XML parts parse; all cached SUM totals independently recomputed; no cached Excel errors",
+    "Entered deck schedule exact area/weight, unknown weight, extra-page styling and six native editable tables",
+    "Deck zone: independent 4 strips \u00d7 2 segments, 2-inch overlap, 8 sheets, bundle assignments and native strip geometry",
+    "Start Deck editable arcs and EOD/EOS linked dimensions retain 12/24-inch measurements",
+    "Picked deck perimeter, five sheets, per-bundle supplier/type/division/gage, live 12/6-inch EOD/EOS and zero-offset editable witness",
+    "Native circular annotation/grid/construction arcs and persisted second curved-grid crossing",
+    "Arched beam independently reconstructed from three points; native ARC and curve XData match saved geometry",
+    "Positive-shortens beam continuation: controller36..180, adjoining beams follow, workbook and XData retain both datums",
+    "Split beam retains three120-inch physical spans and four native joists",
+    "Dimension snapshots retain exact100.25-inch geometry with old/new imperial and metric precision, plus automatic leader",
+    "Column and separate wall-end elevations independently resolved from level + offset in workbook and native metadata",
+    "Shared structural axis remains unchanged; Lower and Upper DWGs use their own extents and bubble positions",
+    "Joist80% and girder50% drawing presentation leaves physical lengths and schedules intact",
+    "Native import/selected metric list, manual deck labels, ellipses, linked dimensions, personalized offsets, leader paths and bridging metadata"
+  ],
+  "formula_tests": [
+    {
+      "file": "beam-workflows/beam-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 3.0
+    },
+    {
+      "file": "bridging-orientations/bridging-orientations.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 3.0
+    },
+    {
+      "file": "bridging-reference/bridging-reference.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3.0
+    },
+    {
+      "file": "connected-workflows/connected-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3.0
+    },
+    {
+      "file": "customer-replay/Package/Joist-BOM.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E10",
+      "source_range": "E6:E9",
+      "expected": 12.0
+    },
+    {
+      "file": "customer-replay/charlotte-car-wash-bom.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E10",
+      "source_range": "E6:E9",
+      "expected": 12.0
+    },
+    {
+      "file": "feedback-bom/charlotte-reference-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E26",
+      "expected": 91.0
+    },
+    {
+      "file": "feedback-bom/reference-joist-list.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E10",
+      "expected": 4.0
+    },
+    {
+      "file": "feedback-bom/selected-division.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2.0
+    },
+    {
+      "file": "feedback-bom/separate-notes.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1.0
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division B",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 2.0
+    },
+    {
+      "file": "file-workflows/selected-divisions.xlsx",
+      "sheet": "Division A",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 1.0
+    },
+    {
+      "file": "file-workflows/selected-metric.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E29",
+      "source_range": "E9:E9",
+      "expected": 3.0
+    },
+    {
+      "file": "phase1/charlotte-sample-bom.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E24",
+      "source_range": "E6:E23",
+      "expected": 91.0
+    },
+    {
+      "file": "phase1/phase1-workflows.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E9",
+      "source_range": "E6:E8",
+      "expected": 3.0
+    },
+    {
+      "file": "split-beam/split-beam.xlsx",
+      "sheet": "Joist BOM Print",
+      "cell": "E7",
+      "source_range": "E6:E6",
+      "expected": 4.0
+    }
+  ],
+  "windows_ui": "not run",
+  "autocad_acceptance": "not run",
+  "engineering_signoff": "not established by software checks"
+}

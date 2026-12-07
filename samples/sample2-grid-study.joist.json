@@ -1,0 +1,590 @@
+{
+  "SchemaVersion": 1,
+  "ProjectName": "Sample 2 \u2014 observed grid chain study",
+  "Joists": [],
+  "ReferenceSystems": [
+    {
+      "Id": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "Name": "Global",
+      "OriginX": {
+        "Inches": 0
+      },
+      "OriginY": {
+        "Inches": 0
+      },
+      "Axes": [
+        {
+          "Id": "0dd6fd63-8feb-4de0-bb9a-cb38f98c0c8e",
+          "Name": "1",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 2,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "781ce727-2056-4b7d-a618-10be21c8116a",
+          "Name": "1.9",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 112
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "d9647616-5e8b-4f3c-87c5-780deb7e0248",
+          "Name": "2",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 120
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "267bb902-17c3-463c-b23e-a5d5c51b47d2",
+          "Name": "2.9",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 312
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "2e7e795f-b7e1-4900-82db-2fa094ee5c96",
+          "Name": "3",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 337
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "444c0382-4cc4-42b5-8a84-c3722d82533f",
+          "Name": "3.6",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 489
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "b756d282-e6da-4e95-81ee-2c0021609163",
+          "Name": "3.9",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 608
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "dea076ff-eef8-4d47-99b4-6de6291d02ce",
+          "Name": "4",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 610
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "5925455a-72ea-44a9-9678-b493b95d0e0d",
+          "Name": "5",
+          "Family": 0,
+          "Coordinate": {
+            "Inches": 796
+          },
+          "Start": {
+            "Inches": 0
+          },
+          "End": {
+            "Inches": 840
+          },
+          "Bubbles": 3,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        },
+        {
+          "Id": "84c12187-9d18-4249-aff3-bbe531084d67",
+          "Name": "G",
+          "Family": 1,
+          "Coordinate": {
+            "Inches": 0
+          },
+          "Start": {
+            "Inches": -60
+          },
+          "End": {
+            "Inches": 864
+          },
+          "Bubbles": 1,
+          "State": 0,
+          "StartBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          },
+          "EndBubbleOffset": {
+            "X": {
+              "Inches": 0
+            },
+            "Y": {
+              "Inches": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "GridDimensions": [
+    {
+      "Id": "79e08717-08e1-4756-b6e0-29cb3b5e7512",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "0dd6fd63-8feb-4de0-bb9a-cb38f98c0c8e",
+      "SecondAxisId": "781ce727-2056-4b7d-a618-10be21c8116a",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "cbd5e54c-9d9b-4d46-aa8a-66c625046719",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "781ce727-2056-4b7d-a618-10be21c8116a",
+      "SecondAxisId": "d9647616-5e8b-4f3c-87c5-780deb7e0248",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "0be9bb9b-b758-4ea7-8698-2d39060be099",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "d9647616-5e8b-4f3c-87c5-780deb7e0248",
+      "SecondAxisId": "267bb902-17c3-463c-b23e-a5d5c51b47d2",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "f037f4d7-0b77-49d1-9590-43072c98a717",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "267bb902-17c3-463c-b23e-a5d5c51b47d2",
+      "SecondAxisId": "2e7e795f-b7e1-4900-82db-2fa094ee5c96",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "ef2a0a0a-48ff-4751-a7db-929148ba998b",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "2e7e795f-b7e1-4900-82db-2fa094ee5c96",
+      "SecondAxisId": "444c0382-4cc4-42b5-8a84-c3722d82533f",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "5d3d2ee0-96e3-4820-9fed-58dbdde70b9d",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "444c0382-4cc4-42b5-8a84-c3722d82533f",
+      "SecondAxisId": "b756d282-e6da-4e95-81ee-2c0021609163",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "0fb46ee9-4905-4279-bfe9-3d7a45ea8fa9",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "b756d282-e6da-4e95-81ee-2c0021609163",
+      "SecondAxisId": "dea076ff-eef8-4d47-99b4-6de6291d02ce",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    },
+    {
+      "Id": "95b934a8-576c-48ef-950f-f1025f3faf48",
+      "ReferenceSystemId": "4ec3e710-0345-4ab1-ac8b-bbf35dd2efc0",
+      "FirstAxisId": "dea076ff-eef8-4d47-99b4-6de6291d02ce",
+      "SecondAxisId": "5925455a-72ea-44a9-9678-b493b95d0e0d",
+      "LineCoordinate": {
+        "Inches": 780
+      },
+      "LabelOffset": {
+        "Inches": 0
+      }
+    }
+  ],
+  "Supports": [],
+  "Settings": {
+    "UnitSystem": 0,
+    "WorkspaceBackgroundHex": "#000000",
+    "DrawingScaleDenominator": 96,
+    "SheetSize": 3,
+    "SheetOrientation": 0,
+    "MinorGrid": {
+      "Inches": 12
+    },
+    "MajorGrid": {
+      "Inches": 60
+    },
+    "SnapEnabled": true,
+    "ObjectSnapEnabled": true,
+    "OrthoEnabled": false,
+    "PolarTrackingEnabled": false,
+    "DimensionPrecisionDenominator": 16,
+    "PlotLineweights": true,
+    "MonochromePlot": true,
+    "CenterDrawing": true,
+    "Layers": [
+      {
+        "Name": "BEAMS",
+        "ScreenColorHex": "#B09020",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "JOISTS",
+        "ScreenColorHex": "#D000D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "JOIST_GIRDERS",
+        "ScreenColorHex": "#D84FA3",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "BRIDGING",
+        "ScreenColorHex": "#63B56E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "COLUMNS",
+        "ScreenColorHex": "#D0D0D0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.35
+      },
+      {
+        "Name": "DECK",
+        "ScreenColorHex": "#55C9D9",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "WALLS",
+        "ScreenColorHex": "#A0A0A0",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.25
+      },
+      {
+        "Name": "DIMENSIONS",
+        "ScreenColorHex": "#FFFF00",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "TEXT",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": 0.18
+      },
+      {
+        "Name": "GRID",
+        "ScreenColorHex": "#909090",
+        "LineType": "JD_GRID",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "OPENINGS",
+        "ScreenColorHex": "#E69A4B",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DUCT",
+        "ScreenColorHex": "#E3B34E",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "DETAILS",
+        "ScreenColorHex": "#FFFFFF",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "CENTERLINE",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Center",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "HIDDEN",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Hidden",
+        "LineweightMillimeters": 0.13
+      },
+      {
+        "Name": "REFERENCE",
+        "ScreenColorHex": "#7A8795",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "ARCHITECTURAL",
+        "ScreenColorHex": "#A7B0BA",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      },
+      {
+        "Name": "REVISION",
+        "ScreenColorHex": "#E05A5A",
+        "LineType": "Continuous",
+        "LineweightMillimeters": null
+      }
+    ],
+    "DrawingScaleLabel": "1/8\u0022 = 1\u0027-0\u0022"
+  },
+  "NoteLibrary": [],
+  "EndDetailLibrary": [],
+  "Information": {
+    "ProjectNumber": "",
+    "Location": "",
+    "Customer": "",
+    "Architect": "",
+    "Engineer": "",
+    "DetailingOffice": "",
+    "Detailer": "",
+    "Checker": "",
+    "StartingDate": null,
+    "CheckingDate": null,
+    "SentForUseDate": null,
+    "SentForApprovalDate": null,
+    "FabricationPlant": "",
+    "Grade": "",
+    "Paint": "",
+    "LoadBasis": 0
+  }
+}

@@ -1,0 +1,5 @@
+  Determining projects to restore...
+CSSM_ModuleLoad(): One or more parameters passed to a function were not valid.
+  Restored /Users/abdullahusama/Desktop/cad-app/tools/PhaseOneWorkflowVerifier/PhaseOneWorkflowVerifier.csproj (in 50 ms).
+  Restored /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Core/JoistDetailer.Core.csproj (in 2 ms).
+  Restored /Users/abdullahusama/Desktop/cad-app/src/JoistDetailer.Workspace/JoistDetailer.Workspace.csproj (in 1 ms).
