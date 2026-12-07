@@ -7,7 +7,9 @@ Each release supersedes earlier "remaining work" statements; the present
 position is the [Phase 1 acceptance checklist](docs/41-phase-1-acceptance.md).
 
 Packages under `dist/` are built locally and are not in git, so they appear as
-plain paths. Their `dist/*-verification.json` records are committed.
+plain paths. Their `dist/*-verification.json` records are committed. V42's
+packages are attached to the
+[v0.42.0 release](https://github.com/abdullahusama305/cad-app/releases/tag/v0.42.0).
 
 ## Records by release
 
@@ -59,7 +61,7 @@ Cross-release reviews: [video workflow review](docs/14-video-workflow-review.md)
 
 ### V42 — detailer workflow and performance revision
 
-`dist/JoistDetailer-Setup-v42.exe` (installer) · `dist/JoistDetailer-Windows-CAD-v42.zip` (portable) · [Record](docs/61-detailer-workflow-revision.md) · [Verification](outputs/v42-verification/final-verification-summary.json)
+[GitHub release v0.42.0](https://github.com/abdullahusama305/cad-app/releases/tag/v0.42.0) · `dist/JoistDetailer-Setup-v42.exe` (installer) · `dist/JoistDetailer-Windows-CAD-v42.zip` (portable) · [Record](docs/61-detailer-workflow-revision.md) · [Verification](outputs/v42-verification/final-verification-summary.json)
 
 **V42** applies the [additional feedback](docs/61-detailer-workflow-revision.md): compact common tools, source-style multiple-joist copying, direct undoable deletion, canvas move, easier picking/cycling, member visibility, command search, quiet background recovery/save, safe duplicate consolidation, retained scene/snap caches and PDF-based label emphasis. A mixed 500-joist end-to-end benchmark passed; automated baseline verification passed 1,470 checks, 95 native DWGs and 49 workbooks. Live Windows and AutoCAD acceptance remain external.
 
